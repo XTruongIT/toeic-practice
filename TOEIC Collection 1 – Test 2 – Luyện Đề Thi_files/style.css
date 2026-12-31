@@ -1,0 +1,1557 @@
+/*
+Theme Name: Luyendethi Theme
+Theme URI: https://github.com/devngauloi/luyendethi-starter
+Author: DevNgauLoi
+Author URI: https://github.com/devngauloi
+Description: Nền tảng block theme tối giản: không phụ thuộc plugin bên thứ ba, không JavaScript front-end, không build step. Toàn bộ design token nằm trong theme.json.
+Requires at least: 6.7
+Tested up to: 7.1
+Requires PHP: 8.2
+Version: 0.8.23
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: luyendethi-theme
+Tags: block-theme, full-site-editing, blog, one-column, accessibility-ready, block-styles, editor-style, template-editing, translation-ready
+
+Luyendethi Theme
+Copyright (C) 2026 DevNgauLoi
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+*/
+
+/*
+ * Chỉ giữ những gì theme.json KHÔNG làm được.
+ * Mọi thứ khác (màu, typography, spacing, layout) phải khai báo trong theme.json.
+ */
+
+/*
+ * Font dự phòng khớp bề rộng với Be Vietnam Pro, để chữ không đổi chỗ khi font web nạp xong.
+ *
+ * Be Vietnam Pro rộng hơn Arial 7,2% ở weight 400 và 4,4% ở weight 700 (đo trên Chrome bằng
+ * một câu tiếng Việt 150 ký tự). Không khớp thì mọi dải chip, nav, tiêu đề đều wrap khác đi
+ * khi font web tới — trang chuyên mục / Tài liệu CLS 0,17–0,20 chỉ vì thế, chín trang khác
+ * 0,07 trở xuống. theme.json không khai được `src: local()` kèm `size-adjust`, nên đặt ở đây;
+ * tên họ này nằm ngay sau "Be Vietnam Pro" trong stack của theme.json. Máy không có Arial
+ * (Linux) thì `local()` không khớp và stack rơi tiếp xuống font hệ thống như trước.
+ */
+@font-face {
+	font-family: "Be Vietnam Pro Fallback";
+	src: local("Arial");
+	font-weight: 100 500;
+	size-adjust: 107.2%;
+}
+
+@font-face {
+	font-family: "Be Vietnam Pro Fallback";
+	src: local("Arial Bold"), local("Arial");
+	font-weight: 600 900;
+	size-adjust: 104.4%;
+}
+
+/*
+ * Chỗ trống "_____" trong đề bài phải là một gạch liền. Glyph `_` của Be Vietnam Pro có khoảng
+ * trống hai bên nên năm gạch liền nhau in thành "_ _ _ _ _" (đề tiếng Nhật 問37, 2026-09-22),
+ * trong khi wp-admin dùng font hệ thống nên nối liền — người soạn tưởng dữ liệu lệch. Họ này
+ * chỉ phủ đúng ký tự `_` (unicode-range) và đứng ĐẦU stack ở `styles.typography.fontFamily`
+ * của theme.json (không phải ở preset: WordPress đổi tên mọi `fontFace` của preset theo họ ĐẦU
+ * trong `fontFamily`, và in chúng SAU style.css, nên đặt "Gach" vào preset là bốn file woff2
+ * thành họ "Gach" luôn và thắng mặt này). Mọi chữ khác rơi qua Be Vietnam Pro như cũ. Máy không
+ * có Arial / Roboto thì họ này không có mặt nào nạp được, `_` rơi về Be Vietnam Pro và lại hở —
+ * chấp nhận.
+ */
+@font-face {
+	font-family: "Be Vietnam Pro Gach";
+	src: local("Arial"), local("Roboto");
+	font-weight: 100 900;
+	unicode-range: U+5F;
+}
+
+/* Accessibility: skip link — WordPress chèn sẵn, chỉ cần style khi focus. */
+.skip-link:focus {
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+	outline-color: var(--wp--preset--color--accent);
+	z-index: 100000;
+}
+
+/*
+ * Thuộc tính `hidden` phải thắng mọi `display` khai theo class. UA chỉ cho nó
+ * `display: none` ở độ ưu tiên thấp nhất, nên một nút có `display: inline-flex` vẫn hiện
+ * dù đã `hidden` — đúng lỗi từng thấy ở nút "Kiểm tra đáp án".
+ */
+[hidden] {
+	display: none !important;
+}
+
+/* Chống CLS: media luôn giữ tỉ lệ, không nhảy layout khi ảnh tải xong. */
+img,
+video,
+iframe {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Tôn trọng thiết lập giảm chuyển động của hệ điều hành. */
+@media (prefers-reduced-motion: reduce) {
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/*
+ * Thành phần dùng chung của các block nghiệp vụ (luyendethi/tai-khoan, xep-hang,
+ * dang-nhap, de-thi): thẻ, nút, ô số liệu, thanh tiến độ. Đặt ở theme vì nhiều block
+ * cùng dùng — CSS riêng từng block chỉ nạp khi có block đó, không chia sẻ được.
+ * Mọi giá trị đều là token của theme.json.
+ */
+.ldt-the {
+	background: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--the--bo-goc);
+	padding: 18px 20px;
+}
+
+.ldt-the > h2:first-child {
+	margin-top: 0;
+}
+
+.ldt-meta {
+	color: var(--wp--preset--color--contrast-2);
+	font-size: var(--wp--preset--font-size--small);
+	margin: 0 0 var(--wp--preset--spacing--30);
+}
+
+.ldt-nut {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+	/* Nút có padding ngang 24px; thiếu dòng này thì mọi lần đặt bề rộng cho nút đều tràn
+	   ra ngoài khung chứa đúng bằng phần padding. */
+	box-sizing: border-box;
+	border: 1.5px solid transparent;
+	border-radius: var(--wp--custom--the--bo-goc-nho);
+	min-height: var(--wp--custom--cham--toi-thieu);
+	padding: 11px 24px;
+	font: inherit;
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 700;
+	line-height: 1.3;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.ldt-nut:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+.ldt-nut-chinh {
+	background: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+}
+
+.ldt-nut-phu {
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--accent);
+	border-color: var(--wp--preset--color--border-strong);
+}
+
+/*
+ * Link chữ trong thẻ — điều hướng phụ ("← Về tài khoản", "Xem tất cả →", "Quên mật khẩu?",
+ * "Xem lại bài đó"): teal, đậm 600, không gạch chân; gạch chân khi hover / focus. Link trong
+ * thân bài viết vẫn theo theme.json (gạch chân) vì ở đó gạch chân là dấu hiệu duy nhất.
+ * Vùng chạm ≥ 24px cho audit A11y.
+ */
+/*
+ * Trạng Nhí (spec nhận diện mục 8–9): avatar SVG do `luyendethi_blocks_trang_nhi_html()` in,
+ * viền karma theo bậc; huy hiệu hạng dùng ba hình của logo; pill thành tích pastel; huy chương
+ * Top tuần. Dùng ở header, xếp hạng, tài khoản, kết quả nên ở đây, không ở CSS riêng block.
+ */
+.ldt-tn {
+	--ldt-tn-co: 40px;
+	display: inline-grid;
+	flex: none;
+	width: var(--ldt-tn-co);
+	height: var(--ldt-tn-co);
+	border-radius: 50%;
+	vertical-align: middle;
+}
+
+.ldt-tn svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+}
+
+/* Viền đôi 2px trắng + 2px màu: teal 1.000 · coral 5.000 · amber 10.000. */
+.ldt-tn.is-khung-1 { box-shadow: 0 0 0 2px var(--wp--preset--color--base), 0 0 0 4px var(--wp--preset--color--accent-2); }
+.ldt-tn.is-khung-2 { box-shadow: 0 0 0 2px var(--wp--preset--color--base), 0 0 0 4px var(--wp--preset--color--highlight); }
+.ldt-tn.is-khung-3 { box-shadow: 0 0 0 2px var(--wp--preset--color--base), 0 0 0 4px var(--wp--preset--color--gold); }
+
+/* 25.000+: gradient ba màu, viền 3px — vẽ bằng nền của ô bọc, SVG lùi vào 3px. */
+.ldt-tn.is-khung-4 {
+	padding: 3px;
+	background: conic-gradient(var(--wp--preset--color--accent-2), var(--wp--preset--color--highlight), var(--wp--preset--color--gold), var(--wp--preset--color--accent-2));
+	box-shadow: 0 0 0 2px var(--wp--preset--color--base);
+}
+
+.ldt-tn.is-khung-4 svg {
+	box-shadow: 0 0 0 2px var(--wp--preset--color--base);
+}
+
+/* Huy hiệu hạng: vuông teal (Tân binh) · tròn coral (Chiến binh) · thoi amber (Cao thủ) · thoi gradient (Huyền thoại). */
+.ldt-hang {
+	--ldt-hang-co: 20px;
+	display: inline-grid;
+	place-items: center;
+	flex: none;
+	width: var(--ldt-hang-co);
+	height: var(--ldt-hang-co);
+	border-radius: 22%;
+	background: var(--wp--preset--color--accent-2);
+	color: var(--wp--preset--color--base);
+	font-size: calc(var(--ldt-hang-co) * 0.6);
+	line-height: 1;
+	vertical-align: middle;
+}
+
+.ldt-hang.is-muc-1 {
+	border-radius: 50%;
+	background: var(--wp--preset--color--highlight);
+}
+
+.ldt-hang.is-muc-2,
+.ldt-hang.is-muc-3 {
+	border-radius: 18%;
+	transform: rotate(45deg) scale(0.86);
+	background: var(--wp--preset--color--gold);
+}
+
+.ldt-hang.is-muc-2 > span,
+.ldt-hang.is-muc-3 > span {
+	transform: rotate(-45deg);
+}
+
+.ldt-hang.is-muc-3 {
+	background: linear-gradient(135deg, var(--wp--preset--color--accent-2), var(--wp--preset--color--gold));
+	box-shadow: 0 2px 6px color-mix(in srgb, var(--wp--preset--color--accent) 35%, transparent);
+}
+
+/* Pill thành tích: pastel + chữ đậm cùng tông (mọi cặp đã đo AA trong tools/contrast.mjs). */
+.ldt-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 700;
+	line-height: 1.4;
+	white-space: nowrap;
+	background: var(--wp--preset--color--base-3);
+	color: var(--wp--preset--color--contrast-2);
+}
+
+.ldt-pill.is-amber { background: var(--wp--preset--color--gold-soft); color: var(--wp--preset--color--gold-text); }
+.ldt-pill.is-green { background: var(--wp--preset--color--success-soft); color: var(--wp--preset--color--success); }
+.ldt-pill.is-teal { background: var(--wp--preset--color--accent-soft); color: var(--wp--preset--color--accent); }
+.ldt-pill.is-rose { background: var(--wp--preset--color--danger-soft); color: var(--wp--preset--color--danger); }
+.ldt-pill.is-violet { background: var(--wp--preset--color--violet-soft); color: var(--wp--preset--color--violet-text); }
+
+/* Huy chương Top tuần: tròn số 1 / 2 / 3, vàng · bạc · đồng-coral. */
+.ldt-huy-chuong {
+	--ldt-hc-co: 52px;
+	display: inline-grid;
+	place-items: center;
+	flex: none;
+	width: var(--ldt-hc-co);
+	height: var(--ldt-hc-co);
+	border-radius: 50%;
+	font-size: calc(var(--ldt-hc-co) * 0.44);
+	font-weight: 800;
+	line-height: 1;
+	color: var(--wp--preset--color--contrast);
+	background: var(--wp--preset--color--gold-bright);
+	box-shadow: inset 0 -3px 0 var(--wp--preset--color--gold);
+}
+
+.ldt-huy-chuong.is-2 {
+	background: var(--wp--preset--color--border);
+	box-shadow: inset 0 -3px 0 var(--wp--preset--color--silver);
+}
+
+.ldt-huy-chuong.is-3 {
+	background: color-mix(in srgb, var(--wp--preset--color--highlight) 45%, var(--wp--preset--color--base));
+	box-shadow: inset 0 -3px 0 var(--wp--preset--color--highlight);
+}
+
+.ldt-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--wp--custom--cham--toi-thieu);
+	color: var(--wp--preset--color--accent);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.ldt-link:hover,
+.ldt-link:focus-visible {
+	text-decoration: underline;
+}
+
+.ldt-nut-hang {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--30);
+	margin: var(--wp--preset--spacing--30) 0 0;
+}
+
+.ldt-so-lieu {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: var(--wp--preset--spacing--30);
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.ldt-so-lieu li {
+	display: grid;
+	gap: 2px;
+	background: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--the--bo-goc);
+	padding: 18px 20px;
+}
+
+.ldt-so-lieu strong {
+	font-size: var(--wp--preset--font-size--xx-large);
+	font-weight: 800;
+	line-height: 1.1;
+	color: var(--wp--preset--color--accent);
+}
+
+/* Nhãn viết thường như mockup — chữ hoa toàn phần làm nhãn dài xuống dòng và lệch thẻ. */
+.ldt-so-lieu span {
+	color: var(--wp--preset--color--contrast-2);
+	font-size: var(--wp--preset--font-size--x-small);
+}
+
+.ldt-tien-do {
+	height: 8px;
+	border-radius: 999px;
+	background: var(--wp--preset--color--base-2);
+	overflow: hidden;
+}
+
+.ldt-tien-do span {
+	display: block;
+	height: 100%;
+	background: var(--wp--preset--color--accent-2);
+}
+
+/*
+ * Khung trang: header dính trên cùng, chân trang luôn chạm đáy dù nội dung ngắn.
+ * `.wp-site-blocks` là wrapper core bọc mọi template block theme.
+ *
+ * Đặt trên `.wp-site-blocks`, KHÔNG đặt trên `body`: file này còn được nạp vào iframe của
+ * classic editor (add_editor_style), ở đó `body { min-height: 100vh }` = chiều cao iframe,
+ * autoresize đo body rồi nới iframe, 100vh lại lớn theo — mỗi phím gõ editor cao thêm một
+ * dòng và trang giật cuộn.
+ */
+.wp-site-blocks {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.wp-site-blocks > footer {
+	margin-top: auto;
+}
+
+/* Header: thanh trắng dính, cao 64px như thiết kế. */
+/*
+ * Sticky phải nằm trên chính <header> mà template-part sinh ra, không phải div bên trong:
+ * div đó chỉ cao bằng cha 65px nên không còn quãng nào để "dính", cuộn là mất header.
+ */
+header.wp-block-template-part {
+	position: sticky;
+	top: 0;
+	z-index: 50;
+}
+
+/*
+ * Ngoại lệ duy nhất: trang đang làm bài, ở bề rộng mà nav đã xuống dòng thứ hai.
+ *
+ * Ở đó header cao 100px thay vì 65px, nên thanh dính của block làm bài — `top` của nó là
+ * một số cứng khớp header desktop — chui xuống dưới header và bị che 36px, đúng chỗ có nút
+ * "Nộp bài". Cách chữa không giòn là để thanh làm bài lên đỉnh (`top: 0`, xem
+ * `src/de-thi/style.scss`) và header thôi dính, thay vì dò một con số thứ hai cho chiều
+ * cao header — con số đó sẽ lệch lặng lẽ ngay lần thêm mục menu.
+ *
+ * Không phải nhượng bộ về UX: khi đang thi, đồng hồ và nút nộp cần cố định hơn nav, mà bấm
+ * nav lúc đó là bỏ bài giữa chừng. Cũng không chồng che nhau — che một link vẫn tab tới
+ * được là lỗi "focus không nhìn thấy", nên header nhường chỗ hẳn chứ không nằm dưới. D-027.
+ */
+@media (width < 1009px) {
+	body:has( .ldt-thanh-dinh ) header.wp-block-template-part {
+		position: static;
+	}
+}
+
+.ldt-header {
+	background: var(--wp--preset--color--base);
+}
+
+/*
+ * Thẻ đề trong lưới cao bằng nhau, hàng nút luôn chạm đáy — mockup thẳng hàng.
+ * Query Loop dựng ul.is-layout-grid > li > div.ldt-the-de: grid kéo <li> bằng nhau, nhưng
+ * div bên trong vẫn co theo nội dung, nên phải cho <li> thành flex rồi thẻ mới cao theo.
+ */
+.wp-block-post-template.is-layout-grid > li:has(> .ldt-the-de) {
+	display: flex;
+}
+
+/*
+ * Chỉ còn `flex: 1` — bố cục dọc của thẻ do chính block lo (pattern `the-de-thi` khai
+ * `layout: flex / vertical / stretch`), không phải CSS ở đây.
+ *
+ * Trước đó thẻ khai `layout: constrained` rồi ép thành flex column bằng CSS. Constrained
+ * đặt `margin-left/right: auto !important` cho mọi con; trong flex column, margin ngang
+ * auto thắng cả `align-items: stretch`, nên chip, dòng meta và hàng nút co bằng nội dung
+ * rồi dạt vào giữa trong khi mockup căn trái. Không đè lại được nếu không dùng
+ * `!important` — nên đổi thẳng kiểu layout của block thay vì đấu CSS với core.
+ */
+.ldt-the-de {
+	flex: 1;
+}
+
+.ldt-the-de .ldt-nut-cap {
+	margin-top: auto;
+	padding-top: 4px;
+}
+
+.ldt-header-hang {
+	min-height: 64px;
+}
+
+/*
+ * Logo mark — bộ nhận diện v2.0 (người dùng chốt 2026-11-16): "phiếu trắc nghiệm" — bốn ô khoanh,
+ * ô thứ tư tô kèm dấu tích, trên ô teal. SVG inline từ `assets/images/dau-thuong-hieu.svg` (một nguồn
+ * cho logo, favicon dự phòng, ảnh chia sẻ, Site Icon), do `luyendethi_blocks_logo_html()` chèn; dùng
+ * ở header, chân trang, thẻ đăng nhập. Cạnh dấu = 1,25 × `--ldt-logo-o` (cỡ cũ của MỘT ô, giữ số
+ * các block đang truyền). Trang trí (aria-hidden), không tính tương phản chữ.
+ */
+.ldt-logo {
+	/* Block ghi cỡ vào --ldt-logo-o (inline); CSS đọc qua --ldt-o để media query đè được. */
+	--ldt-o: var(--ldt-logo-o);
+	display: inline-flex;
+	align-items: center;
+	line-height: 1;
+}
+
+.ldt-logo-dau {
+	display: block;
+	width: calc(var(--ldt-o) * 1.25);
+	height: calc(var(--ldt-o) * 1.25);
+}
+
+.ldt-logo-dau .nen {
+	fill: var(--wp--preset--color--accent-2);
+}
+
+.ldt-logo-dau .tich {
+	stroke: var(--wp--preset--color--accent-2);
+}
+
+.ldt-logo-dau .net {
+	stroke: var(--wp--preset--color--base);
+}
+
+.ldt-logo-dau .to {
+	fill: var(--wp--preset--color--base);
+}
+
+/* Trên nền tối: nền dấu sáng một nấc, nét và ô tô chuyển màu đậm cùng tông. */
+.ldt-logo.is-toi .ldt-logo-dau .nen {
+	fill: var(--wp--preset--color--accent-bright);
+}
+
+.ldt-logo.is-toi .ldt-logo-dau .net {
+	stroke: var(--wp--preset--color--accent);
+}
+
+.ldt-logo.is-toi .ldt-logo-dau .to {
+	fill: var(--wp--preset--color--accent);
+}
+
+.ldt-logo.is-toi .ldt-logo-dau .tich {
+	stroke: var(--wp--preset--color--accent-bright);
+}
+
+/* Lockup ngang: tên ExtraBold 800 tracking -0.4px, đuôi ".com" SemiBold nhỏ hơn, xám. */
+.ldt-thuong-hieu .wp-block-site-title {
+	letter-spacing: -0.4px;
+}
+
+.ldt-thuong-hieu .wp-block-site-title a {
+	color: var(--wp--preset--color--contrast);
+}
+
+.ldt-duoi-ten-mien {
+	margin: 0;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+/*
+ * Lockup header hai dòng (mẫu assets/image.png): tên site + đuôi tên miền trên, tagline nhỏ
+ * dưới. Tagline lấy từ `blogdescription`; dài quá bề rộng cho phép thì cắt bằng dấu "…" — đặt
+ * tagline ngắn trong Cài đặt là cách đúng, cắt chỉ là lưới an toàn.
+ */
+.ldt-thuong-hieu-chu {
+	min-width: 0;
+}
+
+.ldt-thuong-hieu-ten .wp-block-site-title {
+	line-height: 1.15;
+}
+
+.ldt-tagline-nho {
+	margin: 0;
+	max-width: 240px;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	line-height: 1.3;
+	font-weight: 500;
+}
+
+/*
+ * Dưới 600px: bỏ tagline và thu logo 30 → 24px để lockup + nút Đăng nhập vẫn chung một hàng.
+ * Đo ở 390px: hàng rộng 350px, logo 30px làm lockup 221px + gap 20 + nút 110 = 351 — dư đúng
+ * 1px là nút rơi xuống hàng hai, và bo-cuc báo thứ tự nhìn 1-3-2 khác DOM.
+ *
+ * Số trên đo ở LOCAL, nơi `localhost` không có đuôi ".com". Production có thêm ~33px nên lockup
+ * 233px và nút rớt hàng ở mọi màn dưới ~415px — người dùng báo từ điện thoại thật 2026-10-11.
+ * Giờ: gap 12px + nút gọn 98px; dưới 420px bỏ ".com" (lockup 200px) → một hàng tới 360px, dư
+ * ≥ 12px cho chữ phóng to của Android; từ 420px có ".com", dư ≥ 37px. 320px vẫn hai hàng, không
+ * tràn. `bo-cuc` điền ".com" khi trống và đo cả 360px để không lặp lại lỗi chỉ có trên production.
+ */
+@media (width < 600px) {
+	.ldt-tagline-nho {
+		display: none;
+	}
+
+	.ldt-thuong-hieu .ldt-logo {
+		--ldt-o: 24px;
+	}
+
+	.ldt-header .ldt-header-hang {
+		column-gap: 12px;
+	}
+
+	.ldt-header-hang .wp-block-luyendethi-nguoi-dung .ldt-nd-dang-nhap {
+		padding: 9px 12px;
+	}
+}
+
+@media (width < 420px) {
+	.ldt-thuong-hieu .ldt-duoi-ten-mien {
+		display: none;
+	}
+}
+
+/* Chân trang giữ lockup một dòng: đuôi tên miền sát tên (blockGap của nhóm là 9px). */
+.ldt-footer-logo .ldt-duoi-ten-mien {
+	margin-left: -7px;
+}
+
+/* Nav dạng viên: mục hiện tại có nền teal nhạt. */
+.ldt-nav {
+	flex: 1;
+}
+
+.ldt-nav .wp-block-navigation-item__content {
+	display: flex;
+	align-items: center;
+	box-sizing: border-box;
+	min-height: var(--wp--custom--cham--toi-thieu);
+	padding: 8px 14px;
+	border-radius: var(--wp--custom--the--bo-goc-nho);
+	font-size: 14.5px;
+}
+
+.ldt-nav .wp-block-navigation-item__content:hover {
+	background: var(--wp--preset--color--base-3);
+}
+
+.ldt-nav .current-menu-item > .wp-block-navigation-item__content {
+	background: var(--wp--preset--color--accent-soft);
+	color: var(--wp--preset--color--accent);
+	font-weight: 700;
+}
+
+/* Chân trang tối. */
+.ldt-footer a {
+	color: var(--wp--preset--color--footer-text);
+	text-decoration: none;
+}
+
+.ldt-footer a:hover {
+	color: var(--wp--preset--color--base);
+}
+
+.ldt-footer .ldt-footer-ten a {
+	color: var(--wp--preset--color--base);
+}
+
+.ldt-footer-links {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+/* Link chân trang là mục tiêu chạm: cao ≥ 44px như mọi vùng chạm của site (`custom.cham.toiThieu`). */
+.ldt-footer-links a {
+	display: inline-flex;
+	align-items: center;
+	min-width: var(--wp--custom--cham--toi-thieu);
+	min-height: var(--wp--custom--cham--toi-thieu);
+}
+
+/*
+ * Mobile: nav là MỘT hàng cuộn ngang, không xuống dòng. Xuống dòng theo bề rộng chữ thì
+ * số dòng đổi lúc font web nạp xong (fallback → Be Vietnam Pro), header cao lên và cả
+ * <main> trượt xuống — CLS 0.28 trên mọi trang. Chiều cao header giờ không phụ thuộc chữ.
+ */
+@media (max-width: 900px) {
+	/*
+	 * Header wrap thành hai hàng: hàng đầu (logo + nút Đăng nhập / viên avatar) chỉ cao
+	 * 40px nên `min-height: 64px` không còn tạo khoảng thở — nút dán sát mép trên màn hình
+	 * (top: 0 đo ở 390px). Cho hàng một padding riêng, và thu row-gap 20px xuống 6px vì
+	 * hàng nav bên dưới đã có padding chữ của chính nó.
+	 */
+	/* 14/12: nút + mục nav cao 44px (vùng chạm) ⇒ thu padding 10/6/6 → 6/2/2 để header dính mobile giữ ≤ ~100px (đo 111 → web_do P90 102). */
+	.ldt-header-hang {
+		padding-top: 6px;
+		padding-bottom: 2px;
+		row-gap: 2px;
+	}
+
+	.ldt-nav {
+		flex: 1 1 100%;
+		order: 3;
+		/*
+		 * Không có dòng này thì `overflow-x: auto` bên dưới vô dụng: flex item mặc định
+		 * `min-width: auto`, tức không co xuống dưới bề rộng nội dung, nên chính <nav> nong
+		 * trang ra rộng bằng cả dải menu và cả trang trượt ngang (D-023).
+		 */
+		min-width: 0;
+	}
+
+	/*
+	 * Mép phải dải menu mờ dần: chữ "Tài l…" cắt cụt không cho biết là vuốt được (người dùng báo
+	 * 2026-10-11). Padding cùng bề rộng vệt mờ để khi vuốt hết, mục cuối nằm ngoài vùng mờ;
+	 * menu vừa màn thì vệt mờ chỉ phủ khoảng trống. 0 JS.
+	 */
+	.ldt-nav .wp-block-navigation__container {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		scrollbar-width: none;
+		padding-right: 32px;
+		mask-image: linear-gradient(to right, var(--wp--preset--color--contrast) calc(100% - 32px), transparent);
+	}
+
+	.ldt-nav .wp-block-navigation-item__content {
+		white-space: nowrap;
+	}
+}
+
+.ldt-footer-duoi {
+	border-top: 1px solid var(--wp--custom--tren-toi--ke);
+}
+
+/* Chip môn học giờ là block `luyendethi/chip-mon` (màu riêng từng môn), CSS ở block đó. */
+
+/* Chip nhãn đề thi (post-terms): viền mảnh, chữ phụ. */
+.ldt-chip-nhan a {
+	display: inline-block;
+	padding: 3px 10px;
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: 999px;
+	color: var(--wp--preset--color--contrast-2);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.ldt-chip-nhan .wp-block-post-terms__separator {
+	display: none;
+}
+
+.ldt-chip-nhan a + a {
+	margin-left: 6px;
+}
+
+/* Ô biểu tượng môn ở hàng đề thi. */
+.ldt-o-icon {
+	flex: none;
+	width: 46px;
+	height: 46px;
+	margin: 0;
+	border-radius: 12px;
+	background: var(--wp--preset--color--accent-soft);
+	display: grid;
+	place-items: center;
+	font-size: var(--wp--preset--font-size--x-large);
+	line-height: 1;
+}
+
+/*
+ * Đề có ảnh đại diện (functions.php, `luyendethi_theme_o_icon_anh_de`): khung cố định, ảnh giữ
+ * tỉ lệ và hiện đủ, không cắt — phần khung còn thừa là nền nhạt. Người soạn yêu cầu 2026-09-28.
+ */
+.ldt-o-anh {
+	overflow: hidden;
+	background: var(--wp--preset--color--base-2);
+}
+
+/*
+ * Ảnh đề là thẻ 16:9 có chữ (2026-11-27): ô 46px vuông thu ảnh còn 46×26 — chữ trên ảnh không đọc được
+ * (người dùng: "thumbnail nhỏ quá"). Khung 16:9 cùng tỉ lệ ảnh nên không còn dải thừa.
+ */
+.ldt-o-icon.ldt-o-anh {
+	width: 160px;
+	height: 90px;
+}
+
+/*
+ * Mobile: ảnh 128px + `.ldt-hang-giua` flex-basis 260px vượt cột ~310px ⇒ tiêu đề rơi xuống DƯỚI ảnh, thẻ cao gấp đôi
+ * (người dùng 2026-12-19). Ảnh 112×63 và cột chữ basis 0 ⇒ ảnh nằm CẠNH tiêu đề. Hàng nút ÉP xuống dòng riêng
+ * (basis 100%): không ép thì ở 430px nút chen vào cùng hàng, tiêu đề còn ~90px, mỗi dòng một chữ (người dùng báo lần 2).
+ */
+@media (width < 600px) {
+	.ldt-o-icon.ldt-o-anh {
+		width: 112px;
+		height: 63px;
+	}
+
+	.ldt-hang-de .ldt-hang-giua {
+		flex: 1 1 0;
+	}
+
+	.ldt-hang-de > .ldt-nut-cap {
+		flex-basis: 100%;
+	}
+}
+
+.ldt-o-anh img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+/* Đầu trang đề: ảnh đại diện 160×90 (không có ảnh thì core không in gì) bên trái chip + h1. */
+.ldt-de-anh {
+	flex: none;
+	margin: 0;
+	overflow: hidden;
+	background: var(--wp--preset--color--base-2);
+}
+
+.ldt-de-dau > .wp-block-group {
+	min-width: 0;
+}
+
+/* Mobile: 160×90 (template) ăn mất nửa chiều ngang của h1 ⇒ thu lại; !important vì core in width/height inline. */
+@media (width < 600px) {
+	.ldt-de-anh,
+	.ldt-de-anh img {
+		width: 112px !important;
+		height: 63px !important; /* core in height lên cả <img> (đo trên site 27/11: figure 112 mà img vẫn cao 90) */
+	}
+}
+
+.ldt-hang-giua {
+	flex: 1 1 260px;
+	min-width: 0;
+}
+
+/* Hai nút Thi thử / Ôn luyện trong thẻ và hàng đề thi. */
+.ldt-nut-cap .wp-block-button__link {
+	box-sizing: border-box;
+	min-height: var(--wp--custom--cham--toi-thieu);
+	padding: 11px 18px;
+	border-radius: var(--wp--custom--the--bo-goc-nho);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+.ldt-nut-cap .is-style-ldt-phu .wp-block-button__link {
+	background: var(--wp--preset--color--base-3);
+	color: var(--wp--preset--color--accent);
+	font-weight: 600;
+}
+
+/* Hero trang chủ: nhãn nhỏ dạng viên và ba thẻ số liệu mờ trên nền gradient. */
+.ldt-hero-nhan {
+	display: inline-block;
+	padding: 5px 12px;
+	border-radius: 999px;
+	background: var(--wp--custom--tren-toi--nen-nhan);
+}
+
+.ldt-hero-mo-ta {
+	max-width: 520px;
+	opacity: 0.88;
+}
+
+.ldt-hero-the {
+	background: var(--wp--custom--tren-toi--nen);
+	border: 1px solid var(--wp--custom--tren-toi--vien);
+	border-radius: var(--wp--custom--the--bo-goc);
+	padding: 18px 20px;
+}
+
+.ldt-hero-the p {
+	margin: 0;
+}
+
+.ldt-hero-the p:first-child {
+	flex: none;
+	line-height: 1.1;
+}
+
+.ldt-hero-the p:last-child {
+	opacity: 0.88;
+}
+
+.ldt-nut-hero-phu .wp-block-button__link {
+	background: var(--wp--custom--tren-toi--nen-nhan);
+	border-color: var(--wp--custom--tren-toi--vien-nut);
+	font-weight: 600;
+}
+
+/*
+ * Hai nút CTA của hero rộng theo nội dung, nên khi hẹp đến mức chúng xếp dọc thì mép phải
+ * lệch nhau 26px ("Vào luyện đề ngay" 189px, "Làm thử 1 đề miễn phí" 215px) — hai khối
+ * cùng mép trái mà khác mép phải đọc ra là lệch, không phải là hai lựa chọn ngang hàng.
+ * Xếp dọc thì cho bằng nhau. Chỉ nhắm hàng nút của hero: `.ldt-nut-hang` ở thẻ đề có hai
+ * nút vừa đủ một hàng, ép full width ở đó là bắt chúng xếp dọc vô cớ.
+ */
+@media (width < 600px) {
+
+	.wp-block-buttons:has( .ldt-nut-hero-phu ) > .wp-block-button {
+		width: 100%;
+	}
+
+	.wp-block-buttons:has( .ldt-nut-hero-phu ) .wp-block-button__link {
+		display: block;
+		text-align: center;
+	}
+}
+
+/* Thẻ bài viết ở trang tài liệu: ảnh bo góc trên, phần chữ có padding riêng. */
+.ldt-the-bai {
+	overflow: hidden;
+}
+
+.ldt-the-bai .ldt-the-bai-anh {
+	margin: 0;
+}
+
+/* Ảnh đại diện bài là thẻ 16:9 (2026-11-27): khung 21/9 của block thu ảnh lại và chừa hai dải trống hai bên. */
+.ldt-the-bai .ldt-bia {
+	aspect-ratio: 16 / 9;
+}
+
+.ldt-the-bai .ldt-the-bai-anh img {
+	display: block;
+}
+
+.ldt-the-bai:hover {
+	box-shadow: var(--wp--custom--the--bong);
+}
+
+/*
+ * Dòng chuyên mục trên thẻ chỉ in chuyên mục ĐẦU, một dòng: bài nhiều chuyên mục in hết thì
+ * thành hai dòng chữ hoa lặp lại đúng các chip lọc ngay phía trên (người dùng chê 2026-10-11).
+ * Trang bài viết vẫn in đủ.
+ */
+.ldt-the-bai .ldt-chuyen-muc {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.ldt-the-bai .ldt-chuyen-muc a ~ a,
+.ldt-the-bai .ldt-chuyen-muc .wp-block-post-terms__separator {
+	display: none;
+}
+
+/* Breadcrumb "Trang chủ › Đề thi". */
+.ldt-breadcrumb {
+	margin: 0 0 8px;
+	font-size: var(--wp--preset--font-size--x-small);
+	color: var(--wp--preset--color--contrast-2);
+}
+
+.ldt-breadcrumb a {
+	text-decoration: none;
+}
+
+/*
+ * Trang bài viết: một cột đọc 860px theo màn "Dựng bằng WordPress" của mockup — đầu bài,
+ * thân bài, bài liên quan và bình luận cùng một mép (trước đó thân bài 720 mà bài liên quan
+ * 1080, hai mép lệch nhau). Ảnh bìa dùng lại block `anh-bia` của thẻ bài viết: là ảnh thật
+ * thì giữ 21/9, là ô màu + biểu tượng thì hạ xuống 180px — ô màu cao 368px chỉ có một emoji
+ * là khoảng trống, không phải ảnh.
+ */
+.ldt-bai-bia .ldt-bia {
+	border-radius: 14px;
+}
+
+.ldt-bai-bia .ldt-bia-o {
+	aspect-ratio: auto;
+	height: 180px;
+}
+
+/*
+ * Ảnh bìa thật ở đầu bài: theo tỉ lệ gốc, không khung 21/9 — ảnh ngang hiện đủ, không dải thừa;
+ * ảnh dọc / vuông cao quá 480px thì thu lại giữa nền nhạt thay vì đẩy thân bài xuống.
+ */
+.ldt-bai-bia .ldt-bia-anh {
+	aspect-ratio: auto;
+}
+
+.ldt-bai-bia .ldt-bia-anh img {
+	height: auto;
+	max-height: 480px;
+}
+
+.ldt-bai-meta .ldt-chuyen-muc .wp-block-post-terms__separator {
+	display: none;
+}
+
+/* "LỘ TRÌNH · 10/09/2026 · 1 phút đọc" — block phút đọc tự mang dấu chấm, ngày thì không. */
+.ldt-bai-meta .wp-block-post-date::before {
+	content: "· ";
+}
+
+/*
+ * "@câu 3" trong bình luận đề cuộn tới câu tương ứng ở màn kết quả. Header dính che phần
+ * đỉnh, nên neo phải chừa một khoảng ≥ chiều cao header ở mọi bề rộng (65px desktop, 100px
+ * khi nav xuống dòng — D-027); 7rem là một số cho cả hai, không dò hai số.
+ */
+.ldt-review > li,
+.ldt-cau {
+	scroll-margin-top: 7rem;
+}
+
+/* Hàng "Thích · Chia sẻ" dưới đề: hai block tự ẩn khi đang làm bài, hàng rỗng thì không chiếm chỗ. */
+.ldt-tuong-tac:empty {
+	display: none;
+}
+
+.ldt-binh-luan .wp-block-comments-title {
+	font-size: var(--wp--preset--font-size--large);
+	margin-bottom: var(--wp--preset--spacing--30);
+}
+
+/*
+ * Bình luận dưới bài viết: mỗi bình luận một thẻ, form cùng kiểu ô nhập với trang đăng
+ * nhập (block `dang-nhap`), nút gửi là nút chính. Core chỉ sinh markup trần cho các block
+ * comment-*, không có kiểu nào — để nguyên thì đây là chỗ duy nhất trên site trông như
+ * WordPress mặc định.
+ */
+.wp-block-comment-template {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.wp-block-comment-template > li {
+	background: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--the--bo-goc);
+	padding: 16px 18px;
+	margin-bottom: 12px;
+}
+
+.wp-block-comment-template .wp-block-comment-author-name {
+	font-weight: 700;
+}
+
+.wp-block-comment-template .wp-block-comment-date,
+.wp-block-comment-template .wp-block-comment-date a {
+	color: var(--wp--preset--color--contrast-2);
+	text-decoration: none;
+}
+
+.wp-block-comment-template .wp-block-comment-content p {
+	margin: 6px 0 8px;
+}
+
+/*
+ * "Bình luận của bạn đang chờ kiểm duyệt." — core in một <em> trần ngay trên nội dung.
+ * Đưa về khối thông báo cùng kiểu với .ldt-bao-* của thẻ đăng nhập / tài khoản.
+ */
+.wp-block-comment-template .comment-awaiting-moderation {
+	display: block;
+	margin: 6px 0 8px;
+	padding: 8px 12px;
+	border-left: 3px solid var(--wp--preset--color--gold);
+	border-radius: 8px;
+	background: var(--wp--preset--color--base-3);
+	color: var(--wp--preset--color--contrast-2);
+	font-size: var(--wp--preset--font-size--small);
+	font-style: normal;
+}
+
+.wp-block-comment-template .wp-block-comment-reply-link a {
+	text-decoration: none;
+	font-weight: 600;
+}
+
+/* Trả lời lồng nhau: thụt vào và bỏ viền ngoài để không thành thẻ trong thẻ. */
+.wp-block-comment-template .children {
+	list-style: none;
+	margin: 12px 0 0;
+	padding: 0 0 0 16px;
+	border-left: 2px solid var(--wp--preset--color--border);
+}
+
+.wp-block-comment-template .children > li {
+	border: 0;
+	border-radius: 0;
+	padding: 0;
+	margin-bottom: 12px;
+}
+
+.wp-block-post-comments-form .comment-form label {
+	display: block;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	margin-bottom: 5px;
+}
+
+.wp-block-post-comments-form .comment-form input[type="text"],
+.wp-block-post-comments-form .comment-form input[type="email"],
+.wp-block-post-comments-form .comment-form input[type="url"],
+.wp-block-post-comments-form .comment-form textarea {
+	width: 100%;
+	box-sizing: border-box;
+	border: 1.5px solid var(--wp--preset--color--border-field);
+	border-radius: var(--wp--custom--the--bo-goc-nho);
+	padding: 11px 13px;
+	font: inherit;
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+}
+
+.wp-block-post-comments-form .comment-form input:focus-visible,
+.wp-block-post-comments-form .comment-form textarea:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+.wp-block-post-comments-form .comment-form-cookies-consent {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+.wp-block-post-comments-form .comment-form-cookies-consent label {
+	font-weight: 500;
+	margin: 0;
+}
+
+.wp-block-post-comments-form .comment-notes,
+.wp-block-post-comments-form .logged-in-as,
+.wp-block-post-comments-form .must-log-in {
+	color: var(--wp--preset--color--contrast-2);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+/* Link core in trong form: "đăng nhập" (khách), "Đăng xuất" (đã đăng nhập), "Hủy" trả lời — cùng kiểu .ldt-link. */
+.wp-block-post-comments-form .logged-in-as a,
+.wp-block-post-comments-form .must-log-in a,
+.wp-block-post-comments-form .comment-reply-title small a {
+	text-decoration: none;
+	font-weight: 600;
+	color: var(--wp--preset--color--accent);
+}
+
+.wp-block-post-comments-form .logged-in-as a:hover,
+.wp-block-post-comments-form .must-log-in a:hover,
+.wp-block-post-comments-form .comment-reply-title small a:hover {
+	text-decoration: underline;
+}
+
+.wp-block-post-comments-form .form-submit .submit {
+	border: 0;
+	border-radius: 10px;
+	padding: 12px 24px;
+	background: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.wp-block-post-comments-form .form-submit .submit:hover {
+	background: var(--wp--preset--color--accent-2);
+}
+
+/*
+ * Phân trang — cùng ngôn ngữ hình với chip lọc của kho đề: viên bo tròn, viền
+ * `border-strong`, trang hiện tại tô `accent`. Core sinh <nav> chứa link "Trang trước",
+ * dải số, link "Trang sau"; mọi phần tử cao 40px cho đủ vùng chạm 24px của audit.
+ */
+.ldt-phan-trang {
+	align-items: center;
+	gap: 8px;
+}
+
+.ldt-phan-trang .wp-block-query-pagination-numbers {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.ldt-phan-trang a,
+.ldt-phan-trang .page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: var(--wp--custom--cham--toi-thieu);
+	height: var(--wp--custom--cham--toi-thieu);
+	padding: 0 13px;
+	border: 1.5px solid var(--wp--preset--color--border-strong);
+	border-radius: 999px;
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast-2);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 700;
+	text-decoration: none;
+	line-height: 1;
+}
+
+.ldt-phan-trang a:hover {
+	border-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--accent);
+}
+
+.ldt-phan-trang .page-numbers.current {
+	background: var(--wp--preset--color--accent);
+	border-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+}
+
+/* Dấu "…" là chỉ dấu, không phải nút: bỏ khung để mắt không đọc nhầm là bấm được. */
+.ldt-phan-trang .page-numbers.dots {
+	border-color: transparent;
+	background: none;
+	min-width: 0;
+	padding: 0 2px;
+}
+
+/* Mũi tên đứng cạnh chữ, không dùng ký tự rời để screen reader đọc liền mạch. */
+.ldt-phan-trang .wp-block-query-pagination-previous::before {
+	content: "←";
+	margin-right: 7px;
+}
+
+.ldt-phan-trang .wp-block-query-pagination-next::after {
+	content: "→";
+	margin-left: 7px;
+}
+
+/*
+ * Thân bài viết (single.html, `.ldt-bai`) — MỘT bộ luật cho mọi bài (TOEIC, Aptis, VSTEP, HSK,
+ * tiếng Nhật). Bài là HTML cổ điển không class; class `ldt-bv-*` do `inc/bai-viet.php` gắn lúc render.
+ * Phần giới thiệu của trang đề (`.ldt-de-gioi-thieu`, single-luyendethi_de_thi.html) dùng chung bộ luật này (2026-12-19).
+ * Cỡ chữ / giãn dòng ở `settings.custom.baiViet`, thang tiêu đề ở `settings.custom.tieuDe` (chung cả site) của theme.json. Chữ thân 16px (sàn web.dev; 15px cũ
+ * trượt), thang tiêu đề 24 / 19 / 16 teal — H2 vẫn nhỏ hơn h1 26px của bài.
+ */
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) {
+	font-size: var(--wp--custom--bai-viet--chu);
+	line-height: var(--wp--custom--bai-viet--gian-dong);
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) > * + * {
+	margin-block-start: 1em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) h2 {
+	font-size: var(--wp--custom--tieu-de--muc);
+	line-height: 1.3;
+	margin-block-start: 2.25em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) h3 {
+	font-size: var(--wp--custom--tieu-de--tieu-muc);
+	font-weight: 700;
+	line-height: 1.35;
+	margin-block-start: 2em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) h4 {
+	font-size: var(--wp--custom--tieu-de--nho);
+	font-weight: 700;
+	color: var(--wp--preset--color--accent);
+	margin-block-start: 1.75em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) :is(h2, h3, h4) + * {
+	margin-block-start: 0.6em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) > h2:first-child {
+	margin-block-start: 0;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) a {
+	text-underline-offset: 0.18em;
+	text-decoration-thickness: 1px;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) :is(ul, ol) {
+	padding-inline-start: 1.4em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) li + li {
+	margin-block-start: 0.45em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) li::marker {
+	color: var(--wp--preset--color--accent);
+	font-weight: 700;
+}
+
+/* Bảng: khung viền nhẹ bo góc, hàng tiêu đề nền teal nhạt, zebra, full cột chữ; khung cuộn ngang trên mobile. */
+.ldt-bv-bang {
+	overflow-x: auto;
+	border: 1px solid var(--wp--preset--color--border-strong);
+	border-radius: 12px;
+	background: var(--wp--preset--color--base);
+}
+
+.ldt-bv-bang:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+.ldt-bv-bang table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--wp--custom--bai-viet--chu-bang);
+	line-height: 1.5;
+}
+
+.ldt-bv-bang :is(th, td) {
+	padding: 12px 16px;
+	text-align: left;
+	vertical-align: top;
+	border: 0;
+}
+
+.ldt-bv-bang th {
+	background: var(--wp--preset--color--accent-soft);
+	font-weight: 700;
+	border-bottom: 1px solid var(--wp--preset--color--border-strong);
+}
+
+.ldt-bv-bang tbody tr + tr td {
+	border-top: 1px solid var(--wp--preset--color--border);
+}
+
+.ldt-bv-bang tbody tr:nth-child(even) td {
+	background: var(--wp--preset--color--base-2);
+}
+
+.ldt-bv-bang .ldt-bv-so {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+/* Ô số và cột ngắn không xuống dòng; ô tổng có thể mang chữ dài ("75 phút – tổng theo …") nên được xuống. */
+.ldt-bv-bang tr:not(.ldt-bv-tong) :is(.ldt-bv-so, .ldt-bv-ngan) {
+	white-space: nowrap;
+}
+
+.ldt-bv-bang tr.ldt-bv-tong td {
+	font-weight: 700;
+	background: var(--wp--preset--color--base-3);
+	border-top: 2px solid var(--wp--preset--color--border-strong);
+}
+
+/* Chú thích / nguồn ngay dưới bảng: chữ nhỏ, sát bảng. */
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) :is(.ldt-bv-nguon, figcaption) {
+	margin-block-start: 8px;
+	font-size: var(--wp--preset--font-size--small);
+	color: var(--wp--preset--color--contrast-2);
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) figure.wp-block-table {
+	margin-inline: 0;
+}
+
+/* Câu hỏi mẫu, ví dụ, hội thoại mẫu: thẻ trắng viền teal trái; đáp án: thẻ xanh "đúng" ngay dưới. */
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) blockquote,
+.ldt-bv-cau,
+.ldt-bv-vi-du--o {
+	margin-inline: 0;
+	padding: 16px 20px;
+	background: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--border);
+	border-left: 4px solid var(--wp--preset--color--accent-2);
+	border-radius: 0 12px 12px 0;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) blockquote > * + * {
+	margin-block-start: 0.6em;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) blockquote > * {
+	margin-block-end: 0;
+}
+
+.ldt-bv-cau strong:first-child {
+	color: var(--wp--preset--color--accent);
+}
+
+/* "Ví dụ tự soạn …:" là nhãn của khối ví dụ ngay dưới. */
+.ldt-bv-vi-du:not(.ldt-bv-vi-du--o) {
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	color: var(--wp--preset--color--contrast-2);
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) .ldt-bv-vi-du:not(.ldt-bv-vi-du--o) + * {
+	margin-block-start: 8px;
+}
+
+.ldt-bv-dap-an {
+	padding: 12px 20px;
+	background: var(--wp--preset--color--success-soft);
+	border-left: 4px solid var(--wp--preset--color--success);
+	border-radius: 0 12px 12px 0;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) :is(.ldt-bv-cau, blockquote) + .ldt-bv-dap-an {
+	margin-block-start: 8px;
+}
+
+:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) .ldt-bv-dap-an + :is(.ldt-bv-cau, .ldt-bv-vi-du) {
+	margin-block-start: 1.75em;
+}
+
+.ldt-bv-meo {
+	padding: 12px 20px;
+	background: var(--wp--preset--color--gold-soft);
+	border-left: 4px solid var(--wp--preset--color--gold);
+	border-radius: 0 12px 12px 0;
+}
+
+@media (width < 600px) {
+	:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) h2 {
+		font-size: var(--wp--custom--tieu-de--muc-mobile);
+	}
+
+	:is(.ldt-bai .wp-block-post-content, .ldt-de-gioi-thieu) h3 {
+		font-size: var(--wp--custom--tieu-de--tieu-muc-mobile);
+	}
+
+	/*
+	 * Bảng ≥ 4 cột: ~8,5rem mỗi cột (số cột do inc/bai-viet.php ghi vào --ldt-bv-cot) và cuộn ngang
+	 * trong khung — không ép chữ thành cột một từ ("Part / 1").
+	 */
+	.ldt-bv-bang--rong table {
+		min-width: calc(var(--ldt-bv-cot) * 8.5rem);
+	}
+
+	.ldt-bv-bang :is(th, td) {
+		padding: 8px 12px;
+	}
+}
+
+/*
+ * Hệ dùng chung mọi loại trang (2026-12-14) — thân bài viết (0.8.14) là chuẩn, các trang khác theo nó.
+ * Token ở theme.json: thang tiêu đề `custom.tieuDe` (h1 30 / h2 24 / h3 19 / h4 16, mobile 26 / 21 / 18),
+ * chữ thân `custom.baiViet.chu` 16px là cỡ gốc của cả site, bo góc thẻ `custom.the.boGoc` 14px / nút và ô nhập
+ * `boGocNho` 10px, vùng chạm `custom.cham.toiThieu` 44px, màu phủ trên nền teal `custom.trenToi`.
+ * Trang tĩnh và phần giới thiệu ở trang chủ mang class `ldt-bai` ở template nên dùng đúng bộ luật thân bài.
+ */
+/*
+ * pretty, không balance: balance chia tiêu đề thành các dòng dài bằng nhau nên h1 bài viết xuống dòng giữa cột
+ * (desktop: dòng đầu ~670/860px, nửa phải bỏ trống) — người báo lỗi 18/12. pretty lấp đầy dòng, chỉ tránh chữ mồ côi.
+ */
+:is(h1, h2, h3, h4) {
+	text-wrap: pretty;
+}
+
+@media (width < 600px) {
+	main h1:not(.has-display-font-size) {
+		font-size: var(--wp--custom--tieu-de--trang-mobile);
+	}
+
+	main h2:not([class*="-font-size"]) {
+		font-size: var(--wp--custom--tieu-de--muc-mobile);
+	}
+}
+
+/*
+ * Link chữ đứng một mình (breadcrumb, tên site ở header / chân trang, dòng chuyên mục): vùng chạm ≥ 44px
+ * bằng padding dọc trên phần tử INLINE — padding dọc của inline không đổi chiều cao dòng, nên bố cục và
+ * cái nhìn giữ nguyên, chỉ vùng bấm cao ra. 15px vì hộp chữ 12–13,5px chỉ cao ~14–17px (đo: 14px ⇒ 43px).
+ */
+.ldt-breadcrumb a,
+.ldt-thuong-hieu-ten a,
+.ldt-footer-ten a,
+.ldt-chuyen-muc a {
+	padding-block: 15px;
+}
+
+.ldt-ket-qua-tim .wp-block-post-title a {
+	padding-block: 11px;
+}
+
+.ldt-footer a:focus-visible {
+	outline-color: var(--wp--preset--color--accent-bright);
+}
+
+/* Trang chủ: phần giới thiệu dùng luật thân bài; dòng chữ không dài hơn cột đọc 860px của bài viết. */
+.ldt-trang-chu-gioi-thieu > * {
+	max-width: 860px;
+}
+
+/* Ô tìm kiếm (trang tìm kiếm, 404): cùng kiểu ô nhập với form bình luận / đăng nhập. */
+.wp-block-search .wp-block-search__inside-wrapper {
+	gap: 8px;
+}
+
+.wp-block-search .wp-block-search__input {
+	box-sizing: border-box;
+	min-height: 48px;
+	padding: 11px 13px;
+	border: 1.5px solid var(--wp--preset--color--border-field);
+	border-radius: var(--wp--custom--the--bo-goc-nho);
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+	font: inherit;
+}
+
+.wp-block-search .wp-block-search__input:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+.wp-block-search .wp-block-search__button {
+	min-height: 48px;
+	margin: 0;
+}
+
+/* Kết quả tìm kiếm: mỗi kết quả một thẻ như thẻ đề / bài viết. */
+.ldt-ket-qua-tim > li {
+	background: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--the--bo-goc);
+	padding: 18px 20px;
+}
+
+.ldt-ket-qua-tim .wp-block-post-title {
+	margin: 0;
+}
+
+.ldt-ket-qua-tim .wp-block-post-title a {
+	color: var(--wp--preset--color--contrast);
+	text-decoration: none;
+}
+
+.ldt-ket-qua-tim .wp-block-post-title a:hover,
+.ldt-ket-qua-tim .wp-block-post-title a:focus-visible {
+	color: var(--wp--preset--color--accent);
+	text-decoration: underline;
+}
+
+.ldt-ket-qua-tim .wp-block-post-excerpt {
+	margin-top: 6px;
+	color: var(--wp--preset--color--contrast-2);
+	font-size: var(--wp--preset--font-size--medium);
+}
+
+.ldt-ket-qua-tim .wp-block-post-excerpt__excerpt {
+	margin: 0;
+}
+
+/*
+ * Cột đọc 860 (bài viết, trang tĩnh) thẳng MÉP TRÁI với khung 1080 của header / trang chủ thay vì căn
+ * giữa (người dùng 2026-12-14). Cột vẫn là layout constrained 860 căn giữa — chỉ nới padding phải của
+ * <main> thêm (1080 − 860) nên tâm lùi sang trái đúng 110px. clamp(0, …) ⇒ màn hẹp hơn 860 + lề (mobile)
+ * không đổi; giữa 860 và 1080 thì cột dính lề trái như nội dung trang chủ.
+ */
+main.ldt-cot-trai.has-global-padding {
+	padding-right: calc(var(--wp--style--root--padding-right) + clamp(0px, 100% - var(--wp--style--root--padding-left) - var(--wp--style--root--padding-right) - 860px, var(--wp--style--global--wide-size) - 860px));
+}
+
+/* Trang đề: phần giới thiệu (cột 860 trong khung rộng 1080) cũng thẳng mép trái với tiêu đề đề thi (2026-12-19). */
+.ldt-de-gioi-thieu.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull):not(.alignwide)) {
+	margin-left: 0 !important;
+}
+
+/*
+ * Vùng chạm VÔ HÌNH ≥ 44px cho chip nhỏ cạnh tiêu đề đề thi và breadcrumb chữ ngắn: viên giữ cỡ nhìn thấy
+ * 25–27px, ::after trong suốt mới là chỗ bấm (pseudo được hit-test như chính thẻ a). Không xô bố cục.
+ */
+.wp-block-luyendethi-chip-mon a,
+.ldt-chip-nhan a,
+.ldt-breadcrumb a {
+	position: relative;
+}
+
+.wp-block-luyendethi-chip-mon a::after,
+.ldt-chip-nhan a::after,
+.ldt-breadcrumb a::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: max(100%, var(--wp--custom--cham--toi-thieu));
+	height: max(100%, var(--wp--custom--cham--toi-thieu));
+	transform: translate(-50%, -50%);
+}
+
+/* Mobile: chip môn và chip nhãn xuống nhiều hàng. Giãn mỗi hàng 18px (= 44 − chip 27 + 1) để vùng ::after
+ * 44px của hàng trên và hàng dưới vừa chạm nhau mà không chồng (người dùng duyệt 14/12; trước đó hàng sát 0px). */
+@media (width < 600px) {
+	.wp-block-group:has(> .ldt-chip-nhan) {
+		row-gap: 18px;
+	}
+
+	.ldt-chip-nhan {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 18px 6px;
+	}
+
+	.ldt-chip-nhan a + a {
+		margin-left: 0;
+	}
+}

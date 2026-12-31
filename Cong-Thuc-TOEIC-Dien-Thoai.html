@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sổ Tay Công Thức TOEIC — Ôn Nhanh Trên Điện Thoại</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --panel: #ffffff;
+      --ink: #1b2130;
+      --muted: #526075;
+      --line: #dbe3ee;
+      --brand: #2563eb;
+      --ok: #15803d;
+      --okbg: #dcfce7;
+      --bad: #dc2626;
+      --flag: #d97706;
+      --flagbg: #fef3c7;
+      --chip: #eef2ff;
+      --shadow: 0 1px 3px rgba(16, 24, 40, .07);
+      --fs: 15px;
+    }
+    html[data-theme="dark"] {
+      --bg: #0f141c;
+      --panel: #161d29;
+      --ink: #e7ecf3;
+      --muted: #9aa9be;
+      --line: #2a3647;
+      --brand: #60a5fa;
+      --ok: #4ade80;
+      --okbg: #0f2e1c;
+      --bad: #f87171;
+      --flag: #fbbf24;
+      --flagbg: #332707;
+      --chip: #1e293b;
+      --shadow: 0 1px 3px rgba(0, 0, 0, .4);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: var(--fs); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+    }
+    a { color: var(--brand); }
+
+    /* Sticky mobile toolbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 8px 10px 6px;
+    }
+    .topbar-row {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .topbar-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+    }
+    .tbtn {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .tbtn:active { transform: scale(0.96); }
+
+    .quickbar {
+      max-width: 760px;
+      margin: 6px auto 0;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .quickbar::-webkit-scrollbar { display: none; }
+    .quickbar a {
+      flex: none;
+      text-decoration: none;
+      background: var(--chip);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .search-wrap {
+      max-width: 760px;
+      margin: 6px auto 0;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 7px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .search-wrap input:focus { border-color: var(--brand); }
+    .search-count {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+      display: none;
+    }
+
+    /* Main container */
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 12px 10px 70px;
+    }
+
+    /* Cheat sheet styles (mobile-first) */
+    .cheat { max-width: 100%; }
+    .cheat .lead {
+      background: var(--chip);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .cheat section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 13px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 125px;
+    }
+    .cheat section.focusfix {
+      border: 2px solid var(--flag);
+      background: var(--flagbg);
+    }
+    .cheat section.focusfix h2 { color: var(--ink); }
+    .cheat section.focusfix .rule {
+      border-left-color: var(--flag);
+      background: var(--panel);
+    }
+    .cheat h3.grp {
+      margin: 12px 0 6px;
+      font-size: 0.92rem;
+      color: var(--brand);
+      font-weight: 800;
+    }
+    .cheat table.pair {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0 4px;
+      font-size: 0.84rem;
+      line-height: 1.45;
+      table-layout: auto;
+    }
+    .cheat table.pair th,
+    .cheat table.pair td {
+      border: 1px solid var(--line);
+      padding: 6px 7px;
+      text-align: left;
+      vertical-align: top;
+      word-break: break-word;
+    }
+    .cheat table.pair th {
+      background: var(--chip);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .cheat table.pair td b { color: var(--ok); }
+
+    .cheat .toc {
+      background: var(--chip);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      line-height: 1.8;
+    }
+    .cheat .toc a {
+      color: var(--brand);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .cheat .toc > b {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+    .cheat .toc-g { margin-top: 5px; }
+    .cheat .toc-g > a { font-weight: 800; }
+    .cheat .toc-sub {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 4px 0 6px 6px;
+    }
+    .cheat .toc-sub a {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 3px 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .cheat details.acc {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      scroll-margin-top: 125px;
+    }
+    .cheat details.acc > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 12px 13px;
+      font-weight: 800;
+      font-size: 0.98rem;
+      background: var(--chip);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      user-select: none;
+      line-height: 1.4;
+    }
+    .cheat details.acc > summary::-webkit-details-marker { display: none; }
+    .cheat details.acc > summary::after {
+      content: "▾";
+      margin-left: auto;
+      transition: .2s;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .cheat details.acc[open] > summary::after { transform: rotate(180deg); }
+    .cheat details.acc > *:not(summary) {
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+    .cheat details.acc > summary + * { margin-top: 10px; }
+    .cheat details.acc > *:last-child { margin-bottom: 10px; }
+    .cheat details.acc section { box-shadow: none; }
+    .cheat details.acc .rule { margin: 10px 0; }
+
+    .cheat h2 {
+      margin: 0 0 4px;
+      font-size: 1.03rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.38;
+    }
+    .cheat h2 .n {
+      background: var(--brand);
+      color: #fff;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      flex: none;
+    }
+    .cheat .sub {
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin: 0 0 10px;
+    }
+    .cheat .rule {
+      border-left: 3px solid var(--brand);
+      background: var(--bg);
+      border-radius: 0 8px 8px 0;
+      padding: 9px 11px;
+      margin: 9px 0;
+    }
+    .cheat .rule .pat {
+      font-weight: 600;
+      font-size: 0.94rem;
+      line-height: 1.52;
+    }
+    .cheat code {
+      background: var(--chip);
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-size: 0.88rem;
+      font-family: inherit;
+      color: var(--brand);
+      font-weight: 700;
+    }
+    .cheat .ex {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 5px;
+      line-height: 1.52;
+    }
+    .cheat .ex b { color: var(--ok); font-weight: 700; }
+    .cheat .tip {
+      background: var(--flagbg);
+      border: 1px solid var(--flag);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.88rem;
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+    .cheat .tip::before {
+      content: "💡 Mẹo: ";
+      font-weight: 800;
+      color: var(--flag);
+    }
+    .cheat .closing {
+      background: rgba(37, 99, 235, .07);
+      border: 1px dashed var(--brand);
+    }
+    .cheat ul.collo {
+      list-style: none;
+      margin: 6px 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+    @media (min-width: 640px) {
+      .cheat ul.collo { grid-template-columns: 1fr 1fr; gap: 3px 16px; }
+    }
+    .cheat ul.collo li {
+      font-size: 0.88rem;
+      line-height: 1.48;
+      padding: 4px 0;
+      border-bottom: 1px dotted var(--line);
+    }
+    .cheat ul.collo li code { font-weight: 700; }
+
+    .hidden-by-search { display: none !important; }
+    .btt {
+      position: fixed;
+      right: 14px;
+      bottom: 16px;
+      z-index: 50;
+      border: none;
+      background: var(--brand);
+      color: #fff;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 18px;
+      font-weight: 800;
+      box-shadow: 0 4px 12px rgba(0,0,0,.22);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Print / PDF optimized for vertical phone reading */
+    @page {
+      size: 132mm 230mm;
+      margin: 6mm 5.5mm;
+    }
+    @media print {
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      html { font-size: 13.5px; }
+      body { background: #ffffff !important; }
+      .topbar, .btt { display: none !important; }
+      .wrap { max-width: 100%; padding: 0; margin: 0; }
+      .cheat .toc { display: none !important; }
+      .cheat details.acc {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1;
+        overflow: visible !important;
+        margin-bottom: 10px;
+      }
+      .cheat details.acc > summary::after { display: none; }
+      .cheat details.acc > summary {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .cheat section {
+        box-shadow: none !important;
+        padding: 10px 11px;
+        margin-bottom: 10px;
+      }
+      .cheat h2, .cheat h3.grp {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .cheat .lead, .cheat .rule, .cheat .tip, .cheat table.pair tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .cheat ul.collo { grid-template-columns: 1fr !important; }
+      .pdf-banner {
+        display: block !important;
+        background: #1d4ed8;
+        color: #fff;
+        border-radius: 10px;
+        padding: 10px 13px;
+        margin-bottom: 10px;
+      }
+      .pdf-banner h1 { margin: 0; font-size: 1.15rem; }
+      .pdf-banner p { margin: 3px 0 0; font-size: 0.82rem; opacity: 0.92; }
+    }
+    .pdf-banner { display: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="topbar-title">📌 Công Thức TOEIC — Ôn Nhanh</div>
+      <button type="button" class="tbtn" id="btnDec" title="Giảm cỡ chữ">A-</button>
+      <button type="button" class="tbtn" id="btnInc" title="Tăng cỡ chữ">A+</button>
+      <button type="button" class="tbtn" id="btnFold" title="Thu gọn / Mở tất cả">⊟</button>
+      <button type="button" class="tbtn" id="btnTheme" title="Sáng / Tối">🌙</button>
+    </div>
+    <nav class="quickbar" aria-label="Đi nhanh">
+      <a href="#top">⚠️ 4 Thần chú</a>
+      <a href="#gd0">🎧 Listening</a>
+      <a href="#gd1">🟢 7 Công thức P5</a>
+      <a href="#gd2">🔵 Collocation</a>
+      <a href="#gd3">🟠 Chiến thuật</a>
+      <a href="#gd4">⚪ Mẹo P6/P7</a>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="qSearch" placeholder="🔍 Tìm nhanh công thức, từ nối, bẫy... (vd: whose, despite, bị động)">
+      <span class="search-count" id="qCount"></span>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <div class="pdf-banner">
+      <h1>📌 Sổ Tay Công Thức TOEIC Cấp Tốc</h1>
+      <p>Mẹo Listening P1–4 · 4 câu thần chú · 7 công thức Part 5 · Collocation · Chiến thuật &amp; Mẹo Part 6–7</p>
+    </div>
+    <div class="cheat">
+<div class="lead">Đây là bản <b>TỔNG HỢP DUY NHẤT</b> cho TOEIC Part 5 — gộp toàn bộ lộ trình công thức và kho từ vựng/collocation vào một chỗ để bạn vừa học theo lộ trình vừa luyện. Mục tiêu: <b>khóa chắc 18–20 câu ngữ pháp</b> và nâng Part 5 từ ~11–14 lên <b>22–25/30 câu</b>. Học theo 3 giai đoạn bên dưới rồi luyện ngay bằng <b>9 đề trong app</b>.</div>
+
+<div class="toc"><b>📑 Mục lục</b><div class="toc-g"><a href="#gd0">🎧 Mẹo Listening Part 1 · 2 · 3 · 4 (Kéo điểm nhanh 45 phút)</a></div><div class="toc-sub"><a href="#l1">Part 1 · Tả tranh</a><a href="#l2">Part 2 · Hỏi – Đáp</a><a href="#l3">Part 3 · Hội thoại</a><a href="#l4">Part 4 · Bài nói ngắn</a></div><div class="toc-g"><a href="#gd1">🟢 Giai đoạn 1 — 7 công thức ngữ pháp</a></div><div class="toc-sub"><a href="#f1">1 · Từ loại</a><a href="#f2">2 · Chia động từ</a><a href="#f3">3 · Giới từ / Liên từ</a><a href="#f4">4 · Đại từ</a><a href="#f5">5 · Mệnh đề quan hệ</a><a href="#f6">6 · MĐ thời gian / điều kiện</a><a href="#f7">7 · Tương liên / Lượng từ / So sánh</a></div><div class="toc-g"><a href="#gd2">🔵 Giai đoạn 2 — Từ vựng &amp; Collocation</a></div><div class="toc-sub"><a href="#vlist">📚 Danh sách collocation đầy đủ</a></div><div class="toc-g"><a href="#gd3">🟠 Giai đoạn 3 — Chiến thuật &amp; 4 bước</a></div><div class="toc-g"><a href="#gd4">⚪ Phụ lục — Mẹo Part 6 / 7</a></div></div>
+
+<section class="focusfix"><h2><span class="n">⚠️</span> 4 lỗi bạn hay lặp — 4 câu thần chú</h2><div class="rule"><div class="pat">① <b>Vị trí từ loại</b> — nhìn ô trống đứng CẠNH gì, đừng đọc nghĩa vội</div><div class="ex"><code>the ___ of</code> / <code>strict ___ to</code> → <b>N</b> (reliability, adherence) · <code>___ + N</code> → <b>Adj</b> (<i>excellent/detailed information</i>) · <code>extremely/very ___</code> → <b>Adj</b> (informative)</div></div><div class="rule"><div class="pat">② <b>Mệnh đề quan hệ</b> — nhìn NGAY sau chỗ trống</div><div class="ex">theo sau là <b>danh từ</b> (không có "the") → <code>whose</code> (<i>the supplier <b>whose</b> products…</i>) · theo sau là <b>S+V</b> thiếu tân ngữ → <code>whom</code> (<i>the engineer <b>whom</b> we hired</i>) · sau <b>giới từ</b> → <code>which/whom</code> (<i>during <b>which</b></i>) — KHÔNG dùng <code>that</code></div></div><div class="rule"><div class="pat">③ <b>"list / report OF… → động từ SỐ ÍT"</b></div><div class="ex">Gạch bỏ cụm <code>of + …</code>, chia động từ theo DANH TỪ đứng trước <i>of</i>. <br>The <u>list</u> of approved vendors <b>is</b> updated… (KHÔNG <s>are</s>)</div></div><div class="rule"><div class="pat">④ <b>Chủ ngữ là VẬT → gần như luôn BỊ ĐỘNG</b></div><div class="ex">Vật không tự làm hành động. The report <b>is reviewed</b> · The shipment <b>was returned</b> (KHÔNG <s>has reviewed / returned</s>). Hỏi: chủ ngữ TỰ làm hay BỊ tác động?</div></div></section>
+
+
+<details class="acc" open id="gd0"><summary>🎧 MẸO LISTENING PART 1 · 2 · 3 · 4 (45 phút — Mỏ điểm dễ kéo nhất)</summary>
+<div class="lead"><b>⚡ Quy tắc sống còn của Listening:</b> Băng chỉ phát <b>1 LẦN DUY NHẤT</b> và <b>không trừ điểm câu sai</b>. Nghe trượt câu nào → <b>khoanh bừa ngay lập tức rồi bỏ qua</b>, tuyệt đối không ngồi nghĩ lại làm mất nhịp kéo chết 3–6 câu sau!</div>
+
+<section id="l1"><h2><span class="n">P1</span> Part 1 — Mô tả tranh (6 câu · Mục tiêu 5–6/6)</h2>
+<div class="rule"><div class="pat"><b>Trước khi nghe:</b> Tận dụng lúc băng đọc Directions để quét nhanh cả 6 bức tranh: <b>Ai/Cái gì</b> là trung tâm? <b>Tay/chân</b> đang làm gì? <b>Bối cảnh</b> ở đâu (văn phòng, ngoài trời, cửa hàng)?</div></div>
+<div class="rule"><div class="pat"><b>Nghe đủ cả Chủ ngữ + Động từ:</b> Câu sai chỉ cần sai 1 vế (đúng người nhưng sai hành động, hoặc đúng hành động nhưng sai vật thể).</div></div>
+<table class="pair">
+<tr><th>Bẫy kinh điển Part 1</th><th>Cách né trong 2 giây</th></tr>
+<tr><td><b>Bẫy <code>being + V3</code></b> (hành động đang diễn ra)</td><td>Tranh <b>KHÔNG có người</b> → 99% loại ngay câu có <code>is/are being + V3</code> (VD: <i>car is being repaired</i> khi không có thợ). Tranh chỉ trạng thái tĩnh dùng <code>is + V3 / has been + V3</code> (<i>is parked</i>).</td></tr>
+<tr><td><b>Bẫy đồng âm (Sound-alike)</b></td><td>Thấy điện thoại (<i>phone</i>) nhưng băng đọc <i>cone / loan</i>; thấy <i>copying</i> nhưng đọc <i>coffee</i> → tập trung nghĩa động từ.</td></tr>
+<tr><td><b>Bẫy đúng nửa đầu – sai nửa sau</b></td><td>VD: <i>"A man is sitting at a desk..."</i> (đúng) <i>"...typing on a laptop"</i> (sai vì đang đọc giấy) → nghe trọn cả câu rồi mới chốt!</td></tr>
+</table>
+<div class="tip">Tranh <b>1 người</b>: để ý hành động tay/mắt (holding, reaching for, looking at, wearing). Tranh <b>vật/cảnh</b>: chú ý vị trí giới từ (next to, lined up, stacked on, hanging from, unoccupied).</div>
+<div class="ex" id="ex-l1"><b>🎯 Ví dụ thực chiến (Part 1):</b> Tranh chụp 1 bãi đậu xe trống không có người.<br>• <i>(A) Cars are <b>being parked</b> along the street.</i> → <b>LOẠI</b> (bẫy <code>being + V3</code>, không có ai đang lái xe đỗ).<br>• <i>(B) Vehicles are <b>parked</b> in a row.</i> → <b>CHỌN ✓</b> (trạng thái tĩnh <code>are + V3</code>).</div>
+
+
+</section>
+
+<section id="l2"><h2><span class="n">P2</span> Part 2 — Hỏi – Đáp (25 câu · Mục tiêu 16–20/25)</h2>
+<div class="rule"><div class="pat"><b>Khóa chặt 2–3 từ ĐẦU câu hỏi (5W1H + Trợ động từ):</b> Lỡ từ đầu là gần như đoán mù.</div></div>
+<table class="pair">
+<tr><th>Từ để hỏi</th><th>Đáp án hay đúng</th><th>Loại ngay</th></tr>
+<tr><td><code>Who</code></td><td>Tên người, chức danh, phòng ban, <i>I don't know / Ask...</i></td><td>Yes/No, thời gian, địa điểm</td></tr>
+<tr><td><code>When / How long</code></td><td>Mốc/khoảng thời gian (<i>at 3, by Friday, for two weeks, not until...</i>)</td><td>Yes/No</td></tr>
+<tr><td><code>Where</code></td><td>Giới từ nơi chốn (<i>in, on, at, next to, upstairs, on the website</i>)</td><td>Yes/No</td></tr>
+<tr><td><code>Why</code></td><td><i>Because / To + V / For + N</i> hoặc câu nêu lý do gián tiếp</td><td>Yes/No</td></tr>
+<tr><td><code>A or B?</code> (Câu lựa chọn)</td><td>Chọn A, chọn B, <i>Either / Neither / Both</i></td><td><b>Loại Yes/No</b></td></tr>
+<tr><td><code>Is / Are / Do / Did / Have / Could...</code></td><td>Yes/No, <i>Sure / Of course / Actually...</i></td><td>Đáp án lệch chủ ngữ/thì</td></tr>
+</table>
+<div class="rule"><div class="pat"><b>3 BẪY LỚN NHẤT Part 2 (ETS 2025–2026):</b><br>
+① <b>Bẫy lặp từ / gần âm (Echo trap):</b> Đáp án lặp y nguyên từ khóa của câu hỏi (<i>printer → printed / winter</i>) → <b>~80% là bẫy sai</b>, ưu tiên loại!<br>
+② <b>Đáp án gián tiếp (Indirect answer):</b> Câu hỏi <i>When/Where/Who</i> nhưng đáp án không trả lời thẳng mà đá sang người khác / tài liệu khác → <b>tỷ lệ đúng cực cao</b>: <i>"I'm not sure / Let me check / Ask Ms. Lee / Check the schedule / It hasn't been decided yet"</i>.<br>
+③ <b>Câu trần thuật &amp; câu hỏi đuôi (Statement / Tag question):</b> Câu 20–31 thường không phải Wh-question (VD: <i>"The projector isn't working."</i> → <i>"I'll call IT right away."</i>) → nghe theo logic phản ứng tự nhiên.</div><div class="ex" id="ex-l2"><b>🎯 Ví dụ thực chiến (Part 2):</b><br>• <b>Q:</b> <i>"<b>When</b> will the new software be installed?"</i><br>  (A) <i>Yes, it is brand new.</i> → <b>LOẠI</b> (bẫy Yes/No cho câu hỏi When).<br>  (B) <i>I installed the printer yesterday.</i> → <b>LOẠI</b> (bẫy lặp từ <i>installed</i> + lệch thì quá khứ).<br>  (C) <i><b>Ask David in the IT department.</b></i> → <b>CHỌN ✓</b> (đáp án gián tiếp chuẩn ETS!).</div></div>
+
+
+</section>
+
+<section id="l3"><h2><span class="n">P3</span> Part 3 — Hội thoại ngắn (39 câu · 13 đoạn × 3 câu)</h2>
+<div class="rule"><div class="pat"><b>Kỹ thuật "Đọc trước 3 câu hỏi" (BẮT BUỘC):</b> Ngay khi Part 2 kết thúc, <b>lập tức đọc trước 3 câu hỏi (32–34)</b> trong lúc băng đọc Directions. Mỗi đoạn xong → tô thật nhanh rồi chuyển mắt đọc ngay 3 câu tiếp theo trước khi băng phát!</div></div>
+<div class="rule"><div class="pat"><b>Trình tự đáp án trong băng luôn theo thứ tự 1 → 2 → 3:</b><br>
+▸ <b>Câu 1 (đầu đoạn):</b> Chủ đề, bối cảnh, nghề nghiệp, lý do gọi/gặp.<br>
+▸ <b>Câu 2 (giữa đoạn):</b> Chi tiết cụ thể, vấn đề phát sinh, hoặc câu <b>có bảng/biểu đồ</b>.<br>
+▸ <b>Câu 3 (cuối đoạn):</b> Hành động tiếp theo (<i>What will the man/woman do next?</i>) hoặc câu ý hàm ý (<i>What does X mean when...?</i>).</div></div>
+<div class="rule"><div class="pat"><b>Bẫy "Đổi kế hoạch giữa chừng" (Early Mention Trap):</b> Người A gợi ý phương án 1 → Người B báo vướng (<i>"Actually / Unfortunately / The room is booked..."</i>) → Chốt phương án 2. <b>Đáp án đúng luôn là chốt cuối cùng</b>, KHÔNG phải gợi ý đầu!</div></div>
+<div class="tip">Với câu <b>Biểu đồ / Lịch trình / Bản đồ</b>: nhìn sẵn cột nào bị hỏi trước khi nghe; trong băng sẽ đọc <i>thông tin ở cột kế bên</i> → dóng ngang sang là ra đáp án!</div>
+<div class="ex" id="ex-l3"><b>🎯 Ví dụ thực chiến (Part 3 — Bẫy đổi kế hoạch):</b><br>• <b>Q:</b> <i>"Where will the workshop be held?"</i><br>• <b>Băng:</b> Nam: <i>"Let's use <b>Room 204</b> for the workshop."</i> — Nữ: <i>"Actually, it's being painted. Let's move to the <b>main auditorium</b> instead."</i><br>→ <b>LOẠI</b> <i>Room 204</i> (gợi ý đầu bị hủy), <b>CHỌN ✓</b> <i>The main auditorium</i> (chốt cuối cùng).</div>
+
+
+</section>
+
+<section id="l4"><h2><span class="n">P4</span> Part 4 — Bài nói ngắn (30 câu · 10 đoạn × 3 câu)</h2>
+<div class="rule"><div class="pat"><b>Bắt ngay câu mở đầu (2 giây đầu):</b> Xác định <b>Ai đang nói</b> (hướng dẫn viên, quản lý, phát thanh viên, thư thoại) và <b>Nói cho ai</b> (nhân viên, hành khách, khách mua hàng) → giải ngay câu 1.</div></div>
+<div class="rule"><div class="pat"><b>Bẫy Paraphrase (Đồng nghĩa):</b> Đáp án đúng thường <b>đổi cách diễn đạt</b> thay vì chép y nguyên từ trong băng (VD: băng nói <i>"review the budget report before Friday"</i> → đáp án: <i>"examine financial documents by the end of the week"</i>). Đừng chỉ bắt 1 từ giống hệt mà không nghe ngữ cảnh!</div></div>
+<div class="rule"><div class="pat"><b>Giữ sức bền &amp; nhịp độ:</b> Part 4 nằm cuối phần nghe nên rất dễ mệt và trễ nhịp. Nhớ nguyên tắc: <b>Băng chạy qua = bỏ câu cũ ngay</b>, dồn 100% tập trung đọc trước 3 câu hỏi của đoạn tiếp theo.</div><div class="ex" id="ex-l4"><b>🎯 Ví dụ thực chiến (Part 4 — Bẫy Paraphrase):</b><br>• <b>Q:</b> <i>"What are listeners asked to do?"</i><br>• <b>Băng:</b> <i>"Before boarding the shuttle bus, please <b>show your company ID badge</b> to the driver."</i><br>→ Đáp án đúng không chép y nguyên <i>show ID badge</i> mà viết: <b><i>Present identification to a staff member ✓</i></b> (paraphrase <code>show → present</code>, <code>ID badge → identification</code>, <code>driver → staff member</code>).</div></div>
+
+
+</section>
+</details>
+
+<details class="acc" open id="gd1"><summary>🟢 GIAI ĐOẠN 1 (Ngày 1–5) — 7 công thức ngữ pháp cốt lõi</summary>
+
+<section id="f1"><h2><span class="n">1</span> Vị trí Từ loại (Word Form)</h2>
+<div class="rule"><div class="pat"><b>Nguyên tắc vàng:</b> KHÔNG dịch cả câu — chỉ nhìn <b>1 từ bên trái + 1 từ bên phải</b> chỗ trống để chốt từ loại.</div></div>
+<div class="rule"><div class="pat"><b>Nhận diện qua ĐUÔI từ</b> — khi chưa chắc, nhìn đuôi để đoán nhanh từ loại:</div><table class="pair"><tr><th>Từ loại</th><th>Đuôi hay gặp</th><th>Ví dụ</th></tr><tr><td><b>Danh từ (N)</b></td><td><code>-tion/-sion · -ment · -ity/-ty · -ness · -ance/-ence · -ship · -al · -ure</code> · người: <code>-er/-or/-ee/-ant/-ist</code></td><td>information, management, ability, awareness, performance, approval · manager, employee, specialist</td></tr><tr><td><b>Tính từ (Adj)</b></td><td><code>-able/-ible · -ous · -ful · -less · -al · -ive · -ic · -ent/-ant · -ary</code> · phân từ <code>-ed/-ing</code></td><td>reliable, various, successful, additional, effective, economic, significant · interested/interesting</td></tr><tr><td><b>Trạng từ (Adv)</b></td><td><code>-ly</code> (Adj + ly)</td><td>quickly, carefully, significantly</td></tr><tr><td><b>Động từ (V)</b></td><td><code>-ize/-ise · -ify · -en · -ate</code></td><td>organize, notify, strengthen, operate</td></tr></table><div class="tip">BẪY ĐUÔI: vài <b>tính từ</b> cũng tận cùng <code>-ly</code> (<i>friendly, costly, timely, orderly, likely, lively</i>) — KHÔNG phải trạng từ · <code>-ed/-ing</code> là phân từ làm <b>tính từ</b>, không phải động từ chia thì · đuôi <code>-al</code> có cả ở N (<i>approval</i>) lẫn Adj (<i>additional</i>). Khi ĐUÔI và VỊ TRÍ mâu thuẫn → tin VỊ TRÍ.</div></div>
+<div class="rule"><div class="pat"><b>Danh từ (N):</b><br>▸ mạo từ <code>a/an/the</code> + ___ + giới từ/động từ → <code>N</code><br>▸ tính từ sở hữu <code>my/your/his/her/its/our/their</code> hoặc sở hữu cách <code>'s</code> + ___ → <code>N</code><br>▸ ngoại động từ (<code>take/carry out/perform/make/renew/provide</code>) + ___ → <code>N</code> (tân ngữ).</div><div class="ex">inspect their <b>belongings</b> · take <b>photographs</b></div><div class="tip">Bẫy 1: phân biệt N chỉ vật (<i>contract, photographs, application</i>) với N chỉ người (<i>contractor, photographer, applicant</i>) theo nghĩa. Bẫy 2: N đếm được số ít KHÔNG đứng trơ (không <code>a/an/the</code> → chọn N số nhiều).</div></div>
+<div class="rule"><div class="pat"><b>Tính từ (Adj):</b><br>▸ mạo từ/sở hữu + ___ + <code>N</code> → <code>Adj</code><br>▸ động từ nối (<code>be/become/remain/seem/look/feel/stay</code>) + ___ → <code>Adj</code><br>▸ <code>make/keep/find</code> + tân ngữ + ___ → <code>Adj</code>.</div><div class="ex">an <b>additional</b> cashier · become <b>effective</b> · is <b>suitable</b> for</div></div>
+<div class="rule"><div class="pat"><b>Trạng từ (Adv, -ly):</b><br>▸ động từ thường + (tân ngữ) + ___ → <code>Adv</code><br>▸ ___ + <code>Adj</code> hoặc ___ + phân từ (<code>V-ing/V3</code>) → <code>Adv</code><br>▸ trợ động từ (<code>have/be/modal</code>) + ___ + động từ chính → <code>Adv</code>.</div><div class="ex">stir it <b>continuously</b> · has <b>finally</b> added</div></div>
+
+
+</section>
+
+<section id="f2"><h2><span class="n">2</span> Chia động từ &amp; Rút gọn mệnh đề (3 bước)</h2>
+<div class="rule"><div class="pat"><b>Quy tắc:</b> 1 mệnh đề = 1 động từ chính chia thì.</div></div>
+<div class="rule"><div class="pat"><b>Bước 1 — Câu đã có V chính chưa?</b> CHƯA → loại <code>V-ing</code> đứng một mình / <code>to V</code><br>▸ chỗ trống phải là V chia thì hoặc <code>modal</code> (<code>can/will/must/should</code>) + V nguyên. ĐÃ CÓ → sang Bước 2.</div><div class="ex">Residents <b>can deposit</b>…</div></div>
+<div class="rule"><div class="pat"><b>Bước 2 — Rút gọn mệnh đề quan hệ:</b><br>▸ <code>N + V-ing</code> → rút gọn chủ động<br>▸ <code>N + V3/ed</code> → rút gọn bị động<br>▸ <code>the first/last/only/next + N + to V</code> → luôn <code>to V</code><br>▸ giới từ (<code>before/after/without/by</code>) + <code>V-ing</code> khi không có chủ ngữ mới.</div><div class="ex">employees <b>resigning</b> · products <b>manufactured</b> in Japan · the first customer <b>to fill</b>… · Before <b>submitting</b> the blueprints</div></div>
+<div class="rule"><div class="pat"><b>Bước 3 — Thể &amp; thì (khi chỗ trống là V chính):</b><br>▸ chủ ngữ là vật (<code>item/merchandise/component/shipment</code>) + sau chỗ trống KHÔNG có tân ngữ (có giới từ hoặc <code>to V</code>) → bị động <code>be + V3</code>.</div><div class="ex">if any component <b>is found</b> to be defective</div><div class="tip">Dấu hiệu thì: <code>recently/lately/over the past…/since/for</code> → hiện tại hoàn thành <code>have/has + V3</code>; <code>every/always/policy/regulation</code> (quy định chung) → hiện tại đơn.</div></div>
+
+
+</section>
+
+<section id="f3"><h2><span class="n">3</span> Giới từ, Liên từ &amp; Cụm giới từ cố định</h2>
+<div class="rule"><div class="pat"><b>3.1 Giới từ vs Liên từ — "nhìn sang phải":</b><br>▸ sau chỗ trống là <b>mệnh đề</b> (<code>S + V</code> chia thì) → <b>Liên từ</b><br>▸ là <b>cụm danh từ / V-ing</b> → <b>Giới từ</b>.</div><div class="ex"><b>Once</b> the software is installed, staff will… (có S+V → liên từ) · <b>During</b> the renovation of the lobby, visitors must… (chỉ cụm N → giới từ)</div><div class="tip">Liên từ hay gặp: <code>after, before, when, while, because, although, even though, so that, once, unless</code>. Giới từ hay gặp: <code>during, within, throughout, until, because of, due to, despite, in spite of, instead of, regarding</code>.</div></div>
+<div class="rule"><div class="pat"><b>3.2 Collocation cố định tần suất cao:</b></div>
+<div class="ex"><b>Adj + giới từ:</b> suitable/appropriate <code>for</code>, aware <code>of</code>, responsible <code>for</code>, eligible <code>for</code>, familiar <code>with</code>, dedicated/committed <code>to</code> + N/V-ing.<br><b>V + giới từ:</b> invest <code>in</code>, participate <code>in</code>, comply <code>with</code>, book/register <code>with</code>, rely <code>on</code>.<br><b>Thời gian &amp; số liệu:</b> <code>effective</code> + [ngày], <code>up/down X%</code> from [mốc], <code>in recognition of</code>, a <code>surge/increase/rise in</code> + N.</div></div>
+
+<section><h2><span class="n">🔀</span> Cặp giới từ / liên từ hay nhầm</h2><h3 class="grp">① Thời gian</h3><table class="pair"><tr><th>Cặp</th><th>Khác nhau</th><th>Ví dụ</th></tr><tr><td><code>by</code> vs <code>until</code></td><td>by = xong trước/đúng mốc · until = kéo dài liên tục đến mốc</td><td>finish <b>by</b> 5PM · wait <b>until</b> 5PM</td></tr><tr><td><code>on</code> vs <code>by</code> (ngày)</td><td>on = xảy ra ĐÚNG ngày đó · by = HẠN CHÓT, xong trước/đúng</td><td>launch <b>on</b> May 5 · submit <b>by</b> May 5</td></tr><tr><td><code>for</code> vs <code>since</code></td><td>for + khoảng thời gian · since + mốc bắt đầu</td><td><b>for</b> 3 years · <b>since</b> 2020</td></tr><tr><td><code>during</code> vs <code>for</code></td><td>during + sự kiện (khi nào) · for + độ dài (bao lâu)</td><td><b>during</b> the meeting · <b>for</b> two hours</td></tr><tr><td><code>in</code> vs <code>within</code></td><td>in = sau khoảng đó · within = trong vòng, không quá</td><td>ready <b>in</b> a week · reply <b>within</b> 24h</td></tr><tr><td><code>in/on/at</code></td><td>in + tháng/năm · on + ngày/thứ · at + giờ</td><td><b>in</b> May · <b>on</b> Monday · <b>at</b> 3PM</td></tr></table><h3 class="grp">② Nơi chốn</h3><table class="pair"><tr><th>Cặp</th><th>Khác nhau</th><th>Ví dụ</th></tr><tr><td><code>in/on/at</code></td><td>in = bên trong · on = trên bề mặt · at = tại một điểm</td><td><b>in</b> the room · <b>on</b> the desk · <b>at</b> the door</td></tr><tr><td><code>between</code> vs <code>among</code></td><td>between = giữa 2 (hoặc từng cặp) · among = giữa 3+</td><td><b>between</b> you and me · <b>among</b> the staff</td></tr><tr><td><code>in</code> vs <code>into</code></td><td>in = ở trong (tĩnh) · into = đi VÀO (chuyển động)</td><td>wait <b>in</b> the car · get <b>into</b> the car</td></tr><tr><td><code>to</code> vs <code>toward</code></td><td>to = đến tận nơi · toward = hướng về (chưa chắc tới)</td><td>go <b>to</b> the office · walk <b>toward</b> the exit</td></tr><tr><td><code>beside</code> vs <code>besides</code></td><td>beside = bên cạnh · besides = ngoài ra, thêm vào</td><td>sit <b>beside</b> me · <b>besides</b> English…</td></tr></table><h3 class="grp">③ ⭐ Liên từ vs Giới từ vs Trạng từ nối (bẫy nhiều nhất)</h3><div class="tip">theo sau là <b>S+V</b> → Liên từ · theo sau là <b>N</b> → Giới từ · tách thành <b>câu riêng</b> → Trạng từ nối</div><table class="pair"><tr><th>Nghĩa</th><th>Liên từ (+ S+V)</th><th>Giới từ (+ N)</th><th>Trạng từ nối</th></tr><tr><td>Mặc dù</td><td>although / even though</td><td>despite / in spite of</td><td>however / nevertheless</td></tr><tr><td>Vì</td><td>because / since / as</td><td>because of / due to</td><td>therefore / thus</td></tr><tr><td>Trong khi / lúc</td><td>while / when</td><td>during</td><td>meanwhile</td></tr><tr><td>Nếu không</td><td>unless</td><td>without</td><td>otherwise</td></tr></table><h3 class="grp">④ Khác</h3><table class="pair"><tr><th>Cặp</th><th>Khác nhau</th><th>Ví dụ</th></tr><tr><td><code>for</code> vs <code>to</code> (mục đích)</td><td>for + N/V-ing · to + V nguyên</td><td>tool <b>for</b> cutting · came <b>to</b> learn</td></tr><tr><td><code>by</code> vs <code>with</code></td><td>by = bằng cách / tác nhân · with = bằng công cụ</td><td>sent <b>by</b> email · cut <b>with</b> a knife</td></tr><tr><td><code>as</code> vs <code>like</code></td><td>as = với tư cách là (thật) · like = giống như (so sánh)</td><td>work <b>as</b> a nurse · run <b>like</b> a child</td></tr><tr><td><code>in</code> vs <code>on</code> (ph.tiện)</td><td>in + xe riêng (car/taxi) · on + ph.tiện công cộng</td><td><b>in</b> a car · <b>on</b> the train</td></tr><tr><td><code>about</code> vs <code>on</code> (chủ đề)</td><td>about = nói chung · on = chuyên sâu/học thuật</td><td>chat <b>about</b> it · lecture <b>on</b> economics</td></tr><tr><td><code>rise</code> vs <code>raise</code></td><td>rise = tự tăng (nội ĐT) · raise = nâng cái gì (ngoại ĐT)</td><td>prices <b>rise</b> · <b>raise</b> prices</td></tr></table><div class="tip">Mẹo vàng: nhìn NGAY sau chỗ trống — S+V→liên từ · danh từ→giới từ · câu riêng (có dấu . ;)→trạng từ nối.</div></section>
+
+
+
+</section>
+
+<section id="f4"><h2><span class="n">4</span> Đại từ (Pronouns)</h2>
+<div class="rule"><div class="pat">___ + <code>N</code> → tính từ sở hữu (<code>my/your/his/her/its/our/their</code>).</div><div class="ex">your personal <b>belongings</b></div></div>
+<div class="rule"><div class="pat">___ + V chia thì (đầu mệnh đề, kể cả mệnh đề quan hệ lược bỏ <code>that</code>) → đại từ chủ ngữ.</div><div class="ex">the brochure that <b>she</b> drafted</div></div>
+<div class="rule"><div class="pat">Động từ/giới từ + ___ (nhận hành động) → đại từ tân ngữ (<code>me/you/him/her/it/us/them</code>).</div></div>
+<div class="rule"><div class="pat">Chủ ngữ &amp; tân ngữ cùng 1 người, hoặc nhấn "tự mình" → đại từ phản thân (<code>myself … themselves</code>).</div></div>
+<div class="rule"><div class="pat"><code>the only/these/those/Adj</code> + ___ (thay N đếm được đã nhắc) → <code>one</code> (số ít) / <code>ones</code> (số nhiều).</div><div class="ex">the black suede <b>ones</b></div></div>
+
+
+</section>
+
+<section id="f5"><h2><span class="n">5</span> Đại từ quan hệ (Relative Pronouns)</h2>
+<div class="rule"><div class="pat">N chỉ người + <code>who</code> + V (chủ ngữ) · N chỉ người + <code>whom</code> + S + V (tân ngữ) · N chỉ vật + <code>which/that</code> + V hoặc S + V.</div></div>
+<div class="rule"><div class="pat"><b>Giới từ + quan hệ:</b><br>▸ N chỉ vật/sự kiện + giới từ (<code>in/on/at/during/for/with</code>) + <code>which</code><br>▸ N chỉ người + giới từ + <code>whom</code>.</div><div class="ex">an emergency briefing during <b>which</b>… · the client with <b>whom</b> we spoke</div><div class="tip">TUYỆT ĐỐI không dùng <code>that/who/where</code> ngay sau giới từ.</div></div>
+<div class="rule"><div class="pat"><code>N1 + whose + N2</code> (sở hữu).</div><div class="ex">a candidate <b>whose</b> background includes…</div></div>
+
+
+</section>
+
+<section id="f6"><h2><span class="n">6</span> Mệnh đề trạng ngữ Thời gian &amp; Điều kiện</h2>
+<div class="rule"><div class="pat"><b>Mốc tương lai (KHÔNG dùng will):</b> <code>When/Once/As soon as/Before/After/Until</code> + S + V (hiện tại đơn), S + <code>will</code> + V.</div><div class="tip">Trong vế có từ nối thời gian, KHÔNG chọn <code>will</code> — chia hiện tại đơn (hoặc hiện tại hoàn thành).</div></div>
+<div class="rule"><div class="pat"><code>By the time</code> + S + V2/ed (quá khứ đơn), S + <code>had + V3</code> (quá khứ hoàn thành).</div><div class="ex">By the time the repair crew arrived, glassware <b>had been damaged</b>.</div></div>
+<div class="rule"><div class="pat"><b>Đảo ngữ điều kiện loại 1:</b> <code>Should</code> + S + V nguyên, S + <code>will/can/may</code> + V / <code>Please</code> + V.</div><div class="ex"><b>Should</b> you require further assistance, please contact…</div><div class="tip">Đầu câu là chỗ trống + S + V nguyên (không s/es) → chọn <code>Should</code>.</div></div>
+
+
+</section>
+
+<section id="f7"><h2><span class="n">7</span> Cặp tương liên, Lượng từ &amp; So sánh</h2>
+<div class="rule"><div class="pat"><b>Cặp tương liên (correlatives):</b> thấy <code>nor</code> → <code>Neither</code> (Neither A nor B, V chia theo B) · thấy <code>or</code> → <code>Either</code> · thấy <code>but also</code> → <code>Not only</code> · thấy <code>and</code> nối 2 thành phần song song → <code>Both</code>.</div></div>
+<div class="rule"><div class="pat"><b>Lượng từ:</b> <code>each/every</code> + N đếm được số ít (+ V số ít) · <code>all/most/some/several</code> + N số nhiều / N không đếm được · <code>a wide variety of / a range of / a number of</code> + N số nhiều.</div><div class="ex"><b>Every</b> technician <b>is</b> required…</div></div>
+<div class="rule"><div class="pat"><b>So sánh:</b> có <code>than</code> → so sánh hơn (<code>Adj/Adv-er</code> hoặc <code>more + Adj/Adv</code>) · <code>the</code> + ___ + <code>of all/of any/in</code> + nơi chốn → so sánh nhất (<code>-est</code> / <code>most +</code>).</div><div class="ex">noticeably <b>quieter</b></div><div class="tip">Trạng từ nhấn trước so sánh hơn: <code>much/far/significantly/noticeably</code> + <code>Adj-er</code>. KHÔNG dùng <code>very/highly</code> trước so sánh hơn.</div></div>
+
+
+</section>
+
+</details>
+
+<details class="acc" id="gd2" open><summary>🔵 GIAI ĐOẠN 2 (Ngày 6–10) — Từ vựng &amp; Collocation</summary>
+<div class="lead">Câu có 4 đáp án khác nghĩa hoàn toàn = câu từ vựng → phải thuộc lòng. Học 3 nhóm cốt lõi, rồi quét cả kho collocation gom từ 9 đề.</div>
+
+<section><h2><span class="n">📝</span> Nhóm 1 — Động từ / cụm động từ công sở</h2>
+<ul class="collo">
+<li><code>assess / evaluate productivity</code> — đánh giá năng suất</li>
+<li><code>enforce policies / regulations</code> — thực thi chính sách</li>
+<li><code>waive the fees / charges</code> — miễn phí (khoản phí)</li>
+<li><code>renew a contract / subscription</code> — gia hạn hợp đồng</li>
+<li><code>commence / launch ↔ commencement</code> — khởi đầu / ra mắt</li>
+<li><code>accommodate requests / guests</code> — đáp ứng yêu cầu / tiếp đón khách</li>
+</ul>
+</section>
+
+<section><h2><span class="n">🏭</span> Nhóm 2 — Danh từ kinh doanh &amp; sản xuất</h2>
+<ul class="collo">
+<li><code>garments / apparel</code> — hàng may mặc</li>
+<li><code>merchandise / inventory</code> — hàng hóa / hàng tồn kho</li>
+<li><code>estimate / quotation</code> — bảng ước tính / báo giá</li>
+<li><code>formula</code> — công thức</li>
+<li><code>discrepancy</code> — sự chênh lệch, sai lệch</li>
+<li><code>malfunction</code> — sự trục trặc, hỏng hóc</li>
+</ul>
+</section>
+
+<section><h2><span class="n">🔗</span> Nhóm 3 — Trạng từ nối &amp; mức độ / chủ đích</h2>
+<ul class="collo">
+<li><code>consequently = therefore = accordingly</code> — do đó (kết quả)</li>
+<li><code>finally / formerly / already / promptly</code> — cuối cùng / trước đây / đã / kịp thời (thời gian–tiến trình)</li>
+<li><code>intentionally = deliberately</code> — một cách cố ý</li>
+<li><code>solely = exclusively</code> — duy nhất, riêng</li>
+<li><code>rarely = seldom</code> — hiếm khi</li>
+</ul>
+</section>
+
+
+<h3 class="grp" id="vlist">📚 Danh sách collocation đầy đủ (gom từ 9 đề)</h3>
+<ul class="collo">
+<li><code>a selection of</code> — một loạt (lựa chọn)</li>
+<li><code>a surge / rise / increase in demand</code> — sự tăng vọt nhu cầu</li>
+<li><code>a wide variety of</code> — rất nhiều loại</li>
+<li><code>a wider range of</code> — đa dạng hơn, nhiều loại hơn</li>
+<li><code>additional charge</code> — phụ phí</li>
+<li><code>address concerns</code> — giải quyết mối lo</li>
+<li><code>affiliated with</code> — liên kết với (đối tác)</li>
+<li><code>all-time high</code> — mức cao nhất mọi thời đại</li>
+<li><code>along with</code> — cùng với (liệt kê thêm)</li>
+<li><code>an estimate of (costs/expenses)</code> — ước tính chi phí</li>
+<li><code>apply for</code> — nộp đơn xin (grant/job)</li>
+<li><code>appropriate / suitable for</code> — phù hợp cho</li>
+<li><code>as directed</code> — theo chỉ dẫn</li>
+<li><code>as of + mốc thời gian</code> — kể từ</li>
+<li><code>as soon as</code> — ngay khi</li>
+<li><code>assembly line</code> — dây chuyền lắp ráp</li>
+<li><code>assess productivity / performance</code> — đánh giá năng suất</li>
+<li><code>assume / take responsibility for</code> — đảm nhận trách nhiệm</li>
+<li><code>assume a role</code> — đảm nhận vai trò</li>
+<li><code>at least</code> — ít nhất</li>
+<li><code>at no extra charge</code> — không tính thêm phí</li>
+<li><code>at no extra cost</code> — không mất thêm phí</li>
+<li><code>at the door</code> — mua (vé) tại cửa</li>
+<li><code>at the latest</code> — muộn nhất là</li>
+<li><code>attract clients</code> — thu hút khách hàng</li>
+<li><code>attribute (sth) to</code> — quy/gán cho</li>
+<li><code>attribute A to B</code> — cho rằng A là do B</li>
+<li><code>available to / for sb</code> — có sẵn cho ai</li>
+<li><code>aware of</code> — nhận thức / biết về</li>
+<li><code>base of operations</code> — cơ sở vận hành chính</li>
+<li><code>be a (big) hit</code> — rất thành công, được ưa chuộng</li>
+<li><code>be able to</code> — có thể</li>
+<li><code>be aware of</code> — biết, nhận thức được</li>
+<li><code>be committed to → promised</code> — cam kết ↔ đã hứa</li>
+<li><code>be considered to host</code> — được cân nhắc để đăng cai</li>
+<li><code>be easy/difficult to V</code> — dễ/khó làm gì (easy to navigate)</li>
+<li><code>be equipped with</code> — được trang bị</li>
+<li><code>be intended for</code> — dành cho (ai)</li>
+<li><code>be involved in</code> — có liên quan đến</li>
+<li><code>be located</code> — tọa lạc, nằm ở</li>
+<li><code>be preceded by</code> — được mở đầu bằng, đi trước</li>
+<li><code>be ready to V</code> — sẵn sàng làm gì</li>
+<li><code>be reminded / informed / notified that</code> — được nhắc/báo rằng</li>
+<li><code>be required to + V</code> — bị/được yêu cầu làm gì</li>
+<li><code>be scheduled to V</code> — được lên lịch để</li>
+<li><code>be unable to + V</code> — không thể làm gì</li>
+<li><code>because of + N</code> — bởi vì</li>
+<li><code>begin + V-ing / to-V</code> — bắt đầu làm gì</li>
+<li><code>begin/start + V-ing</code> — bắt đầu làm gì</li>
+<li><code>benefits package</code> — gói phúc lợi</li>
+<li><code>book (sth) with</code> — đặt dịch vụ qua/với (nhà cung cấp)</li>
+<li><code>boost productivity</code> — tăng năng suất</li>
+<li><code>boost profits</code> — tăng lợi nhuận</li>
+<li><code>bring / come into use</code> — đưa vào sử dụng</li>
+<li><code>business conference / corporate retreat</code> — hội nghị / kỳ nghỉ của công ty</li>
+<li><code>business days</code> — ngày làm việc</li>
+<li><code>by + (mốc)</code> — trước / không trễ hơn</li>
+<li><code>by the time</code> — vào lúc</li>
+<li><code>call for</code> — kêu gọi / yêu cầu</li>
+<li><code>carry out (a check/task)</code> — tiến hành</li>
+<li><code>clinical trial</code> — thử nghiệm lâm sàng</li>
+<li><code>collaboration ≠ merge</code> — hợp tác KHÁC sáp nhập (bẫy phóng đại, câu 194)</li>
+<li><code>come up with (strategies)</code> — nghĩ ra, đề xuất</li>
+<li><code>complimentary gift</code> — quà tặng kèm miễn phí</li>
+<li><code>comply with</code> — tuân thủ (= follow instructions/rules, câu 197)</li>
+<li><code>comprehensive health care</code> — chăm sóc sức khỏe toàn diện</li>
+<li><code>confident that</code> — tự tin rằng</li>
+<li><code>confirm / cancel a reservation</code> — xác nhận / hủy đặt chỗ</li>
+<li><code>construction project</code> — dự án xây dựng</li>
+<li><code>consult (the instructions/a manual)</code> — tra cứu, tham khảo</li>
+<li><code>consumer tastes</code> — thị hiếu người tiêu dùng</li>
+<li><code>cope with / keep up with</code> — xoay xở / theo kịp</li>
+<li><code>count on</code> — tin tưởng, trông cậy vào</li>
+<li><code>critical acclaim</code> — sự khen ngợi của giới phê bình</li>
+<li><code>critical to</code> — thiết yếu đối với</li>
+<li><code>cut down on</code> — cắt giảm</li>
+<li><code>demonstrate a commitment to</code> — thể hiện cam kết với</li>
+<li><code>develop / build a reputation as</code> — tạo dựng danh tiếng là</li>
+<li><code>dietary needs</code> — nhu cầu ăn kiêng</li>
+<li><code>distribution center</code> — trung tâm phân phối</li>
+<li><code>doubtful that</code> — nghi ngờ rằng</li>
+<li><code>drop off / pick up</code> — gửi/để lại &amp; đến lấy</li>
+<li><code>due to</code> — do, vì (recession)</li>
+<li><code>during which time</code> — trong khoảng thời gian đó</li>
+<li><code>eco-friendly products</code> — sản phẩm thân thiện môi trường</li>
+<li><code>economic recession</code> — suy thoái kinh tế</li>
+<li><code>effective + (ngày)</code> — có hiệu lực từ</li>
+<li><code>eligible for</code> — đủ điều kiện nhận (refund)</li>
+<li><code>enforce policies / laws</code> — thực thi chính sách</li>
+<li><code>enroll in</code> — ghi danh, đăng ký</li>
+<li><code>entitled to</code> — được quyền</li>
+<li><code>equivalent to</code> — tương đương với</li>
+<li><code>even though</code> — mặc dù (+ mệnh đề)</li>
+<li><code>express mail</code> — thư chuyển phát nhanh</li>
+<li><code>external support</code> — hỗ trợ từ bên ngoài</li>
+<li><code>fastest-growing</code> — tăng trưởng nhanh nhất</li>
+<li><code>feature (v) / featured on</code> — có, trưng ra / được giới thiệu trên</li>
+<li><code>file a complaint</code> — nộp khiếu nại</li>
+<li><code>fill out (a form)</code> — điền biểu mẫu</li>
+<li><code>find one's way (around)</code> — tìm đường (quanh một nơi)</li>
+<li><code>focus on</code> — tập trung vào</li>
+<li><code>foot traffic</code> — lượng người qua lại</li>
+<li><code>for ... purposes</code> — cho/vì mục đích gì (for tax purposes)</li>
+<li><code>for this reason</code> — vì lý do này (nhân–quả)</li>
+<li><code>free of (artificial preservatives)</code> — không chứa (chất bảo quản nhân tạo)</li>
+<li><code>free of charge</code> — miễn phí</li>
+<li><code>funding agency</code> — cơ quan tài trợ</li>
+<li><code>give recommendations</code> — đưa ra gợi ý</li>
+<li><code>go ahead with (the order)</code> — tiến hành</li>
+<li><code>handle complaints</code> — xử lý khiếu nại</li>
+<li><code>host a conference</code> — tổ chức hội nghị</li>
+<li><code>hours of operation</code> — giờ hoạt động</li>
+<li><code>household items</code> — đồ gia dụng</li>
+<li><code>import(ed) from</code> — nhập khẩu từ (nơi)</li>
+<li><code>in addition to + N/Ving</code> — ngoài ra, bên cạnh</li>
+<li><code>in addition to</code> — ngoài ra, thêm vào</li>
+<li><code>in advance / advance notice</code> — (báo) trước</li>
+<li><code>in charge of</code> — phụ trách</li>
+<li><code>in line</code> — đang xếp hàng</li>
+<li><code>in negotiation with</code> — đang đàm phán với</li>
+<li><code>in order that / so that</code> — để mà (mục đích)</li>
+<li><code>in person</code> — trực tiếp, đích thân</li>
+<li><code>in real-time</code> — theo thời gian thực</li>
+<li><code>in recognition of</code> — để ghi nhận (công lao)</li>
+<li><code>in response to</code> — để đáp lại</li>
+<li><code>in spite of</code> — mặc dù</li>
+<li><code>in stock</code> — còn hàng</li>
+<li><code>in the coming weeks</code> — trong những tuần tới</li>
+<li><code>incentive program</code> — chương trình khuyến khích</li>
+<li><code>instead of</code> — thay vì</li>
+<li><code>interest in (a position)</code> — sự quan tâm đến</li>
+<li><code>interested in</code> — quan tâm đến</li>
+<li><code>introductory talk</code> — bài nói giới thiệu</li>
+<li><code>invest in</code> — đầu tư vào</li>
+<li><code>invoice → billing statement</code> — hoá đơn ↔ bảng kê thanh toán</li>
+<li><code>keep (sth) in mind</code> — ghi nhớ</li>
+<li><code>keep a (close) watch on</code> — theo dõi sát</li>
+<li><code>keynote speaker</code> — diễn giả chính</li>
+<li><code>lead to</code> — dẫn tới (results)</li>
+<li><code>leave a message</code> — để lại lời nhắn</li>
+<li><code>legal grounds (to withhold payment)</code> — cơ sở pháp lý</li>
+<li><code>listed → provided</code> — được niêm yết ↔ được cung cấp</li>
+<li><code>live stream</code> — phát trực tiếp</li>
+<li><code>local currency</code> — tiền tệ bản địa</li>
+<li><code>look into (the matter)</code> — xem xét, điều tra</li>
+<li><code>loyalty / membership program</code> — chương trình khách hàng thân thiết</li>
+<li><code>make a call / make a tour</code> — gọi điện / đi (kịp) tour</li>
+<li><code>make history</code> — làm nên lịch sử</li>
+<li><code>make of</code> — nghĩ gì về (what do you make of... — câu 187)</li>
+<li><code>make sure (that)</code> — đảm bảo rằng</li>
+<li><code>meet (a growing) demand</code> — đáp ứng nhu cầu (ngày càng tăng)</li>
+<li><code>meet the demands / needs</code> — đáp ứng nhu cầu</li>
+<li><code>mission statement</code> — tuyên bố sứ mệnh</li>
+<li><code>most likely</code> — nhiều khả năng</li>
+<li><code>name (sth) after</code> — đặt tên theo</li>
+<li><code>neither ... nor</code> — cả hai đều không</li>
+<li><code>new hire</code> — nhân viên mới</li>
+<li><code>now that</code> — giờ đây khi/bởi vì</li>
+<li><code>obtain / get permission</code> — xin được sự cho phép</li>
+<li><code>obtain approval</code> — xin phê duyệt</li>
+<li><code>off-limits to</code> — cấm vào đối với</li>
+<li><code>office supplies</code> — văn phòng phẩm</li>
+<li><code>on a first-come, first-served basis</code> — ai đến trước phục vụ trước</li>
+<li><code>on behalf of</code> — thay mặt cho</li>
+<li><code>on display</code> — đang trưng bày</li>
+<li><code>on schedule</code> — đúng tiến độ</li>
+<li><code>on special offer</code> — đang khuyến mãi</li>
+<li><code>on the spur of the moment</code> — ngẫu hứng, phút chót</li>
+<li><code>on time</code> — đúng hạn</li>
+<li><code>opening ceremony</code> — lễ khai trương</li>
+<li><code>other than</code> — ngoài, khác với</li>
+<li><code>out of sight</code> — ngoài tầm nhìn</li>
+<li><code>out of the office</code> — vắng mặt ở văn phòng</li>
+<li><code>panel interview</code> — phỏng vấn hội đồng</li>
+<li><code>participate in</code> — tham gia vào</li>
+<li><code>people attended → audience size</code> — số người dự ↔ quy mô khán giả</li>
+<li><code>personal belongings</code> — tư trang cá nhân</li>
+<li><code>pilot program</code> — chương trình thí điểm</li>
+<li><code>place an order</code> — đặt hàng</li>
+<li><code>play an active role in</code> — đóng vai trò tích cực</li>
+<li><code>point out → indicate</code> — chỉ ra, nêu ra</li>
+<li><code>press conference</code> — buổi họp báo</li>
+<li><code>prevent ... from</code> — ngăn ... khỏi</li>
+<li><code>prevent accidents</code> — ngăn ngừa tai nạn</li>
+<li><code>price reductions</code> — sự giảm giá</li>
+<li><code>proof of identification</code> — giấy tờ tùy thân</li>
+<li><code>pros and cons</code> — ưu và nhược điểm</li>
+<li><code>proud of</code> — tự hào về</li>
+<li><code>provide guidance on</code> — cung cấp hướng dẫn về</li>
+<li><code>put a hold on (items)</code> — đặt giữ</li>
+<li><code>quality assurance</code> — đảm bảo chất lượng</li>
+<li><code>quality control</code> — kiểm soát chất lượng</li>
+<li><code>questions/inquiries regarding (about)</code> — thắc mắc về</li>
+<li><code>rather than</code> — thay vì, hơn là</li>
+<li><code>reach out to</code> — liên hệ với</li>
+<li><code>real estate</code> — bất động sản</li>
+<li><code>realize a dream</code> — thực hiện ước mơ</li>
+<li><code>reception desk</code> — quầy lễ tân</li>
+<li><code>record number</code> — số lượng kỷ lục</li>
+<li><code>record profits</code> — lợi nhuận kỷ lục</li>
+<li><code>reduce stress</code> — giảm căng thẳng</li>
+<li><code>regardless of</code> — bất chấp</li>
+<li><code>registration fee</code> — phí đăng ký</li>
+<li><code>renew the contract</code> — gia hạn hợp đồng</li>
+<li><code>research grant</code> — tài trợ nghiên cứu</li>
+<li><code>respond to</code> — phản hồi</li>
+<li><code>result in</code> — dẫn đến</li>
+<li><code>retain body heat</code> — giữ nhiệt cơ thể</li>
+<li><code>return a call</code> — gọi lại</li>
+<li><code>rise through the ranks</code> — thăng tiến qua các cấp</li>
+<li><code>running low on</code> — sắp hết</li>
+<li><code>sales pitch</code> — bài chào hàng</li>
+<li><code>sales target</code> — mục tiêu doanh số</li>
+<li><code>sales tax</code> — thuế bán hàng</li>
+<li><code>save time</code> — tiết kiệm thời gian</li>
+<li><code>schedule a consultation</code> — lên lịch buổi tư vấn</li>
+<li><code>seminars and workshops → learning opportunities</code> — hội thảo ↔ cơ hội học tập</li>
+<li><code>send out</code> — gửi đi (invitations)</li>
+<li><code>send regrets</code> — gửi lời cáo lỗi (không dự được)</li>
+<li><code>serious injury</code> — chấn thương nghiêm trọng</li>
+<li><code>serve as</code> — đóng vai trò là</li>
+<li><code>side dish</code> — món ăn kèm</li>
+<li><code>sign up (for)</code> — đăng ký</li>
+<li><code>sign up</code> — đăng ký</li>
+<li><code>special effects</code> — hiệu ứng đặc biệt</li>
+<li><code>specialize in</code> — chuyên về</li>
+<li><code>staff development</code> — phát triển nhân sự</li>
+<li><code>state-of-the-art (model)</code> — hiện đại nhất</li>
+<li><code>step down / resign</code> — từ chức</li>
+<li><code>strong competition</code> — cạnh tranh gay gắt</li>
+<li><code>subject to</code> — phải chịu, tùy thuộc (be subject to a fine, câu 124)</li>
+<li><code>submit a bid</code> — nộp hồ sơ thầu</li>
+<li><code>submit a request</code> — gửi/nộp yêu cầu</li>
+<li><code>submit feedback</code> — gửi/nộp phản hồi</li>
+<li><code>submit on the Web site → online</code> — nộp qua web ↔ trực tuyến</li>
+<li><code>subscribe to</code> — đăng ký (bản tin)</li>
+<li><code>succeed in (doing sth)</code> — thành công trong việc gì</li>
+<li><code>such as / like</code> — như là (dẫn ví dụ)</li>
+<li><code>suitable for</code> — phù hợp với</li>
+<li><code>supervisory role</code> — vai trò giám sát</li>
+<li><code>switch to</code> — chuyển sang</li>
+<li><code>take a look at</code> — xem qua (tài liệu)</li>
+<li><code>take care of (a problem)</code> — xử lý, giải quyết</li>
+<li><code>take on a (new) role</code> — đảm nhận vai trò mới</li>
+<li><code>take photographs / photos</code> — chụp ảnh</li>
+<li><code>throughout the day</code> — suốt cả ngày</li>
+<li><code>time limit</code> — giới hạn thời gian</li>
+<li><code>twice yearly</code> — hai lần mỗi năm</li>
+<li><code>under warranty</code> — còn trong hạn bảo hành</li>
+<li><code>union dues</code> — phí công đoàn</li>
+<li><code>waive a fee</code> — miễn phí (khoản phí)</li>
+<li><code>waive the fee / charge</code> — miễn phí</li>
+<li><code>wire transfer</code> — chuyển khoản</li>
+<li><code>working environment</code> — môi trường làm việc</li>
+</ul>
+</details>
+
+<details class="acc" id="gd3" open><summary>🟠 GIAI ĐOẠN 3 — Chiến thuật phân bổ thời gian &amp; 4 bước giải đề</summary>
+<section><h2><span class="n">⏱️</span> Phân bổ thời gian &amp; mục tiêu điểm</h2>
+<div class="rule"><div class="pat"><b>Giới hạn:</b> tối đa <b>10–12 phút</b> cho 30 câu Part 5 (~20–25 giây/câu) để chừa <b>60 phút</b> cho Part 6 + 7.</div></div>
+<div class="rule"><div class="pat"><b>15 câu đầu (101–115):</b> cơ bản → lấy chắc <b>11–13/15</b> bằng 7 công thức.</div></div>
+<div class="rule"><div class="pat"><b>15 câu sau (116–130):</b><br>▸ nhiều câu từ vựng khó → câu ngữ pháp ăn chắc<br>▸ câu từ vựng lạ dùng <b>loại trừ trong 15 giây</b> rồi chọn nhanh.</div><div class="tip">Không sa lầy vào 1 câu từ vựng lạ — chọn rồi đi tiếp.</div></div>
+</section>
+<section><h2><span class="n">✅</span> Checklist 4 bước (20 giây / câu)</h2>
+<div class="rule"><div class="pat"><b>Bước 1:</b> Nhìn 4 đáp án TRƯỚC → phân loại: Từ loại/Đại từ · Động từ · Nối câu/Giới từ.</div></div>
+<div class="rule"><div class="pat"><b>Bước 2 (Từ loại/Đại từ):</b> nhìn 1 từ trái + 1 từ phải để chốt vị trí.</div></div>
+<div class="rule"><div class="pat"><b>Bước 3 (Động từ):</b><br>▸ đã có V chính chưa? CÓ → rút gọn (<code>V-ing/V3/to V</code>)<br>▸ CHƯA → xét bị động + dấu hiệu thì (<code>By the time/Once/recently</code>).</div></div>
+<div class="rule"><div class="pat"><b>Bước 4 (Nối câu/Giới từ):</b><br>▸ nhìn sang phải có <code>S + V</code> không? CÓ → liên từ / giới từ + <code>which</code><br>▸ KHÔNG → giới từ hoặc cụm cố định.</div></div>
+</section>
+</details>
+
+<details class="acc" id="gd4" open><summary>⚪ Phụ lục — Mẹo nhanh Part 6 / 7</summary>
+<section><h2><span class="n">💡</span> Mẹo nhanh Part 6 &amp; 7</h2>
+<div class="rule"><div class="pat"><b>Part 6:</b> đọc CẢ đoạn trước khi điền — đừng điền từng chỗ trống rời rạc, nhiều đáp án phụ thuộc câu trước/sau.</div></div>
+<div class="rule"><div class="pat"><b>Part 6 — từ nối:</b> luôn hỏi "2 câu này có quan hệ gì?" (nhân–quả, tương phản, bổ sung, thời gian) rồi chọn từ nối đúng quan hệ.</div></div>
+<div class="rule"><div class="pat"><b>Part 6 — câu chèn (insert sentence):</b> câu phải nối ý với câu trước/sau và CÙNG chủ đề, cùng đại từ/mạo từ tham chiếu.</div></div>
+<div class="rule"><div class="pat"><b>Part 7:</b> đọc câu hỏi TRƯỚC, quét từ khóa trong bài rồi mới đọc kỹ đoạn chứa từ khóa.</div></div>
+<div class="rule"><div class="pat"><b>Part 7:</b><br>▸ đọc tiêu đề &amp; người gửi–người nhận để nắm bối cảnh (ai viết cho ai, mục đích gì).</div></div>
+<div class="rule"><div class="pat"><b>Câu NOT / EXCEPT:</b> đọc kỹ — tìm đáp án KHÔNG được nhắc / SAI, dễ mất điểm do đọc lướt.</div></div>
+</section>
+
+<section><h2><span class="n">⏱️</span> Kiểm soát 75 phút Reading &amp; 4 bẫy ETS 2026 hay mất điểm nhất</h2>
+<table class="pair">
+<tr><th>Phần</th><th>Thời gian tối đa</th><th>Chiến thuật thực chiến</th></tr>
+<tr><td><b>Part 5</b> (30 câu)</td><td><b>10–11 phút</b> (~20s/câu)</td><td>Nhìn <b>4 đáp án TRƯỚC</b>. Câu ngữ pháp (từ loại, chia V, Prep/Conj, đại từ) nhìn 1 từ trái + 1 từ phải chốt ngay. Câu từ vựng lạ quá 25s → chọn nhanh, không sa lầy!</td></tr>
+<tr><td><b>Part 6</b> (16 câu)</td><td><b>8–9 phút</b> (~30s/câu)</td><td>Đọc cả câu chứa chỗ trống + 1 câu liền kề. Câu chèn cả câu bắt đại từ tham chiếu (<i>this/these/it</i>) &amp; từ đồng nghĩa chủ đề.</td></tr>
+<tr><td><b>Part 7 đơn</b> (29 câu)</td><td><b>25–27 phút</b></td><td>Ưu tiên ăn chắc <b>147–163</b> trước. Đọc câu hỏi → gạch tên riêng/số/ngày → scan đúng đoạn chứa từ khóa.</td></tr>
+<tr><td><b>Part 7 đôi/ba</b> (25 câu)</td><td><b>28–30 phút</b></td><td>Đọc văn bản 1 + trả lời câu liên quan trước, rồi mới sang văn bản 2–3 để ghép manh mối (giá tiền, mã đơn, ngày đổi lịch).</td></tr>
+</table>
+<div class="rule"><div class="pat"><b>4 bẫy chết người ở Reading:</b><br>
+① <b>Bẫy trùng từ (Matching Word Trap — Part 7):</b> Đáp án lặp y nguyên từ trong đoạn nhưng đổi chủ ngữ/thời gian/phủ định → thường là bẫy! Đáp án đúng hay dùng <b>từ đồng nghĩa (paraphrase)</b>.<br>
+② <b>Bẫy "Nhìn hẹp" (Tunnel Vision — Part 5 &amp; 6):</b> Chỉ nhìn 2 chữ cạnh chỗ trống mà bỏ qua mốc thời gian đầu câu hoặc câu trước trong Part 6 → chia sai thì / chọn sai từ nối.<br>
+③ <b>Bẫy cầu toàn &amp; Bỏ trống:</b> Sa lầy 2 phút ở 1 câu Part 5 khó khiến mất 5–10 câu Part 7 dễ cuối giờ. <b>5 phút cuối:</b> tô kín 100% câu chưa kịp đọc (không bao giờ để trống — TOEIC không trừ điểm!).<br>
+④ <b>Mẹo tô phiếu (Bubble Sheet):</b> Ở Part 5, làm xong cả trang (hoặc cụm 5–10 câu) rồi tô 1 lượt để giữ mạch tập trung, nhưng luôn chừa ít nhất 2 phút cuối kiểm tra không tô lệch dòng.</div></div>
+</section>
+
+<section id="ex-reading"><h2><span class="n">📝</span> Ví dụ thực chiến trích từ đề ETS 2026 trong app (Test 01 · 02 · 04)</h2>
+<div class="rule"><div class="pat"><b>① Part 5 — Từ loại trong 5 giây (ETS 2026 Test 01 · Q106 &amp; Q116):</b></div>
+<div class="ex">• <b>Q106:</b> <i>The hiring manager [___] considered each applicant's résumé.</i> (A) caring (B) careful (C) <b>carefully ✓</b> (D) carefulness<br>
+→ <b>Mẹo:</b> Đứng trước V thường (<code>considered</code>) → chốt ngay <b>Adv (-ly)</b>, không cần dịch.<br>
+• <b>Q116:</b> <i>...aims to increase the [___] of its manufacturing systems.</i> (A) producer (B) produced (C) productive (D) <b>productivity ✓</b><br>
+→ <b>Mẹo:</b> <code>the ___ of</code> cần N; tránh bẫy N chỉ người (<i>producer</i>), chọn N trừu tượng (<b>productivity</b> = năng suất).</div></div>
+
+<div class="rule"><div class="pat"><b>② Part 5 — Giới từ vs Liên từ &amp; Chia V (ETS 2026 Test 01 · Q121 &amp; Test 02 · Q101, Q108, Q114):</b></div>
+<div class="ex">• <b>Test 01 · Q121:</b> <i>...purchased new lighting equipment [___] the high cost.</i> (A) even though (B) however (C) until (D) <b>despite ✓</b><br>
+→ <b>Mẹo:</b> Sau chỗ trống là <b>cụm N</b> (<i>the high cost</i>, không có V) → loại ngay Liên từ (<i>even though</i>) &amp; Trạng từ nối (<i>however</i>), chọn Giới từ <b>despite</b>.<br>
+• <b>Test 02 · Q101:</b> <i>...engineered for maximum reliability [___] gas mileage.</i> (A) so (B) but (C) <b>and ✓</b> (D) nor<br>
+→ <b>Mẹo:</b> Nối 2 cụm danh từ song song cùng tích cực → chọn ngay <b>and</b>.<br>
+• <b>Test 02 · Q108:</b> <i>The Southport [___] plant is expected to begin production...</i> (A) manufacture (B) manufactured (C) <b>manufacturing ✓</b> (D) manufactures<br>
+→ <b>Mẹo:</b> Danh từ ghép kinh điển TOEIC: <code>manufacturing plant</code> (nhà máy sản xuất).<br>
+• <b>Test 02 · Q114:</b> <i>...seminars by experts who [___] topics related to IT.</i> (A) are covered (B) covering (C) to cover (D) <b>cover ✓</b><br>
+→ <b>Mẹo:</b> <code>who</code> thay cho <i>experts</i> (chủ ngữ số nhiều + có tân ngữ <i>topics</i> phía sau → chủ động) → loại bị động (A), loại V-ing/to V (B/C), chọn <b>cover</b>!</div></div>
+
+<div class="rule"><div class="pat"><b>③ Part 6 — Bám câu liền kề (ETS 2026 Test 01 · Q136, Q141 &amp; Test 02 · Q131):</b></div>
+<div class="ex">• <b>Test 01 · Q136:</b> <i>Over the years, you [___] great initiative...</i> → Dấu hiệu <code>Over the years</code> → chốt ngay HTHT <b>have shown ✓</b>.<br>
+• <b>Test 01 · Q141 (Chèn câu):</b> Câu trước: <i>"it is not too late to make a change"</i> · Câu sau: <i>"refine the design before we start"</i> → Chọn <b>(B) We are not planning to begin work for another two weeks ✓</b> (giải thích vì sao chưa muộn và nối trực tiếp <i>before we start</i>).<br>
+• <b>Test 02 · Q131:</b> Cần từ nối thời gian "chẳng bao lâu nữa" mở đầu kết quả tương lai → <b>Before long ✓</b> (loại <i>Now that</i> vì phải đi với mệnh đề S+V).</div></div>
+
+<div class="rule"><div class="pat"><b>④ Part 7 — Ghép thông tin đa văn bản (ETS 2026 Test 01 · Q179 &amp; Test 04 · Q180):</b></div>
+<div class="ex">• <b>Test 01 · Q179:</b> Hỏi mục nào trên website sẽ được cập nhật thông tin? → <b>Văn bản 1</b> nói mục <i>News</i> đăng các bài báo/sự kiện báo chí; <b>Văn bản 2 (email)</b> nhờ thêm bài phỏng vấn tạp chí vừa đăng → ghép 2 văn bản chốt ngay <b>The News page ✓</b>.<br>
+• <b>Test 04 · Q180:</b> Hỏi suy ra điều gì về sự kiện của Ms. Colling? → <b>Văn bản 1 (quảng cáo)</b> ghi gói tiệc cao cấp do đầu bếp từng đoạt giải thưởng phụ trách; <b>Văn bản 2 (email)</b> xác nhận Ms. Colling đặt đúng gói đó → chốt <b>(A) It will feature food prepared by an award-winning chef ✓</b>.</div></div>
+
+
+</section>
+</details>
+
+</div>
+  </main>
+
+  <button type="button" class="btt" id="btnTop" title="Lên đầu trang" aria-label="Lên đầu trang">↑</button>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var fs = 15;
+      try {
+        var savedTheme = localStorage.getItem("toeic_mobile_theme");
+        if (savedTheme === "dark") root.setAttribute("data-theme", "dark");
+        var savedFs = parseFloat(localStorage.getItem("toeic_mobile_fs"));
+        if (savedFs >= 12 && savedFs <= 22) { fs = savedFs; root.style.setProperty("--fs", fs + "px"); }
+      } catch (e) {}
+
+      var btnTheme = document.getElementById("btnTheme");
+      function syncThemeBtn() {
+        btnTheme.textContent = root.getAttribute("data-theme") === "dark" ? "☀️" : "🌙";
+      }
+      syncThemeBtn();
+      btnTheme.onclick = function () {
+        var dark = root.getAttribute("data-theme") === "dark";
+        if (dark) root.removeAttribute("data-theme");
+        else root.setAttribute("data-theme", "dark");
+        syncThemeBtn();
+        try { localStorage.setItem("toeic_mobile_theme", dark ? "light" : "dark"); } catch (e) {}
+      };
+
+      function setFs(v) {
+        fs = Math.max(12, Math.min(22, v));
+        root.style.setProperty("--fs", fs + "px");
+        try { localStorage.setItem("toeic_mobile_fs", String(fs)); } catch (e) {}
+      }
+      document.getElementById("btnDec").onclick = function () { setFs(fs - 1); };
+      document.getElementById("btnInc").onclick = function () { setFs(fs + 1); };
+
+      var btnFold = document.getElementById("btnFold");
+      btnFold.onclick = function () {
+        var all = document.querySelectorAll("details.acc");
+        var anyOpen = Array.prototype.some.call(all, function (d) { return d.open; });
+        all.forEach(function (d) { d.open = !anyOpen; });
+        btnFold.textContent = anyOpen ? "⊞" : "⊟";
+      };
+
+      document.getElementById("btnTop").onclick = function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+
+      // Anchor links open target details automatically
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener("click", function () {
+          var id = a.getAttribute("href").slice(1);
+          var el = document.getElementById(id);
+          if (!el) return;
+          if (el.tagName === "DETAILS") el.open = true;
+          var p = el.closest("details");
+          if (p) p.open = true;
+        });
+      });
+
+      // Quick filter search across rules, table rows, collocation items
+      var inp = document.getElementById("qSearch");
+      var cnt = document.getElementById("qCount");
+      var items = Array.prototype.slice.call(document.querySelectorAll(".cheat .rule, .cheat ul.collo li, .cheat table.pair tbody tr"));
+      var secs = Array.prototype.slice.call(document.querySelectorAll(".cheat details.acc section"));
+      inp.addEventListener("input", function () {
+        var q = inp.value.trim().toLowerCase();
+        if (!q) {
+          items.forEach(function (el) { el.classList.remove("hidden-by-search"); });
+          secs.forEach(function (sec) { sec.classList.remove("hidden-by-search"); });
+          cnt.style.display = "none";
+          return;
+        }
+        document.querySelectorAll("details.acc").forEach(function (d) { d.open = true; });
+        var matched = 0;
+        items.forEach(function (el) {
+          var ok = el.textContent.toLowerCase().indexOf(q) !== -1;
+          el.classList.toggle("hidden-by-search", !ok);
+          if (ok) matched++;
+        });
+        secs.forEach(function (sec) {
+          var hasVisible = sec.querySelector(".rule:not(.hidden-by-search), ul.collo li:not(.hidden-by-search), table.pair tbody tr:not(.hidden-by-search)");
+          var headOk = sec.querySelector("h2") && sec.querySelector("h2").textContent.toLowerCase().indexOf(q) !== -1;
+          sec.classList.toggle("hidden-by-search", !hasVisible && !headOk);
+        });
+        cnt.textContent = matched + " mục";
+        cnt.style.display = "inline";
+      });
+    })();
+  </script>
+</body>
+</html>

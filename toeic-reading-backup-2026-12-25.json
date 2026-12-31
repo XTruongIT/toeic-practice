@@ -1,0 +1,25 @@
+{
+  "app": "toeic-reading-practice",
+  "version": 2,
+  "exportedAt": "2026-12-26T01:54:45.021Z",
+  "data": {
+    "theme": "light",
+    "deck": "1312",
+    "decks": {},
+    "mistakes": {},
+    "virtualStats": {},
+    "sprint": {
+      "collapsed": false,
+      "examDate": "2026-12-31",
+      "activeDay": 1,
+      "showAllDays": false,
+      "checks": {}
+    },
+    "mistakesMigrated": true,
+    "vocabProgress": {},
+    "customVocab": [],
+    "selTranslate": true,
+    "history": [],
+    "savedAt": 0
+  }
+}
