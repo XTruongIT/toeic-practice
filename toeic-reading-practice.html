@@ -9884,7 +9884,7 @@
       if (home) home.textContent = txt;
     }
 
-    function speakWord(text) {
+    function speakWord(text, rate) {
       try {
         if (!("speechSynthesis" in window)) {
           showToast("Trình duyệt không hỗ trợ đọc phát âm offline.", "warn");
@@ -9893,7 +9893,7 @@
         window.speechSynthesis.cancel();
         const utt = new SpeechSynthesisUtterance(String(text || ""));
         utt.lang = "en-US";
-        utt.rate = 0.92;
+        utt.rate = Math.max(0.5, Math.min(1.4, Number(rate) || 0.92));
         window.speechSynthesis.speak(utt);
       } catch (e) { }
     }
@@ -10826,10 +10826,54 @@
       return root.ets2027Progress[key] || { status: "new", starred: false, right: 0, wrong: 0, lastSeen: 0 };
     }
 
+    const SRS_INTERVALS = [1, 3, 7, 14, 30];
+
+    function touchStudyStreak() {
+      const today = e27TodayISO();
+      if (!root.studyStreak || typeof root.studyStreak !== "object") {
+        root.studyStreak = { count: 0, best: 0, lastDate: "" };
+      }
+      const st = root.studyStreak;
+      if (st.lastDate === today) return st;
+      const yest = new Date(); yest.setDate(yest.getDate() - 1);
+      const yISO = yest.getFullYear() + "-" + String(yest.getMonth() + 1).padStart(2, "0") + "-" + String(yest.getDate()).padStart(2, "0");
+      st.count = (st.lastDate === yISO) ? ((st.count || 0) + 1) : 1;
+      st.best = Math.max(st.best || 0, st.count);
+      st.lastDate = today;
+      return st;
+    }
+
+    function getEstimatedToeicScore() {
+      const rmSt = (typeof getRoadmapStats === "function") ? getRoadmapStats() : { doneTasks: 0, totalTasks: 420, correctQuiz: 0, totalQuiz: 480 };
+      const e27Sum = (typeof getE27GlobalSummary === "function") ? getE27GlobalSummary() : { mastered: 0 };
+      const lcSum = (typeof getLcSummary === "function") ? getLcSummary() : { totalDone: 0 };
+      // Transparent 200 -> 600+ progression model based on actual completed study
+      const rmBoost = rmSt.totalTasks ? Math.round((rmSt.doneTasks / rmSt.totalTasks) * 200) : 0;
+      const vocabBoost = Math.min(90, Math.round((e27Sum.mastered || 0) / 10));
+      const quizBoost = rmSt.totalQuiz ? Math.round((rmSt.correctQuiz / rmSt.totalQuiz) * 60) : 0;
+      const lcBoost = Math.min(50, Math.round((lcSum.totalDone || 0) / 4));
+      return Math.min(750, 200 + rmBoost + vocabBoost + quizBoost + lcBoost);
+    }
+
+    function isE27WordDue(prog) {
+      if (!prog || !prog.nextReview) return false;
+      return prog.nextReview <= Date.now();
+    }
+
     function setE27Prog(key, patch) {
       if (!root.ets2027Progress) root.ets2027Progress = {};
-      const cur = Object.assign({ status: "new", starred: false, right: 0, wrong: 0, lastSeen: 0 }, root.ets2027Progress[key]);
+      const cur = Object.assign({ status: "new", starred: false, right: 0, wrong: 0, lastSeen: 0, srsLv: 0, nextReview: 0 }, root.ets2027Progress[key]);
       Object.assign(cur, patch, { lastSeen: Date.now() });
+      if (patch && patch.status === "mastered") {
+        cur.srsLv = Math.min(SRS_INTERVALS.length, (cur.srsLv || 0) + 1);
+        const days = SRS_INTERVALS[Math.max(0, cur.srsLv - 1)];
+        cur.nextReview = Date.now() + days * 86400000;
+        touchStudyStreak();
+      } else if (patch && patch.status === "learning") {
+        cur.srsLv = 0;
+        cur.nextReview = Date.now() + 86400000;
+        touchStudyStreak();
+      }
       root.ets2027Progress[key] = cur;
       saveRoot();
       updateEts2027Badges();
@@ -11053,6 +11097,8 @@
         base = sched.words.filter(it => getE27Prog(it.key).status === "learning");
       } else if (df === "starred") {
         base = sched.words.filter(it => getE27Prog(it.key).starred);
+      } else if (df === "due") {
+        base = sched.words.filter(it => isE27WordDue(getE27Prog(it.key)));
       } else if (df.startsWith("test:")) {
         const tid = df.slice(5);
         base = E27_INDEX.lists.all.filter(it => it.testIds[tid]);
@@ -11639,6 +11685,19 @@
       gateBar.appendChild(lblGate); gateBar.appendChild(bStartTest);
       wrap.appendChild(gateBar);
 
+      // SRS Due quick button when words are due for spaced repetition
+      const dueCnt = sched.words.filter(w => isE27WordDue(getE27Prog(w.key))).length;
+      if (dueCnt > 0 && e27State.dayFilter !== "due") {
+        const dueBtn = ce("button", "btn sm purple"); dueBtn.type = "button";
+        dueBtn.style.marginBottom = "8px";
+        dueBtn.textContent = "🔔 Ôn " + dueCnt + " từ đến hạn SRS hôm nay (nhớ lâu gấp 3x)";
+        dueBtn.onclick = () => {
+          e27State.dayFilter = "due"; e27State.fcIdx = 0; e27State.fcFlipped = false; e27State.fcOrder = null;
+          renderEts2027View();
+        };
+        wrap.appendChild(dueBtn);
+      }
+
       const bar = ce("div", "vt-fc-prog");
       bar.innerHTML = '<div style="width:' + Math.round((e27State.fcIdx + 1) / list.length * 100) + '%"></div>';
       wrap.appendChild(bar);
@@ -11648,18 +11707,21 @@
       const pills = ce("div", "vt-pills");
       if (dayInfo) pills.innerHTML += '<span class="vt-pill">📅 Ngày ' + dayInfo.dayNum + ' · ' + escHtml(dayInfo.shortVN) + '</span>';
       pills.innerHTML += e27RenderTestBadgesHtml(item);
-      if (prog.status === "mastered") pills.innerHTML += '<span class="vt-pill ok">✓ Đã thuộc</span>';
+      if (prog.status === "mastered") pills.innerHTML += '<span class="vt-pill ok">✓ Đã thuộc' + (prog.srsLv ? (' · 🧠 SRS Lv.' + prog.srsLv) : '') + '</span>';
       else if (prog.status === "learning") pills.innerHTML += '<span class="vt-pill learn">↺ Đang học</span>';
       else pills.innerHTML += '<span class="vt-pill">Mới</span>';
       top.appendChild(pills);
 
       const cActs = ce("div", "vt-card-acts");
       const bSpeak = ce("button", "vt-icon-btn"); bSpeak.type = "button"; bSpeak.textContent = "🔊 Nghe";
-      bSpeak.onclick = e => { e.stopPropagation(); speakWord(item.en); };
+      bSpeak.onclick = e => { e.stopPropagation(); speakWord(item.en, 0.92); };
+      const bSlow = ce("button", "vt-icon-btn"); bSlow.type = "button"; bSlow.textContent = "🐢 Chậm";
+      bSlow.title = "Nghe chậm 0.72x để nghe rõ từng âm tiết và âm cuối";
+      bSlow.onclick = e => { e.stopPropagation(); speakWord(item.en, 0.72); };
       const bStar = ce("button", "vt-icon-btn star" + (prog.starred ? " on" : "")); bStar.type = "button";
       bStar.textContent = prog.starred ? "★ Đã lưu" : "☆ Lưu sao";
       bStar.onclick = e => { e.stopPropagation(); setE27Prog(item.key, { starred: !prog.starred }); renderEts2027View(); };
-      cActs.appendChild(bSpeak); cActs.appendChild(bStar);
+      cActs.appendChild(bSpeak); cActs.appendChild(bSlow); cActs.appendChild(bStar);
       top.appendChild(cActs);
       card.appendChild(top);
 
@@ -14104,14 +14166,16 @@
       head.appendChild(acts);
       box.appendChild(head);
 
-      // Hero Banner with pedagogy + overall progress bar
+      // Hero Banner with pedagogy + live Streak & Estimated Score + overall progress bar
+      const streakCnt = (root.studyStreak && root.studyStreak.count) || 0;
+      const estScore = (typeof getEstimatedToeicScore === "function") ? getEstimatedToeicScore() : 200;
       const hero = ce("div", "rm-hero-banner");
       hero.innerHTML =
         '<div class="rm-hero-pills">'
         + '<span class="e27-pill lc">🎯 Mục tiêu: 200 → 550+</span>'
-        + '<span class="e27-pill today">⏱ 3 tiếng/ngày (180 phút)</span>'
-        + '<span class="e27-pill ok">🧱 Nắm vững kiến thức trước · Khoan vội làm đề</span>'
-        + '<span class="e27-pill">🚩 ' + escHtml(stats.currentPhase ? ("Chặng " + stats.currentPhase.id + ": " + stats.currentPhase.name) : "Chặng 1") + '</span>'
+        + '<span class="e27-pill ok">📈 Ước tính hiện tại: ~' + estScore + ' điểm</span>'
+        + '<span class="e27-pill today">🔥 Chuỗi học: ' + streakCnt + ' ngày</span>'
+        + '<span class="e27-pill">⏱ 3 tiếng/ngày (180p)</span>'
         + '</div>'
         + '<div class="rm-hero-prog-row">'
         + '<span>Tiến độ tổng thể lộ trình 60 ngày</span>'
