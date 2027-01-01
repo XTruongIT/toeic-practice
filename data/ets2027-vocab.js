@@ -1,4 +1,4 @@
-// ETS TOEIC 2027 Vocabulary — Han's English Corner (LC Test 01–10 + RC Test 01–10, 1,600 entries)
+// ETS TOEIC 2027 Vocabulary — Han's English Corner (LC Test 01–10 + RC Test 01–10, 1,600 entries, 1,370 unique headwords)
 window.ETS2027_VOCAB_DATA = {
   "meta": {
     "title": "ETS TOEIC 2027 — Han's English Corner",
@@ -223,7 +223,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "charge",
-          "sạc"
+          "tính phí; phụ phí; phụ trách; sạc (pin)"
         ],
         [
           "reimburse",
@@ -283,7 +283,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "address",
-          "giải quyết, xử lý vấn đề"
+          "(v) giải quyết, xử lý; phát biểu · (n) địa chỉ"
         ],
         [
           "implement",
@@ -1087,11 +1087,11 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "stock",
-          "bán, có sẵn (hàng)"
+          "(v) bán, trữ hàng · (n) hàng tồn kho, cổ phiếu"
         ],
         [
           "issue",
-          "phát hành, cấp"
+          "(v) phát hành, cấp · (n) vấn đề, số báo"
         ],
         [
           "replacement",
@@ -1319,7 +1319,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "duration",
-          "độ bền"
+          "khoảng thời gian, thời lượng"
         ],
         [
           "apologize",
@@ -1379,7 +1379,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "board",
-          "hội đồng quản trị"
+          "(n) hội đồng quản trị; bảng · (v) lên tàu/máy bay"
         ],
         [
           "mailing address",
@@ -1574,7 +1574,7 @@ window.ETS2027_VOCAB_DATA = {
           "từ xa"
         ],
         [
-          "in-person",
+          "in person",
           "trực tiếp"
         ],
         [
@@ -2034,7 +2034,7 @@ window.ETS2027_VOCAB_DATA = {
           "hàng giao, giao hàng"
         ],
         [
-          "sales figure",
+          "sales figures",
           "số liệu doanh thu"
         ],
         [
@@ -2147,7 +2147,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "credentials",
-          "thông tin xác thực (đăng nhập)"
+          "chứng chỉ, bằng cấp; thông tin đăng nhập"
         ],
         [
           "confusing",
@@ -2795,7 +2795,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "headquarters",
-          "trụ sở chính"
+          "(n) trụ sở chính · (v: be headquartered) đặt trụ sở"
         ],
         [
           "charm",
@@ -2830,12 +2830,12 @@ window.ETS2027_VOCAB_DATA = {
           "lời bài hát"
         ],
         [
-          "specifics",
-          "chi tiết cụ thể"
+          "specific",
+          "(adj) cụ thể · (n: specifics) chi tiết cụ thể"
         ],
         [
           "proceed",
-          "tiến hành"
+          "(v) tiến hành · (n: proceeds) tiền thu được"
         ],
         [
           "market share",
@@ -3455,7 +3455,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "charge",
-          "tính phí"
+          "tính phí; phụ phí; phụ trách; sạc (pin)"
         ],
         [
           "assign",
@@ -3514,7 +3514,7 @@ window.ETS2027_VOCAB_DATA = {
           "giữ lại, duy trì"
         ],
         [
-          "flavour",
+          "flavor",
           "hương vị"
         ],
         [
@@ -3719,7 +3719,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "address",
-          "giải quyết"
+          "(v) giải quyết, xử lý; phát biểu · (n) địa chỉ"
         ],
         [
           "porous",
@@ -3767,7 +3767,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "issue",
-          "cấp, phát hành"
+          "(v) phát hành, cấp · (n) vấn đề, số báo"
         ],
         [
           "maintenance",
@@ -4462,8 +4462,8 @@ window.ETS2027_VOCAB_DATA = {
           "to lớn"
         ],
         [
-          "headquarter",
-          "đặt trụ sở"
+          "headquarters",
+          "(n) trụ sở chính · (v: be headquartered) đặt trụ sở"
         ],
         [
           "facilitate",
@@ -4582,8 +4582,8 @@ window.ETS2027_VOCAB_DATA = {
           "khai mạc, đầu tiên"
         ],
         [
-          "proceeds",
-          "số tiền thu được"
+          "proceed",
+          "(v) tiến hành · (n: proceeds) tiền thu được"
         ],
         [
           "submission",
@@ -4823,7 +4823,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "specific",
-          "cụ thể"
+          "(adj) cụ thể · (n: specifics) chi tiết cụ thể"
         ],
         [
           "administrative",
@@ -5098,7 +5098,7 @@ window.ETS2027_VOCAB_DATA = {
           "thực hiện, đáp ứng"
         ],
         [
-          "specification",
+          "specifications",
           "thông số kỹ thuật"
         ],
         [
@@ -5346,7 +5346,7 @@ window.ETS2027_VOCAB_DATA = {
           "thưởng thức"
         ],
         [
-          "socialise",
+          "socialize",
           "giao lưu (với mọi người)"
         ],
         [
@@ -5510,8 +5510,8 @@ window.ETS2027_VOCAB_DATA = {
           "đã qua sử dụng"
         ],
         [
-          "credential",
-          "chứng chỉ, bằng cấp"
+          "credentials",
+          "chứng chỉ, bằng cấp; thông tin đăng nhập"
         ],
         [
           "reliable",
@@ -5627,7 +5627,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "proceed",
-          "tiến hành"
+          "(v) tiến hành · (n: proceeds) tiền thu được"
         ],
         [
           "territory",
@@ -5750,7 +5750,7 @@ window.ETS2027_VOCAB_DATA = {
           "ngăn, khoang"
         ],
         [
-          "dimension",
+          "dimensions",
           "kích thước"
         ],
         [
@@ -5786,7 +5786,7 @@ window.ETS2027_VOCAB_DATA = {
           "trực tiếp"
         ],
         [
-          "instructions",
+          "instruction",
           "chỉ dẫn"
         ],
         [
@@ -5863,7 +5863,7 @@ window.ETS2027_VOCAB_DATA = {
         ],
         [
           "minutes",
-          "biên bản cuộc họp"
+          "biên bản cuộc họp; phút"
         ],
         [
           "earmark",
@@ -6214,7 +6214,7 @@ window.ETS2027_VOCAB_DATA = {
           "bách khoa toàn thư"
         ],
         [
-          "enquiry",
+          "inquiry",
           "yêu cầu tìm hiểu"
         ],
         [
