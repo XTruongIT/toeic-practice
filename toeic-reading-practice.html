@@ -11607,11 +11607,37 @@
       const prog = getE27Prog(item.key);
       const dayInfo = sched.wordDayMap[item.key];
 
+      if (e27State.requireRecall === undefined) e27State.requireRecall = true;
+      if (!e27State.recallPassed) e27State.recallPassed = {};
+      if (!e27State.recallHideCard) e27State.recallHideCard = {};
+
+      const isPassed = !!e27State.recallPassed[item.key];
+      const isHidden = !!e27State.recallHideCard[item.key] && !isPassed;
+
       const wrap = ce("div", "vt-fc-wrap");
       const meta = ce("div", "vt-fc-meta");
       meta.innerHTML = '<span>Thẻ <b>' + (e27State.fcIdx + 1) + ' / ' + list.length + '</b>' + (e27State.fcOrder ? ' · 🔀 Đang xáo trộn' : '') + '</span>'
         + '<span>Đã thuộc trong bộ này: <b>' + list.filter(x => getE27Prog(x.key).status === "mastered").length + '/' + list.length + '</b></span>';
       wrap.appendChild(meta);
+
+      // Toggle mandatory Listen + Type EN & VI check
+      const gateBar = ce("div");
+      gateBar.style.cssText = "display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:6px 0 10px;padding:8px 12px;border-radius:10px;background:rgba(37,99,235,.07);border:1px solid rgba(37,99,235,.2);font-size:12.5px";
+      const lblGate = ce("label");
+      lblGate.style.cssText = "display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:700";
+      const cbGate = ce("input"); cbGate.type = "checkbox"; cbGate.checked = !!e27State.requireRecall;
+      cbGate.onchange = () => { e27State.requireRecall = cbGate.checked; renderEts2027View(); };
+      lblGate.appendChild(cbGate);
+      lblGate.appendChild(document.createTextNode("🔒 Bắt buộc Nghe & Gõ lại Anh + Việt sau mỗi từ"));
+      const bStartTest = ce("button", "btn sm" + (isHidden ? " ghost" : " primary")); bStartTest.type = "button";
+      bStartTest.textContent = isHidden ? "👁 Hiện lại thẻ để xem" : "🎧 Ẩn thẻ & Nghe gõ kiểm tra";
+      bStartTest.onclick = () => {
+        e27State.recallHideCard[item.key] = !isHidden;
+        if (!isHidden) speakWord(item.en);
+        renderEts2027View();
+      };
+      gateBar.appendChild(lblGate); gateBar.appendChild(bStartTest);
+      wrap.appendChild(gateBar);
 
       const bar = ce("div", "vt-fc-prog");
       bar.innerHTML = '<div style="width:' + Math.round((e27State.fcIdx + 1) / list.length * 100) + '%"></div>';
@@ -11638,22 +11664,110 @@
       card.appendChild(top);
 
       const cBody = ce("div", "vt-card-body");
-      let inner = '<div class="vt-word">' + escHtml(item.en) + '</div>';
-      if (e27State.fcFlipped) {
-        inner += '<div class="vt-divider"></div>';
-        inner += '<div class="vt-meaning">' + escHtml(item.vi) + '</div>';
-        if (item.tests.length > 1) {
-          inner += '<div style="margin-top:12px;font-size:12.5px;color:var(--muted)">Xuất hiện chung ở: <b>' + item.tests.map(t => escHtml(t.label)).join(" · ") + '</b></div>';
+      let inner = "";
+      if (isHidden) {
+        inner = '<div class="vt-word" style="font-size:20px;color:var(--muted)">🎧 Đang ẩn từ — Hãy nghe và gõ lại bên dưới</div>';
+      } else {
+        inner = '<div class="vt-word">' + escHtml(item.en) + '</div>';
+        if (e27State.fcFlipped) {
+          inner += '<div class="vt-divider"></div>';
+          inner += '<div class="vt-meaning">' + escHtml(item.vi) + '</div>';
+          if (item.tests.length > 1) {
+            inner += '<div style="margin-top:12px;font-size:12.5px;color:var(--muted)">Xuất hiện chung ở: <b>' + item.tests.map(t => escHtml(t.label)).join(" · ") + '</b></div>';
+          }
         }
       }
       cBody.innerHTML = inner;
       card.appendChild(cBody);
 
       const foot = ce("div", "vt-card-foot");
-      foot.textContent = e27State.fcFlipped ? "Bấm thẻ hoặc Space để úp lại · Chọn trạng thái bên dưới" : "Bấm vào thẻ hoặc nhấn Space để xem nghĩa tiếng Việt";
+      foot.textContent = isHidden ? "Bấm 🔊 Nghe ở trên rồi gõ Tiếng Anh + Tiếng Việt vào ô kiểm tra" : (e27State.fcFlipped ? "Bấm thẻ hoặc Space để úp lại · Gõ kiểm tra bên dưới" : "Bấm vào thẻ hoặc nhấn Space để xem nghĩa tiếng Việt");
       card.appendChild(foot);
-      card.onclick = () => { e27State.fcFlipped = !e27State.fcFlipped; renderEts2027View(); };
+      card.onclick = () => { if (!isHidden) { e27State.fcFlipped = !e27State.fcFlipped; renderEts2027View(); } };
       wrap.appendChild(card);
+
+      // Active Recall Box: Listen + Type English & Vietnamese
+      const rcBox = ce("div");
+      rcBox.style.cssText = "margin:12px 0;padding:12px 14px;border-radius:12px;border:1.5px solid " + (isPassed ? "rgba(16,185,129,.5);background:rgba(16,185,129,.08)" : "var(--border);background:var(--card)");
+      const rcHead = ce("div");
+      rcHead.style.cssText = "display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px";
+      rcHead.innerHTML = '<strong style="font-size:13.5px">' + (isPassed ? '✅ Đã kiểm tra đạt từ này!' : '✍️ Nghe & Gõ lại Tiếng Anh + Tiếng Việt') + '</strong>';
+      const bRcSpk = ce("button", "btn sm"); bRcSpk.type = "button"; bRcSpk.textContent = "🔊 Nghe từ này";
+      bRcSpk.onclick = () => speakWord(item.en);
+      rcHead.appendChild(bRcSpk);
+      rcBox.appendChild(rcHead);
+
+      const rcGrid = ce("div");
+      rcGrid.style.cssText = "display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:8px";
+      const inpEn = ce("input"); inpEn.type = "text"; inpEn.autocomplete = "off"; inpEn.spellcheck = false;
+      inpEn.placeholder = "1. Gõ từ Tiếng Anh...";
+      inpEn.style.cssText = "padding:9px 11px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:14px";
+      const inpVi = ce("input"); inpVi.type = "text"; inpVi.autocomplete = "off";
+      inpVi.placeholder = "2. Gõ nghĩa Tiếng Việt...";
+      inpVi.style.cssText = "padding:9px 11px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:14px";
+      if (isPassed) { inpEn.value = item.en; inpVi.value = item.vi; }
+      rcGrid.appendChild(inpEn); rcGrid.appendChild(inpVi);
+      rcBox.appendChild(rcGrid);
+
+      const rcFb = ce("div");
+      rcFb.style.cssText = "font-size:13px;line-height:1.5;margin-bottom:8px;display:none";
+
+      function normEn(s) {
+        return String(s || "").toLowerCase().replace(/[^a-z0-9'\-\s]/g, " ").replace(/\s+/g, " ").trim();
+      }
+      function stripVi(s) {
+        return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+      }
+      function matchVi(userVi, targetVi) {
+        const u = stripVi(userVi);
+        if (!u || u.length < 2) return false;
+        const parts = String(targetVi || "").split(/[,;/()]+/).map(x => stripVi(x)).filter(x => x.length >= 2);
+        if (parts.some(p => u === p || (u.length >= 3 && (p.includes(u) || u.includes(p))))) return true;
+        const uWords = u.split(" ").filter(w => w.length >= 2);
+        const tWords = new Set(stripVi(targetVi).split(" ").filter(w => w.length >= 2));
+        if (!uWords.length || !tWords.size) return false;
+        const hits = uWords.filter(w => tWords.has(w)).length;
+        return (hits / uWords.length) >= 0.65;
+      }
+
+      const rcActs = ce("div");
+      rcActs.style.cssText = "display:flex;align-items:center;gap:8px;flex-wrap:wrap";
+      const bCheck = ce("button", "btn sm primary"); bCheck.type = "button"; bCheck.textContent = "✅ Kiểm tra";
+      const doCheck = () => {
+        const okEn = normEn(inpEn.value) === normEn(item.en);
+        const okVi = matchVi(inpVi.value, item.vi);
+        rcFb.style.display = "block";
+        if (okEn && okVi) {
+          e27State.recallPassed[item.key] = true;
+          e27State.recallHideCard[item.key] = false;
+          setE27Prog(item.key, { status: "mastered", right: prog.right + 1 });
+          rcFb.style.color = "#047857";
+          rcFb.innerHTML = "✅ <b>Chính xác cả Tiếng Anh & Tiếng Việt!</b> (" + escHtml(item.en) + " = " + escHtml(item.vi) + ")";
+          showToast("✅ Chính xác: " + item.en + "!", "ok");
+          renderEts2027View();
+        } else {
+          rcFb.style.color = "#b91c1c";
+          const msgs = [];
+          if (!okEn) msgs.push("❌ <b>Tiếng Anh</b> chưa đúng (Đáp án: <code>" + escHtml(item.en) + "</code>)");
+          else msgs.push("✅ Tiếng Anh đúng");
+          if (!okVi) msgs.push("❌ <b>Nghĩa Tiếng Việt</b> chưa khớp (Đáp án: <b>" + escHtml(item.vi) + "</b>)");
+          else msgs.push("✅ Nghĩa Tiếng Việt đúng");
+          rcFb.innerHTML = msgs.join(" · ");
+          speakWord(item.en);
+        }
+      };
+      bCheck.onclick = doCheck;
+      inpEn.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); inpVi.focus(); } };
+      inpVi.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); doCheck(); } };
+      rcActs.appendChild(bCheck);
+      if (isPassed) {
+        const bNextNow = ce("button", "btn sm vt-ok"); bNextNow.type = "button"; bNextNow.textContent = "Sang từ tiếp theo →";
+        bNextNow.onclick = () => { e27State.fcIdx = (e27State.fcIdx + 1) % list.length; e27State.fcFlipped = false; renderEts2027View(); };
+        rcActs.appendChild(bNextNow);
+      }
+      rcBox.appendChild(rcFb);
+      rcBox.appendChild(rcActs);
+      wrap.appendChild(rcBox);
 
       const ctrls = ce("div", "vt-fc-controls");
       const bPrev = ce("button", "btn"); bPrev.type = "button"; bPrev.textContent = "← Trước";
@@ -11667,6 +11781,11 @@
       };
       const bOk = ce("button", "btn vt-ok"); bOk.type = "button"; bOk.textContent = "✓ Đã thuộc (2)";
       bOk.onclick = () => {
+        if (e27State.requireRecall && !e27State.recallPassed[item.key]) {
+          showToast("🔒 Hãy Nghe & Gõ đúng cả Tiếng Anh + Tiếng Việt ở ô bên trên trước nhé!", "warn");
+          inpEn.focus();
+          return;
+        }
         setE27Prog(item.key, { status: "mastered", right: prog.right + 1 });
         showToast("✓ Đã thuộc: " + item.en, "ok");
         e27State.fcIdx = (e27State.fcIdx + 1) % list.length;
@@ -11674,7 +11793,14 @@
         renderEts2027View();
       };
       const bNext = ce("button", "btn"); bNext.type = "button"; bNext.textContent = "Tiếp →";
-      bNext.onclick = () => { e27State.fcIdx++; e27State.fcFlipped = false; renderEts2027View(); };
+      bNext.onclick = () => {
+        if (e27State.requireRecall && !e27State.recallPassed[item.key]) {
+          showToast("🔒 Hãy Nghe & Gõ đúng cả Tiếng Anh + Tiếng Việt trước khi qua từ tiếp!", "warn");
+          inpEn.focus();
+          return;
+        }
+        e27State.fcIdx++; e27State.fcFlipped = false; renderEts2027View();
+      };
       const bShuf = ce("button", "btn ghost sm"); bShuf.type = "button"; bShuf.textContent = "🔀 Xáo trộn";
       bShuf.onclick = () => {
         e27State.fcOrder = shuffleArr(filtered.map(x => x.key));
@@ -11686,7 +11812,7 @@
       wrap.appendChild(ctrls);
 
       const hint = ce("div", "vt-kbd-hint");
-      hint.innerHTML = 'Phím tắt: <kbd>Space</kbd> Lật thẻ · <kbd>1</kbd> Chưa thuộc · <kbd>2</kbd> Đã thuộc · <kbd>←</kbd>/<kbd>→</kbd> Chuyển thẻ';
+      hint.innerHTML = 'Phím tắt: <kbd>Space</kbd> Lật thẻ · <kbd>Enter</kbd> Kiểm tra · <kbd>1</kbd> Chưa thuộc · <kbd>2</kbd> Đã thuộc';
       wrap.appendChild(hint);
       container.appendChild(wrap);
     }
