@@ -6222,7 +6222,8 @@
       return {
         test: (base.test && typeof base.test === "object") ? base.test : {},
         cloze: (base.cloze && typeof base.cloze === "object") ? base.cloze : {},
-        sentence: (base.sentence && typeof base.sentence === "object") ? base.sentence : {}
+        sentence: (base.sentence && typeof base.sentence === "object") ? base.sentence : {},
+        shadow: (base.shadow && typeof base.shadow === "object") ? base.shadow : {}
       };
     }
     function defaultRoadmap60() {
@@ -11977,6 +11978,8 @@
       sentText: "",
       sentResult: null,
       sentRevealed: false,
+      shadowIdx: 0,
+      shadowStep: 1,       // 1..4 (Nghe mù -> Soi chữ -> Lặp A-B -> Nhại theo)
       showFullAudio: false
     };
 
@@ -12041,7 +12044,8 @@
       });
       const clozeDone = Object.values(lp.cloze).filter(v => v && v.done).length;
       const sentDone = Object.values(lp.sentence).filter(v => v && v.done).length;
-      return { answered, clozeDone, sentDone, totalDone: answered + clozeDone + sentDone };
+      const shadowDone = Object.values(lp.shadow || {}).filter(v => v && v.done).length;
+      return { answered, clozeDone, sentDone, shadowDone, totalDone: answered + clozeDone + sentDone + shadowDone };
     }
 
     function updateLcBadges() {
@@ -12056,6 +12060,12 @@
       document.querySelectorAll("#listeningView audio").forEach(a => {
         try { a.playbackRate = lcState.rate; } catch (e) { }
       });
+    }
+
+    function lcFmtSec(s) {
+      const n = Math.max(0, Math.floor(Number(s) || 0));
+      const m = Math.floor(n / 60), r = n % 60;
+      return m + ":" + (r < 10 ? "0" : "") + r;
     }
 
     function buildLcAudioBox(audioUrl, ttsText, labelText) {
@@ -12077,21 +12087,92 @@
         });
         try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) { }
       };
+
+      // A-B Loop state for intensive listening & shadowing
+      let loopA = null, loopB = null, loopOn = false;
+      audio.ontimeupdate = () => {
+        if (!loopOn || loopA === null || loopB === null || loopB <= loopA + 0.3) return;
+        if (audio.currentTime >= loopB || audio.currentTime < loopA - 0.5) {
+          try { audio.currentTime = loopA; } catch (e) { }
+        }
+      };
+
       box.appendChild(audio);
 
       const bBack = ce("button", "btn sm"); bBack.type = "button"; bBack.textContent = "↺ -3s";
       bBack.onclick = () => { try { audio.currentTime = Math.max(0, (audio.currentTime || 0) - 3); } catch (e) { } };
+      const bFwd = ce("button", "btn sm"); bFwd.type = "button"; bFwd.textContent = "+3s ↻";
+      bFwd.onclick = () => { try { audio.currentTime = Math.min(audio.duration || 9999, (audio.currentTime || 0) + 3); } catch (e) { } };
       const bRep = ce("button", "btn sm"); bRep.type = "button"; bRep.textContent = "🔁 Nghe lại";
       bRep.onclick = () => {
         try {
-          audio.currentTime = 0;
+          audio.currentTime = (loopOn && loopA !== null) ? loopA : 0;
           audio.playbackRate = lcState.rate;
           const pr = audio.play();
           if (pr && pr.catch) pr.catch(() => { if (ttsText) speakLcText(ttsText, lcState.rate); });
         } catch (e) { if (ttsText) speakLcText(ttsText, lcState.rate); }
       };
       box.appendChild(bBack);
+      box.appendChild(bFwd);
       box.appendChild(bRep);
+
+      // A-B Loop bar
+      const bA = ce("button", "btn sm ghost"); bA.type = "button"; bA.textContent = "🅰 Đặt A";
+      bA.title = "Đánh dấu điểm bắt đầu A để lặp đoạn khó";
+      const bB = ce("button", "btn sm ghost"); bB.type = "button"; bB.textContent = "🅱 Đặt B";
+      bB.title = "Đánh dấu điểm kết thúc B và tự động lặp A–B";
+      const bClr = ce("button", "btn sm ghost"); bClr.type = "button"; bClr.textContent = "✕ Tắt A–B";
+      bClr.style.display = "none";
+      const abLbl = ce("span", "e27-pill");
+      abLbl.style.cssText = "display:none;font-size:11px;background:rgba(16,185,129,.14);color:#047857;border-color:rgba(16,185,129,.35)";
+
+      function syncAbUi() {
+        if (loopA === null && loopB === null) {
+          abLbl.style.display = "none";
+          bClr.style.display = "none";
+          bA.textContent = "🅰 Đặt A";
+          bB.textContent = "🅱 Đặt B";
+        } else {
+          abLbl.style.display = "";
+          bClr.style.display = "";
+          const aTxt = loopA !== null ? lcFmtSec(loopA) : "--";
+          const bTxt = loopB !== null ? lcFmtSec(loopB) : "--";
+          abLbl.textContent = (loopOn ? "🔁 Lặp A–B: " : "A–B: ") + aTxt + " → " + bTxt;
+        }
+      }
+      bA.onclick = () => {
+        loopA = Math.max(0, audio.currentTime || 0);
+        if (loopB !== null && loopB <= loopA + 0.3) { loopB = null; loopOn = false; }
+        syncAbUi();
+        showToast("🅰 Đã đặt điểm A tại " + lcFmtSec(loopA), "");
+      };
+      bB.onclick = () => {
+        const cur = Math.max(0, audio.currentTime || 0);
+        if (loopA === null) loopA = Math.max(0, cur - 4);
+        if (cur <= loopA + 0.3) {
+          showToast("Điểm B cần đứng sau điểm A ít nhất 1 giây.", "warn");
+          return;
+        }
+        loopB = cur;
+        loopOn = true;
+        try {
+          audio.currentTime = loopA;
+          audio.playbackRate = lcState.rate;
+          const pr = audio.play();
+          if (pr && pr.catch) pr.catch(() => { });
+        } catch (e) { }
+        syncAbUi();
+        showToast("🔁 Đang lặp đoạn " + lcFmtSec(loopA) + " → " + lcFmtSec(loopB), "ok");
+      };
+      bClr.onclick = () => {
+        loopA = null; loopB = null; loopOn = false;
+        syncAbUi();
+      };
+      box.appendChild(bA);
+      box.appendChild(bB);
+      box.appendChild(abLbl);
+      box.appendChild(bClr);
+
       if (ttsText) {
         const bTts = ce("button", "btn sm ghost"); bTts.type = "button"; bTts.textContent = "🔊 Đọc máy (Offline)";
         bTts.title = "Đọc script bằng Web Speech API (en-US) khi mất mạng hoặc muốn nghe chậm";
@@ -12444,7 +12525,7 @@
       });
       selTest.onchange = () => {
         lcState.testNum = +selTest.value;
-        lcState.clozeIdx = 0; lcState.sentIdx = 0; lcResetUnitState();
+        lcState.clozeIdx = 0; lcState.sentIdx = 0; lcState.shadowIdx = 0; lcState.shadowStep = 1; lcResetUnitState();
         renderListeningLab();
       };
 
@@ -12462,7 +12543,7 @@
       });
       selPart.onchange = () => {
         lcState.part = selPart.value === "all" ? "all" : +selPart.value;
-        lcState.clozeIdx = 0; lcState.sentIdx = 0; lcResetUnitState();
+        lcState.clozeIdx = 0; lcState.sentIdx = 0; lcState.shadowIdx = 0; lcState.shadowStep = 1; lcResetUnitState();
         renderListeningLab();
       };
 
@@ -12491,12 +12572,13 @@
       ctrl.appendChild(r1);
       box.appendChild(ctrl);
 
-      // 3 Mode Tabs
+      // 4 Mode Tabs
       const tabs = ce("div", "mb-tabs");
       [
         { id: "test", label: "📝 Làm đề Listening (Test)" },
         { id: "cloze", label: "🧩 Nghe đục lỗ (Cloze)" },
-        { id: "sentence", label: "✍️ Nghe chép cả câu" }
+        { id: "sentence", label: "✍️ Nghe chép cả câu" },
+        { id: "shadowing", label: "🗣️ Luyện Shadowing (4 bước)" }
       ].forEach(t => {
         const b = ce("button", "mb-tab" + (lcState.mode === t.id ? " active" : ""));
         b.type = "button"; b.textContent = t.label;
@@ -12511,8 +12593,151 @@
       const body = ce("div");
       if (lcState.mode === "test") renderLcTestMode(body, testObj, data);
       else if (lcState.mode === "cloze") renderLcClozeMode(body, testObj);
+      else if (lcState.mode === "shadowing") renderLcShadowingMode(body, testObj);
       else renderLcSentenceMode(body, testObj);
       box.appendChild(body);
+    }
+
+    function renderLcShadowingMode(container, testObj) {
+      const units = buildLcClozeUnits(testObj, lcState.part);
+      if (!units.length) {
+        const e = ce("div", "e27-card"); e.textContent = "Không có bài nghe nào trong phần này.";
+        container.appendChild(e); return;
+      }
+      if (lcState.shadowIdx >= units.length) lcState.shadowIdx = 0;
+      const unit = units[lcState.shadowIdx];
+      root.lcProgress = normalizeLcProgress(root.lcProgress);
+      const sp = root.lcProgress.shadow[unit.key] || { reps: 0, done: false };
+      const doneInPart = units.filter(u => root.lcProgress.shadow[u.key] && root.lcProgress.shadow[u.key].done).length;
+
+      const card = ce("div", "e27-card");
+      // Top navigation & unit selector
+      const top = ce("div", "lc-ctrl-row");
+      top.style.marginBottom = "12px";
+      const left = ce("div", "lc-ctrl-group");
+      const title = ce("strong"); title.textContent = "🗣️ " + unit.title + " (" + (lcState.shadowIdx + 1) + "/" + units.length + ")";
+      const badge = ce("span", "e27-pill");
+      badge.textContent = sp.done ? ("✅ Đã hoàn thành (" + (sp.reps || 3) + " lượt)") : ("Đã luyện: " + doneInPart + "/" + units.length);
+      if (sp.done) badge.style.cssText = "background:rgba(16,185,129,.15);color:#047857;border-color:rgba(16,185,129,.4)";
+      left.appendChild(title); left.appendChild(badge);
+
+      const nav = ce("div", "lc-ctrl-group");
+      const selU = ce("select");
+      units.forEach((u, i) => {
+        const o = ce("option"); o.value = String(i);
+        const uDone = root.lcProgress.shadow[u.key] && root.lcProgress.shadow[u.key].done;
+        o.textContent = (uDone ? "✅ " : "") + u.title;
+        if (i === lcState.shadowIdx) o.selected = true;
+        selU.appendChild(o);
+      });
+      selU.onchange = () => { lcState.shadowIdx = +selU.value; lcState.shadowStep = 1; renderListeningLab(); };
+      const bPrev = ce("button", "btn sm"); bPrev.type = "button"; bPrev.textContent = "← Trước";
+      bPrev.disabled = lcState.shadowIdx === 0;
+      bPrev.onclick = () => { lcState.shadowIdx = Math.max(0, lcState.shadowIdx - 1); lcState.shadowStep = 1; renderListeningLab(); };
+      const bNext = ce("button", "btn sm"); bNext.type = "button"; bNext.textContent = "Tiếp →";
+      bNext.disabled = lcState.shadowIdx >= units.length - 1;
+      bNext.onclick = () => { lcState.shadowIdx = Math.min(units.length - 1, lcState.shadowIdx + 1); lcState.shadowStep = 1; renderListeningLab(); };
+      nav.appendChild(selU); nav.appendChild(bPrev); nav.appendChild(bNext);
+      top.appendChild(left); top.appendChild(nav);
+      card.appendChild(top);
+
+      // 4-step Intensive Listening stepper
+      const steps = [
+        { id: 1, title: "1️⃣ Nghe mù", hint: "Chưa nhìn chữ. Nghe 1–2 lần ở tốc độ 0.85x (Chặng 1) hoặc 1.0x để nắm ý chính, không dịch từng từ." },
+        { id: 2, title: "2️⃣ Soi chữ & Nghe chậm", hint: "Mở Transcript chuẩn ETS 2027 bên dưới. Bấm 🔊 cạnh từng câu để nghe rõ nối âm, âm cuối (-s/-ed) và cụm Paraphrase." },
+        { id: 3, title: "3️⃣ Lặp A–B điểm khó", hint: "Dùng nút 🅰 Đặt A và 🅱 Đặt B ngay trên thanh audio để lặp liên tục đoạn bạn nghe chưa rõ." },
+        { id: 4, title: "4️⃣ Nhại theo (Shadowing)", hint: "Bật audio 0.85x → 1.0x và đọc đuổi theo đúng nhịp băng 3 lượt. Đủ 3 lượt hệ thống tự đánh dấu hoàn thành!" }
+      ];
+      const stepBar = ce("div");
+      stepBar.style.cssText = "display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px";
+      steps.forEach(st => {
+        const b = ce("button", "btn sm" + (lcState.shadowStep === st.id ? " primary" : " ghost"));
+        b.type = "button"; b.textContent = st.title;
+        b.onclick = () => { lcState.shadowStep = st.id; renderListeningLab(); };
+        stepBar.appendChild(b);
+      });
+      card.appendChild(stepBar);
+
+      const curStep = steps.find(s => s.id === lcState.shadowStep) || steps[0];
+      const tipBox = ce("div");
+      tipBox.style.cssText = "padding:10px 12px;border-radius:10px;background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.2);font-size:13px;line-height:1.5;margin-bottom:12px";
+      tipBox.innerHTML = "<strong>" + escHtml(curStep.title) + ":</strong> " + escHtml(curStep.hint);
+      card.appendChild(tipBox);
+
+      if (unit.image) {
+        const imgW = ce("div"); imgW.style.marginBottom = "12px";
+        const im = ce("img"); im.src = unit.image; im.alt = unit.title;
+        im.style.cssText = "max-width:340px;width:100%;border-radius:10px;cursor:zoom-in;border:1px solid var(--border)";
+        im.onclick = () => openLcImgZoom(unit.image);
+        imgW.appendChild(im);
+        card.appendChild(imgW);
+      }
+
+      // Audio bar with A-B loop
+      card.appendChild(buildLcAudioBox(unit.audioUrl, unit.script, "🎧 Audio chính thức (có lặp A–B)"));
+
+      // Transcript area (hidden in Step 1 unless user switches to Step 2-4)
+      const trWrap = ce("div");
+      trWrap.style.cssText = "margin-top:14px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg)";
+      if (lcState.shadowStep === 1) {
+        trWrap.innerHTML = '<div style="text-align:center;padding:14px 8px;color:var(--muted);font-size:13.5px">🙈 <b>Đang ẩn Transcript (Bước 1 — Nghe mù)</b><br/>Hãy bấm Play nghe 1–2 lần trước, sau đó chuyển sang <b>Bước 2: Soi chữ</b> để đối chiếu.</div>';
+        const bGo2 = ce("button", "btn sm primary"); bGo2.type = "button"; bGo2.textContent = "Mở Transcript (Sang Bước 2) →";
+        bGo2.style.cssText = "display:block;margin:8px auto 0";
+        bGo2.onclick = () => { lcState.shadowStep = 2; renderListeningLab(); };
+        trWrap.appendChild(bGo2);
+      } else {
+        const hdr = ce("div");
+        hdr.style.cssText = "font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:8px";
+        hdr.textContent = "📄 Transcript chuẩn ETS 2027 (bấm 🔊 để nghe chậm từng câu):";
+        trWrap.appendChild(hdr);
+        (unit.lines || []).forEach(ln => {
+          const row = ce("div");
+          row.style.cssText = "display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:1px dashed var(--border)";
+          const bSay = ce("button", "btn sm ghost"); bSay.type = "button"; bSay.textContent = "🔊";
+          bSay.title = "Nghe riêng câu này ở tốc độ hiện tại (" + lcState.rate + "x)";
+          bSay.style.cssText = "padding:2px 7px;flex-shrink:0";
+          bSay.onclick = () => speakLcText(ln.text, lcState.rate);
+          const txt = ce("div"); txt.style.cssText = "font-size:14px;line-height:1.55";
+          txt.innerHTML = (ln.lbl ? ('<strong style="color:var(--accent);margin-right:6px">' + escHtml(ln.lbl) + '</strong>') : "") + escHtml(ln.text);
+          row.appendChild(bSay); row.appendChild(txt);
+          trWrap.appendChild(row);
+        });
+      }
+      card.appendChild(trWrap);
+
+      // Shadowing rep counter & quick jump to Cloze / Sentence
+      const foot = ce("div");
+      foot.style.cssText = "display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:14px";
+      const repG = ce("div", "lc-ctrl-group");
+      const bRep1 = ce("button", "btn primary"); bRep1.type = "button";
+      bRep1.textContent = "🗣️ +1 Lượt nhại Shadowing (" + (sp.reps || 0) + "/3)";
+      bRep1.onclick = () => {
+        const cur = root.lcProgress.shadow[unit.key] || { reps: 0, done: false };
+        cur.reps = (cur.reps || 0) + 1;
+        if (cur.reps >= 3) cur.done = true;
+        root.lcProgress.shadow[unit.key] = cur;
+        saveRoot(); updateLcBadges();
+        showToast(cur.done ? "✅ Hoàn thành Shadowing " + unit.title + "!" : ("🗣️ Đã nhại " + cur.reps + "/3 lượt"), cur.done ? "ok" : "");
+        renderListeningLab();
+      };
+      const bResetRep = ce("button", "btn sm ghost"); bResetRep.type = "button"; bResetRep.textContent = "Đặt lại lượt";
+      bResetRep.onclick = () => {
+        delete root.lcProgress.shadow[unit.key];
+        saveRoot(); updateLcBadges(); renderListeningLab();
+      };
+      repG.appendChild(bRep1);
+      if ((sp.reps || 0) > 0) repG.appendChild(bResetRep);
+
+      const jumpG = ce("div", "lc-ctrl-group");
+      const bToCloze = ce("button", "btn sm"); bToCloze.type = "button"; bToCloze.textContent = "🧩 Sang Đục lỗ bài này";
+      bToCloze.onclick = () => { lcState.clozeIdx = lcState.shadowIdx; lcState.mode = "cloze"; lcResetUnitState(); renderListeningLab(); };
+      const bToSent = ce("button", "btn sm"); bToSent.type = "button"; bToSent.textContent = "✍️ Sang Chép câu bài này";
+      bToSent.onclick = () => { lcState.sentIdx = lcState.shadowIdx; lcState.mode = "sentence"; lcResetUnitState(); renderListeningLab(); };
+      jumpG.appendChild(bToCloze); jumpG.appendChild(bToSent);
+
+      foot.appendChild(repG); foot.appendChild(jumpG);
+      card.appendChild(foot);
+      container.appendChild(card);
     }
 
     function renderLcTestMode(container, testObj, data) {
