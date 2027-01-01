@@ -35,6 +35,14 @@ def has_meaningful_data(payload):
         return True
     if data.get("vocabProgress"):
         return True
+    if data.get("ets2027Progress"):
+        return True
+    lc = data.get("lcProgress")
+    if isinstance(lc, dict) and (lc.get("test") or lc.get("cloze") or lc.get("sentence")):
+        return True
+    rm = data.get("roadmap60")
+    if isinstance(rm, dict) and rm.get("checks"):
+        return True
     if data.get("customVocab"):
         return True
     if data.get("history"):
