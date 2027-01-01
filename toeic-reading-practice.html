@@ -5399,6 +5399,405 @@
       color: var(--ink);
       line-height: 1.45
     }
+
+    .rm-hero-banner {
+      background: linear-gradient(135deg, color-mix(in srgb, var(--brand) 10%, var(--panel)), color-mix(in srgb, var(--purple) 8%, var(--panel)));
+      border: 1.5px solid color-mix(in srgb, var(--brand) 30%, var(--line));
+      border-radius: 15px;
+      padding: 14px 17px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow)
+    }
+
+    .rm-hero-pills {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 9px
+    }
+
+    .rm-hero-prog-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.8px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+      flex-wrap: wrap
+    }
+
+    .rm-prog-track {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--line) 85%, var(--bg));
+      overflow: hidden
+    }
+
+    .rm-prog-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--brand), var(--ok));
+      transition: width .25s ease
+    }
+
+    .rm-day-goal {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 3px;
+      line-height: 1.45
+    }
+
+    .rm-task-main {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1;
+      min-width: 0
+    }
+
+    .rm-task-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap
+    }
+
+    .rm-task-title {
+      font-size: 13.8px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4
+    }
+
+    .rm-task.checked .rm-task-title {
+      text-decoration: line-through;
+      color: var(--muted)
+    }
+
+    .rm-task-detail {
+      font-size: 12.6px;
+      color: var(--muted);
+      line-height: 1.45
+    }
+
+    .rm-min-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--chip);
+      color: var(--brand);
+      border: 1px solid color-mix(in srgb, var(--brand) 25%, var(--line))
+    }
+
+    .rm-block-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--panel);
+      color: var(--ink);
+      border: 1px solid var(--line)
+    }
+
+    .rm-block-pill.b-vocab {
+      background: color-mix(in srgb, var(--brand) 12%, var(--panel));
+      color: var(--brand);
+      border-color: color-mix(in srgb, var(--brand) 32%, var(--line))
+    }
+
+    .rm-block-pill.b-syn {
+      background: color-mix(in srgb, var(--purple) 13%, var(--panel));
+      color: var(--purple);
+      border-color: color-mix(in srgb, var(--purple) 32%, var(--line))
+    }
+
+    .rm-block-pill.b-lesson {
+      background: color-mix(in srgb, var(--flag) 15%, var(--panel));
+      color: color-mix(in srgb, var(--flag) 85%, var(--ink));
+      border-color: color-mix(in srgb, var(--flag) 40%, var(--line))
+    }
+
+    .rm-block-pill.b-quiz {
+      background: color-mix(in srgb, var(--ok) 13%, var(--panel));
+      color: var(--ok);
+      border-color: color-mix(in srgb, var(--ok) 35%, var(--line))
+    }
+
+    .rm-block-pill.b-listen {
+      background: color-mix(in srgb, #0ea5e9 13%, var(--panel));
+      color: #0284c7;
+      border-color: color-mix(in srgb, #0ea5e9 35%, var(--line))
+    }
+
+    html[data-theme="dark"] .rm-block-pill.b-listen {
+      color: #38bdf8
+    }
+
+    .rm-block-pill.b-read {
+      background: color-mix(in srgb, #ec4899 12%, var(--panel));
+      color: #db2777;
+      border-color: color-mix(in srgb, #ec4899 32%, var(--line))
+    }
+
+    html[data-theme="dark"] .rm-block-pill.b-read {
+      color: #f472b6
+    }
+
+    /* Study Panels inside Day Card */
+    .rm-study-bar {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      padding-top: 11px;
+      border-top: 1px dashed var(--line)
+    }
+
+    .rm-study-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 12.8px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .15s;
+      font-family: inherit
+    }
+
+    .rm-study-tab:hover {
+      border-color: var(--brand);
+      color: var(--brand)
+    }
+
+    .rm-study-tab.active {
+      background: var(--brand);
+      color: var(--brand-ink);
+      border-color: var(--brand)
+    }
+
+    .rm-study-panel {
+      margin-top: 10px;
+      background: var(--bg);
+      border: 1.5px solid color-mix(in srgb, var(--brand) 25%, var(--line));
+      border-radius: 13px;
+      padding: 13px 15px
+    }
+
+    .rm-study-panel:empty {
+      display: none
+    }
+
+    .rm-lesson-topic {
+      font-size: 14.8px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 0 0 6px
+    }
+
+    .rm-lesson-summary {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0 0 10px;
+      line-height: 1.55
+    }
+
+    .rm-lesson-points {
+      margin: 0 0 10px;
+      padding-left: 19px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--ink);
+      line-height: 1.5
+    }
+
+    .rm-lesson-tip {
+      background: color-mix(in srgb, var(--flagbg) 55%, var(--panel));
+      border-left: 3.5px solid var(--flag);
+      border-radius: 0 9px 9px 0;
+      padding: 9px 12px;
+      font-size: 13px;
+      color: var(--ink);
+      line-height: 1.5
+    }
+
+    .rm-syn-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 9px
+    }
+
+    .rm-syn-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px
+    }
+
+    .rm-syn-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px
+    }
+
+    .rm-syn-pair {
+      font-size: 13.8px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.35
+    }
+
+    .rm-syn-word {
+      color: var(--brand)
+    }
+
+    .rm-syn-alt {
+      color: var(--purple)
+    }
+
+    .rm-syn-vi {
+      font-size: 12.8px;
+      font-weight: 600;
+      color: var(--ok)
+    }
+
+    .rm-syn-ex {
+      font-size: 12.6px;
+      color: var(--muted);
+      font-style: italic;
+      line-height: 1.45
+    }
+
+    .rm-syn-speak {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 3px 7px;
+      font-size: 12.5px;
+      cursor: pointer;
+      flex: none
+    }
+
+    .rm-syn-speak:hover {
+      border-color: var(--brand);
+      color: var(--brand)
+    }
+
+    .rm-quiz-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px
+    }
+
+    .rm-quiz-item {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 11px 13px
+    }
+
+    .rm-quiz-q {
+      font-size: 13.8px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+      line-height: 1.45
+    }
+
+    .rm-quiz-opts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 7px
+    }
+
+    .rm-quiz-opt {
+      text-align: left;
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1.5px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .14s;
+      font-family: inherit;
+      line-height: 1.4
+    }
+
+    .rm-quiz-opt:hover {
+      border-color: var(--brand);
+      background: color-mix(in srgb, var(--brand) 7%, var(--panel))
+    }
+
+    .rm-quiz-opt.correct {
+      background: var(--okbg);
+      border-color: var(--ok);
+      color: var(--ink);
+      font-weight: 700
+    }
+
+    .rm-quiz-opt.wrong {
+      background: var(--badbg);
+      border-color: var(--bad);
+      color: var(--ink);
+      font-weight: 700
+    }
+
+    .rm-quiz-expl {
+      margin-top: 8px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      font-size: 12.8px;
+      line-height: 1.5;
+      background: color-mix(in srgb, var(--brand) 7%, var(--bg));
+      border-left: 3px solid var(--brand);
+      color: var(--ink)
+    }
+
+    .rm-quiz-expl.ok {
+      background: color-mix(in srgb, var(--okbg) 55%, var(--bg));
+      border-left-color: var(--ok)
+    }
+
+    .rm-quiz-expl.bad {
+      background: color-mix(in srgb, var(--badbg) 55%, var(--bg));
+      border-left-color: var(--bad)
+    }
+
+    .rm-quiz-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 11px;
+      padding-top: 9px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink)
+    }
   </style>
 </head>
 
@@ -5827,13 +6226,16 @@
       };
     }
     function defaultRoadmap60() {
-      return { checks: {} };
+      return { checks: {}, quiz: {} };
     }
     function normalizeRoadmap60(x) {
       const base = (x && typeof x === "object") ? x : {};
-      return {
-        checks: (base.checks && typeof base.checks === "object") ? base.checks : {}
-      };
+      const checks = (base.checks && typeof base.checks === "object") ? base.checks : {};
+      if (base.done && typeof base.done === "object") {
+        Object.keys(base.done).forEach(k => { if (base.done[k] && !checks[k]) checks[k] = true; });
+      }
+      const quiz = (base.quiz && typeof base.quiz === "object") ? base.quiz : {};
+      return { checks, quiz };
     }
 
     let root = {
@@ -5977,7 +6379,10 @@
         Object.keys(lc.cloze || {}).length > 0 ||
         Object.keys(lc.sentence || {}).length > 0
       ));
-      const rmCount = !!(obj.roadmap60 && typeof obj.roadmap60 === "object" && Object.keys(obj.roadmap60.checks || {}).length > 0);
+      const rmCount = !!(obj.roadmap60 && typeof obj.roadmap60 === "object" && (
+        Object.keys(obj.roadmap60.checks || {}).length > 0 ||
+        Object.keys(obj.roadmap60.quiz || {}).length > 0
+      ));
       const cCount = Array.isArray(obj.customVocab) && obj.customVocab.length > 0;
       const hCount = Array.isArray(obj.history) && obj.history.length > 0;
       return dCount || mCount || vCount || e27Count || lcCount || rmCount || cCount || hCount;
@@ -12004,7 +12409,7 @@
 
       // Header
       const head = ce("div", "mb-head");
-      head.innerHTML = '<div><h1>🎧 Listening Lab — ETS TOEIC 2027 (10 đề · 1.000 câu)</h1>'
+      head.innerHTML = '<div><h1>🎧 Listening Lab — ETS TOEIC 2027 (10 đề · 1.000 câu) <span class="e27-pill ok" style="vertical-align:middle;margin-left:6px;font-size:11.5px">✓ Transcript &amp; Đáp án chuẩn ETS 2027 (Official PDF)</span></h1>'
         + '<p>Audio thật chuẩn ETS (540 clip theo từng câu/đoạn) + 110 hình ảnh offline · Hỗ trợ <b>Làm đề chuẩn</b>, <b>Nghe đục lỗ (Cloze)</b> và <b>Nghe chép cả câu</b> cho người mất gốc.</p></div>';
       const acts = ce("div", "mb-head-acts");
       const bHome = ce("button", "btn"); bHome.type = "button"; bHome.textContent = "← Về trang chủ"; bHome.onclick = showHome;
@@ -12715,37 +13120,84 @@
       }
     });
 
-    // === 60-Day Beginner Roadmap (200 -> 600+) ===
-    const rmState = { phase: "all" };
+    // === 60-Day Beginner Roadmap (200 -> 550+, 3h/day) ===
+    const rmState = { phase: "all", openPanels: {} };
 
     function getRoadmapData() {
       const rm = window.TOEIC_ROADMAP_60;
       return (rm && Array.isArray(rm.days) && rm.days.length) ? rm : null;
     }
 
+    function getDayQuizStats(d) {
+      root.roadmap60 = normalizeRoadmap60(root.roadmap60);
+      const qList = Array.isArray(d && d.quiz) ? d.quiz : [];
+      const dayAns = (root.roadmap60.quiz && root.roadmap60.quiz[String(d.day)]) || {};
+      let answered = 0, correct = 0;
+      qList.forEach((item, idx) => {
+        const pick = dayAns[String(idx)];
+        if (pick) {
+          answered++;
+          if (pick === item.ans) correct++;
+        }
+      });
+      return { total: qList.length, answered, correct };
+    }
+
     function getRoadmapStats() {
       const rm = getRoadmapData();
       root.roadmap60 = normalizeRoadmap60(root.roadmap60);
       const checks = root.roadmap60.checks;
-      if (!rm) return { totalDays: 60, doneDays: 0, totalTasks: 0, doneTasks: 0, nextDay: null, currentPhase: null };
+      if (!rm) {
+        return {
+          totalDays: 60, doneDays: 0, totalTasks: 0, doneTasks: 0,
+          totalQuiz: 0, answeredQuiz: 0, correctQuiz: 0,
+          totalSyn: 0, learnedSyn: 0,
+          nextDay: null, currentPhase: null
+        };
+      }
       let doneDays = 0, totalTasks = 0, doneTasks = 0, nextDay = null;
+      let totalQuiz = 0, answeredQuiz = 0, correctQuiz = 0;
+      let totalSyn = 0, learnedSyn = 0;
       const todayISO = e27TodayISO();
       let todayDay = null;
       rm.days.forEach(d => {
         const tasks = d.tasks || [];
         let dDone = 0;
+        let synTaskChecked = false;
         tasks.forEach(t => {
           totalTasks++;
-          if (checks[t.id]) { doneTasks++; dDone++; }
+          const isCk = !!checks[t.id];
+          if (isCk) {
+            doneTasks++;
+            dDone++;
+            const actObj = t.action || t.act;
+            if ((actObj && actObj.type === "scroll_syn") || /đồng nghĩa|paraphrase/i.test(String(t.block || ""))) {
+              synTaskChecked = true;
+            }
+          }
         });
         const isComplete = tasks.length > 0 && dDone === tasks.length;
         if (isComplete) doneDays++;
         else if (!nextDay) nextDay = d;
         if (d.date === todayISO) todayDay = d;
+
+        const qSt = getDayQuizStats(d);
+        totalQuiz += qSt.total;
+        answeredQuiz += qSt.answered;
+        correctQuiz += qSt.correct;
+
+        const synLen = Array.isArray(d.synonyms) ? d.synonyms.length : 0;
+        totalSyn += synLen;
+        if (synLen > 0 && (synTaskChecked || isComplete)) learnedSyn += synLen;
       });
       const focusDay = todayDay || nextDay || rm.days[0];
       const currentPhase = (rm.phases || []).find(p => focusDay && p.id === focusDay.phase) || (rm.phases && rm.phases[0]) || null;
-      return { totalDays: rm.days.length, doneDays, totalTasks, doneTasks, nextDay: focusDay, currentPhase };
+      return {
+        totalDays: rm.days.length, doneDays, totalTasks, doneTasks,
+        totalQuiz, answeredQuiz, correctQuiz,
+        totalSyn, learnedSyn,
+        nextDay: focusDay, currentPhase
+      };
     }
 
     function updateRoadmapBadges() {
@@ -12756,10 +13208,78 @@
       if (home) home.textContent = txt;
     }
 
-    function runRoadmapAction(act) {
+    function parseRoadmapLcPart(p) {
+      if (p === "all") return "all";
+      if (typeof p === "number" && !isNaN(p)) return p;
+      if (typeof p === "string") {
+        const m = p.match(/(\d+)/);
+        if (m) return parseInt(m[1], 10);
+      }
+      return 1;
+    }
+
+    function parseRoadmapReadingParts(p) {
+      if (Array.isArray(p) && p.length) {
+        return p.map(x => {
+          if (typeof x === "number" && !isNaN(x)) return x;
+          const m = String(x).match(/(\d+)/);
+          return m ? parseInt(m[1], 10) : 5;
+        });
+      }
+      if (typeof p === "number" && !isNaN(p)) return [p];
+      if (typeof p === "string") {
+        const m = p.match(/(\d+)/);
+        if (m) return [parseInt(m[1], 10)];
+      }
+      return [5, 6, 7];
+    }
+
+    function openRoadmapDayPanel(dayNum, tabKey, shouldScroll) {
+      const dn = parseInt(dayNum, 10);
+      if (!dn) return;
+      rmState.openPanels[dn] = tabKey;
+      const rm = getRoadmapData();
+      const dayObj = rm && rm.days.find(x => x.day === dn);
+      const panelEl = $("#rmStudyPanel_" + dn);
+      const barEl = $("#rmStudyBar_" + dn);
+      if (dayObj && panelEl && barEl) {
+        renderDayStudyPanel(dayObj, panelEl, barEl);
+        if (shouldScroll) {
+          setTimeout(() => {
+            panelEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }, 30);
+        }
+      } else {
+        if (dayObj && rmState.phase !== "all" && rmState.phase !== dayObj.phase) {
+          rmState.phase = dayObj.phase;
+        }
+        renderRoadmapView();
+        if (shouldScroll) {
+          setTimeout(() => {
+            const target = $("#rmStudyPanel_" + dn) || $("#rmDay_" + dn);
+            if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+          }, 60);
+        }
+      }
+    }
+
+    function runRoadmapAction(act, dayNum) {
       if (!act || !act.type) return;
-      if (act.type === "ets2027_vocab") {
-        const dn = Math.max(1, parseInt(act.day, 10) || 1);
+      const t = act.type;
+      if (t === "scroll_lesson") {
+        openRoadmapDayPanel(act.day || dayNum, "lesson", true);
+        return;
+      }
+      if (t === "scroll_syn") {
+        openRoadmapDayPanel(act.day || dayNum, "syn", true);
+        return;
+      }
+      if (t === "scroll_quiz") {
+        openRoadmapDayPanel(act.day || dayNum, "quiz", true);
+        return;
+      }
+      if (t === "ets2027" || t === "ets2027_vocab") {
+        const dn = Math.max(1, parseInt(act.day || dayNum, 10) || 1);
         e27State.dayFilter = "day:" + dn;
         e27State.listDayFilter = "day:" + dn;
         e27State.statusFilter = "all";
@@ -12771,23 +13291,24 @@
         openEts2027Vocab("flashcard");
         return;
       }
-      if (act.type === "lc") {
+      if (t === "listening" || t === "lc") {
         openListeningLab({
           test: act.test || 1,
-          part: act.part !== undefined ? act.part : 1,
+          part: act.part !== undefined ? parseRoadmapLcPart(act.part) : 1,
           mode: act.mode || "cloze",
           diff: act.diff || "easy",
           rate: act.rate || 0.85
         });
         return;
       }
-      if (act.type === "deck") {
-        const d = DECKS.find(x => x.id === act.id) || getEts2027Decks()[0] || getEtsDecks()[0];
+      if (t === "reading" || t === "deck") {
+        const deckId = act.id || act.deck || act.deckId;
+        const d = (deckId && DECKS.find(x => x.id === deckId)) || getEts2027Decks()[0] || getEtsDecks()[0];
         if (!d) { showToast("Đề Reading này chưa được nạp!", "warn"); return; }
         activeVirtual = null;
         root.deck = d.id;
         const s = st();
-        const wantParts = (Array.isArray(act.parts) && act.parts.length) ? act.parts.slice() : [5, 6, 7];
+        const wantParts = parseRoadmapReadingParts(act.parts !== undefined ? act.parts : act.part);
         s.mode = "part";
         s.sel = wantParts;
         s.timed = !!act.exam;
@@ -12806,8 +13327,8 @@
         }
         return;
       }
-      if (act.type === "cheat") { openCheatView(); return; }
-      if (act.type === "mistake") { openMistakeBank(act.tab || "analytics"); return; }
+      if (t === "cheat") { openCheatView(); return; }
+      if (t === "mistake") { openMistakeBank(act.tab || "analytics"); return; }
     }
 
     function openRoadmapView(phaseOrDay) {
@@ -12823,6 +13344,225 @@
           const el = $("#rmDay_" + phaseOrDay);
           if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
         }, 60);
+      }
+    }
+
+    function rmBlockClass(block) {
+      const b = String(block || "").toLowerCase();
+      if (b.includes("đồng nghĩa") || b.includes("paraphrase")) return "b-syn";
+      if (b.includes("từ vựng")) return "b-vocab";
+      if (b.includes("kiến thức")) return "b-lesson";
+      if (b.includes("bài tập") || b.includes("quiz") || b.includes("kiểm tra")) return "b-quiz";
+      if (b.includes("nghe") || b.includes("listening")) return "b-listen";
+      if (b.includes("đọc") || b.includes("reading") || b.includes("đề")) return "b-read";
+      return "";
+    }
+
+    function rmActionBtnLabel(t) {
+      if (t.btn) return t.btn;
+      const act = t.action || t.act;
+      if (!act || !act.type) return "";
+      switch (act.type) {
+        case "scroll_lesson": return "📘 Mở bài học ↓";
+        case "scroll_syn": return "🔁 Xem đồng nghĩa ↓";
+        case "scroll_quiz": return "📝 Làm quiz ↓";
+        case "ets2027":
+        case "ets2027_vocab": return "📘 Học từ vựng →";
+        case "listening":
+        case "lc": return "🎧 Mở Listening →";
+        case "reading":
+        case "deck": return "📄 Mở Reading →";
+        case "cheat": return "📌 Mở Công thức →";
+        case "mistake": return "📓 Mở Sổ lỗi →";
+        default: return "Mở bài →";
+      }
+    }
+
+    function rmActionBtnClass(t) {
+      const act = t.action || t.act;
+      const tp = act && act.type;
+      if (tp === "ets2027" || tp === "ets2027_vocab" || t.kind === "vocab") return " ets2027-btn";
+      if (tp === "listening" || tp === "lc" || t.kind === "dictation" || t.kind === "listening") return " lc-btn";
+      if (tp === "scroll_lesson" || tp === "scroll_syn" || tp === "scroll_quiz") return " roadmap-btn";
+      return " primary";
+    }
+
+    function updateRoadmapHeaderStats() {
+      const stats = getRoadmapStats();
+      const taskPct = stats.totalTasks ? Math.round(stats.doneTasks / stats.totalTasks * 100) : 0;
+      const fill = $("#rmProgFill");
+      if (fill) fill.style.width = taskPct + "%";
+      const pctTxt = $("#rmProgPct");
+      if (pctTxt) pctTxt.textContent = taskPct + "% (" + stats.doneTasks + "/" + stats.totalTasks + " nhiệm vụ)";
+      const kDays = $("#rmKpiDays");
+      if (kDays) kDays.textContent = stats.doneDays + " / " + stats.totalDays;
+      const kTasks = $("#rmKpiTasks");
+      if (kTasks) kTasks.textContent = stats.doneTasks + " / " + stats.totalTasks;
+      const kTasksSub = $("#rmKpiTasksSub");
+      if (kTasksSub) kTasksSub.textContent = "Hoàn thành " + taskPct + "% lộ trình";
+      const kQuiz = $("#rmKpiQuiz");
+      if (kQuiz) kQuiz.textContent = stats.answeredQuiz + " / " + (stats.totalQuiz || 300) + " câu";
+      const kQuizSub = $("#rmKpiQuizSub");
+      if (kQuizSub) kQuizSub.textContent = stats.answeredQuiz ? ("Đúng " + stats.correctQuiz + "/" + stats.answeredQuiz + " câu (" + Math.round(stats.correctQuiz / stats.answeredQuiz * 100) + "%)") : "5 câu kiểm tra kiến thức mỗi ngày";
+      const kSyn = $("#rmKpiSyn");
+      if (kSyn) kSyn.textContent = stats.learnedSyn + " / " + (stats.totalSyn || 300) + " cặp";
+    }
+
+    function updateDayQuizPills(d) {
+      const qSt = getDayQuizStats(d);
+      const pill = $("#rmQuizPill_" + d.day);
+      if (pill && qSt.total > 0) {
+        pill.className = "e27-pill" + (qSt.answered === qSt.total ? (qSt.correct >= Math.ceil(qSt.total * 0.8) ? " ok" : " today") : (qSt.answered > 0 ? " lc" : ""));
+        pill.textContent = "📝 Quiz: " + qSt.correct + "/" + qSt.total;
+      }
+      const tabQ = $("#rmTabQuiz_" + d.day);
+      if (tabQ && qSt.total > 0) {
+        tabQ.textContent = "📝 Bài tập kiến thức mới (" + qSt.correct + "/" + qSt.total + ")";
+      }
+    }
+
+    function renderDayStudyPanel(d, panelEl, barEl) {
+      const activeTab = rmState.openPanels[d.day] || null;
+      if (barEl) {
+        barEl.querySelectorAll(".rm-study-tab").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.tab === activeTab);
+        });
+      }
+      panelEl.innerHTML = "";
+      if (!activeTab) return;
+
+      if (activeTab === "lesson" && d.lesson) {
+        const ls = d.lesson;
+        const wrap = ce("div", "rm-lesson-box");
+        if (ls.topic) {
+          const h = ce("div", "rm-lesson-topic");
+          h.textContent = "📘 " + ls.topic;
+          wrap.appendChild(h);
+        }
+        if (ls.summary) {
+          const p = ce("p", "rm-lesson-summary");
+          p.textContent = ls.summary;
+          wrap.appendChild(p);
+        }
+        if (Array.isArray(ls.points) && ls.points.length) {
+          const ul = ce("ul", "rm-lesson-points");
+          ls.points.forEach(pt => {
+            const li = ce("li");
+            li.textContent = pt;
+            ul.appendChild(li);
+          });
+          wrap.appendChild(ul);
+        }
+        if (ls.tip) {
+          const tip = ce("div", "rm-lesson-tip");
+          tip.innerHTML = "💡 <b>Mẹo áp dụng TOEIC:</b> " + escHtml(ls.tip);
+          wrap.appendChild(tip);
+        }
+        panelEl.appendChild(wrap);
+        return;
+      }
+
+      if (activeTab === "syn" && Array.isArray(d.synonyms) && d.synonyms.length) {
+        const grid = ce("div", "rm-syn-grid");
+        d.synonyms.forEach(item => {
+          const sc = ce("div", "rm-syn-card");
+          const hd = ce("div", "rm-syn-head");
+          const pair = ce("div", "rm-syn-pair");
+          pair.innerHTML = '<span class="rm-syn-word">' + escHtml(item.word || "") + '</span> ↔ <span class="rm-syn-alt">' + escHtml(item.syn || "") + '</span>';
+          const bSpk = ce("button", "rm-syn-speak");
+          bSpk.type = "button";
+          bSpk.title = "Nghe phát âm: " + (item.word || "");
+          bSpk.textContent = "🔊";
+          bSpk.onclick = () => speakWord(item.word || "");
+          hd.appendChild(pair);
+          hd.appendChild(bSpk);
+          sc.appendChild(hd);
+          if (item.vi) {
+            const vi = ce("div", "rm-syn-vi");
+            vi.textContent = "Nghĩa: " + item.vi;
+            sc.appendChild(vi);
+          }
+          if (item.example) {
+            const ex = ce("div", "rm-syn-ex");
+            ex.textContent = "“" + item.example + "”";
+            sc.appendChild(ex);
+          }
+          grid.appendChild(sc);
+        });
+        panelEl.appendChild(grid);
+        return;
+      }
+
+      if (activeTab === "quiz" && Array.isArray(d.quiz) && d.quiz.length) {
+        root.roadmap60 = normalizeRoadmap60(root.roadmap60);
+        const dayKey = String(d.day);
+        const dayAns = root.roadmap60.quiz[dayKey] || {};
+        const qList = ce("div", "rm-quiz-list");
+
+        d.quiz.forEach((item, idx) => {
+          const qCard = ce("div", "rm-quiz-item");
+          const qStem = ce("div", "rm-quiz-q");
+          qStem.textContent = "Câu " + (idx + 1) + ": " + (item.q || "");
+          qCard.appendChild(qStem);
+
+          const picked = dayAns[String(idx)] || null;
+          const optsBox = ce("div", "rm-quiz-opts");
+          const letters = ["A", "B", "C", "D"];
+          letters.forEach(letter => {
+            if (!item.opts || item.opts[letter] === undefined) return;
+            const ob = ce("button", "rm-quiz-opt");
+            ob.type = "button";
+            let cls = "";
+            if (picked) {
+              if (letter === item.ans) cls = " correct";
+              else if (letter === picked && picked !== item.ans) cls = " wrong";
+            }
+            if (cls) ob.className += cls;
+            ob.innerHTML = "<b>" + letter + ".</b> " + escHtml(item.opts[letter]);
+            ob.onclick = () => {
+              root.roadmap60 = normalizeRoadmap60(root.roadmap60);
+              if (!root.roadmap60.quiz[dayKey] || typeof root.roadmap60.quiz[dayKey] !== "object") {
+                root.roadmap60.quiz[dayKey] = {};
+              }
+              root.roadmap60.quiz[dayKey][String(idx)] = letter;
+              saveRoot();
+              renderDayStudyPanel(d, panelEl, barEl);
+              updateDayQuizPills(d);
+              updateRoadmapHeaderStats();
+            };
+            optsBox.appendChild(ob);
+          });
+          qCard.appendChild(optsBox);
+
+          if (picked) {
+            const isRight = picked === item.ans;
+            const expl = ce("div", "rm-quiz-expl " + (isRight ? "ok" : "bad"));
+            expl.innerHTML = (isRight ? "✅ <b>Chính xác!</b> " : "❌ <b>Chưa đúng</b> (Đáp án đúng: <b>" + escHtml(item.ans || "") + "</b>). ")
+              + escHtml(item.expl || "");
+            qCard.appendChild(expl);
+          }
+          qList.appendChild(qCard);
+        });
+        panelEl.appendChild(qList);
+
+        const qSt = getDayQuizStats(d);
+        const foot = ce("div", "rm-quiz-foot");
+        const scoreEl = ce("span");
+        scoreEl.textContent = "Kết quả Ngày " + d.day + ": " + qSt.correct + "/" + qSt.total + " câu đúng (đã làm " + qSt.answered + "/" + qSt.total + ")";
+        const bReset = ce("button", "btn sm ghost");
+        bReset.type = "button";
+        bReset.textContent = "↺ Làm lại quiz ngày này";
+        bReset.onclick = () => {
+          root.roadmap60 = normalizeRoadmap60(root.roadmap60);
+          delete root.roadmap60.quiz[dayKey];
+          saveRoot();
+          renderDayStudyPanel(d, panelEl, barEl);
+          updateDayQuizPills(d);
+          updateRoadmapHeaderStats();
+        };
+        foot.appendChild(scoreEl);
+        foot.appendChild(bReset);
+        panelEl.appendChild(foot);
       }
     }
 
@@ -12843,8 +13583,8 @@
 
       // Header
       const head = ce("div", "mb-head");
-      head.innerHTML = '<div><h1>🗺️ ' + escHtml((rm.meta && rm.meta.title) || "Lộ trình 60 ngày chinh phục TOEIC (200 → 600+)") + '</h1>'
-        + '<p>' + escHtml((rm.meta && rm.meta.subtitle) || "Thiết kế riêng cho người bắt đầu từ mức 200 điểm · Từ 01/01/2027 đến 01/03/2027 · Mỗi ngày 60–90 phút") + '</p></div>';
+      head.innerHTML = '<div><h1>🗺️ ' + escHtml((rm.meta && rm.meta.title) || "Lộ trình 60 ngày TOEIC (200 → 550+) · 3 tiếng/ngày") + '</h1>'
+        + '<p>' + escHtml((rm.meta && rm.meta.subtitle) || "Nắm vững kiến thức trước · Khoan vội làm đề · 180 phút/ngày từ 01/01/2027 đến 01/03/2027") + '</p></div>';
       const acts = ce("div", "mb-head-acts");
       const bHome = ce("button", "btn"); bHome.type = "button"; bHome.textContent = "← Về trang chủ"; bHome.onclick = showHome;
       if (stats.nextDay) {
@@ -12864,13 +13604,32 @@
       head.appendChild(acts);
       box.appendChild(head);
 
+      // Hero Banner with pedagogy + overall progress bar
+      const hero = ce("div", "rm-hero-banner");
+      hero.innerHTML =
+        '<div class="rm-hero-pills">'
+        + '<span class="e27-pill lc">🎯 Mục tiêu: 200 → 550+</span>'
+        + '<span class="e27-pill today">⏱ 3 tiếng/ngày (180 phút)</span>'
+        + '<span class="e27-pill ok">🧱 Nắm vững kiến thức trước · Khoan vội làm đề</span>'
+        + '<span class="e27-pill">🚩 ' + escHtml(stats.currentPhase ? ("Chặng " + stats.currentPhase.id + ": " + stats.currentPhase.name) : "Chặng 1") + '</span>'
+        + '</div>'
+        + '<div class="rm-hero-prog-row">'
+        + '<span>Tiến độ tổng thể lộ trình 60 ngày</span>'
+        + '<span id="rmProgPct">' + taskPct + '% (' + stats.doneTasks + '/' + stats.totalTasks + ' nhiệm vụ)</span>'
+        + '</div>'
+        + '<div class="rm-prog-track"><div class="rm-prog-fill" id="rmProgFill" style="width:' + taskPct + '%"></div></div>';
+      box.appendChild(hero);
+
       // KPIs
       const kpis = ce("div", "mb-kpis");
+      const quizSubTxt = stats.answeredQuiz
+        ? ('Đúng ' + stats.correctQuiz + '/' + stats.answeredQuiz + ' câu (' + Math.round(stats.correctQuiz / stats.answeredQuiz * 100) + '%)')
+        : '5 câu kiểm tra kiến thức mỗi ngày';
       kpis.innerHTML =
-        '<div class="kpi"><div class="kpi-lab">📅 Ngày hoàn thành</div><div class="kpi-val" style="color:var(--ok)">' + stats.doneDays + ' / ' + stats.totalDays + '</div><div class="kpi-sub">Từ 01/01/2027 → 01/03/2027</div></div>'
-        + '<div class="kpi"><div class="kpi-lab">✅ Nhiệm vụ đã tích</div><div class="kpi-val" style="color:var(--brand)">' + stats.doneTasks + ' / ' + stats.totalTasks + '</div><div class="kpi-sub">Hoàn thành ' + taskPct + '% lộ trình</div></div>'
-        + '<div class="kpi"><div class="kpi-lab">🚩 Chặng hiện tại</div><div class="kpi-val" style="font-size:17px;color:var(--flag)">' + escHtml(stats.currentPhase ? ("Chặng " + stats.currentPhase.id) : "Chặng 1") + '</div><div class="kpi-sub">' + escHtml(stats.currentPhase ? stats.currentPhase.name : "Xây nền móng") + '</div></div>'
-        + '<div class="kpi"><div class="kpi-lab">🎯 Mục tiêu điểm</div><div class="kpi-val">200 → 600+</div><div class="kpi-sub">Mỗi ngày 60–90p · Không áp lực giờ giai đoạn đầu</div></div>';
+        '<div class="kpi"><div class="kpi-lab">📅 Ngày hoàn thành</div><div class="kpi-val" id="rmKpiDays" style="color:var(--ok)">' + stats.doneDays + ' / ' + stats.totalDays + '</div><div class="kpi-sub">01/01/2027 → 01/03/2027</div></div>'
+        + '<div class="kpi"><div class="kpi-lab">✅ Nhiệm vụ đã xong</div><div class="kpi-val" id="rmKpiTasks" style="color:var(--brand)">' + stats.doneTasks + ' / ' + stats.totalTasks + '</div><div class="kpi-sub" id="rmKpiTasksSub">Hoàn thành ' + taskPct + '% lộ trình</div></div>'
+        + '<div class="kpi"><div class="kpi-lab">📝 Quiz kiến thức mới</div><div class="kpi-val" id="rmKpiQuiz" style="color:var(--purple)">' + stats.answeredQuiz + ' / ' + (stats.totalQuiz || 300) + ' câu</div><div class="kpi-sub" id="rmKpiQuizSub">' + quizSubTxt + '</div></div>'
+        + '<div class="kpi"><div class="kpi-lab">🔁 Đồng nghĩa đã học</div><div class="kpi-val" id="rmKpiSyn" style="color:var(--flag)">' + stats.learnedSyn + ' / ' + (stats.totalSyn || 300) + ' cặp</div><div class="kpi-sub">5 cặp Paraphrase chuẩn TOEIC/ngày</div></div>';
       box.appendChild(kpis);
 
       // Phase filter tabs
@@ -12916,20 +13675,37 @@
         const allDone = tasks.length > 0 && checkedCnt === tasks.length;
         const isToday = d.date === todayISO;
         const utcMs = e27ParseISO(d.date);
+        const qSt = getDayQuizStats(d);
+        const hasLesson = !!(d.lesson && (d.lesson.topic || d.lesson.summary || (d.lesson.points && d.lesson.points.length)));
+        const hasSyn = Array.isArray(d.synonyms) && d.synonyms.length > 0;
+        const hasQuiz = qSt.total > 0;
+
+        if (rmState.openPanels[d.day] === undefined && isToday && hasLesson) {
+          rmState.openPanels[d.day] = "lesson";
+        }
+
+        const timeLabel = d.totalMin
+          ? (d.totalMin === 180 ? "180 phút (3h)" : (d.totalMin + " phút"))
+          : (d.targetTime || "");
 
         const card = ce("div", "rm-day-card" + (allDone ? " done" : "") + (isToday ? " today" : ""));
         card.id = "rmDay_" + d.day;
 
         const dh = ce("div", "rm-day-head");
         const dhLeft = ce("div");
+        const quizPillCls = qSt.answered === qSt.total
+          ? (qSt.correct >= Math.ceil(qSt.total * 0.8) ? " ok" : " today")
+          : (qSt.answered > 0 ? " lc" : "");
         dhLeft.innerHTML = '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">'
           + '<span class="e27-pill lc">Ngày ' + d.day + ' · ' + e27FormatVN(utcMs) + ' (' + e27WeekdayVN(utcMs) + ')</span>'
           + '<span class="e27-pill">Chặng ' + d.phase + '</span>'
-          + (d.targetTime ? '<span class="e27-pill">⏱ ' + escHtml(d.targetTime) + '</span>' : '')
+          + (timeLabel ? '<span class="e27-pill">⏱ ' + escHtml(timeLabel) + '</span>' : '')
           + (isToday ? '<span class="e27-pill today">🔥 Hôm nay</span>' : '')
           + (allDone ? '<span class="e27-pill ok">✓ Hoàn thành</span>' : '<span class="e27-pill">' + checkedCnt + '/' + tasks.length + ' xong</span>')
+          + (hasQuiz ? '<span class="e27-pill' + quizPillCls + '" id="rmQuizPill_' + d.day + '">📝 Quiz: ' + qSt.correct + '/' + qSt.total + '</span>' : '')
           + '</div>'
-          + '<div class="rm-day-title">' + escHtml(d.title) + '</div>';
+          + '<div class="rm-day-title">' + escHtml(d.title) + '</div>'
+          + (d.goal ? '<div class="rm-day-goal">🎯 ' + escHtml(d.goal) + '</div>' : '');
 
         const bAll = ce("button", "btn sm" + (allDone ? " ghost" : " vt-ok"));
         bAll.type = "button";
@@ -12944,7 +13720,7 @@
         dh.appendChild(dhLeft); dh.appendChild(bAll);
         card.appendChild(dh);
 
-        if (d.tip) {
+        if (d.tip && !hasLesson) {
           const tpEl = ce("div", "rm-tip");
           tpEl.innerHTML = '💡 <b>Mẹo mức 200đ:</b> ' + escHtml(d.tip);
           card.appendChild(tpEl);
@@ -12961,19 +13737,81 @@
             else delete checks[t.id];
             saveRoot(); updateRoadmapBadges(); renderRoadmapView();
           };
-          const txt = ce("span", "rm-task-txt");
-          txt.innerHTML = kindTag(t.kind) + ' ' + escHtml(t.text);
-          left.appendChild(cb); left.appendChild(txt);
+          left.appendChild(cb);
 
-          const btn = ce("button", "btn sm" + (t.kind === "vocab" ? " ets2027-btn" : (t.kind === "dictation" || t.kind === "listening" ? " lc-btn" : " primary")));
-          btn.type = "button";
-          btn.textContent = t.btn || "Mở bài →";
-          btn.onclick = () => runRoadmapAction(t.act);
+          if (t.title || t.block || t.min) {
+            const main = ce("div", "rm-task-main");
+            const headRow = ce("div", "rm-task-head");
+            if (t.block) {
+              const bp = ce("span", "rm-block-pill " + rmBlockClass(t.block));
+              bp.textContent = t.block;
+              headRow.appendChild(bp);
+            }
+            if (t.min) {
+              const mp = ce("span", "rm-min-pill");
+              mp.textContent = t.min + "p";
+              headRow.appendChild(mp);
+            }
+            const titleEl = ce("span", "rm-task-title");
+            titleEl.textContent = t.title || t.text || "";
+            headRow.appendChild(titleEl);
+            main.appendChild(headRow);
+            if (t.detail) {
+              const detEl = ce("div", "rm-task-detail");
+              detEl.textContent = t.detail;
+              main.appendChild(detEl);
+            }
+            left.appendChild(main);
+          } else {
+            const txt = ce("span", "rm-task-txt");
+            txt.innerHTML = kindTag(t.kind) + ' ' + escHtml(t.text || "");
+            left.appendChild(txt);
+          }
 
-          row.appendChild(left); row.appendChild(btn);
+          row.appendChild(left);
+          const actObj = t.action || t.act;
+          if (actObj && actObj.type) {
+            const btn = ce("button", "btn sm" + rmActionBtnClass(t));
+            btn.type = "button";
+            btn.textContent = rmActionBtnLabel(t);
+            btn.onclick = () => runRoadmapAction(actObj, d.day);
+            row.appendChild(btn);
+          }
           tWrap.appendChild(row);
         });
         card.appendChild(tWrap);
+
+        // Collapsible / tabbed study panels (Lesson, Synonyms, Daily Quiz)
+        if (hasLesson || hasSyn || hasQuiz) {
+          const bar = ce("div", "rm-study-bar");
+          bar.id = "rmStudyBar_" + d.day;
+          const panel = ce("div", "rm-study-panel");
+          panel.id = "rmStudyPanel_" + d.day;
+
+          const makeTab = (key, label, idOpt) => {
+            const b = ce("button", "rm-study-tab" + (rmState.openPanels[d.day] === key ? " active" : ""));
+            b.type = "button";
+            b.dataset.tab = key;
+            if (idOpt) b.id = idOpt;
+            b.textContent = label;
+            b.onclick = () => {
+              rmState.openPanels[d.day] = (rmState.openPanels[d.day] === key) ? null : key;
+              renderDayStudyPanel(d, panel, bar);
+            };
+            bar.appendChild(b);
+          };
+
+          if (hasLesson) makeTab("lesson", "📘 Kiến thức mới");
+          if (hasSyn) makeTab("syn", "🔁 " + d.synonyms.length + " cặp đồng nghĩa");
+          if (hasQuiz) makeTab("quiz", "📝 Bài tập kiến thức mới (" + qSt.correct + "/" + qSt.total + ")", "rmTabQuiz_" + d.day);
+
+          card.appendChild(bar);
+          card.appendChild(panel);
+          if (rmState.openPanels[d.day]) {
+            renderDayStudyPanel(d, panel, bar);
+          }
+        }
+
         list.appendChild(card);
       });
       box.appendChild(list);
