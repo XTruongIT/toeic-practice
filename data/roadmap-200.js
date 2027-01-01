@@ -1,9 +1,10 @@
-// Lộ trình 60 ngày chinh phục TOEIC (200 → 550+) · Cá nhân hóa 3 tiếng/ngày (180 phút)
-// Thời gian: 01/01/2027 → 01/03/2027 (năm 2027 không nhuận, tháng 2 có 28 ngày)
+// Lộ trình 60 ngày chinh phục TOEIC (200 -> 550+)
+// 3 tiếng/ngày (180 phút) · Xen kẽ Lý thuyết & Bài tập Ngữ pháp (Reading) <-> Luyện nghe (Shadowing)
+// Thời gian: 01/01/2027 -> 01/03/2027
 window.TOEIC_ROADMAP_60 = {
   "meta": {
     "title": "Lộ trình 60 ngày chinh phục TOEIC (200 → 550+)",
-    "subtitle": "Cá nhân hóa 3 tiếng/ngày (180 phút) · Nắm vững kiến thức trước, khoan vội làm đề · Từ 01/01/2027 đến 01/03/2027",
+    "subtitle": "3 tiếng/ngày (180 phút) · Xen kẽ Lý thuyết & Bài tập Ngữ pháp (Reading) ↔ Luyện nghe (Shadowing) · Từ 01/01/2027 đến 01/03/2027",
     "startDate": "2027-01-01",
     "endDate": "2027-03-01",
     "startLevel": 200,
@@ -137,7 +138,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "opened"
           },
           "ans": "B",
-          "expl": "Sau mạo từ 'The' và trước giới từ 'of' cần một Danh từ. 'opening' (sự khai trương) là danh từ phù hợp nhất."
+          "expl": "Sau mạo từ 'The' và trước giới từ 'of' cần một Danh từ. 'opening' (sự khai trương) là danh từ phù hợp nhất.",
+          "skill": "grammar"
         },
         {
           "q": "All visitors must present valid identification at the reception desk upon ___.",
@@ -148,7 +150,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "arrivingly"
           },
           "ans": "C",
-          "expl": "Sau giới từ 'upon' cần một Danh từ. 'arrival' (sự đến nơi) là danh từ chuẩn TOEIC (upon arrival = ngay khi đến)."
+          "expl": "Sau giới từ 'upon' cần một Danh từ. 'arrival' (sự đến nơi) là danh từ chuẩn TOEIC (upon arrival = ngay khi đến).",
+          "skill": "grammar"
         },
         {
           "q": "Which of the following is an UNCOUNTABLE noun in TOEIC (never takes 'a/an' or '-s')?",
@@ -159,7 +162,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "brochure"
           },
           "ans": "B",
-          "expl": "'equipment' (thiết bị) là danh từ không đếm được kinh điển trong TOEIC, không bao giờ viết 'an equipment' hay 'equipments'."
+          "expl": "'equipment' (thiết bị) là danh từ không đếm được kinh điển trong TOEIC, không bao giờ viết 'an equipment' hay 'equipments'.",
+          "skill": "grammar"
         },
         {
           "q": "Ms. Tran asked her colleague for ___ with preparing the quarterly budget report.",
@@ -170,7 +174,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "assisted"
           },
           "ans": "C",
-          "expl": "Cụm 'ask someone for + Danh từ chỉ sự việc': assistance (sự giúp đỡ = help/support), không chọn assistant (người trợ lý)."
+          "expl": "Cụm 'ask someone for + Danh từ chỉ sự việc': assistance (sự giúp đỡ = help/support), không chọn assistant (người trợ lý).",
+          "skill": "grammar"
         },
         {
           "q": "In a TOEIC notice, 'acquire office supplies' is closest in meaning to ___.",
@@ -181,16 +186,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "inspect office supplies"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: purchase = buy = acquire (mua, thu mua)."
+          "expl": "Cặp đồng nghĩa hôm nay: purchase = buy = acquire (mua, thu mua).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong ảnh Part 1 chỉ có DUY NHẤT một chiếc ghế trống đặt cạnh bàn. Khi nghe băng đọc 4 câu, câu nào chắc chắn SAI vì bẫy số nhiều?",
+          "opts": {
+            "A": "A chair has been placed beside the desk.",
+            "B": "Some chairs are arranged around a table.",
+            "C": "There is an empty seat next to the desk.",
+            "D": "A wooden chair is positioned near the table."
+          },
+          "ans": "B",
+          "expl": "'Some chairs' (một vài chiếc ghế) và động từ 'are' chỉ số nhiều, sai hoàn toàn khi ảnh chỉ có 1 chiếc ghế duy nhất.",
+          "skill": "listening"
+        },
+        {
+          "q": "Từ nào sau đây có âm đuôi -s/-es được phát âm là /ɪz/ (thêm một âm tiết khi nghe)?",
+          "opts": {
+            "A": "reports",
+            "B": "folders",
+            "C": "boxes",
+            "D": "desks"
+          },
+          "ans": "C",
+          "expl": "'boxes' kết thúc bằng âm /ks/ (chữ x) nên đuôi -es đọc là /ɪz/ (/ˈbɒk.sɪz/). Các từ còn lại đọc là /s/ hoặc /z/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi nghe Part 1 tốc độ 0.85x, bạn nghe câu 'A woman is organizing some files on a shelf.' Bạn nên chú ý cụm từ nào nhất để kiểm tra với ảnh?",
+          "opts": {
+            "A": "Chỉ cần nghe từ 'woman' là đủ chọn.",
+            "B": "Chủ ngữ 'A woman' + hành động 'organizing files' + vị trí 'on a shelf'.",
+            "C": "Chỉ cần nghe giới từ 'on' ở cuối câu.",
+            "D": "Đếm xem câu có bao nhiêu từ để đoán đáp án."
+          },
+          "ans": "B",
+          "expl": "Part 1 luôn kiểm tra bộ ba: Chủ ngữ (Ai/Cái gì) + Động từ (Đang làm gì) + Tân ngữ/Vị trí (Ở đâu).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d01_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 1",
-          "detail": "Học flashcard, nghe phát âm chuẩn và đọc to từng từ 3 lần để nhớ mặt chữ lẫn âm thanh.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 1
@@ -198,58 +240,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d01_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 1",
-          "detail": "Ghi nhớ 5 cặp (purchase, employee, assistance, requirement, equipment) và đọc to 5 câu ví dụ.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 1
-          }
-        },
-        {
-          "id": "d01_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Danh từ — Đuôi & 4 vị trí vàng",
-          "detail": "Đọc kỹ bảng đuôi danh từ chỉ người/vật, 4 vị trí đứng và nhóm danh từ không đếm được hay ra thi.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Danh từ (Noun) — Đuôi nhận biết & 4 vị trí vàng",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 1
           }
         },
         {
-          "id": "d01_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Danh từ & Đồng nghĩa",
-          "detail": "Tự làm 5 câu quiz không tra từ điển, sau đó đọc kỹ giải thích từng câu để khắc sâu công thức.",
+          "id": "d01_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Âm đuôi -s/-es & Nền tảng tả tranh Part 1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 01 (Đục lỗ 0.85x → Shadowing)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 1
+          }
+        },
+        {
+          "id": "d01_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 01 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t01",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d01_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 01 (Đục lỗ 0.85x → Shadowing))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 1,
+            "part": "part1",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d01_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 1
           }
         },
         {
-          "id": "d01_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 1 Test 01 (chậm 0.85x, không áp lực đề)",
-          "detail": "Luyện tai nghe từng danh từ và âm cuối (-s/-ed) trong 6 tranh Part 1 ở chế độ đục lỗ.",
-          "min": 45,
+          "id": "d01_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
             "part": "part1",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d01_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Che cột tiếng Việt, tự đọc lại 5 cặp đồng nghĩa và nhắc lại 4 vị trí vàng của Danh từ.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Âm đuôi -s/-es & Nền tảng tả tranh Part 1",
+        "summary": "Làm quen nhịp nghe TOEIC Part 1 và rèn tai nghe rõ âm đuôi số nhiều -s/-es để phân biệt 1 vật/người với nhiều vật/người trong ảnh.",
+        "points": [
+          "Âm đuôi -s/-es có 3 cách đọc: /s/ sau âm vô thanh (desks, reports), /z/ sau âm hữu thanh (chairs, documents), và /ɪz/ sau s/sh/ch/x/z (boxes, offices).",
+          "Trong Part 1, chỉ cần nghe sai số ít/số nhiều (a chair vs chairs, a woman vs some people) là có thể loại ngay đáp án sai.",
+          "Tập trung nghe cấu trúc cốt lõi Subject + Verb (Ai đang làm gì / Vật gì ở đâu) thay vì cố dịch từng mạo từ nhỏ."
+        ],
+        "soundTrap": "Bẫy nuốt âm đuôi /s/ và /z/: người mới học hay bỏ qua âm gió cuối câu, dẫn đến nhầm 'document' (1 tài liệu) với 'documents' (nhiều tài liệu) hoặc 'man' với 'men'.",
+        "practiceGuide": "Bước 1: Mở Listening Lab Part 1 Test 01, chỉnh tốc độ 0.85x. Bước 2: Nghe và làm bài Đục lỗ (Cloze) tập trung điền danh từ số ít/nhiều. Bước 3: Bật script gạch chân các đuôi -s/-es. Bước 4: Bật Shadowing tốc độ 0.85x → 1.0x, đọc to rõ âm gió cuối từ."
+      }
     },
     {
       "day": 2,
@@ -311,7 +387,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "discussing"
           },
           "ans": "B",
-          "expl": "Sau 'will' cần động từ nguyên mẫu (V0). 'discuss' là ngoại động từ đi thẳng với tân ngữ 'the proposed marketing strategy', KHÔNG dùng 'discuss about'."
+          "expl": "Sau 'will' cần động từ nguyên mẫu (V0). 'discuss' là ngoại động từ đi thẳng với tân ngữ 'the proposed marketing strategy', KHÔNG dùng 'discuss about'.",
+          "skill": "grammar"
         },
         {
           "q": "Human Resources will ___ all candidates of the interview results by Friday.",
@@ -322,7 +399,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "notifying"
           },
           "ans": "B",
-          "expl": "Sau trợ động từ 'will' cần Động từ nguyên mẫu. Đuôi '-ify' là dấu hiệu động từ: notify (thông báo)."
+          "expl": "Sau trợ động từ 'will' cần Động từ nguyên mẫu. Đuôi '-ify' là dấu hiệu động từ: notify (thông báo).",
+          "skill": "grammar"
         },
         {
           "q": "Please ___ your expense reports to the accounting office before the end of the month.",
@@ -333,7 +411,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "submitted"
           },
           "ans": "C",
-          "expl": "Câu mệnh lệnh bắt đầu bằng 'Please + V0'. Chọn 'submit' (nộp = turn in / hand in)."
+          "expl": "Câu mệnh lệnh bắt đầu bằng 'Please + V0'. Chọn 'submit' (nộp = turn in / hand in).",
+          "skill": "grammar"
         },
         {
           "q": "In a Part 1 photo showing a woman looking closely at a blueprint, which verb fits best?",
@@ -344,7 +423,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "boarding"
           },
           "ans": "A",
-          "expl": "'examining' (= inspecting / reviewing) nghĩa là đang xem xét kỹ bản thiết kế (blueprint)."
+          "expl": "'examining' (= inspecting / reviewing) nghĩa là đang xem xét kỹ bản thiết kế (blueprint).",
+          "skill": "grammar"
         },
         {
           "q": "Which phrase means the same as 'verify your booking'?",
@@ -355,16 +435,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "attend your booking"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: confirm = verify / validate (xác nhận)."
+          "expl": "Cặp đồng nghĩa hôm nay: confirm = verify / validate (xác nhận).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Ảnh Part 1 cho thấy một người đàn ông ĐÃ mặc sẵn áo khoác và đang đi bộ ngoài phố. Câu mô tả nào ĐÚNG?",
+          "opts": {
+            "A": "He is putting on his coat.",
+            "B": "He is taking off his coat.",
+            "C": "He is wearing a coat.",
+            "D": "He is hanging up a coat."
+          },
+          "ans": "C",
+          "expl": "'wearing' diễn tả trạng thái đang mặc sẵn trên người. 'putting on' là hành động đang xỏ áo vào (sai với ảnh).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong băng Part 1, bạn nghe 'The woman is reaching for a book on the top shelf.' Hành động 'reaching for' mô tả tư thế nào?",
+          "opts": {
+            "A": "Đang đọc sách tại bàn.",
+            "B": "Đang vươn tay với lấy cuốn sách trên kệ cao.",
+            "C": "Đang viết ghi chú vào sách.",
+            "D": "Đang xếp sách vào thùng carton."
+          },
+          "ans": "B",
+          "expl": "'reach for something' = vươn tay với tới thứ gì đó — cụm động từ xuất hiện cực kỳ thường xuyên trong Part 1.",
+          "skill": "listening"
+        },
+        {
+          "q": "Cặp động từ nào sau đây là bẫy phát âm dễ nghe nhầm nhất trong Part 1?",
+          "opts": {
+            "A": "walking / working",
+            "B": "running / swimming",
+            "C": "cooking / driving",
+            "D": "sleeping / jumping"
+          },
+          "ans": "A",
+          "expl": "'walking' (/ˈwɔː.kɪŋ/) và 'working' (/ˈwɜː.kɪŋ/) nghe rất gần nhau ở tốc độ nhanh, cần phân biệt nguyên âm /ɔː/ và /ɜː/.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d02_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 2",
-          "detail": "Học 15 từ mới Ngày 2 và ôn nhẩm nhanh 5 từ khó nhất của Ngày 1.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 2
@@ -372,58 +489,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d02_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 2",
-          "detail": "Học thuộc 5 động từ vàng (attend, notify, examine, submit, confirm) và từ đồng nghĩa đi kèm.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 2
-          }
-        },
-        {
-          "id": "d02_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Động từ chính & Hành động Part 1",
-          "detail": "Nắm cấu trúc S–V–O, 4 ngoại động từ không đi với giới từ và 6 động từ tả tranh Part 1.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Động từ chính (Main Verb) & Động từ tả tranh Part 1",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 2
           }
         },
         {
-          "id": "d02_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Động từ & Đồng nghĩa",
-          "detail": "Làm trọn 5 câu quiz ứng dụng ngay quy tắc động từ nguyên mẫu và ngoại động từ.",
+          "id": "d02_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Động từ hành động -ing cốt lõi trong Part 1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 01 (Chép câu 0.85x · tập trung V-ing)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 2
+          }
+        },
+        {
+          "id": "d02_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 02 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t02",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d02_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 01 (Chép câu 0.85x · tập trung V-ing))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 1,
+            "part": "part1",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d02_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 2
           }
         },
         {
-          "id": "d02_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 1 Test 01 (tập trung động từ -ing)",
-          "detail": "Chép từng câu mô tả tranh Part 1 Test 01, chú ý cụm 'is + V-ing' và phát âm nối âm.",
-          "min": 45,
+          "id": "d02_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
             "part": "part1",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d02_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự đặt 1 câu ngắn cho mỗi động từ trong 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Động từ hành động -ing cốt lõi trong Part 1",
+        "summary": "Nhận diện nhanh các động từ chỉ hành động phổ biến nhất trong tranh tả người Part 1 và phân biệt hành động đang diễn ra với trạng thái.",
+        "points": [
+          "Nhóm động từ tả tay/mắt siêu phổ biến: holding (cầm), carrying (mang), reaching for (với lấy), pointing at (chỉ vào), examining/inspecting (kiểm tra), typing (gõ máy).",
+          "Phân biệt hành động mặc đồ: 'putting on a jacket' (đang xỏ tay vào áo) KHÁC 'wearing a jacket' (đang mặc sẵn trên người).",
+          "Trong Part 1, động từ thường chia ở thì Hiện tại tiếp diễn (is/are + V-ing) — hãy luyện tai bắt đúng gốc động từ trước đuôi -ing."
+        ],
+        "soundTrap": "Bẫy đồng âm gần giống: 'walking' (đi bộ) vs 'working' (làm việc); 'sitting' (ngồi) vs 'setting' (đặt/sắp xếp); 'pouring' (rót) vs 'pulling' (kéo).",
+        "practiceGuide": "Bước 1: Mở Part 1 Test 01 chế độ Chép câu (Dictation) ở 0.85x. Bước 2: Nghe tối đa 2 lần mỗi câu, ưu tiên chép đúng động từ V-ing. Bước 3: So đáp án và ghi lại các động từ nghe nhầm. Bước 4: Shadowing 1.0x nhấn mạnh trọng âm động từ."
+      }
     },
     {
       "day": 3,
@@ -485,7 +636,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "impression"
           },
           "ans": "B",
-          "expl": "'remain' là động từ nối (linking verb), theo sau bắt buộc là Tính từ. Chọn 'impressive' (ấn tượng)."
+          "expl": "'remain' là động từ nối (linking verb), theo sau bắt buộc là Tính từ. Chọn 'impressive' (ấn tượng).",
+          "skill": "grammar"
         },
         {
           "q": "The new scheduling app makes booking meeting rooms much more ___ for all teams.",
@@ -496,7 +648,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "convene"
           },
           "ans": "B",
-          "expl": "Cấu trúc 'make + O + Adj': makes [booking meeting rooms] [convenient] (làm cho việc đặt phòng trở nên thuận tiện)."
+          "expl": "Cấu trúc 'make + O + Adj': makes [booking meeting rooms] [convenient] (làm cho việc đặt phòng trở nên thuận tiện).",
+          "skill": "grammar"
         },
         {
           "q": "Ms. Kim is searching for a ___ supplier who can deliver raw materials on time.",
@@ -507,7 +660,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "reliably"
           },
           "ans": "C",
-          "expl": "Đứng giữa mạo từ 'a' và danh từ 'supplier' cần một Tính từ bổ nghĩa: reliable (đáng tin cậy = dependable)."
+          "expl": "Đứng giữa mạo từ 'a' và danh từ 'supplier' cần một Tính từ bổ nghĩa: reliable (đáng tin cậy = dependable).",
+          "skill": "grammar"
         },
         {
           "q": "Attendance at the annual cybersecurity briefing is ___ for all full-time employees.",
@@ -518,7 +672,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "vacant"
           },
           "ans": "A",
-          "expl": "Dựa vào nghĩa và từ đồng nghĩa hôm nay: mandatory = required / compulsory (bắt buộc)."
+          "expl": "Dựa vào nghĩa và từ đồng nghĩa hôm nay: mandatory = required / compulsory (bắt buộc).",
+          "skill": "grammar"
         },
         {
           "q": "Which word is closest in meaning to 'precise' in 'precise measurements'?",
@@ -529,16 +684,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "mandatory"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: accurate = precise / exact (chính xác)."
+          "expl": "Cặp đồng nghĩa hôm nay: accurate = precise / exact (chính xác).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Khi giọng Mỹ đọc nhanh cụm 'looking at a monitor', hiện tượng nối âm xảy ra ở đâu?",
+          "opts": {
+            "A": "at a → đọc nối thành /æ.də/ hoặc /æ.tə/",
+            "B": "monitor → bỏ hẳn âm cuối",
+            "C": "looking → đọc thành 'lock'",
+            "D": "Không có nối âm nào trong cụm này"
+          },
+          "ans": "A",
+          "expl": "Phụ âm /t/ cuối 'at' nối sang nguyên âm /ə/ của 'a' tạo thành âm nối mượt /æ.tə/ (giọng Mỹ thường lướt thành /æ.də/).",
+          "skill": "listening"
+        },
+        {
+          "q": "Bạn nghe trong băng âm thanh giống '/ˈstæn.dɪŋ.ɪ.nə.laɪn/'. Cụm từ gốc chính xác là gì?",
+          "opts": {
+            "A": "standing in a line",
+            "B": "starting a new line",
+            "C": "staying online",
+            "D": "standing on a lane"
+          },
+          "ans": "A",
+          "expl": "'standing in a line' (đang đứng xếp hàng) nối âm giữa 'in' + 'a' thành /ɪ.nə/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Cụm từ nào sau đây có hiện tượng nối âm Phụ âm + Nguyên âm?",
+          "opts": {
+            "A": "black bag",
+            "B": "check in",
+            "C": "tall tree",
+            "D": "red car"
+          },
+          "ans": "B",
+          "expl": "'check' kết thúc bằng phụ âm /k/, 'in' bắt đầu bằng nguyên âm /ɪ/ nên nối thành /tʃe.kɪn/.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d03_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 3",
-          "detail": "Học 15 từ mới Ngày 3, chú ý đánh dấu từ loại (N/V/Adj) cho từng từ.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 3
@@ -546,58 +738,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d03_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 3",
-          "detail": "Học thuộc 5 tính từ tần suất cao (mandatory, reliable, spacious, accurate, affordable).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 3
-          }
-        },
-        {
-          "id": "d03_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Tính từ — Đuôi & 3 vị trí chuẩn",
-          "detail": "Nắm chắc nhóm động từ nối (remain, become, seem) và cấu trúc make/keep/find + O + Adj.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Tính từ (Adjective) — Đuôi & 3 vị trí bắt buộc nhớ",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 3
           }
         },
         {
-          "id": "d03_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Tính từ & Đồng nghĩa",
-          "detail": "Luyện phân biệt Tính từ vs Trạng từ qua 5 câu bài tập chuẩn ETS.",
+          "id": "d03_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Nối âm Phụ âm + Nguyên âm (Linking Sounds)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 02 (Đục lỗ 0.85x · bắt nối âm)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 3
+          }
+        },
+        {
+          "id": "d03_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 03 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t03",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d03_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 02 (Đục lỗ 0.85x · bắt nối âm))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 2,
+            "part": "part1",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d03_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 3
           }
         },
         {
-          "id": "d03_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 1 Test 02 (chậm 0.85x)",
-          "detail": "Nghe đục lỗ 6 bức tranh Part 1 Test 02, tập trung bắt tính từ mô tả trạng thái (empty, crowded, stacked).",
-          "min": 45,
+          "id": "d03_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
             "part": "part1",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d03_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự kiểm tra 3 vị trí của Tính từ và 5 cặp tính từ đồng nghĩa vừa học.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Nối âm Phụ âm + Nguyên âm (Linking Sounds)",
+        "summary": "Giải mã hiện tượng nối âm tự nhiên trong tiếng Anh bản xứ để không bị 'điếc' trước những cụm từ quen thuộc trong Part 1.",
+        "points": [
+          "Khi từ trước kết thúc bằng phụ âm và từ sau bắt đầu bằng nguyên âm (a, e, i, o, u), người bản xứ đọc dính liền: 'pick up' → /pɪ.kʌp/, 'look at' → /lʊ.kæt/.",
+          "Cụm giới từ cực hay nối âm trong Part 1: 'on a table' → /ɒ.nə/, 'in an office' → /ɪ.næn/, 'next to a' → /nek.stʊ.wə/.",
+          "Hiểu nối âm giúp bạn tách từ chính xác khi nghe đục lỗ thay vì tưởng đó là một từ mới chưa học."
+        ],
+        "soundTrap": "Bẫy tưởng từ mới do nối âm: 'put it on' đọc nhanh thành /pʊ.tɪ.tɒn/ hoặc /pʊ.dɪ.dɒn/ (giọng Mỹ biến /t/ thành /d/ nhẹ).",
+        "practiceGuide": "Bước 1: Nghe Part 1 Test 02 chế độ Đục lỗ ở 0.85x. Bước 2: Đánh dấu các chỗ băng đọc dính liền phụ âm + nguyên âm. Bước 3: Nghe lại 1.0x để tai quen nhịp nối âm. Bước 4: Shadowing bắt chước đúng chỗ nối âm."
+      }
     },
     {
       "day": 4,
@@ -659,7 +885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "efficiencies"
           },
           "ans": "C",
-          "expl": "Chỗ trống đứng trước động từ thường 'resolved' để bổ nghĩa cho hành động giải quyết → chọn Trạng từ 'efficiently'."
+          "expl": "Chỗ trống đứng trước động từ thường 'resolved' để bổ nghĩa cho hành động giải quyết → chọn Trạng từ 'efficiently'.",
+          "skill": "grammar"
         },
         {
           "q": "All safety guidelines have been ___ reviewed by the legal department.",
@@ -670,7 +897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "more thorough"
           },
           "ans": "B",
-          "expl": "Kẹp giữa trợ động từ 'have been' và phân từ 'reviewed' cần một Trạng từ → chọn 'thoroughly' (một cách kỹ lưỡng)."
+          "expl": "Kẹp giữa trợ động từ 'have been' và phân từ 'reviewed' cần một Trạng từ → chọn 'thoroughly' (một cách kỹ lưỡng).",
+          "skill": "grammar"
         },
         {
           "q": "Thank you for your ___ response to our request for pricing details.",
@@ -681,7 +909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "times"
           },
           "ans": "A",
-          "expl": "Bẫy đuôi -ly: 'timely' là TÍNH TỪ (kịp thời), đứng trước danh từ 'response' (a timely response = phản hồi kịp thời)."
+          "expl": "Bẫy đuôi -ly: 'timely' là TÍNH TỪ (kịp thời), đứng trước danh từ 'response' (a timely response = phản hồi kịp thời).",
+          "skill": "grammar"
         },
         {
           "q": "The east wing of the museum will be ___ closed while workers install new lighting.",
@@ -692,7 +921,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "promptly"
           },
           "ans": "A",
-          "expl": "Ngữ cảnh đóng cửa trong lúc lắp đèn mới → 'temporarily' (tạm thời = for the time being)."
+          "expl": "Ngữ cảnh đóng cửa trong lúc lắp đèn mới → 'temporarily' (tạm thời = for the time being).",
+          "skill": "grammar"
         },
         {
           "q": "In a business report, 'revenue grew considerably' means revenue grew ___.",
@@ -703,16 +933,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "approximately"
           },
           "ans": "C",
-          "expl": "Cặp đồng nghĩa hôm nay: significantly = considerably / substantially (đáng kể)."
+          "expl": "Cặp đồng nghĩa hôm nay: significantly = considerably / substantially (đáng kể).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong câu 'Some people are waiting at a bus stop', những từ nào thường được người đọc NHẤN MẠNH (đọc to, rõ)?",
+          "opts": {
+            "A": "Some, are, at, a",
+            "B": "people, waiting, bus stop",
+            "C": "are, at, stop",
+            "D": "Some, people, are"
+          },
+          "ans": "B",
+          "expl": "Danh từ (people, bus stop) và động từ chính (waiting) là từ mang nội dung (content words) nên luôn được nhấn trọng âm.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi nghe câu tả tranh, từ 'of' trong cụm 'a stack of papers' thường được đọc lướt như thế nào?",
+          "opts": {
+            "A": "Đọc rất to và kéo dài là /ɒf/",
+            "B": "Đọc nhẹ, ngắn thành /əv/ hoặc /ə/",
+            "C": "Đọc thành /ɔːf/ giống từ 'off'",
+            "D": "Đọc thành /ʌp/ giống từ 'up'"
+          },
+          "ans": "B",
+          "expl": "'of' là từ chức năng nên ở dạng yếu (weak form) đọc rất nhẹ là /əv/ hoặc /ə/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Tại sao khi luyện Chép câu (Dictation), bạn hay bỏ sót các từ như 'is', 'are', 'a', 'the'?",
+          "opts": {
+            "A": "Vì băng đọc sai ngữ pháp.",
+            "B": "Vì chúng là weak forms, được đọc lướt nhanh không nhấn trọng âm.",
+            "C": "Vì trong TOEIC không bao giờ dùng mạo từ.",
+            "D": "Vì tốc độ 0.85x làm mất âm đầu câu."
+          },
+          "ans": "B",
+          "expl": "Các từ chức năng luôn ở dạng yếu (weak forms). Hiểu quy luật này giúp bạn dùng kiến thức ngữ pháp điền lại chính xác.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d04_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 4",
-          "detail": "Học 15 từ mới Ngày 4 và thử chuyển các tính từ gặp được sang trạng từ đuôi -ly.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 4
@@ -720,58 +987,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d04_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 4",
-          "detail": "Ghi nhớ 5 trạng từ siêu tần suất (promptly, significantly, temporarily, frequently, approximately).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 4
-          }
-        },
-        {
-          "id": "d04_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Trạng từ & Bẫy tính từ đuôi -ly",
-          "detail": "Học 3 vị trí chuẩn của Trạng từ và thuộc lòng 5 tính từ đuôi -ly hay gài bẫy nhất.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Trạng từ (Adverb) — Bổ nghĩa & Bẫy -ly kinh điển",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 4
           }
         },
         {
-          "id": "d04_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Trạng từ & Đồng nghĩa",
-          "detail": "Thực hành 5 câu quiz kiểm tra mẹo kẹp giữa trợ động từ và bẫy tính từ đuôi -ly.",
+          "id": "d04_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Âm yếu (Weak Forms) & Từ chức năng bị lướt",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 02 (Chép câu 0.85x · phân biệt từ nhấn & từ lướt)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 4
+          }
+        },
+        {
+          "id": "d04_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 04 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t04",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d04_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 02 (Chép câu 0.85x · phân biệt từ nhấn & từ lướt))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 2,
+            "part": "part1",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d04_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 4
           }
         },
         {
-          "id": "d04_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 1 Test 02 (tốc độ 0.85x)",
-          "detail": "Chép đầy đủ 6 tranh Part 1 Test 02, đối chiếu từng từ và đọc nhại theo audio.",
-          "min": 45,
+          "id": "d04_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
             "part": "part1",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d04_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & tổng hợp 4 từ loại N–V–Adj–Adv",
-          "detail": "Vẽ nhanh sơ đồ 4 từ loại đã học trong 4 ngày qua và nhẩm lại 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Âm yếu (Weak Forms) & Từ chức năng bị lướt",
+        "summary": "Nhận biết cách người bản xứ đọc lướt các từ chức năng (a, an, the, of, to, for, are) để tập trung năng lượng bắt từ mang nghĩa chính.",
+        "points": [
+          "Trong câu tiếng Anh, từ mang nghĩa (danh từ, động từ, tính từ, trạng từ) được đọc TO và RÕ; từ chức năng (a, the, of, to, at, is, are) bị đọc rất nhỏ và lướt thành âm /ə/ (schwa).",
+          "Ví dụ: 'a cup of coffee' nghe như /ə kʌp əv ˈkɒfi/, 'going to the office' nghe như /ˈɡoʊɪŋ tə ði ˈɒfɪs/.",
+          "Đừng hoảng khi không nghe rõ từng chữ 'a/the/of' — hãy dùng ngữ pháp kết hợp từ khóa chính để khôi phục câu."
+        ],
+        "soundTrap": "Bẫy nghe 'for' (/fər/) nhầm thành 'four' (/fɔːr/), hoặc nghe 'to' (/tə/) nhầm thành 'two' (/tuː/) khi không chú ý trọng âm câu.",
+        "practiceGuide": "Bước 1: Mở Part 1 Test 02 chế độ Chép câu ở 0.85x. Bước 2: Chép các từ khóa nhấn mạnh trước, sau đó điền các từ chức năng (a/the/of/to). Bước 3: Kiểm tra lại script xem từ nào bị đọc lướt. Bước 4: Shadowing 1.0x giữ đúng nhịp mạnh-nhẹ."
+      }
     },
     {
       "day": 5,
@@ -833,7 +1134,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "himself"
           },
           "ans": "D",
-          "expl": "Cụm 'by + đại từ phản thân' mang nghĩa 'tự mình làm'. Chủ ngữ là Mr. Lopez (nam) → chọn 'himself'."
+          "expl": "Cụm 'by + đại từ phản thân' mang nghĩa 'tự mình làm'. Chủ ngữ là Mr. Lopez (nam) → chọn 'himself'.",
+          "skill": "grammar"
         },
         {
           "q": "The logistics firm recently expanded ___ delivery network across northern Vietnam.",
@@ -844,7 +1146,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "they"
           },
           "ans": "B",
-          "expl": "Trước cụm danh từ 'delivery network' cần Tính từ sở hữu. Chủ ngữ 'The logistics firm' là số ít (vật/tổ chức) → chọn 'its'."
+          "expl": "Trước cụm danh từ 'delivery network' cần Tính từ sở hữu. Chủ ngữ 'The logistics firm' là số ít (vật/tổ chức) → chọn 'its'.",
+          "skill": "grammar"
         },
         {
           "q": "Our branch exceeded its quarterly sales target, while the southern branch fell short of ___.",
@@ -855,7 +1158,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "themselves"
           },
           "ans": "C",
-          "expl": "Sau giới từ 'of' không có danh từ theo sau, cần Đại từ sở hữu thay cho 'their target' → chọn 'theirs'."
+          "expl": "Sau giới từ 'of' không có danh từ theo sau, cần Đại từ sở hữu thay cho 'their target' → chọn 'theirs'.",
+          "skill": "grammar"
         },
         {
           "q": "All employees must inform their ___ at least two weeks before requesting vacation days.",
@@ -866,7 +1170,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "patron"
           },
           "ans": "A",
-          "expl": "Nghĩa câu: thông báo cho cấp trên (supervisor = manager / team leader) trước khi xin nghỉ phép."
+          "expl": "Nghĩa câu: thông báo cho cấp trên (supervisor = manager / team leader) trước khi xin nghỉ phép.",
+          "skill": "grammar"
         },
         {
           "q": "Which word is a synonym for 'coworker'?",
@@ -877,16 +1182,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "schedule"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: colleague = coworker / associate (đồng nghiệp)."
+          "expl": "Cặp đồng nghĩa hôm nay: colleague = coworker / associate (đồng nghiệp).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Từ nào sau đây có đuôi -ed được phát âm là /ɪd/ (tạo thêm 1 âm tiết rõ ràng khi nghe)?",
+          "opts": {
+            "A": "parked",
+            "B": "stacked",
+            "C": "folded",
+            "D": "arranged"
+          },
+          "ans": "C",
+          "expl": "'fold' kết thúc bằng âm /d/ nên 'folded' đọc là /ˈfoʊl.dɪd/. 'parked', 'stacked' đọc /t/; 'arranged' đọc /d/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Câu nào sau đây mô tả đúng trạng thái 'các hộp đang được xếp chồng sẵn trên sàn' trong Part 1?",
+          "opts": {
+            "A": "Boxes are stacked on the floor.",
+            "B": "Boxes are stacking on the floor.",
+            "C": "A box is walking on the floor.",
+            "D": "Boxes are folding on the floor."
+          },
+          "ans": "A",
+          "expl": "Đồ vật (Boxes) không tự làm hành động được, phải dùng bị động trạng thái 'are stacked' (được xếp chồng).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong cụm 'closed door', tại sao người học dễ không nghe thấy âm /d/ cuối từ 'closed'?",
+          "opts": {
+            "A": "Vì từ 'closed' không có âm cuối.",
+            "B": "Vì âm /d/ cuối 'closed' gặp âm /d/ đầu 'door' nên bị đồng hóa/nuốt bớt.",
+            "C": "Vì 'closed' luôn đọc là /ɪd/.",
+            "D": "Vì băng TOEIC bỏ qua tính từ."
+          },
+          "ans": "B",
+          "expl": "Khi hai phụ âm giống nhau đứng cạnh nhau (/d/ + /d/), người bản xứ chỉ bật 1 lần thay vì đọc 2 âm /d/ tách biệt.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d05_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 5",
-          "detail": "Học 15 từ mới Ngày 5 — chạm mốc 75 từ vựng ETS 2027 đầu tiên!",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 5
@@ -894,58 +1236,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d05_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 5",
-          "detail": "Thuộc 5 danh từ công sở cốt lõi (colleague, client, headquarters, supervisor, schedule).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 5
-          }
-        },
-        {
-          "id": "d05_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Bảng 5 cột Đại từ & Phản thân",
-          "detail": "Phân biệt rõ Tính từ sở hữu (his/their/its) vs Đại từ sở hữu (hers/theirs) và cụm 'by oneself'.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Đại từ (Pronouns) — 5 cột dễ ăn điểm nhất Part 5",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 5
           }
         },
         {
-          "id": "d05_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Đại từ & Đồng nghĩa",
-          "detail": "Giải nhanh 5 câu Đại từ theo mẹo nhìn từ đứng trước/sau chỗ trống.",
+          "id": "d05_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Âm đuôi -ed & Phân biệt trạng thái tĩnh Part 1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 03 (Đục lỗ 0.85x · bắt đuôi -ed)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 5
+          }
+        },
+        {
+          "id": "d05_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 05 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t05",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d05_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 03 (Đục lỗ 0.85x · bắt đuôi -ed))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 3,
+            "part": "part1",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d05_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 5
           }
         },
         {
-          "id": "d05_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 1 Test 03 (chậm 0.85x)",
-          "detail": "Luyện nghe đục lỗ 6 bức tranh Part 1 Test 03, chú ý đại từ chủ ngữ (He / She / They / Some people).",
-          "min": 45,
+          "id": "d05_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
             "part": "part1",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d05_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự kẻ nháp nhanh bảng 5 cột Đại từ (I–me–my–mine–myself) và ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Âm đuôi -ed & Phân biệt trạng thái tĩnh Part 1",
+        "summary": "Luyện tai phân biệt 3 cách đọc đuôi -ed (/t/, /d/, /ɪd/) để nghe chuẩn các tính từ/phân từ tả trạng thái đồ vật trong Part 1.",
+        "points": [
+          "Đuôi -ed đọc là /ɪd/ sau âm /t/ hoặc /d/ (printed, folded, crowded, parked? Không — parked kết thúc bằng /k/ nên đọc /t/!).",
+          "Đuôi -ed đọc là /t/ sau âm vô thanh (parked, stacked, placed, attached); đọc là /d/ sau âm hữu thanh (opened, closed, arranged, displayed).",
+          "Trong Part 1, cấu trúc 'is/are + V-ed' mô tả trạng thái sẵn có của đồ vật: 'Cars are parked along the street', 'Goods are displayed on shelves'."
+        ],
+        "soundTrap": "Bẫy nuốt âm /t/ hoặc /d/ của đuôi -ed khi đứng trước phụ âm khác: 'parked cars' (/pɑːrk(t) kɑːrz/) rất dễ nghe thành 'park cars'.",
+        "practiceGuide": "Bước 1: Mở Part 1 Test 03 chế độ Đục lỗ ở 0.85x. Bước 2: Tập trung bắt các động từ/tính từ có đuôi -ed. Bước 3: Phân loại các từ nghe được vào 3 nhóm /t/, /d/, /ɪd/. Bước 4: Shadowing 0.85x → 1.0x bật rõ âm cuối -ed."
+      }
     },
     {
       "day": 6,
@@ -1007,7 +1383,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "operating"
           },
           "ans": "B",
-          "expl": "'every twenty minutes' diễn tả lịch trình lặp lại đều đặn → dùng Hiện tại đơn. Chủ ngữ 'The shuttle bus' số ít → 'operates'."
+          "expl": "'every twenty minutes' diễn tả lịch trình lặp lại đều đặn → dùng Hiện tại đơn. Chủ ngữ 'The shuttle bus' số ít → 'operates'.",
+          "skill": "grammar"
         },
         {
           "q": "Our engineering team is ___ developing a mobile app to streamline customer orders.",
@@ -1018,7 +1395,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "ago"
           },
           "ans": "A",
-          "expl": "Thì Hiện tại tiếp diễn 'is ___ developing' đi với dấu hiệu thời gian 'currently' (= at present / at the moment)."
+          "expl": "Thì Hiện tại tiếp diễn 'is ___ developing' đi với dấu hiệu thời gian 'currently' (= at present / at the moment).",
+          "skill": "grammar"
         },
         {
           "q": "The deluxe tour package ___ hotel accommodation, daily breakfast, and airport transfers.",
@@ -1029,7 +1407,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "including"
           },
           "ans": "C",
-          "expl": "'include' là động từ trạng thái (không chia tiếp diễn) và chủ ngữ số ít 'The deluxe tour package' → chọn 'includes'."
+          "expl": "'include' là động từ trạng thái (không chia tiếp diễn) và chủ ngữ số ít 'The deluxe tour package' → chọn 'includes'.",
+          "skill": "grammar"
         },
         {
           "q": "Workers ___ the second-floor conference hall at the moment, so please use Room 304.",
@@ -1040,7 +1419,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "renovated"
           },
           "ans": "C",
-          "expl": "Có dấu hiệu 'at the moment' diễn tả hành động đang diễn ra → Hiện tại tiếp diễn 'are renovating'."
+          "expl": "Có dấu hiệu 'at the moment' diễn tả hành động đang diễn ra → Hiện tại tiếp diễn 'are renovating'.",
+          "skill": "grammar"
         },
         {
           "q": "In a brochure, 'refurbish the main auditorium' is closest in meaning to ___.",
@@ -1051,16 +1431,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "purchase the main auditorium"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: renovate = remodel / refurbish (cải tạo, tu sửa)."
+          "expl": "Cặp đồng nghĩa hôm nay: renovate = remodel / refurbish (cải tạo, tu sửa).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Bạn nghe băng đọc câu mở đầu: 'The women are examining some merchandise.' Ảnh nào KHỚP với chủ ngữ này?",
+          "opts": {
+            "A": "Ảnh chỉ có 1 người phụ nữ đứng một mình.",
+            "B": "Ảnh có 2 người phụ nữ trở lên đang xem hàng hóa.",
+            "C": "Ảnh cửa hàng trống không có người.",
+            "D": "Ảnh 2 người đàn ông đang lái xe."
+          },
+          "ans": "B",
+          "expl": "'The women' (/ˈwɪm.ɪn/) + 'are' chỉ số nhiều (từ 2 phụ nữ trở lên).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong ảnh Part 1 là một phòng họp trống không có ai. Câu nào sau đây có thể là đáp án ĐÚNG?",
+          "opts": {
+            "A": "Some people are attending a meeting.",
+            "B": "A woman is wiping the whiteboard.",
+            "C": "Chairs have been arranged around a conference table.",
+            "D": "A man is turning on a projector."
+          },
+          "ans": "C",
+          "expl": "Ảnh không có người nên loại A, B, D. Câu C dùng 'have been arranged' mô tả trạng thái ghế đã được xếp sẵn quanh bàn.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi nghe phân biệt 'a woman' và 'women', dấu hiệu âm thanh rõ nhất là gì?",
+          "opts": {
+            "A": "Nguyên âm đầu tiên: 'woman' đọc /ʊ/ (u ngắn), 'women' đọc /ɪ/ (i ngắn), kèm động từ is vs are.",
+            "B": "Cả hai từ đọc giống hệt nhau 100%.",
+            "C": "'women' luôn có âm /s/ ở cuối.",
+            "D": "'woman' đọc dài gấp đôi 'women'."
+          },
+          "ans": "A",
+          "expl": "'woman' (/ˈwʊm.ən/) đi với 'is', còn 'women' (/ˈwɪm.ɪn/) đi với 'are' — kết hợp cả nguyên âm và động từ to-be sẽ không bao giờ nhầm.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d06_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 6",
-          "detail": "Học 15 từ mới Ngày 6 và đọc to câu ví dụ để quen ngữ điệu câu hiện tại.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 6
@@ -1068,58 +1485,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d06_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 6",
-          "detail": "Ghi nhớ 5 cặp (currently, annually, include, operate, renovate) rất hay gặp trong email/thông báo.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 6
-          }
-        },
-        {
-          "id": "d06_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Hiện tại đơn & Hiện tại tiếp diễn",
-          "detail": "So sánh dấu hiệu nhận biết 2 thì và ghi nhớ nhóm động từ trạng thái không chia -ing.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Thì Hiện tại đơn & Hiện tại tiếp diễn",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 6
           }
         },
         {
-          "id": "d06_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Thì Hiện tại & Đồng nghĩa",
-          "detail": "Hoàn thành 5 câu quiz phân biệt dấu hiệu 'every...', 'currently', và động từ trạng thái.",
+          "id": "d06_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Phân biệt tranh tả Người (V-ing) vs Tả Vật (is/are + V3)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 03 (Chép câu 0.85x · is/are V-ing)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 6
+          }
+        },
+        {
+          "id": "d06_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 06 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t06",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d06_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 03 (Chép câu 0.85x · is/are V-ing))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 3,
+            "part": "part1",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d06_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 6
           }
         },
         {
-          "id": "d06_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 1 Test 03 (tốc độ 0.85x)",
-          "detail": "Chép từng câu tả tranh Part 1 Test 03, kiểm tra xem mình có nghe sót trợ động từ 'is/are' không.",
-          "min": 45,
+          "id": "d06_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
             "part": "part1",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d06_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự đặt 2 câu: 1 câu Hiện tại đơn (every week) và 1 câu Hiện tại tiếp diễn (currently).",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Phân biệt tranh tả Người (V-ing) vs Tả Vật (is/are + V3)",
+        "summary": "Nắm vững quy tắc vàng nhận diện nhanh cấu trúc thì Hiện tại tiếp diễn chủ động (tả người) và trạng thái tĩnh (tả vật) trong Part 1.",
+        "points": [
+          "Tranh có người: 80% đáp án đúng dùng 'S + is/are + V-ing' (A man is typing on a laptop / Two people are shaking hands).",
+          "Tranh không có người (chỉ có cảnh/đồ vật): 100% loại bỏ câu có chủ ngữ chỉ người (A man, A woman, Some people, They).",
+          "Nghe kỹ chủ ngữ đầu câu trong 1 giây đầu tiên — nếu ảnh là 1 người đàn ông mà băng đọc 'The women are...' thì loại ngay lập tức!"
+        ],
+        "soundTrap": "Bẫy 'man' (/mæn/) vs 'men' (/men/) và 'woman' (/ˈwʊm.ən/) vs 'women' (/ˈwɪm.ɪn/) — chỉ khác nguyên âm nhưng quyết định số ít hay số nhiều.",
+        "practiceGuide": "Bước 1: Mở Part 1 Test 03 chế độ Chép câu ở 0.85x. Bước 2: Nghe và ghi nhanh Chủ ngữ + Động từ của từng câu. Bước 3: Tự kiểm tra xem câu đó dùng tả người hay tả vật. Bước 4: Shadowing 1.0x chú ý phát âm chuẩn woman/women."
+      }
     },
     {
       "day": 7,
@@ -1181,7 +1632,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "launching"
           },
           "ans": "B",
-          "expl": "Dấu hiệu quá khứ rõ ràng 'Last quarter' (quý trước) → chia Quá khứ đơn 'launched'."
+          "expl": "Dấu hiệu quá khứ rõ ràng 'Last quarter' (quý trước) → chia Quá khứ đơn 'launched'.",
+          "skill": "grammar"
         },
         {
           "q": "The HR department will email the updated handbook as soon as the director ___ it.",
@@ -1192,7 +1644,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "approving"
           },
           "ans": "C",
-          "expl": "Quy tắc mệnh đề thời gian: sau 'as soon as' nói về tương lai phải dùng Hiện tại đơn (the director → approves), không dùng 'will approve'."
+          "expl": "Quy tắc mệnh đề thời gian: sau 'as soon as' nói về tương lai phải dùng Hiện tại đơn (the director → approves), không dùng 'will approve'.",
+          "skill": "grammar"
         },
         {
           "q": "Due to bad weather, the airline ___ Flight 402 until 6:00 P.M. tomorrow.",
@@ -1203,7 +1656,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "operated"
           },
           "ans": "A",
-          "expl": "Ngữ cảnh thời tiết xấu khiến chuyến bay bị hoãn → 'postponed' (= delayed / put off)."
+          "expl": "Ngữ cảnh thời tiết xấu khiến chuyến bay bị hoãn → 'postponed' (= delayed / put off).",
+          "skill": "grammar"
         },
         {
           "q": "All staff are encouraged to prepare questions for the ___ town hall meeting next Tuesday.",
@@ -1214,7 +1668,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "annually"
           },
           "ans": "B",
-          "expl": "Cuộc họp vào thứ Ba tới → tính từ 'upcoming' (= forthcoming / approaching: sắp tới)."
+          "expl": "Cuộc họp vào thứ Ba tới → tính từ 'upcoming' (= forthcoming / approaching: sắp tới).",
+          "skill": "grammar"
         },
         {
           "q": "What does 'Your coupon will run out on May 1' mean?",
@@ -1225,16 +1680,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Your coupon will confirm on May 1."
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: expire = run out / end (hết hạn)."
+          "expl": "Cặp đồng nghĩa hôm nay: expire = run out / end (hết hạn).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'When did the new manager start working here?' Đáp án nào ĐÚNG về thì và nghĩa?",
+          "opts": {
+            "A": "Next Monday morning.",
+            "B": "About two weeks ago.",
+            "C": "In the main office.",
+            "D": "Yes, he is very friendly."
+          },
+          "ans": "B",
+          "expl": "Câu hỏi dùng 'When did...' (quá khứ đơn) nên đáp án phải chỉ mốc thời gian trong quá khứ: 'About two weeks ago' (khoảng 2 tuần trước). Loại A (tương lai), C (nơi chốn), D (Yes/No).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong băng Part 2 giọng Mỹ, cụm 'Did you finish the report?' thường phát âm nối 'Did you' như thế nào?",
+          "opts": {
+            "A": "/ˈdɪ.dʒə/ hoặc /ˈdɪ.dʒu/",
+            "B": "/daɪ juː/",
+            "C": "/duː juː/",
+            "D": "/dʌz juː/"
+          },
+          "ans": "A",
+          "expl": "Âm /d/ cuối 'did' gặp âm /j/ đầu 'you' biến đổi thành âm /dʒ/ (/ˈdɪ.dʒə/) — hiện tượng đồng hóa âm cực phổ biến.",
+          "skill": "listening"
+        },
+        {
+          "q": "Tại sao 2 giây đầu tiên của mỗi câu hỏi Part 2 lại quan trọng nhất?",
+          "opts": {
+            "A": "Vì đáp án luôn nằm ở 2 giây đầu.",
+            "B": "Vì từ để hỏi (Wh-) hoặc trợ động từ (Did/Will/Have) nằm ngay đầu câu, quyết định loại thông tin cần trả lời.",
+            "C": "Vì 2 giây sau băng không đọc nữa.",
+            "D": "Vì phần cuối câu hỏi luôn là bẫy."
+          },
+          "ans": "B",
+          "expl": "Nắm được từ để hỏi và thì ở đầu câu giúp bạn định hướng ngay loại đáp án đúng và loại nhanh 1-2 đáp án nhiễu.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d07_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 7",
-          "detail": "Học 15 từ mới Ngày 7, chú ý dạng quá khứ V2 của các động từ bất quy tắc nếu có.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 7
@@ -1242,58 +1734,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d07_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 7",
-          "detail": "Học thuộc 5 cặp gắn với thời gian (postpone, launch, previously, upcoming, expire).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 7
-          }
-        },
-        {
-          "id": "d07_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Quá khứ đơn, Tương lai đơn & Bẫy 'as soon as'",
-          "detail": "Ghi nhớ bảng từ khóa thời gian Quá khứ vs Tương lai và quy tắc không dùng 'will' sau when/before/after.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Thì Quá khứ đơn (Past Simple) & Tương lai đơn (Future Simple)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 7
           }
         },
         {
-          "id": "d07_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Thì Quá khứ / Tương lai",
-          "detail": "Làm trọn 5 câu quiz, chú ý bẫy mệnh đề thời gian tương lai.",
+          "id": "d07_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Chạm ngõ Part 2 — Bắt 3 từ đầu tiên & Mốc thời gian",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 01 (Đục lỗ 0.85x · 12 câu đầu)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 7
+          }
+        },
+        {
+          "id": "d07_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 07 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t07",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d07_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 01 (Đục lỗ 0.85x · 12 câu đầu))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 1,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d07_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 7
           }
         },
         {
-          "id": "d07_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 01 (chậm 0.85x · 12 câu đầu)",
-          "detail": "Chuyển sang làm quen Part 2 ở chế độ đục lỗ, nghe rõ trợ động từ did / will để bắt mốc thời gian.",
-          "min": 45,
+          "id": "d07_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d07_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai tuần 1 & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Nhìn lại hành trình 7 ngày đầu tiên, ôn lại 5 cặp đồng nghĩa và bẫy 'as soon as + Hiện tại đơn'.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Chạm ngõ Part 2 — Bắt 3 từ đầu tiên & Mốc thời gian",
+        "summary": "Làm quen cấu trúc Hỏi – Đáp ngắn của Part 2 và luyện phản xạ bắt 3 từ đầu tiên (từ để hỏi + trợ động từ) cùng thì Quá khứ/Tương lai.",
+        "points": [
+          "Part 2 không có chữ in trên đề — bạn phải tập trung 100% vào 2 giây đầu của câu hỏi để bắt Từ để hỏi (Who, When, Where, What, Why, How) hoặc Trợ động từ (Do, Did, Will, Have, Is).",
+          "Phân biệt thì của câu hỏi qua trợ động từ: 'Did you...?' (quá khứ → đáp án hợp lý có yesterday, last week, already) vs 'Will you...?' (tương lai → tomorrow, next week, soon).",
+          "Quy tắc loại trừ nhanh: nếu không chắc đáp án đúng, hãy loại các đáp án sai rõ ràng (ví dụ hỏi When mà trả lời tên người)."
+        ],
+        "soundTrap": "Bẫy trợ động từ bị đọc lướt: 'Did you' thường đọc nối thành /ˈdɪ.dʒə/ hoặc /ˈdɪ.dʒu/; 'Will you' đọc nhanh thành /ˈwɪl.jə/.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 01 chế độ Đục lỗ ở 0.85x (12 câu đầu). Bước 2: Nghe câu hỏi, bấm dừng 2 giây đoán xem đáp án cần thông tin gì (Người/Nơi/Thời gian). Bước 3: Nghe 3 đáp án A-B-C và điền chỗ trống. Bước 4: Shadowing cả câu hỏi và đáp án đúng."
+      }
     },
     {
       "day": 8,
@@ -1355,7 +1881,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "will develop"
           },
           "ans": "B",
-          "expl": "Cụm 'Over the past five years' (trong suốt 5 năm qua) là dấu hiệu chuẩn của Hiện tại hoàn thành → 'has developed'."
+          "expl": "Cụm 'Over the past five years' (trong suốt 5 năm qua) là dấu hiệu chuẩn của Hiện tại hoàn thành → 'has developed'.",
+          "skill": "grammar"
         },
         {
           "q": "By the time the catering truck arrived, the organizers ___ setting up the tables.",
@@ -1366,7 +1893,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "will finish"
           },
           "ans": "C",
-          "expl": "Có 2 hành động quá khứ nối bằng 'By the time + V2 (arrived)'. Việc hoàn tất kê bàn xảy ra trước → Quá khứ hoàn thành 'had finished'."
+          "expl": "Có 2 hành động quá khứ nối bằng 'By the time + V2 (arrived)'. Việc hoàn tất kê bàn xảy ra trước → Quá khứ hoàn thành 'had finished'.",
+          "skill": "grammar"
         },
         {
           "q": "Mr. Tanaka ___ as the chief financial officer since the company opened in 2021.",
@@ -1377,7 +1905,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "is serving"
           },
           "ans": "C",
-          "expl": "'since + mốc thời gian / mệnh đề quá khứ' luôn kéo mệnh đề chính về Hiện tại hoàn thành → 'has served'."
+          "expl": "'since + mốc thời gian / mệnh đề quá khứ' luôn kéo mệnh đề chính về Hiện tại hoàn thành → 'has served'.",
+          "skill": "grammar"
         },
         {
           "q": "The legal team had to ___ the terms of the lease before both parties signed it.",
@@ -1388,7 +1917,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "expire"
           },
           "ans": "A",
-          "expl": "Ngữ cảnh chỉnh sửa điều khoản hợp đồng trước khi ký → 'revise' (= modify / amend)."
+          "expl": "Ngữ cảnh chỉnh sửa điều khoản hợp đồng trước khi ký → 'revise' (= modify / amend).",
+          "skill": "grammar"
         },
         {
           "q": "Which word is closest in meaning to 'found a company'?",
@@ -1399,16 +1929,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "postpone a company"
           },
           "ans": "C",
-          "expl": "Cặp đồng nghĩa hôm nay: establish = found / set up (thành lập)."
+          "expl": "Cặp đồng nghĩa hôm nay: establish = found / set up (thành lập).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Have you reviewed the quarterly budget yet?' Đáp án nào tự nhiên và ĐÚNG nhất?",
+          "opts": {
+            "A": "Not yet, I'll look at it this afternoon.",
+            "B": "In the accounting department.",
+            "C": "Ms. Kim is the director.",
+            "D": "Because it was raining."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi 'Have you ... yet?' (Bạn đã làm ... chưa?) rất hay đi với đáp án 'Not yet' (Chưa, chiều nay tôi sẽ xem).",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi băng đọc nhanh 'Has he sent the email?', âm 'Has he' thường nghe giống âm nào?",
+          "opts": {
+            "A": "/ˈhæ.zi/ (âm /h/ của 'he' bị nuốt)",
+            "B": "/hæz hiː/ tách rời rất chậm",
+            "C": "/ɪz ʃiː/",
+            "D": "/hæd ʃiː/"
+          },
+          "ans": "A",
+          "expl": "Trong giao tiếp tự nhiên, âm /h/ ở đầu các đại từ 'he/him/his/her' thường bị nuốt khi đứng sau phụ âm, nên 'has he' nối thành /ˈhæ.zi/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'How long have you lived in Singapore?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "For about five years.",
+            "B": "By subway.",
+            "C": "Next Tuesday.",
+            "D": "Yes, I live there."
+          },
+          "ans": "A",
+          "expl": "'How long have you...?' hỏi khoảng thời gian → đáp án chuẩn dùng 'For + khoảng thời gian' hoặc 'Since + mốc thời gian'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d08_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 8",
-          "detail": "Học 15 từ mới Ngày 8, đặc biệt nhớ dạng V3 của các động từ mới gặp.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 8
@@ -1416,58 +1983,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d08_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 8",
-          "detail": "Thuộc 5 động từ phát triển doanh nghiệp (accomplish, expand, revise, establish, decline).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 8
-          }
-        },
-        {
-          "id": "d08_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Hiện tại hoàn thành & Quá khứ hoàn thành",
-          "detail": "Ghi nhớ bẫy 'over the past...' và cách ghép 'By the time + V2, S + had + V3'.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Hiện tại hoàn thành (Present Perfect) & Quá khứ hoàn thành (Past Perfect)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 8
           }
         },
         {
-          "id": "d08_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Thì Hoàn thành & Đồng nghĩa",
-          "detail": "Giải 5 câu quiz phân biệt 'in 2021' vs 'since 2021' và 'over the past'.",
+          "id": "d08_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Dạng rút gọn 've / 's / 'd & Thì Hoàn thành trong Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 01 (Chép câu 0.85x · bắt dạng rút gọn)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 8
+          }
+        },
+        {
+          "id": "d08_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 08 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t08",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d08_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 01 (Chép câu 0.85x · bắt dạng rút gọn))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 1,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d08_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 8
           }
         },
         {
-          "id": "d08_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 01 (chậm 0.85x)",
-          "detail": "Chép câu hỏi-đáp Part 2 Test 01, chú ý dạng rút gọn 'I've / She's / We've + V3' rất hay nuốt âm.",
-          "min": 45,
+          "id": "d08_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d08_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Ôn nhanh 6 thì đã học (Ngày 6–8) và nhẩm lại 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Dạng rút gọn 've / 's / 'd & Thì Hoàn thành trong Part 2",
+        "summary": "Nhận diện nhanh các dạng viết tắt/đọc rút gọn của trợ động từ hoàn thành (Have you, Has she, I've, It's been) khi nghe Part 2.",
+        "points": [
+          "Câu hỏi 'Have you + V3...?' (Bạn đã làm... chưa?) rất hay trả lời bằng 'Yes, I already did', 'Not yet', hoặc 'I'm still working on it'.",
+          "Trong tiếng nói tự nhiên, 'I have' đọc gọn thành 'I've' (/aɪv/), 'she has' thành 'she's' (/ʃiːz/), 'we had' thành 'we'd' (/wiːd/).",
+          "Chú ý các dấu hiệu thời gian của thì Hoàn thành khi nghe: 'since + mốc', 'for + khoảng', 'already', 'yet', 'recently'."
+        ],
+        "soundTrap": "Bẫy 'Has he' đọc nối thành /ˈhæ.zi/ (mất âm /h/ của 'he'), và 'Have you' đọc lướt thành /ˈhæv.jə/.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 01 chế độ Chép câu ở 0.85x. Bước 2: Nghe và chép đầy đủ cả câu hỏi lẫn đáp án đúng, đặc biệt chú ý các dạng rút gọn. Bước 3: Đối chiếu script sửa lỗi nghe thiếu trợ động từ. Bước 4: Shadowing 0.85x → 1.0x."
+      }
     },
     {
       "day": 9,
@@ -1529,7 +2130,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "approved"
           },
           "ans": "B",
-          "expl": "Chủ ngữ 'All reimbursement requests' (vật) không tự duyệt được, sau chỗ trống là 'by' (không có tân ngữ) → bị động sau 'must': be approved."
+          "expl": "Chủ ngữ 'All reimbursement requests' (vật) không tự duyệt được, sau chỗ trống là 'by' (không có tân ngữ) → bị động sau 'must': be approved.",
+          "skill": "grammar"
         },
         {
           "q": "Free product samples will ___ to shoppers at the store entrance throughout the weekend.",
@@ -1540,7 +2142,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "have distributed"
           },
           "ans": "C",
-          "expl": "Mẫu sản phẩm (samples) được phân phát, sau chỗ trống là giới từ 'to' → bị động tương lai: will be distributed."
+          "expl": "Mẫu sản phẩm (samples) được phân phát, sau chỗ trống là giới từ 'to' → bị động tương lai: will be distributed.",
+          "skill": "grammar"
         },
         {
           "q": "In a Part 1 photo of an EMPTY dining room with neatly set tables, which statement is CORRECT?",
@@ -1551,7 +2154,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Waiters are arranging the chairs."
           },
           "ans": "C",
-          "expl": "Tranh phòng ăn TRỐNG (không có người) → loại ngay A, B (có 'being') và D (có 'Waiters'). C dùng 'have been set' tả trạng thái bàn đã được bày sẵn."
+          "expl": "Tranh phòng ăn TRỐNG (không có người) → loại ngay A, B (có 'being') và D (có 'Waiters'). C dùng 'have been set' tả trạng thái bàn đã được bày sẵn.",
+          "skill": "grammar"
         },
         {
           "q": "The downtown branch will ___ to a larger building on Nguyen Hue Street next quarter.",
@@ -1562,7 +2166,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "expire"
           },
           "ans": "A",
-          "expl": "Ngữ cảnh chuyển chi nhánh sang tòa nhà lớn hơn → 'relocate' (= move / transfer)."
+          "expl": "Ngữ cảnh chuyển chi nhánh sang tòa nhà lớn hơn → 'relocate' (= move / transfer).",
+          "skill": "grammar"
         },
         {
           "q": "Which phrase means the same as 'call off the seminar'?",
@@ -1573,16 +2178,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "inspect the seminar"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: cancel = call off / revoke (hủy bỏ)."
+          "expl": "Cặp đồng nghĩa hôm nay: cancel = call off / revoke (hủy bỏ).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Ảnh Part 1 là một phòng ăn trống KHÔNG CÓ NGƯỜI, trên bàn đã bày sẵn đĩa và ly. Câu nào chắc chắn SAI?",
+          "opts": {
+            "A": "The tables have been set for a meal.",
+            "B": "Plates and glasses are arranged on the tables.",
+            "C": "The tables are being set by a server.",
+            "D": "There are several empty chairs around the tables."
+          },
+          "ans": "C",
+          "expl": "Câu C có 'are being set' (đang được bày biện) → bắt buộc phải có người đang bày trong ảnh. Ảnh trống không có người nên C sai 100%.",
+          "skill": "listening"
+        },
+        {
+          "q": "Bạn nghe băng đọc: 'A tree has been planted near the entrance.' Câu này mô tả cảnh gì?",
+          "opts": {
+            "A": "Một người làm vườn đang đào hố trồng cây.",
+            "B": "Một cái cây đã được trồng sẵn gần lối vào (không cần thấy người).",
+            "C": "Cái cây đang bị chặt hạ.",
+            "D": "Nhiều người đang tưới cây."
+          },
+          "ans": "B",
+          "expl": "'has been planted' là bị động hoàn thành diễn tả trạng thái kết quả đã có sẵn, không cần có người đang thao tác.",
+          "skill": "listening"
+        },
+        {
+          "q": "Về mặt phát âm, làm sao để phân biệt nhanh 'is being V3' và 'has been V3' khi nghe?",
+          "opts": {
+            "A": "'being' có 2 âm tiết /ˈbiː.ɪŋ/ đi sau is/are; 'been' chỉ có 1 âm tiết /bɪn/ đi sau has/have.",
+            "B": "Cả hai đọc giống nhau hoàn toàn.",
+            "C": "'been' luôn đọc dài hơn 'being'.",
+            "D": "'being' không bao giờ xuất hiện trong Part 1."
+          },
+          "ans": "A",
+          "expl": "'being' (/ˈbiː.ɪŋ/) có 2 âm tiết rõ ràng và đi sau 'is/are', còn 'been' (/bɪn/) 1 âm tiết ngắn đi sau 'has/have'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d09_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 9",
-          "detail": "Học 15 từ mới Ngày 9, tập chuyển các ngoại động từ sang dạng bị động 'be + V3'.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 9
@@ -1590,58 +2232,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d09_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 9",
-          "detail": "Học thuộc 5 động từ hay dùng ở thể bị động (inspect, distribute, relocate, cancel, replace).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 9
-          }
-        },
-        {
-          "id": "d09_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Câu Bị động & Bẫy 'being' Part 1",
-          "detail": "Nắm mẹo nhìn sau chỗ trống (có/không có tân ngữ) và quy tắc loại 'being' ở tranh không người.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Câu Bị động (be + V3/ed) — Part 5 & Part 1",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 9
           }
         },
         {
-          "id": "d09_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Câu Bị động & Đồng nghĩa",
-          "detail": "Thực hành 5 câu quiz kết hợp Part 5 bị động và bẫy tranh trống Part 1.",
+          "id": "d09_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bẫy Bị động 'is being V3' vs 'has been V3' trong Part 1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 04 (Đục lỗ 0.85x · săn bẫy being vs been)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 9
+          }
+        },
+        {
+          "id": "d09_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 09 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t09",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d09_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 04 (Đục lỗ 0.85x · săn bẫy being vs been))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part1",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d09_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 9
           }
         },
         {
-          "id": "d09_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 1 Test 04 (chậm 0.85x)",
-          "detail": "Nghe đục lỗ 6 tranh Part 1 Test 04, chú ý các câu bị động 'is being V3' và 'has been V3'.",
-          "min": 45,
+          "id": "d09_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
             "part": "part1",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d09_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự nhắc lại quy tắc loại 'being' trong Part 1 và ôn 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bẫy Bị động 'is being V3' vs 'has been V3' trong Part 1",
+        "summary": "Khắc chế 100% bẫy kinh điển nhất của Part 1: phân biệt câu bị động đang diễn ra (bắt buộc có người tác động) với câu bị động trạng thái (không cần có người).",
+        "points": [
+          "Công thức 'is/are + BEING + V3' = ĐANG ĐƯỢC LÀM bởi ai đó → Trong ảnh BẮT BUỘC phải thấy người đang thực hiện hành động đó!",
+          "Nếu ảnh KHÔNG CÓ NGƯỜI (chỉ có bàn ghế, đường phố, tòa nhà) mà băng đọc có chữ 'BEING' → LOẠI NGAY 100%!",
+          "Ngược lại, 'has/have been + V3' hoặc 'is/are + V3' (không có being) diễn tả trạng thái đã hoàn tất, dùng tốt cho cả ảnh không có người (Ví dụ: 'The chairs have been stacked')."
+        ],
+        "soundTrap": "Bẫy nghe 'being' (/ˈbiː.ɪŋ/) nhầm với 'been' (/bɪn/ hoặc /biːn/): 'is being cleaned' (có người đang lau) KHÁC HOÀN TOÀN 'has been cleaned' (đã được lau sạch rồi).",
+        "practiceGuide": "Bước 1: Mở Part 1 Test 04 chế độ Đục lỗ ở 0.85x. Bước 2: Mỗi khi nghe thấy 'being' hoặc 'been', dừng lại kiểm tra ảnh xem có người đang làm hay không. Bước 3: Ghi chú lại các câu bị động hay gặp. Bước 4: Shadowing 0.85x → 1.0x nhấn rõ 'being' vs 'been'."
+      }
     },
     {
       "day": 10,
@@ -1703,7 +2379,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "have been"
           },
           "ans": "B",
-          "expl": "Gạch bỏ cụm giới từ 'of recommended hotels near the convention center', chủ ngữ thật là 'The list' (số ít) → chọn 'is'."
+          "expl": "Gạch bỏ cụm giới từ 'of recommended hotels near the convention center', chủ ngữ thật là 'The list' (số ít) → chọn 'is'.",
+          "skill": "grammar"
         },
         {
           "q": "A number of international delegates ___ already registered for the summit.",
@@ -1714,7 +2391,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "was"
           },
           "ans": "B",
-          "expl": "'A number of + N số nhiều' (= nhiều đại biểu) luôn đi với động từ SỐ NHIỀU → chọn 'have'."
+          "expl": "'A number of + N số nhiều' (= nhiều đại biểu) luôn đi với động từ SỐ NHIỀU → chọn 'have'.",
+          "skill": "grammar"
         },
         {
           "q": "The number of online inquiries ___ steadily over the past three months.",
@@ -1725,7 +2403,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "grow"
           },
           "ans": "C",
-          "expl": "'The number of + N số nhiều' (= số lượng yêu cầu) chia động từ SỐ ÍT, kết hợp 'over the past three months' → 'has grown'."
+          "expl": "'The number of + N số nhiều' (= số lượng yêu cầu) chia động từ SỐ ÍT, kết hợp 'over the past three months' → 'has grown'.",
+          "skill": "grammar"
         },
         {
           "q": "Every ___ for the marketing coordinator position must submit a portfolio.",
@@ -1736,7 +2415,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "procedure"
           },
           "ans": "B",
-          "expl": "Sau 'Every' luôn là Danh từ số ít → 'applicant' (= candidate / job seeker)."
+          "expl": "Sau 'Every' luôn là Danh từ số ít → 'applicant' (= candidate / job seeker).",
+          "skill": "grammar"
         },
         {
           "q": "In a retail email, 'check the warehouse stock' is closest in meaning to ___.",
@@ -1747,16 +2427,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "check the warehouse procedure"
           },
           "ans": "C",
-          "expl": "Cặp đồng nghĩa hôm nay: inventory = stock / merchandise (hàng tồn kho)."
+          "expl": "Cặp đồng nghĩa hôm nay: inventory = stock / merchandise (hàng tồn kho).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Where are the training manuals?' Đáp án nào khớp chuẩn về số nhiều?",
+          "opts": {
+            "A": "They're in the storage closet.",
+            "B": "He's on vacation this week.",
+            "C": "It's at 3:00 P.M.",
+            "D": "Yes, I trained him."
+          },
+          "ans": "A",
+          "expl": "'the training manuals' là danh từ số nhiều → đáp án dùng đại từ 'They're' + vị trí 'in the storage closet' hoàn toàn khớp.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Is Ms. Patel leading the workshop?' Đáp án nào loại ngay vì sai đại từ?",
+          "opts": {
+            "A": "Yes, she prepared all the slides.",
+            "B": "Actually, Mr. Sato is.",
+            "C": "No, they are closed on Sundays.",
+            "D": "I think so."
+          },
+          "ans": "C",
+          "expl": "Câu hỏi về 'Ms. Patel' (1 người phụ nữ), câu C trả lời 'they are closed on Sundays' (chỉ cửa hàng/địa điểm) nên sai hoàn toàn ngữ cảnh và đại từ.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong cụm chủ ngữ dài 'The box of office supplies is...', danh từ chính quyết định đại từ thay thế là gì?",
+          "opts": {
+            "A": "The box (số ít → it)",
+            "B": "office supplies (số nhiều → they)",
+            "C": "office (nơi chốn → there)",
+            "D": "is (động từ)"
+          },
+          "ans": "A",
+          "expl": "Danh từ đứng trước giới từ 'of' (The box) là chủ ngữ chính (số ít), nên động từ chia 'is' và đại từ thay thế là 'it'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d10_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 10",
-          "detail": "Học 15 từ mới Ngày 10 — hoàn thành cột mốc 150 từ vựng ETS 2027!",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 10
@@ -1764,58 +2481,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d10_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 10",
-          "detail": "Học thuộc 5 danh từ kinh doanh (applicant, budget, procedure, feedback, inventory).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 10
-          }
-        },
-        {
-          "id": "d10_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Hòa hợp Chủ ngữ – Động từ",
-          "detail": "Thuộc lòng 4 quy tắc: N1 of N2, Each/Every, A number of vs The number of, và V-ing làm chủ ngữ.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Sự hòa hợp Chủ ngữ – Động từ (S–V Agreement)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 10
           }
         },
         {
-          "id": "d10_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Hòa hợp S–V & Đồng nghĩa",
-          "detail": "Thực hành kỹ thuật gạch bỏ cụm giới từ trên 5 câu quiz chuẩn ETS.",
+          "id": "d10_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt Chủ ngữ số ít/nhiều & Cụm danh từ dài trong Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 02 (Đục lỗ 0.85x · khớp chủ ngữ & đại từ)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 10
+          }
+        },
+        {
+          "id": "d10_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 10 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t10",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d10_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 02 (Đục lỗ 0.85x · khớp chủ ngữ & đại từ))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 2,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d10_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 10
           }
         },
         {
-          "id": "d10_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 02 (chậm 0.85x)",
-          "detail": "Nghe đục lỗ Part 2 Test 02, tập trung nghe âm -s/-es và trợ động từ is/are/has/have.",
-          "min": 45,
+          "id": "d10_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d10_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Đọc lại 4 quy tắc S–V Agreement và ôn nhanh 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bắt Chủ ngữ số ít/nhiều & Cụm danh từ dài trong Part 2",
+        "summary": "Luyện nghe chính xác chủ ngữ chính (người nói hỏi về AI hay CÁI GÌ) trong câu hỏi Part 2 để chọn đại từ thay thế (he/she/it/they) khớp ở đáp án.",
+        "points": [
+          "Trong Part 2, đáp án đúng thường thay danh từ ở câu hỏi bằng đại từ tương ứng: 'the manager' → he/she, 'the reports' → they/them, 'the printer' → it.",
+          "Nếu câu hỏi nhắc 'the new printer' (số ít) mà đáp án trả lời 'They are on the desk' (số nhiều) → rất dễ là bẫy sai đại từ!",
+          "Chú ý nghe cụm danh từ ghép (the marketing director, the shipping department) để biết câu hỏi đang nói về người hay phòng ban."
+        ],
+        "soundTrap": "Bẫy nghe nhầm đại từ 'he' vs 'she' (/hiː/ vs /ʃiː/) và 'it's' vs 'they're' khi băng đọc nhanh.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 02 chế độ Đục lỗ ở 0.85x. Bước 2: Gạch chân chủ ngữ câu hỏi và đại từ tương ứng ở đáp án đúng. Bước 3: Kiểm tra xem số ít/số nhiều có khớp nhau không. Bước 4: Shadowing 0.85x → 1.0x."
+      }
     },
     {
       "day": 11,
@@ -1877,7 +2628,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "for"
           },
           "ans": "A",
-          "expl": "Động từ 'complete' (hoàn thành) đi với hạn chót → chọn 'by' (chậm nhất là 5 giờ chiều thứ Sáu)."
+          "expl": "Động từ 'complete' (hoàn thành) đi với hạn chót → chọn 'by' (chậm nhất là 5 giờ chiều thứ Sáu).",
+          "skill": "grammar"
         },
         {
           "q": "The customer service hotline will remain open ___ 8:00 P.M. to handle holiday orders.",
@@ -1888,7 +2640,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "during"
           },
           "ans": "B",
-          "expl": "'remain open' diễn tả trạng thái kéo dài liên tục đến mốc 8 giờ tối → chọn 'until'."
+          "expl": "'remain open' diễn tả trạng thái kéo dài liên tục đến mốc 8 giờ tối → chọn 'until'.",
+          "skill": "grammar"
         },
         {
           "q": "Please silence all mobile phones ___ the keynote speaker's presentation.",
@@ -1899,7 +2652,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "since"
           },
           "ans": "C",
-          "expl": "'the keynote speaker's presentation' là một Cụm danh từ chỉ sự kiện → chọn giới từ 'during' (không chọn 'while' vì while + mệnh đề S+V)."
+          "expl": "'the keynote speaker's presentation' là một Cụm danh từ chỉ sự kiện → chọn giới từ 'during' (không chọn 'while' vì while + mệnh đề S+V).",
+          "skill": "grammar"
         },
         {
           "q": "Customers who cancel their booking ___ 48 hours of check-in will receive a full refund.",
@@ -1910,7 +2664,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "at"
           },
           "ans": "A",
-          "expl": "Nghĩa câu: hủy đặt phòng TRƯỚC 48 tiếng so với giờ nhận phòng → 'prior to' (= before / ahead of)."
+          "expl": "Nghĩa câu: hủy đặt phòng TRƯỚC 48 tiếng so với giờ nhận phòng → 'prior to' (= before / ahead of).",
+          "skill": "grammar"
         },
         {
           "q": "In an office memo, 'meet the due date' is closest in meaning to ___.",
@@ -1921,16 +2676,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "meet the inventory"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: deadline = due date / cutoff time (hạn chót)."
+          "expl": "Cặp đồng nghĩa hôm nay: deadline = due date / cutoff time (hạn chót).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'When is the final draft due?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "By five o'clock tomorrow.",
+            "B": "On the second floor.",
+            "C": "About ten pages long.",
+            "D": "Mr. Lee drafted it."
+          },
+          "ans": "A",
+          "expl": "'due' = đến hạn nộp → 'By five o'clock tomorrow' (chậm nhất là 5 giờ ngày mai) trả lời chuẩn xác cho câu hỏi When.",
+          "skill": "listening"
+        },
+        {
+          "q": "Làm sao phân biệt nhanh khi băng đọc 'fifteen' (15) và 'fifty' (50)?",
+          "opts": {
+            "A": "'fifteen' nhấn âm 2 (/fɪfˈtiːn/) và có âm /n/ cuối; 'fifty' nhấn âm 1 (/ˈfɪf.ti/) và kết thúc bằng nguyên âm ngắn.",
+            "B": "'fifty' luôn đọc dài hơn 'fifteen'.",
+            "C": "Cả hai đều nhấn âm 1.",
+            "D": "'fifteen' không có âm /t/."
+          },
+          "ans": "A",
+          "expl": "Trọng âm là chìa khóa: nhóm -TEEN nhấn âm 2 và kéo dài /iːn/, nhóm -TY nhấn âm 1 và kết thúc gọn /ti/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Câu hỏi: 'When will the conference room be available?' Đáp án nào ĐÚNG dạng mệnh đề thời gian?",
+          "opts": {
+            "A": "Right after the sales meeting ends.",
+            "B": "Yes, it's very spacious.",
+            "C": "For about twenty people.",
+            "D": "Near the elevator."
+          },
+          "ans": "A",
+          "expl": "TOEIC Part 2 rất thích trả lời câu hỏi When bằng cụm sự kiện ('Right after the sales meeting ends' — Ngay sau khi cuộc họp kinh doanh kết thúc).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d11_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 11",
-          "detail": "Học 15 từ mới Ngày 11, ghi chú các giới từ đi kèm động từ/danh từ nếu có.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 11
@@ -1938,58 +2730,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d11_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 11",
-          "detail": "Thuộc 5 từ chỉ thời gian (deadline, prior to, throughout, duration, immediately).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 11
-          }
-        },
-        {
-          "id": "d11_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Giới từ Thời gian (by/until, during/for)",
-          "detail": "Phân biệt thật kỹ 4 cặp giới từ thời gian hay ra bẫy nhất trong Part 5.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giới từ chỉ Thời gian (Prepositions of Time)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 11
           }
         },
         {
-          "id": "d11_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Giới từ Thời gian",
-          "detail": "Hoàn thành 5 câu quiz phân biệt by/until, during/while và prior to.",
+          "id": "d11_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt mốc Thời gian & Số đếm trong Part 2 (When)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 02 (Chép câu 0.85x · bắt mốc thời gian & số)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 11
+          }
+        },
+        {
+          "id": "d11_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 01 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t01",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d11_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 02 (Chép câu 0.85x · bắt mốc thời gian & số))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 2,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d11_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 11
           }
         },
         {
-          "id": "d11_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 02 (chậm 0.85x)",
-          "detail": "Chép câu hỏi-đáp Part 2 Test 02, tập trung nghe giới từ thời gian (by Friday, at noon, until next week).",
-          "min": 45,
+          "id": "d11_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d11_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự đặt 2 câu phân biệt 'by Friday' và 'until Friday', rồi ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bắt mốc Thời gian & Số đếm trong Part 2 (When)",
+        "summary": "Rèn phản xạ nghe chuẩn các cụm giới từ thời gian (by, until, in, on, at, within) và phân biệt số dễ nhầm (-teen vs -ty) trong câu hỏi When.",
+        "points": [
+          "Câu hỏi 'When' có thể trả lời bằng giờ (at 3:30), thứ/ngày (on Friday, on May 12th), khoảng thời gian (in two days, within a week), hoặc mệnh đề (as soon as I finish, right after lunch).",
+          "Phân biệt cặp số dễ nhầm khi nghe: 13 (thirTEEN — nhấn âm 2) vs 30 (THIRty — nhấn âm 1); 15 (fifTEEN) vs 50 (FIFty).",
+          "Nghe kỹ 'by Friday' (chậm nhất là thứ Sáu) khác với 'until Friday' (kéo dài liên tục đến thứ Sáu)."
+        ],
+        "soundTrap": "Bẫy âm -teen vs -ty: giọng Mỹ đọc âm /t/ trong 'thirty, forty, fifty' rất mềm giống âm /d/ (/ˈθɜːr.di/), trong khi '-teen' luôn kéo dài và nhấn mạnh âm cuối (/θɜːrˈtiːn/).",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 02 chế độ Chép câu ở 0.85x. Bước 2: Tập trung chép chính xác mọi cụm thời gian và con số. Bước 3: Tự đọc to các cặp 13/30, 14/40, 15/50. Bước 4: Shadowing 0.85x → 1.0x."
+      }
     },
     {
       "day": 12,
@@ -2051,7 +2877,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "to"
           },
           "ans": "B",
-          "expl": "Số tầng của tòa nhà luôn đi với giới từ 'on' (on the fourth floor)."
+          "expl": "Số tầng của tòa nhà luôn đi với giới từ 'on' (on the fourth floor).",
+          "skill": "grammar"
         },
         {
           "q": "The new café opened directly ___ the central train station, making it easy for commuters to spot.",
@@ -2062,7 +2889,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "within"
           },
           "ans": "B",
-          "expl": "'across from' (= opposite: đối diện với) phù hợp với 1 địa điểm 'the central train station'. 'between' cần 2 địa điểm (A and B)."
+          "expl": "'across from' (= opposite: đối diện với) phù hợp với 1 địa điểm 'the central train station'. 'between' cần 2 địa điểm (A and B).",
+          "skill": "grammar"
         },
         {
           "q": "The bonus fund will be divided equally ___ all twelve members of the project team.",
@@ -2073,7 +2901,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "underneath"
           },
           "ans": "B",
-          "expl": "Chia cho 12 thành viên (từ 3 đối tượng trở lên) → dùng 'among' (không dùng 'between')."
+          "expl": "Chia cho 12 thành viên (từ 3 đối tượng trở lên) → dùng 'among' (không dùng 'between').",
+          "skill": "grammar"
         },
         {
           "q": "Visitors are asked not to leave personal belongings unattended anywhere on the hotel ___.",
@@ -2084,7 +2913,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "feedback"
           },
           "ans": "A",
-          "expl": "Cụm cố định TOEIC: 'on the premises' = trong khuôn viên tòa nhà/khách sạn (= building / property)."
+          "expl": "Cụm cố định TOEIC: 'on the premises' = trong khuôn viên tòa nhà/khách sạn (= building / property).",
+          "skill": "grammar"
         },
         {
           "q": "In a real estate ad, 'beside the city park' is closest in meaning to ___.",
@@ -2095,16 +2925,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "across from the city park"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: adjacent to = next to / beside (liền kề, kế bên)."
+          "expl": "Cặp đồng nghĩa hôm nay: adjacent to = next to / beside (liền kề, kế bên).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong ảnh Part 1, một chiếc thang đang dựng nghiêng tựa vào bức tường. Cụm nào mô tả chính xác nhất?",
+          "opts": {
+            "A": "A ladder is leaning against a wall.",
+            "B": "A ladder is lying flat on the roof.",
+            "C": "A ladder is hanging from the ceiling.",
+            "D": "A ladder is placed under a table."
+          },
+          "ans": "A",
+          "expl": "'leaning against a wall' = đang tựa/dựa vào tường — cụm kinh điển tả thang, xe đạp, hoặc người đứng tựa tường trong Part 1.",
+          "skill": "listening"
+        },
+        {
+          "q": "Bạn nghe câu: 'Some bicycles are lined up along the fence.' Cảnh nào khớp với câu này?",
+          "opts": {
+            "A": "Nhiều chiếc xe đạp xếp thành hàng dọc theo hàng rào.",
+            "B": "Một người đang sửa xe đạp trong nhà.",
+            "C": "Xe đạp bị treo trên hàng rào.",
+            "D": "Một chiếc xe đạp đặt giữa phòng khách."
+          },
+          "ans": "A",
+          "expl": "'lined up along' = xếp thành hàng dọc theo (hàng rào, con đường, bờ sông).",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi băng đọc nhanh 'next to the window', âm thanh thực tế thường nghe như thế nào?",
+          "opts": {
+            "A": "Âm /t/ cuối 'next' gộp với /t/ đầu 'to' → đọc mượt là /neks.tə/",
+            "B": "Bỏ hẳn từ 'next'",
+            "C": "Đọc 'to' thành /tuː/ rất dài",
+            "D": "Đọc 'next' thành 'nest'"
+          },
+          "ans": "A",
+          "expl": "Hai âm /t/ liên tiếp trong 'next to' được gộp thành 1 lần bật âm, nên nghe rất mượt là /neks.tə/.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d12_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 12",
-          "detail": "Học 15 từ mới Ngày 12, đọc to và tưởng tượng bối cảnh văn phòng/địa điểm.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 12
@@ -2112,58 +2979,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d12_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 12",
-          "detail": "Thuộc 5 từ về địa điểm/trưng bày (adjacent to, locate, entrance, display, premises).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 12
-          }
-        },
-        {
-          "id": "d12_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Giới từ Nơi chốn & Vị trí Part 1",
-          "detail": "Nắm rõ in/on/at địa điểm, between vs among và nhóm giới từ vị trí tả tranh Part 1.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giới từ chỉ Nơi chốn & Vị trí (Prepositions of Place)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 12
           }
         },
         {
-          "id": "d12_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Giới từ Nơi chốn & Đồng nghĩa",
-          "detail": "Làm trọn 5 câu quiz thực hành ngay giới từ địa điểm và cụm 'on the premises'.",
+          "id": "d12_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Giới từ Vị trí & Không gian trong tranh Part 1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 04 (Chép câu 0.85x · giới từ vị trí)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 12
+          }
+        },
+        {
+          "id": "d12_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 02 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t02",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d12_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 1 · Test 04 (Chép câu 0.85x · giới từ vị trí))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part1",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d12_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 12
           }
         },
         {
-          "id": "d12_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 1 Test 04 (chậm 0.85x)",
-          "detail": "Chép đầy đủ 6 tranh Part 1 Test 04, gạch chân mọi giới từ vị trí nghe được trong câu.",
-          "min": 45,
+          "id": "d12_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
             "part": "part1",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d12_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Nhìn quanh phòng bạn và tự mô tả 3 đồ vật bằng tiếng Anh dùng next to / on / behind.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Giới từ Vị trí & Không gian trong tranh Part 1",
+        "summary": "Nghe hiểu tức thì các cụm giới từ chỉ vị trí đồ vật trong Part 1 (next to, across from, leaning against, hanging on, lined up along) để không bị đánh lừa bởi chi tiết nhỏ.",
+        "points": [
+          "Bộ giới từ vị trí vàng của Part 1: next to / beside (bên cạnh), across from / opposite (đối diện), in front of (phía trước), behind (phía sau), between (ở giữa 2 vật).",
+          "Cụm động từ + giới từ tả vị trí nâng cao: 'leaning against a wall' (dựa vào tường), 'hanging on the wall' (treo trên tường), 'lined up along the street' (xếp hàng dọc theo đường), 'stacked on top of each other' (xếp chồng lên nhau).",
+          "Chỉ cần sai ĐÚNG 1 giới từ (ví dụ: 'under the desk' thay vì 'on the desk') là cả câu mô tả trở thành sai!"
+        ],
+        "soundTrap": "Bẫy nghe 'in front of' (/ɪn ˈfrʌnt əv/) nối âm nhanh thành /ɪn ˈfrʌ.nəv/, và 'next to' (/nekst tuː/) mất âm /t/ giữa thành /neks.tu/.",
+        "practiceGuide": "Bước 1: Mở Part 1 Test 04 chế độ Chép câu ở 0.85x. Bước 2: Nghe và gạch chân toàn bộ giới từ chỉ vị trí trong mỗi câu. Bước 3: Nhìn ảnh kiểm chứng từng giới từ xem đúng hay sai. Bước 4: Shadowing 1.0x các cụm giới từ dài."
+      }
     },
     {
       "day": 13,
@@ -2225,7 +3126,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Because"
           },
           "ans": "C",
-          "expl": "'the unexpected shortage of microchips' là Cụm danh từ (không có động từ chia thì) → loại A, B, D (đều là Liên từ). Chọn giới từ 'Despite' (mặc dù)."
+          "expl": "'the unexpected shortage of microchips' là Cụm danh từ (không có động từ chia thì) → loại A, B, D (đều là Liên từ). Chọn giới từ 'Despite' (mặc dù).",
+          "skill": "grammar"
         },
         {
           "q": "Several commuter trains were canceled this morning ___ a signal malfunction.",
@@ -2236,7 +3138,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "although"
           },
           "ans": "B",
-          "expl": "'a signal malfunction' là Cụm danh từ → cần Giới từ chỉ nguyên nhân 'due to' (= because of / owing to)."
+          "expl": "'a signal malfunction' là Cụm danh từ → cần Giới từ chỉ nguyên nhân 'due to' (= because of / owing to).",
+          "skill": "grammar"
         },
         {
           "q": "___ the marketing budget was reduced by 15 percent, online inquiries still rose.",
@@ -2247,7 +3150,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Due to"
           },
           "ans": "C",
-          "expl": "Phía sau có mệnh đề đầy đủ 'the marketing budget (S) was reduced (V)' và nghĩa tương phản → chọn Liên từ 'Although'."
+          "expl": "Phía sau có mệnh đề đầy đủ 'the marketing budget (S) was reduced (V)' và nghĩa tương phản → chọn Liên từ 'Although'.",
+          "skill": "grammar"
         },
         {
           "q": "The new conference center offers ___ spacious meeting halls and state-of-the-art audio equipment.",
@@ -2258,7 +3162,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "not only"
           },
           "ans": "C",
-          "expl": "Liên từ tương quan đi cặp chuẩn: 'both A and B' (cả A lẫn B). Either đi với or, neither đi với nor, not only đi với but also."
+          "expl": "Liên từ tương quan đi cặp chuẩn: 'both A and B' (cả A lẫn B). Either đi với or, neither đi với nor, not only đi với but also.",
+          "skill": "grammar"
         },
         {
           "q": "In an email, 'as a result, we postponed the launch' can be paraphrased with ___.",
@@ -2269,16 +3174,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "moreover"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: consequently = therefore / as a result (do đó, kết quả là)."
+          "expl": "Cặp đồng nghĩa hôm nay: consequently = therefore / as a result (do đó, kết quả là).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Why don't we take a taxi to the airport?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "Because I bought a ticket yesterday.",
+            "B": "That sounds like a good idea.",
+            "C": "At gate fourteen.",
+            "D": "Around two hours ago."
+          },
+          "ans": "B",
+          "expl": "'Why don't we + V?' là lời đề nghị ('Chúng ta đi taxi ra sân bay nhé?'), nên đáp án đồng ý 'That sounds like a good idea' là chính xác.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Why did Ms. Garcia go to the print shop?' Đáp án nào ĐÚNG dù không có từ 'Because'?",
+          "opts": {
+            "A": "To pick up some brochures.",
+            "B": "Yes, she printed it.",
+            "C": "Across from the bank.",
+            "D": "Yesterday morning."
+          },
+          "ans": "A",
+          "expl": "'To + V' (To pick up some brochures — Để lấy vài cuốn tờ rơi) chỉ mục đích, là kiểu trả lời siêu phổ biến cho câu hỏi Why.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Why is the lobby closed today?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "They're replacing the carpet.",
+            "B": "It closes at six.",
+            "C": "On the first floor.",
+            "D": "Yes, it's very large."
+          },
+          "ans": "A",
+          "expl": "Câu A nêu trực tiếp nguyên nhân ('Họ đang thay thảm') mà không cần dùng chữ 'Because'. Câu B là bẫy lặp từ 'closed / closes'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d13_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 13",
-          "detail": "Học 15 từ mới Ngày 13, tập đọc cả cụm từ nối để quen ngữ điệu.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 13
@@ -2286,58 +3228,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d13_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ nối đồng nghĩa / Paraphrase Ngày 13",
-          "detail": "Thuộc lòng 5 từ nối quyền lực (due to, despite, moreover, nevertheless, consequently).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 13
-          }
-        },
-        {
-          "id": "d13_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Liên từ vs Giới từ & Liên từ cặp",
-          "detail": "Ghi nhớ bảng đối chiếu because/because of, although/despite, while/during và cả 4 cặp liên từ tương quan.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Liên từ (Conjunctions) vs Giới từ (Prepositions)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 13
           }
         },
         {
-          "id": "d13_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Liên từ vs Giới từ",
-          "detail": "Áp dụng mẹo 3 giây (tìm V chia thì sau chỗ trống) cho 5 câu quiz hôm nay.",
+          "id": "d13_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt lý do (Why / Because / To V) trong Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 03 (Đục lỗ 0.85x · bắt câu hỏi Why & lý do)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 13
+          }
+        },
+        {
+          "id": "d13_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 03 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t03",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d13_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 03 (Đục lỗ 0.85x · bắt câu hỏi Why & lý do))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 3,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d13_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 13
           }
         },
         {
-          "id": "d13_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 03 (chậm 0.85x)",
-          "detail": "Nghe đục lỗ Part 2 Test 03, chú ý các câu trả lời bắt đầu bằng 'Because...', 'Due to...', 'Actually...'.",
-          "min": 45,
+          "id": "d13_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d13_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự viết lại bảng đối chiếu Liên từ (+ S+V) vs Giới từ (+ Cụm N) không nhìn tài liệu.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bắt lý do (Why / Because / To V) trong Part 2",
+        "summary": "Nhận diện nhanh các mẫu trả lời cho câu hỏi Why trong Part 2 — kể cả những đáp án KHÔNG có chữ 'Because'.",
+        "points": [
+          "Câu hỏi 'Why' có 3 kiểu đáp án đúng phổ biến: (1) Có 'Because / Since / Due to...', (2) Dùng 'To + V' để chỉ mục đích (To save time / To meet a client), (3) Nêu thẳng lý do không cần từ nối (My flight was delayed).",
+          "Đặc biệt chú ý dạng gợi ý 'Why don't we + V?' (Tại sao chúng ta không...?) — đây KHÔNG phải hỏi lý do mà là LỜI ĐỀ NGHỊ! Đáp án đúng thường là 'That's a great idea' hoặc 'Sure, let's do that'.",
+          "Nghe kỹ để phân biệt 'Why did you...' (hỏi lý do quá khứ) với 'Why don't we...' (gợi ý)."
+        ],
+        "soundTrap": "Bẫy 'Why don't we' đọc lướt rất nhanh thành /waɪ doʊnt wi/ — nhiều bạn nghe chữ 'Why' liền chọn đáp án có 'Because...' và bị sập bẫy!",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 03 chế độ Đục lỗ ở 0.85x. Bước 2: Đánh dấu tất cả câu hỏi bắt đầu bằng 'Why' và phân loại: Hỏi lý do hay Gợi ý. Bước 3: Ghi lại các đáp án không dùng 'Because'. Bước 4: Shadowing 0.85x → 1.0x."
+      }
     },
     {
       "day": 14,
@@ -2399,7 +3375,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "They arrived yesterday morning."
           },
           "ans": "B",
-          "expl": "Câu hỏi 'Who' → loại A (bẫy Yes/No), loại C (trả lời Where + lặp từ 'supply'), loại D (trả lời When). Chọn B (tên riêng + phòng ban)."
+          "expl": "Câu hỏi 'Who' → loại A (bẫy Yes/No), loại C (trả lời Where + lặp từ 'supply'), loại D (trả lời When). Chọn B (tên riêng + phòng ban).",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'Where did you put the revised budget folders?' — Choose the best response.",
@@ -2410,7 +3387,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Before the 3:00 P.M. deadline."
           },
           "ans": "A",
-          "expl": "Câu hỏi 'Where' cần địa điểm/vị trí → chọn A ('On the top shelf...'). Loại B (Yes/No + lặp từ revised), C (lặp từ budget), D (When)."
+          "expl": "Câu hỏi 'Where' cần địa điểm/vị trí → chọn A ('On the top shelf...'). Loại B (Yes/No + lặp từ revised), C (lặp từ budget), D (When).",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'When does the flight to Tokyo depart?' — Choose the best response.",
@@ -2421,7 +3399,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The sales department booked it."
           },
           "ans": "B",
-          "expl": "Câu hỏi 'When' hỏi thời gian → chọn B ('In about forty-five minutes'). Chú ý bẫy D lặp âm gần giống: depart ↔ department!"
+          "expl": "Câu hỏi 'When' hỏi thời gian → chọn B ('In about forty-five minutes'). Chú ý bẫy D lặp âm gần giống: depart ↔ department!",
+          "skill": "grammar"
         },
         {
           "q": "Which phrase is closest in meaning to 'overseeing the warehouse team'?",
@@ -2432,7 +3411,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "departing the warehouse team"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: in charge of = responsible for / overseeing (phụ trách)."
+          "expl": "Cặp đồng nghĩa hôm nay: in charge of = responsible for / overseeing (phụ trách).",
+          "skill": "grammar"
         },
         {
           "q": "In a Part 2 answer, 'The ceremony will begin shortly' means it will begin ___.",
@@ -2443,16 +3423,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "temporarily"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: shortly = soon / in a moment (chẳng bao lâu nữa)."
+          "expl": "Cặp đồng nghĩa hôm nay: shortly = soon / in a moment (chẳng bao lâu nữa).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Who is in charge of ordering office supplies?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "The supply closet is downstairs.",
+            "B": "You should ask the office manager.",
+            "C": "I ordered a sandwich for lunch.",
+            "D": "Yes, she charged my card."
+          },
+          "ans": "B",
+          "expl": "Câu hỏi 'Who' → đáp án chỉ người/chức danh ('the office manager'). A và C là bẫy lặp từ ('supply', 'ordered'), D là bẫy lặp từ 'charge'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Where can I find the nearest coffee shop?' Đáp án 'I need to make some copies' là loại bẫy gì?",
+          "opts": {
+            "A": "Bẫy phát âm gần giống (coffee / copies).",
+            "B": "Bẫy trả lời gián tiếp đúng.",
+            "C": "Bẫy đổi thì quá khứ.",
+            "D": "Bẫy câu hỏi đuôi."
+          },
+          "ans": "A",
+          "expl": "'coffee' và 'copies' có âm gần giống nhau, được đưa vào để đánh lừa thí sinh chỉ nghe loáng thoáng 1 từ khóa.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong câu hỏi 'Who' của Part 2, ngoài tên riêng (Mr. Park), đáp án ĐÚNG còn có thể là gì?",
+          "opts": {
+            "A": "Chức danh, phòng ban, hoặc 'I don't know / Ask someone'.",
+            "B": "Chỉ có thể là Yes hoặc No.",
+            "C": "Luôn là một mốc thời gian.",
+            "D": "Luôn lặp lại động từ của câu hỏi."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi Who chấp nhận tên riêng, chức danh (the accountant), phòng ban (Human Resources), đại từ (I am), hoặc câu trả lời gián tiếp.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d14_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 14",
-          "detail": "Học 15 từ mới Ngày 14, đặc biệt nghe kỹ phát âm để tránh bẫy đồng âm Part 2.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 14
@@ -2460,58 +3477,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d14_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 14",
-          "detail": "Thuộc 5 từ cốt lõi Part 2 (department, in charge of, venue, depart, shortly).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 14
-          }
-        },
-        {
-          "id": "d14_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Part 2 Who / Where / When & 2 bẫy",
-          "detail": "Nắm rõ kiểu đáp án chuẩn cho Who/Where/When và thuộc lòng bẫy lặp từ, bẫy đồng âm.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Chiến thuật Part 2 — Câu hỏi Who / Where / When",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 14
           }
         },
         {
-          "id": "d14_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra phản xạ Who / Where / When",
-          "detail": "Luyện chọn đáp án chuẩn và chỉ rõ vì sao 3 đáp án còn lại là bẫy.",
+          "id": "d14_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 Who/Where/When & 2 Bẫy kinh điển (Lặp từ & Đồng âm)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 03 (Chép câu 0.85x · né bẫy lặp từ & gần âm)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 14
+          }
+        },
+        {
+          "id": "d14_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 04 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t04",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d14_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 03 (Chép câu 0.85x · né bẫy lặp từ & gần âm))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 3,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d14_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 14
           }
         },
         {
-          "id": "d14_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 03 (chậm 0.85x)",
-          "detail": "Chép từng câu hỏi-đáp Part 2 Test 03, gạch chân từ để hỏi Who/Where/When trong mỗi câu.",
-          "min": 45,
+          "id": "d14_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d14_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự liệt kê 3 cặp từ đồng âm dễ gây bẫy trong Part 2 và ôn 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 2 Who/Where/When & 2 Bẫy kinh điển (Lặp từ & Đồng âm)",
+        "summary": "Luyện phản xạ nhanh bộ ba từ để hỏi dễ ăn điểm nhất (Who, Where, When) và nhận diện ngay 2 cái bẫy khiến thí sinh mất điểm oan trong Part 2.",
+        "points": [
+          "Bộ ba dễ ăn điểm: Who → Tên riêng / Chức danh (the HR director) / Phòng ban (the IT team); Where → Giới từ nơi chốn (in/on/at/near/across from); When → Mốc thời gian.",
+          "Bẫy 1 — Lặp từ (Word-repeat trap): Đáp án lặp lại y hệt một từ trong câu hỏi nhưng sai nghĩa hoàn toàn (Ví dụ: Hỏi 'Where is the copy room?' → Bẫy: 'I need ten copies').",
+          "Bẫy 2 — Từ phát âm gần giống (Similar-sound trap): Đáp án dùng từ nghe ná ná câu hỏi (Ví dụ: 'copy' vs 'coffee', 'right' vs 'write', 'store' vs 'floor')."
+        ],
+        "soundTrap": "Bẫy đồng âm/gần âm kinh điển trong Part 2: 'check' vs 'chair', 'meet' vs 'meat', 'mail' vs 'male', 'order' vs 'border', 'file' vs 'five'.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 03 chế độ Chép câu ở 0.85x. Bước 2: Với mỗi câu, chỉ ra đâu là đáp án bẫy lặp từ hoặc bẫy gần âm. Bước 3: Tự ghi chú 3 cặp từ gần âm bạn vừa gặp. Bước 4: Shadowing 0.85x → 1.0x."
+      }
     },
     {
       "day": 15,
@@ -2573,7 +3624,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Because Ms. Hana is the manager."
           },
           "ans": "B",
-          "expl": "Câu hỏi 'Why' không nhất thiết phải có chữ 'because'! Đáp án B nêu thẳng lý do hợp logic (thợ đang đánh bóng sàn đá). D tuy có 'Because' nhưng vô nghĩa."
+          "expl": "Câu hỏi 'Why' không nhất thiết phải có chữ 'because'! Đáp án B nêu thẳng lý do hợp logic (thợ đang đánh bóng sàn đá). D tuy có 'Because' nhưng vô nghĩa.",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'How often does the company shuttle run to the subway station?' — Choose the best response.",
@@ -2584,7 +3636,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "About twenty passengers."
           },
           "ans": "B",
-          "expl": "'How often' hỏi tần suất → chọn B ('Every fifteen minutes'). A là bẫy 'How long', C là 'How much', D là 'How many'."
+          "expl": "'How often' hỏi tần suất → chọn B ('Every fifteen minutes'). A là bẫy 'How long', C là 'How much', D là 'How many'.",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'What did you think of the keynote speaker's talk?' — Choose the best response.",
@@ -2595,7 +3648,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Yes, I am thinking about it."
           },
           "ans": "B",
-          "expl": "'What did you think of...' là câu hỏi xin ý kiến đánh giá → chọn B ('rất sâu sắc/bổ ích')."
+          "expl": "'What did you think of...' là câu hỏi xin ý kiến đánh giá → chọn B ('rất sâu sắc/bổ ích').",
+          "skill": "grammar"
         },
         {
           "q": "Review Phase 1 (Grammar): ___ the heavy traffic, all keynote speakers arrived promptly for the opening.",
@@ -2606,7 +3660,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "While"
           },
           "ans": "B",
-          "expl": "Ôn tập Chặng 1: 'the heavy traffic' là Cụm danh từ và nghĩa tương phản (dù kẹt xe vẫn đến kịp giờ) → chọn Giới từ 'Despite'."
+          "expl": "Ôn tập Chặng 1: 'the heavy traffic' là Cụm danh từ và nghĩa tương phản (dù kẹt xe vẫn đến kịp giờ) → chọn Giới từ 'Despite'.",
+          "skill": "grammar"
         },
         {
           "q": "Which word is closest in meaning to 'a brief outline of the plan'?",
@@ -2617,16 +3672,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "a deadline of the plan"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: overview = summary / brief outline (bản tổng quan, tóm tắt)."
+          "expl": "Cặp đồng nghĩa hôm nay: overview = summary / brief outline (bản tổng quan, tóm tắt).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'How often does the shuttle bus run?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "Every fifteen minutes.",
+            "B": "About twenty minutes long.",
+            "C": "Three dollars per ride.",
+            "D": "At the main entrance."
+          },
+          "ans": "A",
+          "expl": "'How often' hỏi tần suất → 'Every fifteen minutes' (mỗi 15 phút một chuyến). B trả lời cho How long, C cho How much, D cho Where.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'How was the client presentation yesterday?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "It went really well.",
+            "B": "By bus.",
+            "C": "In Conference Room B.",
+            "D": "About ten clients."
+          },
+          "ans": "A",
+          "expl": "'How was + sự kiện?' hỏi đánh giá/cảm nhận → 'It went really well' (Nó diễn ra rất tốt đẹp).",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'What time does the pharmacy close?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "At eight P.M.",
+            "B": "It's very close to my house.",
+            "C": "About two hours.",
+            "D": "Yes, it's open."
+          },
+          "ans": "A",
+          "expl": "'What time' hỏi giờ cụ thể → 'At eight P.M.'. Câu B là bẫy đồng âm/đa nghĩa của từ 'close' (đóng cửa vs gần).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d15_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 15",
-          "detail": "Chạm mốc 225 từ vựng ETS 2027 kết thúc Chặng 1! Đọc lại nhanh các từ gắn sao từ Ngày 1–14.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 15
@@ -2634,58 +3726,92 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d15_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 15",
-          "detail": "Hoàn tất 75 cặp đồng nghĩa của Chặng 1 với 5 cặp hôm nay (affordable fee, commute, reason, frequently asked, overview).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 15
-          }
-        },
-        {
-          "id": "d15_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Part 2 What/Why/How & Tổng ôn Chặng 1",
-          "detail": "Phân biệt bộ 5 câu hỏi How (long/often/much/many/do) và rà soát toàn bộ kiến thức nền Chặng 1.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 2 What / Why / How & Tổng ôn Chặng 1",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 15
           }
         },
         {
-          "id": "d15_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra What/Why/How & Ôn Chặng 1",
-          "detail": "Hoàn thành 5 câu quiz tổng chốt Chặng 1 với mục tiêu đúng ít nhất 4/5 câu.",
+          "id": "d15_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 What / How (How long, How much, How often) & Tổng kết Chặng 1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 04 (Đục lỗ 0.85x · chốt bộ Wh- Chặng 1)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 15
+          }
+        },
+        {
+          "id": "d15_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5 · ETS 2027 Test 05 (Chấm ngay · áp dụng ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t05",
+            "parts": [
+              5
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d15_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 04 (Đục lỗ 0.85x · chốt bộ Wh- Chặng 1))",
+          "detail": "Tốc độ 0.85x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 0.85
+          }
+        },
+        {
+          "id": "d15_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 15
           }
         },
         {
-          "id": "d15_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 04 (chậm 0.85x)",
-          "detail": "Luyện đục lỗ Part 2 Test 04, kiểm tra khả năng bắt trọn 6 từ để hỏi Wh-.",
-          "min": 45,
+          "id": "d15_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.85
           }
-        },
-        {
-          "id": "d15_t6",
-          "block": "Tổng kết",
-          "title": "Chốt sổ Chặng 1 (200 → 350) & chuẩn bị Chặng 2",
-          "detail": "Ghi lại 3 điểm ngữ pháp bạn còn hay nhầm ở Chặng 1 để chú ý hơn khi bước vào Chặng 2 ngày mai.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 2 What / How (How long, How much, How often) & Tổng kết Chặng 1",
+        "summary": "Hoàn thiện trọn bộ từ để hỏi Wh- bằng cách nghe chuẩn cụm từ đi sau 'What' và 'How' — chỉ cần nghe thiếu 1 từ sau How là hiểu sai cả câu hỏi.",
+        "points": [
+          "Nhóm câu hỏi 'How + Adj/Adv' bắt buộc nghe đủ 2 từ đầu: How long (bao lâu → 2 hours), How often (bao lâu 1 lần → twice a week), How much (giá tiền → $50), How many (số lượng → 15 people), How far (khoảng cách → 2 miles).",
+          "Câu hỏi 'How' đứng một mình: hỏi cách thức/phương tiện ('How do you get to work?' → By train) hoặc hỏi cảm nhận ('How was the trip?' → It was wonderful).",
+          "Câu hỏi 'What + Noun' cũng cần nghe danh từ đi kèm: 'What time' (mấy giờ), 'What kind of' (loại gì), 'What color' (màu gì)."
+        ],
+        "soundTrap": "Bẫy nghe 'How' xong bỏ lỡ từ phía sau: 'How long' (thời gian) rất dễ nhầm với 'How far' (khoảng cách) hoặc 'How much' (giá tiền) nếu không tập trung giây thứ 2.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 04 chế độ Đục lỗ ở 0.85x. Bước 2: Chú ý đặc biệt các câu bắt đầu bằng What và How, ghi rõ 2-3 từ đầu tiên. Bước 3: Kiểm tra tỷ lệ đúng toàn bài Test 04 để chốt Chặng 1. Bước 4: Shadowing 0.9x các câu How/What."
+      }
     },
     {
       "day": 16,
@@ -2747,7 +3873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "enclosure"
           },
           "ans": "C",
-          "expl": "Bản hợp đồng 'được đính kèm' (nghĩa bị động) → dùng phân từ quá khứ 'enclosed' (= attached)."
+          "expl": "Bản hợp đồng 'được đính kèm' (nghĩa bị động) → dùng phân từ quá khứ 'enclosed' (= attached).",
+          "skill": "grammar"
         },
         {
           "q": "The survey revealed that over 90 percent of hotel guests were ___ with the new breakfast menu.",
@@ -2758,7 +3885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "satisfaction"
           },
           "ans": "C",
-          "expl": "Mô tả cảm xúc hài lòng của con người ('hotel guests') → chọn phân từ -ed 'satisfied' (= pleased / content)."
+          "expl": "Mô tả cảm xúc hài lòng của con người ('hotel guests') → chọn phân từ -ed 'satisfied' (= pleased / content).",
+          "skill": "grammar"
         },
         {
           "q": "___ in 2010, the research institute has published more than 400 scientific papers.",
@@ -2769,7 +3897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Found"
           },
           "ans": "B",
-          "expl": "Chủ ngữ chính là 'the research institute' (viện nghiên cứu ĐƯỢC thành lập năm 2010 → nghĩa bị động) → rút gọn đầu câu bằng V-ed 'Founded'."
+          "expl": "Chủ ngữ chính là 'the research institute' (viện nghiên cứu ĐƯỢC thành lập năm 2010 → nghĩa bị động) → rút gọn đầu câu bằng V-ed 'Founded'.",
+          "skill": "grammar"
         },
         {
           "q": "We must pay the ___ balance on our office equipment invoice before the end of the week.",
@@ -2780,7 +3909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "remains"
           },
           "ans": "C",
-          "expl": "'remain' là nội động từ (không có bị động), cụm cố định TOEIC là 'the remaining balance' (số dư còn lại)."
+          "expl": "'remain' là nội động từ (không có bị động), cụm cố định TOEIC là 'the remaining balance' (số dư còn lại).",
+          "skill": "grammar"
         },
         {
           "q": "In a job posting, 'a seasoned project manager' is closest in meaning to ___.",
@@ -2791,16 +3921,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "a temporary project manager"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: experienced = skilled / seasoned (giàu kinh nghiệm)."
+          "expl": "Cặp đồng nghĩa hôm nay: experienced = skilled / seasoned (giàu kinh nghiệm).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong tiếng Anh giao tiếp chuẩn TOEIC Part 2, câu hỏi 'Do you have a spare charger?' thường có ngữ điệu cuối câu như thế nào?",
+          "opts": {
+            "A": "Lên giọng ở cuối câu (↗).",
+            "B": "Xuống giọng mạnh ở cuối câu (↘).",
+            "C": "Đọc ngang hoàn toàn không có ngữ điệu.",
+            "D": "Ngắt quãng sau mỗi từ."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi Yes/No (bắt đầu bằng trợ động từ Do/Does/Did/Is/Are/Can...) thường lên giọng ở cuối câu.",
+          "skill": "listening"
+        },
+        {
+          "q": "Hiện tượng Flap T trong giọng Mỹ khiến từ 'meeting' và 'later' nghe gần giống âm nào?",
+          "opts": {
+            "A": "Âm /t/ mềm thành âm /d/ nhẹ (/ˈmiː.dɪŋ/, /ˈleɪ.dər/).",
+            "B": "Âm /t/ biến thành âm /s/.",
+            "C": "Âm /t/ bị đọc kéo dài gấp đôi.",
+            "D": "Âm /t/ biến thành âm /k/."
+          },
+          "ans": "A",
+          "expl": "Trong giọng Mỹ, /t/ nằm giữa hai nguyên âm (và không mang trọng âm) sẽ mềm thành âm /d/ nhẹ (Flap T).",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi nâng tốc độ nghe từ 0.85x lên 0.9x, thói quen nào cần BỎ ngay để không bị tụt nhịp?",
+          "opts": {
+            "A": "Cố dịch từng từ riêng lẻ sang tiếng Việt trong đầu.",
+            "B": "Tập trung nghe 3 từ đầu tiên của câu hỏi.",
+            "C": "Nghe theo cụm từ có nghĩa (chunking).",
+            "D": "Chú ý ngữ điệu lên/xuống của người nói."
+          },
+          "ans": "A",
+          "expl": "Dịch từng từ (word-by-word) làm não bị chậm 2-3 giây, khiến bạn bỏ lỡ mất đáp án A hoặc B ngay sau đó.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d16_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 16",
-          "detail": "Mở màn Chặng 2! Học 15 từ mới Ngày 16, chú ý các tính từ đuôi -ing và -ed.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 16
@@ -2808,58 +3975,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d16_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 16",
-          "detail": "Thuộc 5 phân từ dùng như tính từ kinh điển (enclosed, satisfied, outstanding, experienced, remaining).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 16
-          }
-        },
-        {
-          "id": "d16_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Phân từ V-ing vs V-ed",
-          "detail": "Phân biệt phân từ chủ động/bị động, tính từ cảm xúc và cụm phân từ đầu câu.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Phân từ hiện tại (V-ing) & Phân từ quá khứ (V-ed)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 16
           }
         },
         {
-          "id": "d16_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Phân từ & Đồng nghĩa",
-          "detail": "Giải 5 câu quiz kiểm tra chính xác bẫy -ing vs -ed và 'remaining'.",
+          "id": "d16_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Nâng tốc độ 0.9x & Bắt ngữ điệu lên/xuống Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 04 (Chép câu 0.9x · làm quen ngữ điệu & Flap T)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 16
+          }
+        },
+        {
+          "id": "d16_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 06 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t06",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d16_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 04 (Chép câu 0.9x · làm quen ngữ điệu & Flap T))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d16_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 16
           }
         },
         {
-          "id": "d16_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 04 (nâng tốc độ lên 0.9x)",
-          "detail": "Bắt đầu nâng tốc độ nghe lên 0.9x ở Chặng 2 để tai thích nghi dần với tốc độ thật 1.0x.",
-          "min": 45,
+          "id": "d16_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d16_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự nhắc lại sự khác nhau giữa 'a satisfying result' và 'a satisfied customer'.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Nâng tốc độ 0.9x & Bắt ngữ điệu lên/xuống Part 2",
+        "summary": "Khởi động Chặng 2 (350→450) bằng cách nâng tốc độ nghe lên 0.9x và dùng ngữ điệu (intonation) cuối câu để nhận diện nhanh loại câu hỏi Part 2.",
+        "points": [
+          "Câu hỏi Wh- (Who, What, Where, When, Why, How) thường XUỐNG GIỌNG ở cuối câu.",
+          "Câu hỏi Yes/No (Do you, Did you, Is it, Have you, Can you) thường LÊN GIỌNG ở cuối câu.",
+          "Khi tốc độ tăng lên 0.9x, đừng cố dịch từng từ sang tiếng Việt — hãy nghe theo cụm (chunking) và bám vào ngữ điệu để giữ nhịp."
+        ],
+        "soundTrap": "Khi lên tốc độ 0.9x, các âm /t/ giữa hai nguyên âm trong giọng Mỹ (water, better, meeting, later) bị đọc thành âm /d/ nhẹ (Flap T), dễ làm bạn khựng lại.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 04 chế độ Chép câu ở tốc độ 0.9x. Bước 2: Nghe và đánh dấu mũi tên lên (↗) hoặc xuống (↘) ở cuối câu hỏi. Bước 3: Chép lại đáp án đúng. Bước 4: Shadowing ở 0.9x → 1.0x bắt chước đúng ngữ điệu."
+      }
     },
     {
       "day": 17,
@@ -2921,7 +4123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "which"
           },
           "ans": "C",
-          "expl": "Sau chỗ trống là danh từ 'experience' mang nghĩa sở hữu (kinh nghiệm của người lập trình viên đó) → chọn 'whose'."
+          "expl": "Sau chỗ trống là danh từ 'experience' mang nghĩa sở hữu (kinh nghiệm của người lập trình viên đó) → chọn 'whose'.",
+          "skill": "grammar"
         },
         {
           "q": "GreenLeaf Organics, ___ was founded in 2018, now exports tea to fifteen countries.",
@@ -2932,7 +4135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "where"
           },
           "ans": "B",
-          "expl": "Có dấu phẩy (mệnh đề quan hệ không xác định) → loại 'that'. Chỉ tổ chức/công ty và thiếu chủ ngữ cho 'was founded' → chọn 'which'."
+          "expl": "Có dấu phẩy (mệnh đề quan hệ không xác định) → loại 'that'. Chỉ tổ chức/công ty và thiếu chủ ngữ cho 'was founded' → chọn 'which'.",
+          "skill": "grammar"
         },
         {
           "q": "The conference hall ___ the regional sales summit will be held can seat 500 guests.",
@@ -2943,7 +4147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "whose"
           },
           "ans": "C",
-          "expl": "Mệnh đề sau chỗ trống đã đầy đủ thành phần bị động 'the regional sales summit will be held' (được tổ chức TẠI đó) → chọn trạng từ quan hệ chỉ nơi chốn 'where'."
+          "expl": "Mệnh đề sau chỗ trống đã đầy đủ thành phần bị động 'the regional sales summit will be held' (được tổ chức TẠI đó) → chọn trạng từ quan hệ chỉ nơi chốn 'where'.",
+          "skill": "grammar"
         },
         {
           "q": "Customers who need to modify their orders should contact a service ___ directly.",
@@ -2954,7 +4159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "overview"
           },
           "ans": "A",
-          "expl": "Nghĩa câu: liên hệ trực tiếp với người đại diện dịch vụ khách hàng → 'representative' (= agent / spokesperson)."
+          "expl": "Nghĩa câu: liên hệ trực tiếp với người đại diện dịch vụ khách hàng → 'representative' (= agent / spokesperson).",
+          "skill": "grammar"
         },
         {
           "q": "Which verb is closest in meaning to 'work together with another department'?",
@@ -2965,16 +4171,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "expire"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: collaborate = cooperate / work together (hợp tác)."
+          "expl": "Cặp đồng nghĩa hôm nay: collaborate = cooperate / work together (hợp tác).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong băng TOEIC giọng Anh (British), từ 'schedule' (lịch trình) thường được phát âm như thế nào?",
+          "opts": {
+            "A": "/ˈʃed.juːl/ (bắt đầu bằng âm 'sh')",
+            "B": "/ˈskedʒ.uːl/ (bắt đầu bằng âm 'sk')",
+            "C": "/ˈsed.juːl/",
+            "D": "/ˈtʃed.juːl/"
+          },
+          "ans": "A",
+          "expl": "Giọng Anh đọc 'schedule' là /ˈʃed.juːl/, trong khi giọng Mỹ đọc là /ˈskedʒ.uːl/. Cả hai đều xuất hiện rất nhiều trong TOEIC.",
+          "skill": "listening"
+        },
+        {
+          "q": "Đặc điểm nổi bật nhất giúp bạn nhận ra người đọc giọng Anh (UK) hoặc Úc (AU) trong Part 2 là gì?",
+          "opts": {
+            "A": "Thường không uốn lưỡi đọc âm /r/ ở cuối từ hoặc trước phụ âm (car, order, manager).",
+            "B": "Đọc âm /r/ rất nặng ở mọi vị trí.",
+            "C": "Không bao giờ dùng câu hỏi Wh-.",
+            "D": "Đọc chậm gấp đôi giọng Mỹ."
+          },
+          "ans": "A",
+          "expl": "Giọng Anh chuẩn (RP) và giọng Úc là giọng 'non-rhotic' — lược bỏ âm /r/ khi không có nguyên âm theo sau.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi giọng Úc đọc câu 'The report is due today', từ 'today' có thể nghe hơi giống âm nào?",
+          "opts": {
+            "A": "Gần giống /təˈdaɪ/ (nguyên âm /eɪ/ ngả sang /aɪ/)",
+            "B": "Gần giống /tuːˈduː/",
+            "C": "Gần giống /təˈmɒ.roʊ/",
+            "D": "Gần giống /ˈtuːz.deɪ/"
+          },
+          "ans": "A",
+          "expl": "Giọng Úc có xu hướng đẩy nguyên âm đôi /eɪ/ sang /aɪ/ (today, mail, late, table), cần dựa vào ngữ cảnh để không nhầm.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d17_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 17",
-          "detail": "Học 15 từ mới Ngày 17, tập đặt 1 câu ghép có 'who' hoặc 'which'.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 17
@@ -2982,58 +4225,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d17_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 17",
-          "detail": "Thuộc 5 từ doanh nghiệp (representative, headquartered, expertise, facility, collaborate).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 17
-          }
-        },
-        {
-          "id": "d17_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Mệnh đề Quan hệ (who/whose/which/where)",
-          "detail": "Nắm chắc cách chọn whose + N, loại 'that' sau dấu phẩy, và phân biệt which vs where.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Mệnh đề Quan hệ (Relative Clauses)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 17
           }
         },
         {
-          "id": "d17_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Mệnh đề Quan hệ",
-          "detail": "Làm trọn 5 câu quiz ứng dụng 4 đại từ/trạng từ quan hệ cốt lõi.",
+          "id": "d17_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Làm quen Giọng Anh (British) & Giọng Úc (Australian) trong TOEIC",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 05 (Đục lỗ 0.9x · làm quen giọng Anh/Úc)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 17
+          }
+        },
+        {
+          "id": "d17_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 07 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t07",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d17_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 05 (Đục lỗ 0.9x · làm quen giọng Anh/Úc))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d17_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 17
           }
         },
         {
-          "id": "d17_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 05 (tốc độ 0.9x)",
-          "detail": "Luyện đục lỗ Part 2 Test 05 ở tốc độ 0.9x, chú ý các câu có mệnh đề quan hệ ngắn ('The man who called...').",
-          "min": 45,
+          "id": "d17_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d17_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự so sánh lại 2 câu: 'the office which has 10 rooms' vs 'the office where we work'.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Làm quen Giọng Anh (British) & Giọng Úc (Australian) trong TOEIC",
+        "summary": "Nhận diện các đặc trưng phát âm cốt lõi của giọng Anh và giọng Úc — hai chất giọng chiếm tới 40-50% đề thi TOEIC thực tế.",
+        "points": [
+          "Giọng Anh (UK): Thường KHÔNG đọc âm /r/ ở cuối từ hoặc trước phụ âm ('car' → /kɑː/, 'report' → /rɪˈpɔːt/, 'work' → /wɜːk/), và giữ âm /t/ rất sắc ('water' → /ˈwɔː.tə/).",
+          "Giọng Anh đọc chữ 'a' trong 'can't, ask, pass, schedule' khác giọng Mỹ: 'can't' đọc /kɑːnt/, 'schedule' đọc /ˈʃed.juːl/ (Mỹ đọc /ˈskedʒ.uːl/).",
+          "Giọng Úc (AU): Nguyên âm /eɪ/ (today, late, paper) nghe hơi ngả sang /aɪ/ ('today' nghe gần như 'to-die', 'late' gần như 'light')."
+        ],
+        "soundTrap": "Bẫy 'can't' giọng Anh (/kɑːnt/) vs giọng Mỹ (/kænt/) và từ 'schedule' giọng Anh (/ˈʃed.juːl/) — nhiều bạn tưởng là từ lạ dù biết rất rõ nghĩa!",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 05 chế độ Đục lỗ ở 0.9x. Bước 2: Chú ý nhận diện câu nào là giọng Anh/Úc (không có âm /r/ cuối). Bước 3: Nghe lại các từ đọc khác giọng Mỹ (schedule, can't, today, better). Bước 4: Shadowing 0.9x."
+      }
     },
     {
       "day": 18,
@@ -3095,7 +4373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "to purchase"
           },
           "ans": "C",
-          "expl": "Câu đã có động từ chính 'cannot be returned'. Chỗ trống rút gọn mệnh đề quan hệ cho 'merchandise' (hàng hóa ĐƯỢC mua, sau có giới từ 'during') → chọn V3 'purchased'."
+          "expl": "Câu đã có động từ chính 'cannot be returned'. Chỗ trống rút gọn mệnh đề quan hệ cho 'merchandise' (hàng hóa ĐƯỢC mua, sau có giới từ 'during') → chọn V3 'purchased'.",
+          "skill": "grammar"
         },
         {
           "q": "Visitors ___ to tour the historical archives must register at least one day in advance.",
@@ -3106,7 +4385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "wishes"
           },
           "ans": "B",
-          "expl": "Câu đã có động từ chính 'must register'. 'Visitors' chủ động mong muốn tham quan ('who wish' → rút gọn chủ động) → chọn 'wishing'."
+          "expl": "Câu đã có động từ chính 'must register'. 'Visitors' chủ động mong muốn tham quan ('who wish' → rút gọn chủ động) → chọn 'wishing'.",
+          "skill": "grammar"
         },
         {
           "q": "The warranty covers only defects ___ by normal everyday use of the appliance.",
@@ -3117,7 +4397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "are caused"
           },
           "ans": "C",
-          "expl": "Câu đã có động từ chính 'covers' → loại D ('are caused'). Sau chỗ trống có 'by' (bị động) → rút gọn V3 'caused'."
+          "expl": "Câu đã có động từ chính 'covers' → loại D ('are caused'). Sau chỗ trống có 'by' (bị động) → rút gọn V3 'caused'.",
+          "skill": "grammar"
         },
         {
           "q": "Full-time employees who have worked here for one year are ___ for paid tuition support.",
@@ -3128,7 +4409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "enclosed"
           },
           "ans": "A",
-          "expl": "Cụm cố định siêu tần suất: 'be eligible for + N' = đủ điều kiện nhận quyền lợi (= qualified / entitled)."
+          "expl": "Cụm cố định siêu tần suất: 'be eligible for + N' = đủ điều kiện nhận quyền lợi (= qualified / entitled).",
+          "skill": "grammar"
         },
         {
           "q": "In a business letter, 'ask about delivery rates' is closest in meaning to ___.",
@@ -3139,16 +4421,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "specify delivery rates"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: inquire = ask / request information (hỏi thông tin)."
+          "expl": "Cặp đồng nghĩa hôm nay: inquire = ask / request information (hỏi thông tin).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi dài Part 2: 'Where did you put the contract that Mr. Tanaka signed this morning?' Lõi câu hỏi là gì?",
+          "opts": {
+            "A": "Hỏi vị trí của bản hợp đồng (Where ... put the contract?).",
+            "B": "Hỏi ông Tanaka là ai.",
+            "C": "Hỏi sáng nay mấy giờ.",
+            "D": "Hỏi tại sao ông ấy ký."
+          },
+          "ans": "A",
+          "expl": "Mệnh đề 'that Mr. Tanaka signed this morning' chỉ bổ nghĩa cho 'the contract'. Lõi câu hỏi là 'Where did you put the contract?'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Với câu hỏi 'When will the technician who repairs the printers arrive?', đáp án nào là BẪY đánh lạc hướng vào phần phụ?",
+          "opts": {
+            "A": "Around two o'clock.",
+            "B": "The printer is out of paper.",
+            "C": "He should be here soon.",
+            "D": "Sometime this afternoon."
+          },
+          "ans": "B",
+          "expl": "Câu hỏi là 'When will the technician arrive?' (Khi nào kỹ thuật viên tới?). Câu B chỉ bám vào từ 'printer' ở mệnh đề phụ để gài bẫy.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi nghe câu hỏi Part 2 dài mà lỡ không hiểu 1 từ ở giữa câu, bạn nên xử lý thế nào?",
+          "opts": {
+            "A": "Bỏ qua từ đó, bám chắc từ để hỏi đầu câu và ngữ cảnh chung để nghe tiếp A-B-C.",
+            "B": "Dừng lại suy nghĩ nghĩa từ đó suốt 10 giây.",
+            "C": "Chọn đại đáp án nào dài nhất.",
+            "D": "Chọn đáp án có chứa từ giống nhất."
+          },
+          "ans": "A",
+          "expl": "Trong bài thi nghe, dừng lại suy nghĩ 1 từ lạ sẽ khiến bạn mất luôn cả 3 đáp án A-B-C. Luôn giữ mạch nghe đi tiếp!",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d18_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 18",
-          "detail": "Học 15 từ mới Ngày 18 và chú ý cấu trúc 'be eligible for', 'inquire about'.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 18
@@ -3156,58 +4475,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d18_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 18",
-          "detail": "Thuộc 5 từ hay gặp trong câu rút gọn (eligible, specify, manufacture, participate, inquire).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 18
-          }
-        },
-        {
-          "id": "d18_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Rút gọn Mệnh đề Quan hệ",
-          "detail": "Ghi nhớ bước kiểm tra 'Câu đã có động từ chính chưa?' trước khi chọn V-ing hay V3.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Rút gọn Mệnh đề Quan hệ (Reduced Relative Clauses)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 18
           }
         },
         {
-          "id": "d18_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Rút gọn MĐQH & Đồng nghĩa",
-          "detail": "Hoàn thành 5 câu quiz phân biệt động từ chính với phân từ rút gọn.",
+          "id": "d18_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Dài có Mệnh đề bổ sung trong Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 05 (Chép câu 0.9x · lọc lõi câu hỏi dài)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 18
+          }
+        },
+        {
+          "id": "d18_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 08 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t08",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d18_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 05 (Chép câu 0.9x · lọc lõi câu hỏi dài))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d18_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 18
           }
         },
         {
-          "id": "d18_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 05 (tốc độ 0.9x)",
-          "detail": "Chép đầy đủ câu hỏi-đáp Part 2 Test 05 ở tốc độ 0.9x và đọc nhại theo ngữ điệu bản xứ.",
-          "min": 45,
+          "id": "d18_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d18_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự rút gọn 2 câu ví dụ (1 chủ động → V-ing, 1 bị động → V3) và ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Câu hỏi Dài có Mệnh đề bổ sung trong Part 2",
+        "summary": "Giữ vững mạch nghe khi câu hỏi Part 2 dài hơn (chứa mệnh đề quan hệ hoặc cụm giới từ) bằng cách lọc bỏ phần phụ và giữ lõi câu hỏi.",
+        "points": [
+          "Ví dụ câu dài: 'Who is the person [who designed the new company logo]?' → Lõi cần nghe chỉ là: 'Who ... designed the logo?'",
+          "Đừng để 1-2 từ vựng lạ ở giữa câu làm bạn hoảng loạn — từ để hỏi ở đầu câu và động từ chính mới là thứ quyết định đáp án.",
+          "Luyện kỹ năng 'nhớ ý chính 5 giây': sau khi câu hỏi kết thúc, tóm gọn trong đầu thành 1 câu siêu ngắn (Ai thiết kế logo?) trước khi nghe A-B-C."
+        ],
+        "soundTrap": "Bẫy chèn thông tin phụ để gây nhiễu: câu hỏi nhắc tới 'the report from the London branch', đáp án bẫy sẽ trả lời về 'London' thay vì trả lời câu hỏi chính!",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 05 chế độ Chép câu ở 0.9x. Bước 2: Sau khi chép xong câu hỏi dài, gạch chân phần lõi (Từ để hỏi + Chủ ngữ + Động từ chính). Bước 3: Xem đáp án đúng trả lời cho phần lõi nào. Bước 4: Shadowing 0.9x giữ hơi liền mạch."
+      }
     },
     {
       "day": 19,
@@ -3269,7 +4623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "added"
           },
           "ans": "C",
-          "expl": "Động từ 'consider' luôn đi với V-ing (consider + V-ing = cân nhắc làm gì) → chọn 'adding'."
+          "expl": "Động từ 'consider' luôn đi với V-ing (consider + V-ing = cân nhắc làm gì) → chọn 'adding'.",
+          "skill": "grammar"
         },
         {
           "q": "We look forward to ___ with your architecture firm on the upcoming civic center project.",
@@ -3280,7 +4635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "works"
           },
           "ans": "B",
-          "expl": "Bẫy kinh điển: 'look forward to' có 'to' là giới từ nên bắt buộc theo sau bởi V-ing → chọn 'working'."
+          "expl": "Bẫy kinh điển: 'look forward to' có 'to' là giới từ nên bắt buộc theo sau bởi V-ing → chọn 'working'.",
+          "skill": "grammar"
         },
         {
           "q": "Supervisors remind all warehouse personnel ___ protective gloves when handling heavy crates.",
@@ -3291,7 +4647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "wore"
           },
           "ans": "C",
-          "expl": "Cấu trúc 'remind + someone + to V' (nhắc nhở ai làm gì) → chọn 'to wear'."
+          "expl": "Cấu trúc 'remind + someone + to V' (nhắc nhở ai làm gì) → chọn 'to wear'.",
+          "skill": "grammar"
         },
         {
           "q": "Due to low demand, the bakery plans to ___ its seasonal pumpkin pie after November.",
@@ -3302,7 +4659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "collaborate"
           },
           "ans": "A",
-          "expl": "Do nhu cầu thấp, tiệm bánh dự định ngừng bán bánh bí đỏ → 'discontinue' (= stop / cease)."
+          "expl": "Do nhu cầu thấp, tiệm bánh dự định ngừng bán bánh bí đỏ → 'discontinue' (= stop / cease).",
+          "skill": "grammar"
         },
         {
           "q": "Which phrase is closest in meaning to 'dedicated to improving quality'?",
@@ -3313,16 +4671,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "prior to improving quality"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: committed to = dedicated to / devoted to (cam kết, tận tâm với)."
+          "expl": "Cặp đồng nghĩa hôm nay: committed to = dedicated to / devoted to (cam kết, tận tâm với).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Would you mind closing the window?' Người nghe ĐỒNG Ý đóng cửa sẽ trả lời thế nào?",
+          "opts": {
+            "A": "Not at all.",
+            "B": "Yes, I mind very much.",
+            "C": "It's next to the door.",
+            "D": "At five o'clock."
+          },
+          "ans": "A",
+          "expl": "'Would you mind...?' = Bạn có phiền không? → 'Not at all' (Không phiền chút nào) nghĩa là đồng ý làm giúp.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Could you send me the updated price list?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "Sure, I'll email it right away.",
+            "B": "The price is too high.",
+            "C": "I went to the store.",
+            "D": "About twenty dollars."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi nhờ vả 'Could you...?' → đáp án đồng ý kèm hành động cụ thể 'Sure, I'll email it right away' là chuẩn xác nhất.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong giọng nói tự nhiên ở tốc độ 0.95x, cụm 'Would you like...' thường được phát âm nối như thế nào?",
+          "opts": {
+            "A": "/ˈwʊ.dʒə laɪk/",
+            "B": "/wʊld juː laɪk/ (đọc rõ âm /l/)",
+            "C": "/wɪl juː laɪk/",
+            "D": "/wɒt juː laɪk/"
+          },
+          "ans": "A",
+          "expl": "Chữ 'l' trong 'would' là âm câm, và /d/ + /j/ nối thành /dʒ/ nên 'Would you' đọc là /ˈwʊ.dʒə/.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d19_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 19",
-          "detail": "Học 15 từ mới Ngày 19, chú ý đánh dấu các động từ đi với V-ing hoặc to V.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 19
@@ -3330,58 +4725,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d19_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 19",
-          "detail": "Thuộc 5 cụm động từ hay ra thi (consider, encourage, strive, discontinue, committed to).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 19
-          }
-        },
-        {
-          "id": "d19_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: V-ing vs to V & Bẫy 'to + V-ing'",
-          "detail": "Thuộc bảng 4 nhóm động từ và 4 cụm 'to + V-ing' (look forward to, committed to...).",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Gerund (V-ing) & Infinitive (to V)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 19
           }
         },
         {
-          "id": "d19_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra V-ing / to V & Đồng nghĩa",
-          "detail": "Thực hành ngay 5 câu quiz kiểm tra 'consider', 'look forward to' và 'remind sb to V'.",
+          "id": "d19_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Đề nghị & Yêu cầu lịch sự (Could you / Would you mind / Should I)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 06 (Đục lỗ 0.95x · câu nhờ vả & đề nghị)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 19
+          }
+        },
+        {
+          "id": "d19_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 09 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t09",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d19_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 06 (Đục lỗ 0.95x · câu nhờ vả & đề nghị))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d19_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 19
           }
         },
         {
-          "id": "d19_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 06 (tốc độ 0.95x)",
-          "detail": "Nâng nhẹ tốc độ lên 0.95x ở Part 2 Test 06 để tiến sát nhịp thi thật 1.0x.",
-          "min": 45,
+          "id": "d19_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d19_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự đọc lại 4 cụm 'to + V-ing' không nhìn màn hình và ôn 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Đề nghị & Yêu cầu lịch sự (Could you / Would you mind / Should I)",
+        "summary": "Nâng tốc độ lên 0.95x và làm chủ các câu hỏi nhờ vả, đề nghị lịch sự cực kỳ phổ biến trong môi trường công sở Part 2.",
+        "points": [
+          "Mẫu nhờ vả phổ biến: 'Could you + V?', 'Would you mind + V-ing?', 'Can you help me...?' → Đáp án đồng ý: 'Sure / Of course / I'd be happy to'; Từ chối lịch sự: 'I'm sorry, I'm busy right now / Actually, I have a meeting'.",
+          "Đặc biệt lưu ý 'Would you mind + V-ing?' (Bạn có phiền... không?): Nếu ĐỒNG Ý làm giúp thì trả lời 'Not at all / No, not at all / Of course not' (Không phiền chút nào!).",
+          "Mẫu đề nghị giúp đỡ: 'Would you like me to...?' / 'Should I...?' → Đáp án: 'Yes, that would be great' hoặc 'No thanks, I can handle it'."
+        ],
+        "soundTrap": "Bẫy 'Could you' đọc nối thành /ˈkʊ.dʒə/ và 'Would you' đọc nối thành /ˈwʊ.dʒə/ — rất dễ nghe nhầm nếu chưa quen đồng hóa âm /d/ + /j/.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 06 chế độ Đục lỗ ở 0.95x. Bước 2: Tập trung bắt các cụm 'Could you / Would you / Should I'. Bước 3: Phân loại đáp án là Đồng ý hay Từ chối khéo. Bước 4: Shadowing 0.95x → 1.0x."
+      }
     },
     {
       "day": 20,
@@ -3443,7 +4873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "so"
           },
           "ans": "B",
-          "expl": "Trước so sánh hơn 'faster than' chỉ dùng trạng từ nhấn mạnh (much / far / even / significantly), KHÔNG dùng 'very / too / so'."
+          "expl": "Trước so sánh hơn 'faster than' chỉ dùng trạng từ nhấn mạnh (much / far / even / significantly), KHÔNG dùng 'very / too / so'.",
+          "skill": "grammar"
         },
         {
           "q": "Please notify the travel desk as ___ as possible if your flight itinerary changes.",
@@ -3454,7 +4885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "more soon"
           },
           "ans": "A",
-          "expl": "Trong cấu trúc so sánh bằng 'as + Adj/Adv nguyên gốc + as' (as soon as possible = càng sớm càng tốt) → chọn 'soon'."
+          "expl": "Trong cấu trúc so sánh bằng 'as + Adj/Adv nguyên gốc + as' (as soon as possible = càng sớm càng tốt) → chọn 'soon'.",
+          "skill": "grammar"
         },
         {
           "q": "The Grand Horizon Hotel is one of the ___ venues for international trade shows in the region.",
@@ -3465,7 +4897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "popularly"
           },
           "ans": "C",
-          "expl": "Cấu trúc 'one of the + So sánh nhất + N số nhiều' (một trong những địa điểm phổ biến nhất) → chọn 'most popular'."
+          "expl": "Cấu trúc 'one of the + So sánh nhất + N số nhiều' (một trong những địa điểm phổ biến nhất) → chọn 'most popular'.",
+          "skill": "grammar"
         },
         {
           "q": "Online ticket sales for the autumn festival ___ expectations by nearly twenty percent.",
@@ -3476,7 +4909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "discontinued"
           },
           "ans": "A",
-          "expl": "Cụm cố định TOEIC: 'exceed expectations' = vượt quá kỳ vọng (= surpass)."
+          "expl": "Cụm cố định TOEIC: 'exceed expectations' = vượt quá kỳ vọng (= surpass).",
+          "skill": "grammar"
         },
         {
           "q": "In a product review, 'equivalent in quality' is closest in meaning to ___.",
@@ -3487,16 +4921,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "outstanding in quality"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: comparable = similar / equivalent (tương đương)."
+          "expl": "Cặp đồng nghĩa hôm nay: comparable = similar / equivalent (tương đương).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Which printer is faster, the one in the hall or the one upstairs?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "The one upstairs is much quicker.",
+            "B": "Yes, it prints in color.",
+            "C": "At three o'clock.",
+            "D": "Because it's new."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi so sánh lựa chọn 2 máy in → đáp án chọn 'The one upstairs' và paraphrase 'faster' thành 'much quicker'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong câu trả lời 'I've hardly had time to look at it', ý của người nói là gì?",
+          "opts": {
+            "A": "Họ đã xem rất kỹ rồi.",
+            "B": "Họ hầu như chưa có thời gian để xem qua.",
+            "C": "Họ thấy tài liệu đó rất khó.",
+            "D": "Họ sẽ gửi nó vào ngày mai."
+          },
+          "ans": "B",
+          "expl": "'hardly' = hầu như không (mang nghĩa phủ định), khác hoàn toàn với 'hard' (khó/chăm chỉ).",
+          "skill": "listening"
+        },
+        {
+          "q": "Tại sao bạn nên nghe hết cả 3 đáp án A, B, C trong Part 2 trước khi khoanh, ngay cả khi thấy A có vẻ ổn?",
+          "opts": {
+            "A": "Vì A có thể là bẫy lặp từ rất khéo, còn B hoặc C mới là đáp án đúng hoàn toàn về nghĩa.",
+            "B": "Vì đáp án A không bao giờ đúng.",
+            "C": "Vì băng sẽ đọc lại câu hỏi sau câu C.",
+            "D": "Vì câu C luôn dài nhất."
+          },
+          "ans": "A",
+          "expl": "Nghe đủ A-B-C giúp bạn so sánh trực tiếp và tránh rơi vào bẫy lặp từ hay bẫy gần đúng ở đáp án A.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d20_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 20",
-          "detail": "Chạm mốc 300 từ vựng ETS 2027! Học 15 từ mới Ngày 20 và ôn nhanh 10 từ hay quên.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 20
@@ -3504,58 +4975,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d20_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 20",
-          "detail": "Thuộc 5 từ chuyên dùng khi so sánh (exceed, superior, substantially, comparable, competitive).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 20
-          }
-        },
-        {
-          "id": "d20_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: 3 cấp độ So sánh & Từ nhấn mạnh",
-          "detail": "Ghi nhớ bẫy 'much/far/even + so sánh hơn' (không dùng very) và 'one of the + so sánh nhất'.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Cấu trúc So sánh (Comparatives & Superlatives)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 20
           }
         },
         {
-          "id": "d20_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra So sánh & Đồng nghĩa",
-          "detail": "Hoàn thành 5 câu quiz thực hành so sánh bằng, hơn, nhất và cụm 'exceed expectations'.",
+          "id": "d20_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Từ nhấn mạnh, So sánh & Phủ định ẩn trong Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 06 (Chép câu 0.95x · so sánh & phủ định ẩn)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 20
+          }
+        },
+        {
+          "id": "d20_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 10 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t10",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d20_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 06 (Chép câu 0.95x · so sánh & phủ định ẩn))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d20_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 20
           }
         },
         {
-          "id": "d20_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 06 (tốc độ 0.95x)",
-          "detail": "Chép câu hỏi-đáp Part 2 Test 06 ở tốc độ 0.95x, chú ý các câu có so sánh (cheaper, better, the closest).",
-          "min": 45,
+          "id": "d20_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d20_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Nhẩm lại bộ 4 từ nhấn mạnh so sánh hơn (much, far, even, significantly) và 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Từ nhấn mạnh, So sánh & Phủ định ẩn trong Part 2",
+        "summary": "Luyện nghe chuẩn các cấu trúc so sánh (better, faster, more expensive) và các từ phủ định/hạn chế (hardly, barely, only, rather) ở tốc độ 0.95x.",
+        "points": [
+          "Khi nghe câu hỏi so sánh ('Which hotel is closer?', 'Is the new software faster?'), đáp án thường dùng 'much / a lot / actually' để nhấn mạnh hoặc đảo ngược kỳ vọng.",
+          "Chú ý các từ mang nghĩa phủ định ẩn: 'hardly' (hầu như không), 'rarely' (hiếm khi), 'neither' (cả hai đều không) — chúng làm đảo ngược hoàn toàn nghĩa câu.",
+          "Ở tốc độ 0.95x, tập thói quen nghe xong câu hỏi là gạt bỏ ngay áp lực, giữ đầu óc tỉnh táo nghe hết cả 3 phương án A-B-C trước khi chốt."
+        ],
+        "soundTrap": "Bẫy nghe 'more' vs 'most' và 'than' (/ðən/ đọc rất lướt) trong câu so sánh hơn: 'bigger than' nghe như /ˈbɪ.ɡər.ðən/.",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 06 chế độ Chép câu ở 0.95x. Bước 2: Chép chính xác các từ so sánh và từ phủ định ẩn. Bước 3: Kiểm tra lại các câu sai xem có bị lỡ từ 'not / hardly / neither' không. Bước 4: Shadowing 1.0x."
+      }
     },
     {
       "day": 21,
@@ -3617,7 +5123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Did"
           },
           "ans": "A",
-          "expl": "Đảo ngữ điều kiện loại 1: 'Should + S + V0, please + V0' (= If you encounter any technical issues...)."
+          "expl": "Đảo ngữ điều kiện loại 1: 'Should + S + V0, please + V0' (= If you encounter any technical issues...).",
+          "skill": "grammar"
         },
         {
           "q": "___ the supplier notified us of the shipping delay, we would have arranged an alternative carrier.",
@@ -3628,7 +5135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Were"
           },
           "ans": "C",
-          "expl": "Vế sau có 'would have arranged' (điều kiện loại 3), vế đầu có V3 'notified' thiếu 'If' → đảo ngữ loại 3: 'Had + S + V3'."
+          "expl": "Vế sau có 'would have arranged' (điều kiện loại 3), vế đầu có V3 'notified' thiếu 'If' → đảo ngữ loại 3: 'Had + S + V3'.",
+          "skill": "grammar"
         },
         {
           "q": "Customers may exchange unworn items within 30 days ___ they bring the original price tag.",
@@ -3639,7 +5147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "due to"
           },
           "ans": "A",
-          "expl": "Sau chỗ trống là mệnh đề điều kiện 'they bring the original price tag' → chọn 'provided that' (= as long as / if: miễn là)."
+          "expl": "Sau chỗ trống là mệnh đề điều kiện 'they bring the original price tag' → chọn 'provided that' (= as long as / if: miễn là).",
+          "skill": "grammar"
         },
         {
           "q": "Employees must submit their parking receipts to accounting in order to be ___ for travel costs.",
@@ -3650,7 +5159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "relocated"
           },
           "ans": "A",
-          "expl": "Cụm cố định: 'be reimbursed for + chi phí' = được hoàn lại tiền chi phí (= refunded / paid back)."
+          "expl": "Cụm cố định: 'be reimbursed for + chi phí' = được hoàn lại tiền chi phí (= refunded / paid back).",
+          "skill": "grammar"
         },
         {
           "q": "In a policy memo, 'approve the budget increase' is closest in meaning to ___.",
@@ -3661,16 +5171,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "decline the budget increase"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: authorize = approve / permit (phê duyệt, cho phép)."
+          "expl": "Cặp đồng nghĩa hôm nay: authorize = approve / permit (phê duyệt, cho phép).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong một đoạn hội thoại Part 3, đáp án cho câu hỏi đầu tiên ('What are the speakers mainly discussing?' hoặc 'Where are they?') thường nằm ở đâu?",
+          "opts": {
+            "A": "Ngay 1–2 lượt thoại mở đầu của đoạn hội thoại.",
+            "B": "Ở câu cuối cùng của đoạn hội thoại.",
+            "C": "Không có trong đoạn hội thoại.",
+            "D": "Chỉ nằm ở lượt thoại của người nam."
+          },
+          "ans": "A",
+          "expl": "Part 3 đi theo trình tự tuyến tính: Câu 1 (Mở đầu/Bối cảnh) → Câu 2 (Chi tiết/Vấn đề) → Câu 3 (Hành động tiếp theo).",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe mở đầu Part 3: Woman: 'Hi, I have a reservation under the name Laura Chen for two nights.' Man: 'Welcome! Let me check you in and get your room key.' Họ đang ở đâu?",
+          "opts": {
+            "A": "At a hotel front desk (Quầy lễ tân khách sạn)",
+            "B": "At a train station (Nhà ga tàu hỏa)",
+            "C": "At a dental clinic (Phòng khám nha khoa)",
+            "D": "At a car repair shop (Tiệm sửa xe)"
+          },
+          "ans": "A",
+          "expl": "Các từ khóa bối cảnh: 'reservation for two nights' (đặt phòng 2 đêm), 'check you in', 'room key' → chắc chắn là khách sạn.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nếu câu hỏi Part 3 là 'What does the man offer to do?', bạn cần chú ý nhất điều gì khi nghe?",
+          "opts": {
+            "A": "Tập trung vào giọng người NAM khi anh ấy nói 'I can...', 'I'll...', 'Let me...'.",
+            "B": "Chỉ nghe giọng người nữ.",
+            "C": "Chỉ nghe câu đầu tiên của đoạn.",
+            "D": "Bỏ qua các động từ khuyết thiếu."
+          },
+          "ans": "A",
+          "expl": "Đề hỏi 'the man offer to do' → tập trung vào lời đề nghị giúp đỡ từ giọng nam ('I can / I'll / Let me...').",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d21_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 21",
-          "detail": "Học 15 từ mới Ngày 21 và luyện đọc câu điều kiện lịch sự thường dùng trong email.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 21
@@ -3678,58 +5225,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d21_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 21",
-          "detail": "Thuộc 5 từ/cụm điều kiện & tài chính (should, otherwise, provided that, reimburse, authorize).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 21
-          }
-        },
-        {
-          "id": "d21_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Câu Điều kiện 1–2–3 & Đảo ngữ Should/Had",
-          "detail": "Nắm công thức ghép thì 3 loại điều kiện và 3 dạng đảo ngữ bỏ 'If' hay gặp nhất.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Câu Điều kiện (Conditionals) & Đảo ngữ TOEIC",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 21
           }
         },
         {
-          "id": "d21_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Điều kiện & Đảo ngữ",
-          "detail": "Thực hành 5 câu quiz kiểm tra đảo ngữ Should/Had và cụm 'provided that'.",
+          "id": "d21_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Chạm ngõ Part 3 — Nhận diện Giọng Nam/Nữ & Bối cảnh mở đầu",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 01 (Đục lỗ 0.9x · 4 đoạn đầu)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 21
+          }
+        },
+        {
+          "id": "d21_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 01 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t01",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d21_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 01 (Đục lỗ 0.9x · 4 đoạn đầu))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 1,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d21_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 21
           }
         },
         {
-          "id": "d21_t5",
-          "block": "Luyện nghe",
-          "title": "Chạm ngõ Part 3: Nghe đục lỗ Test 01 (tốc độ 0.9x · 4 đoạn đầu)",
-          "detail": "Làm quen hội thoại 2 người nói ở Part 3 bằng bài tập đục lỗ chậm 0.9x — chưa cần làm đề bấm giờ!",
-          "min": 45,
+          "id": "d21_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
             "part": "part3",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d21_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự viết lại 1 câu đảo ngữ với 'Should you...' và 1 câu với 'Had we...', rồi ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Chạm ngõ Part 3 — Nhận diện Giọng Nam/Nữ & Bối cảnh mở đầu",
+        "summary": "Bước vào Part 3 (Hội thoại ngắn) ở tốc độ 0.9x: học cách phân biệt giọng Nam (Man) – Nữ (Woman) và bắt thông tin bối cảnh ngay 2 lượt thoại đầu tiên.",
+        "points": [
+          "Mỗi đoạn Part 3 có 3 câu hỏi, và đáp án thường xuất hiện THEO ĐÚNG TRÌNH TỰ từ đầu đến cuối đoạn hội thoại.",
+          "Câu hỏi số 1 thường hỏi Bối cảnh (Where are the speakers? / What are they discussing? / Who is the man?) — đáp án nằm ngay 1–2 câu thoại đầu tiên!",
+          "Luôn đọc kỹ câu hỏi xem đề hỏi 'the man' (người nam) hay 'the woman' (người nữ) để tập trung tai đúng giọng nói cần nghe."
+        ],
+        "soundTrap": "Bẫy nghe nhầm người nói: đề hỏi 'What does the WOMAN suggest?' nhưng bạn lại chọn hành động do người NAM đề xuất!",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 01 (4 đoạn đầu) chế độ Đục lỗ ở 0.9x. Bước 2: Trước khi bấm nghe, đọc lướt 3 câu hỏi xem hỏi Nam hay Nữ. Bước 3: Nghe và điền từ khóa bối cảnh ở 2 lượt thoại đầu. Bước 4: Shadowing 0.9x từng lượt thoại."
+      }
     },
     {
       "day": 22,
@@ -3791,7 +5373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "clearing"
           },
           "ans": "B",
-          "expl": "Thể giả định: 'recommend that + S + V0 (nguyên mẫu không chia)'. Dù chủ ngữ 'the warehouse manager' là số ít, ta vẫn chọn 'clear' (ẩn 'should clear')."
+          "expl": "Thể giả định: 'recommend that + S + V0 (nguyên mẫu không chia)'. Dù chủ ngữ 'the warehouse manager' là số ít, ta vẫn chọn 'clear' (ẩn 'should clear').",
+          "skill": "grammar"
         },
         {
           "q": "It is imperative that every outgoing shipment ___ inspected for damage before leaving the dock.",
@@ -3802,7 +5385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "being"
           },
           "ans": "C",
-          "expl": "Cấu trúc 'It is imperative that + S + (should) + be + V3' → chọn nguyên mẫu 'be'."
+          "expl": "Cấu trúc 'It is imperative that + S + (should) + be + V3' → chọn nguyên mẫu 'be'.",
+          "skill": "grammar"
         },
         {
           "q": "All food vendors at the street fair must ___ with local health and sanitation standards.",
@@ -3813,7 +5397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "reimburse"
           },
           "ans": "A",
-          "expl": "Cụm giới từ cố định TOEIC: 'comply with' (= adhere to / follow: tuân thủ quy định)."
+          "expl": "Cụm giới từ cố định TOEIC: 'comply with' (= adhere to / follow: tuân thủ quy định).",
+          "skill": "grammar"
         },
         {
           "q": "Visitors must ___ a temporary security pass from the lobby desk before entering the lab.",
@@ -3824,7 +5409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "authorize"
           },
           "ans": "B",
-          "expl": "Ngữ cảnh lấy/xin thẻ an ninh tạm thời ở quầy lễ tân → 'obtain' (= get / acquire)."
+          "expl": "Ngữ cảnh lấy/xin thẻ an ninh tạm thời ở quầy lễ tân → 'obtain' (= get / acquire).",
+          "skill": "grammar"
         },
         {
           "q": "In a workplace notice, 'forbid photography inside the gallery' is closest in meaning to ___.",
@@ -3835,16 +5421,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "comply with photography inside the gallery"
           },
           "ans": "C",
-          "expl": "Cặp đồng nghĩa hôm nay: prohibit = forbid / ban (nghiêm cấm)."
+          "expl": "Cặp đồng nghĩa hôm nay: prohibit = forbid / ban (nghiêm cấm).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong hội thoại Part 3, từ tín hiệu nào sau đây thường báo hiệu NGAY PHÍA SAU là một vấn đề hoặc sự thay đổi kế hoạch?",
+          "opts": {
+            "A": "Unfortunately / However / Actually",
+            "B": "Good morning / Nice to meet you",
+            "C": "Thank you very much",
+            "D": "Have a great weekend"
+          },
+          "ans": "A",
+          "expl": "'Unfortunately, However, Actually' là những từ chuyển hướng (transition signals) kinh điển báo hiệu vấn đề hoặc thông tin đính chính.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe đoạn thoại: Man: 'We planned to hold the workshop on Tuesday, but the main hall is being painted. Let's move it to Thursday instead.' Vấn đề là gì?",
+          "opts": {
+            "A": "Phòng hội trường chính đang được sơn sửa.",
+            "B": "Thứ Năm không có ai tham gia.",
+            "C": "Người đàn ông quên đặt phòng.",
+            "D": "Buổi hội thảo bị hủy hoàn toàn."
+          },
+          "ans": "A",
+          "expl": "Ngay sau từ chuyển hướng 'but' là lý do/vấn đề: 'the main hall is being painted' (hội trường chính đang được sơn).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong cùng đoạn thoại trên, hành động/giải pháp mà người đàn ông đề xuất là gì?",
+          "opts": {
+            "A": "Dời buổi hội thảo sang thứ Năm.",
+            "B": "Tự đi sơn lại hội trường.",
+            "C": "Tổ chức vào thứ Ba ngoài trời.",
+            "D": "Gọi điện cho khách hàng."
+          },
+          "ans": "A",
+          "expl": "'Let's move it to Thursday instead' = Hãy chuyển nó sang thứ Năm thay vào đó.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d22_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 22",
-          "detail": "Học 15 từ mới Ngày 22, chú ý cụm 'comply with' và 'prohibit + V-ing'.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 22
@@ -3852,58 +5475,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d22_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 22",
-          "detail": "Thuộc 5 từ quy định công sở (recommend, essential, comply with, prohibit, obtain).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 22
-          }
-        },
-        {
-          "id": "d22_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Modal Verbs & Thể Giả định (that S + V0)",
-          "detail": "Thuộc danh sách 7 động từ và 5 tính từ kích hoạt Thể Giả định (V0 / be V3).",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Động từ khuyết thiếu & Thể Giả định (Subjunctive)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 22
           }
         },
         {
-          "id": "d22_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Modals & Thể Giả định",
-          "detail": "Giải 5 câu quiz kiểm tra bẫy 'recommend that he clear' và 'imperative that it be'.",
+          "id": "d22_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt Vấn đề (Problem) & Lời đề nghị (Suggestion) trong Part 3",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 01 (Chép thoại 0.9x · 4 đoạn đầu)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 22
+          }
+        },
+        {
+          "id": "d22_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 02 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t02",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d22_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 01 (Chép thoại 0.9x · 4 đoạn đầu))",
+          "detail": "Tốc độ 0.9x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 1,
+            "part": "part3",
+            "mode": "dictation",
+            "rate": 0.9
+          }
+        },
+        {
+          "id": "d22_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 22
           }
         },
         {
-          "id": "d22_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép thoại Part 3 Test 01 (tốc độ 0.9x · 4 đoạn đầu)",
-          "detail": "Chép từng lượt thoại ngắn Part 3 Test 01 để quen tốc độ chuyển lượt giữa giọng nam và giọng nữ.",
-          "min": 45,
+          "id": "d22_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
             "part": "part3",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 0.9
           }
-        },
-        {
-          "id": "d22_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự nhắc lại quy tắc Thể Giả định và ôn 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bắt Vấn đề (Problem) & Lời đề nghị (Suggestion) trong Part 3",
+        "summary": "Nhận diện các tín hiệu từ vựng báo hiệu sắp có Vấn đề (however, unfortunately, the problem is) và Lời khuyên/Đề nghị (should, why don't we, how about) ở giữa đoạn Part 3.",
+        "points": [
+          "Tín hiệu báo Vấn đề (Câu hỏi số 2): 'Unfortunately...', 'However...', 'The only problem is...', 'I'm afraid...', 'Actually...' — ngay sau những từ này là đáp án!",
+          "Tín hiệu báo Đề nghị/Giải pháp: 'You should...', 'Why don't we...', 'How about...', 'I recommend...', 'Let me...'.",
+          "Đừng chỉ nghe chữ 'problem' — trong TOEIC, vấn đề thường được diễn đạt tự nhiên như 'the projector isn't working', 'we're out of stock', 'the flight was canceled'."
+        ],
+        "soundTrap": "Bẫy đổi ý giữa chừng: Người nói ban đầu nêu 1 kế hoạch (A), nhưng ngay sau đó có từ 'Actually / However / Instead' để đổi sang kế hoạch (B) — đáp án đúng luôn là cái sau!",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 01 (4 đoạn đầu) chế độ Chép thoại ở 0.9x. Bước 2: Tô đậm các từ tín hiệu 'unfortunately, however, actually, should, I'll'. Bước 3: Xem thông tin ngay sau từ tín hiệu đó trả lời cho câu hỏi nào. Bước 4: Shadowing 0.95x."
+      }
     },
     {
       "day": 23,
@@ -3965,7 +5623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "It was a very long contract."
           },
           "ans": "A",
-          "expl": "Câu hỏi phủ định về việc gửi hợp đồng chưa. Đáp án A trả lời tự nhiên không cần chữ 'No' (Tôi đang đợi chữ ký cuối của ông Park trước → ngầm hiểu là chưa gửi)."
+          "expl": "Câu hỏi phủ định về việc gửi hợp đồng chưa. Đáp án A trả lời tự nhiên không cần chữ 'No' (Tôi đang đợi chữ ký cuối của ông Park trước → ngầm hiểu là chưa gửi).",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'The quarterly sales meeting starts at 2:00 P.M., doesn't it?' — Choose the best response.",
@@ -3976,7 +5635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "About fifteen sales brochures."
           },
           "ans": "A",
-          "expl": "Câu hỏi đuôi xác nhận giờ họp 2:00 P.M. Đáp án A dùng 'Actually...' đính chính lại giờ họp (được dời sang 3:30) — cực kỳ chuẩn phong cách ETS!"
+          "expl": "Câu hỏi đuôi xác nhận giờ họp 2:00 P.M. Đáp án A dùng 'Actually...' đính chính lại giờ họp (được dời sang 3:30) — cực kỳ chuẩn phong cách ETS!",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'Would you like me to help you carry those display boxes?' — Choose the best response.",
@@ -3987,7 +5647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Put them yesterday afternoon."
           },
           "ans": "B",
-          "expl": "'Would you like me to...?' là lời đề nghị giúp đỡ → đáp án lịch sự chuẩn mực là 'That would be great, thanks!'."
+          "expl": "'Would you like me to...?' là lời đề nghị giúp đỡ → đáp án lịch sự chuẩn mực là 'That would be great, thanks!'.",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'Could you review my presentation slides before noon?' — Choose the best response.",
@@ -3998,7 +5659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Next to the projector screen."
           },
           "ans": "A",
-          "expl": "Câu yêu cầu lịch sự 'Could you...?' → đáp án A từ chối khéo bằng 'I'm afraid...' (E rằng sáng nay tôi kín lịch họp mất rồi)."
+          "expl": "Câu yêu cầu lịch sự 'Could you...?' → đáp án A từ chối khéo bằng 'I'm afraid...' (E rằng sáng nay tôi kín lịch họp mất rồi).",
+          "skill": "grammar"
         },
         {
           "q": "In a Part 2 reply, 'I'd be grateful for that' is closest in meaning to ___.",
@@ -4009,16 +5671,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "I need to verify that."
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: appreciate = be grateful for / thank (cảm kích, rất cảm ơn)."
+          "expl": "Cặp đồng nghĩa hôm nay: appreciate = be grateful for / thank (cảm kích, rất cảm ơn).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Didn't you already submit the expense report?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "Yes, I turned it in yesterday.",
+            "B": "In the finance office.",
+            "C": "About fifty dollars.",
+            "D": "Mr. Kim is the manager."
+          },
+          "ans": "A",
+          "expl": "Bỏ qua 'not' → hỏi 'Bạn đã nộp báo cáo chi phí chưa?' → Đã nộp rồi nên trả lời 'Yes, I turned it in yesterday' (turn in = submit).",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi đuôi: 'The new branch opens next Monday, doesn't it?' Đáp án nào ĐÚNG dù không có Yes/No?",
+          "opts": {
+            "A": "Actually, it's been delayed until Wednesday.",
+            "B": "Yes, I opened the door.",
+            "C": "Near the subway station.",
+            "D": "For three hours."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi xác nhận lịch khai trương → đáp án đính chính trực tiếp 'Actually, it's been delayed until Wednesday' là chuẩn xác. Câu B là bẫy lặp từ 'open'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nguyên tắc vàng khi gặp câu hỏi phủ định 'Isn't the conference room reserved?' trong tiếng Anh là gì?",
+          "opts": {
+            "A": "Nếu phòng ĐÃ được đặt → dùng Yes; nếu CHƯA được đặt → dùng No.",
+            "B": "Luôn trả lời ngược lại với sự thật.",
+            "C": "Không bao giờ được dùng Yes/No.",
+            "D": "Chỉ cần nghe chữ 'not' là chọn No."
+          },
+          "ans": "A",
+          "expl": "Trong tiếng Anh, Yes luôn đi với khẳng định (đã đặt), No luôn đi với phủ định (chưa đặt), bất kể câu hỏi ở dạng khẳng định hay phủ định.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d23_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 23",
-          "detail": "Học 15 từ mới Ngày 23, đọc to và luyện ngữ điệu lên giọng ở cuối câu hỏi Yes/No.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 23
@@ -4026,58 +5725,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d23_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 23",
-          "detail": "Thuộc 5 cụm phản hồi kinh điển Part 2 (definitely, not yet, afraid, appreciate, verify).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 23
-          }
-        },
-        {
-          "id": "d23_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Part 2 Yes/No, Phủ định & Câu hỏi đuôi",
-          "detail": "Ghi nhớ mẹo coi câu hỏi phủ định như câu khẳng định và các mẫu từ chối lịch sự 'I'm afraid...'.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 2 — Yes/No, Câu hỏi phủ định & Câu hỏi đuôi",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 23
           }
         },
         {
-          "id": "d23_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra phản xạ Yes/No & Câu hỏi đuôi",
-          "detail": "Luyện 5 câu quiz chuẩn ETS với các đáp án không chứa chữ Yes/No.",
+          "id": "d23_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 Yes/No, Câu hỏi Phủ định (Don't you...?) & Câu hỏi Đuôi (Tag)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 07 (Đục lỗ 1.0x · Yes/No, Phủ định & Câu hỏi đuôi)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 23
+          }
+        },
+        {
+          "id": "d23_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 03 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t03",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d23_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 07 (Đục lỗ 1.0x · Yes/No, Phủ định & Câu hỏi đuôi))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d23_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 23
           }
         },
         {
-          "id": "d23_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 07 (chạm tốc độ thi thật 1.0x!)",
-          "detail": "Chính thức nâng Part 2 lên tốc độ thật 1.0x ở chế độ đục lỗ để luyện phản xạ tự nhiên.",
-          "min": 45,
+          "id": "d23_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d23_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Ôn 3 cách trả lời 'Yes' và 3 cách trả lời 'No' mà không dùng từ Yes/No.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 2 Yes/No, Câu hỏi Phủ định (Don't you...?) & Câu hỏi Đuôi (Tag)",
+        "summary": "Chạm tốc độ thi thật 1.0x! Xử lý gọn 3 dạng câu hỏi xác nhận trong Part 2 mà không bị rối khi đáp án đúng KHÔNG có chữ Yes/No.",
+        "points": [
+          "Câu hỏi Phủ định ('Didn't you send the invoice?', 'Isn't the store open?') và Câu hỏi Đuôi ('The meeting is at 2, isn't it?'): BỎ QUA chữ 'not' trong đầu, chỉ cần hiểu ý chính rồi trả lời Yes (nếu ĐÚNG sự thật) hoặc No (nếu KHÔNG đúng sự thật).",
+          "Ví dụ: 'Didn't you receive my email?' → Nếu bạn ĐÃ nhận: 'Yes, I got it this morning.' (Không dịch theo kiểu tiếng Việt 'Không, tôi nhận rồi'!).",
+          "Hơn 50% đáp án đúng cho câu hỏi Yes/No trong TOEIC mới KHÔNG chứa chữ 'Yes' hay 'No' mà trả lời thẳng thông tin (Ví dụ: 'Actually, it was postponed', 'I already did')."
+        ],
+        "soundTrap": "Bẫy 'No' + thông tin tích cực hoặc 'Yes' + thông tin trái ngược — luôn kiểm tra nghĩa vế sau chữ Yes/No, đừng chọn bừa chỉ vì nghe thấy Yes/No!",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 07 chế độ Đục lỗ ở tốc độ thi thật 1.0x! Bước 2: Đánh dấu các câu Yes/No, Phủ định và Câu hỏi đuôi. Bước 3: Kiểm tra xem bao nhiêu câu đúng KHÔNG dùng chữ Yes/No. Bước 4: Shadowing ở 1.0x."
+      }
     },
     {
       "day": 24,
@@ -4139,7 +5873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "At 9:30 in the morning."
           },
           "ans": "B",
-          "expl": "Câu hỏi lựa chọn 'A or B' → loại ngay A và C (bẫy Yes/No). Đáp án B chọn 'the auditorium' kèm lý do hợp lý (nhiều chỗ ngồi hơn)."
+          "expl": "Câu hỏi lựa chọn 'A or B' → loại ngay A và C (bẫy Yes/No). Đáp án B chọn 'the auditorium' kèm lý do hợp lý (nhiều chỗ ngồi hơn).",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'Would you rather take the express train or drive to the conference?' — Choose the best response.",
@@ -4150,7 +5885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Next to the train station."
           },
           "ans": "B",
-          "expl": "Loại A (bẫy Yes/No trong câu hỏi lựa chọn). Đáp án B ('Either way is fine with me' = cách nào tôi cũng thấy ổn) là mẫu đáp án kinh điển!"
+          "expl": "Loại A (bẫy Yes/No trong câu hỏi lựa chọn). Đáp án B ('Either way is fine with me' = cách nào tôi cũng thấy ổn) là mẫu đáp án kinh điển!",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice (Statement): 'The air conditioner in the third-floor meeting room isn't cooling properly.' — Choose the best response.",
@@ -4161,7 +5897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "It was a very cool presentation."
           },
           "ans": "A",
-          "expl": "Câu trần thuật báo lỗi điều hòa → đáp án chuẩn đưa ra giải pháp ngay lập tức ('Tôi sẽ gửi yêu cầu bảo trì ngay bây giờ'). Chú ý bẫy D lặp từ 'cool'."
+          "expl": "Câu trần thuật báo lỗi điều hòa → đáp án chuẩn đưa ra giải pháp ngay lập tức ('Tôi sẽ gửi yêu cầu bảo trì ngay bây giờ'). Chú ý bẫy D lặp từ 'cool'.",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice (Statement): 'I'm having trouble connecting my laptop to the office projector.' — Choose the best response.",
@@ -4172,7 +5909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "At the electronics store downtown."
           },
           "ans": "A",
-          "expl": "Đồng nghiệp gặp trục trặc kỹ thuật → đáp án A đề nghị giúp đỡ trực tiếp. Chú ý bẫy C gần âm: projector ↔ project."
+          "expl": "Đồng nghiệp gặp trục trặc kỹ thuật → đáp án A đề nghị giúp đỡ trực tiếp. Chú ý bẫy C gần âm: projector ↔ project.",
+          "skill": "grammar"
         },
         {
           "q": "In a workplace complaint, 'the vending machine is not working' is closest in meaning to ___.",
@@ -4183,16 +5921,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "the vending machine is in charge"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: out of order = broken / not working (bị hỏng)."
+          "expl": "Cặp đồng nghĩa hôm nay: out of order = broken / not working (bị hỏng).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Would you like to sit indoors or on the patio?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "Yes, I'd love to.",
+            "B": "Either one is fine with me.",
+            "C": "No, I didn't sit there.",
+            "D": "At seven o'clock."
+          },
+          "ans": "B",
+          "expl": "Câu hỏi lựa chọn (A or B) tuyệt đối loại Yes/No (A, C). 'Either one is fine with me' (Chỗ nào cũng được) là đáp án chuẩn.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu trần thuật Part 2: 'The air conditioner in the conference room isn't working.' Đáp án nào phản hồi tự nhiên nhất?",
+          "opts": {
+            "A": "I'll call maintenance right away.",
+            "B": "Yes, I work in that room.",
+            "C": "Around two hours ago.",
+            "D": "The meeting was interesting."
+          },
+          "ans": "A",
+          "expl": "Câu trần thuật nêu sự cố (máy lạnh hỏng) → đáp án đưa ra hành động khắc phục ('I'll call maintenance right away' — Tôi sẽ gọi bên bảo trì ngay) là chính xác.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu trần thuật: 'I'm having trouble opening the attached spreadsheet.' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "Let me send it in a different format.",
+            "B": "It opens at nine A.M.",
+            "C": "Yes, I attached it.",
+            "D": "On the top shelf."
+          },
+          "ans": "A",
+          "expl": "Người nói gặp trục trặc mở file đính kèm → giải pháp hợp lý là 'Let me send it in a different format'. Câu B là bẫy lặp từ 'open'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d24_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 24",
-          "detail": "Học 15 từ mới Ngày 24, đặc biệt chú ý cụm 'out of order', 'out of stock', 'either/neither'.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 24
@@ -4200,58 +5975,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d24_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 24",
-          "detail": "Thuộc 5 từ trọng tâm câu lựa chọn & trần thuật (prefer, either, neither, out of order, solution).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 24
-          }
-        },
-        {
-          "id": "d24_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Part 2 Câu Lựa chọn & Câu Trần thuật",
-          "detail": "Thuộc 4 mẫu trả lời cho 'A or B' và 3 hướng phản hồi tự nhiên cho Câu Trần thuật.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 2 — Câu hỏi Lựa chọn (Choice) & Câu Trần thuật (Statements)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 24
           }
         },
         {
-          "id": "d24_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Câu Lựa chọn & Trần thuật",
-          "detail": "Thực hành 5 câu quiz né bẫy Yes/No và bẫy lặp từ gần âm (projector/project).",
+          "id": "d24_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 Câu hỏi Lựa chọn (A or B) & Câu Trần thuật (Statements)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 07 (Chép câu 1.0x · A or B & Câu trần thuật)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 24
+          }
+        },
+        {
+          "id": "d24_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 04 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t04",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d24_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 07 (Chép câu 1.0x · A or B & Câu trần thuật))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part2",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d24_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 24
           }
         },
         {
-          "id": "d24_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 2 Test 07 (tốc độ thi thật 1.0x)",
-          "detail": "Chép đầy đủ câu hỏi-đáp Part 2 Test 07 ở tốc độ 1.0x, đánh dấu riêng các câu A or B và Statement.",
-          "min": 45,
+          "id": "d24_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
             "part": "part2",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d24_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự nhắc lại quy tắc cấm chọn Yes/No trong câu hỏi 'A or B' và ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 2 Câu hỏi Lựa chọn (A or B) & Câu Trần thuật (Statements)",
+        "summary": "Làm chủ 2 dạng câu hỏi 'khó chịu' ở tốc độ 1.0x: Câu hỏi A or B (tuyệt đối không chọn Yes/No!) và Câu trần thuật dạng thông báo/than phiền.",
+        "points": [
+          "Câu hỏi Lựa chọn ('Would you prefer coffee or tea?', 'Should we meet today or tomorrow?'): LOẠI NGAY mọi đáp án bắt đầu bằng Yes/No! Đáp án đúng có thể chọn A, chọn B, chọn cả hai ('Either is fine'), không chọn cái nào ('Neither'), hoặc đưa lựa chọn thứ 3 ('Actually, water would be great').",
+          "Câu Trần thuật (Statements): Không có từ để hỏi, chỉ là một câu kể/thông báo/than phiền (Ví dụ: 'The copier is out of paper again.', 'I heard you got promoted!').",
+          "Cách xử lý Câu Trần thuật: Nghe thái độ và mục đích của người nói (than phiền → đề xuất giải pháp; khen/chúc mừng → cảm ơn; thông báo → phản hồi tự nhiên)."
+        ],
+        "soundTrap": "Bẫy ngữ điệu câu Lựa chọn: lên giọng ở A (↗) và xuống giọng ở B (↘). Nếu nghe nhanh quá không bắt được chữ 'or', hãy chú ý nhịp lên-xuống này!",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 07 chế độ Chép câu ở 1.0x. Bước 2: Phân loại riêng các câu 'A or B' và câu Trần thuật. Bước 3: Kiểm tra xem đáp án câu 'A or B' có dùng 'Either / Neither / lựa chọn thứ 3' không. Bước 4: Shadowing 1.0x."
+      }
     },
     {
       "day": 25,
@@ -4313,7 +6123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "It was a very helpful training."
           },
           "ans": "A",
-          "expl": "Mẫu trả lời gián tiếp số 1 (chưa quyết định/chưa biết): 'Địa điểm vẫn chưa được chốt.' Các đáp án B, C, D đều dính bẫy Yes/No hoặc lặp từ."
+          "expl": "Mẫu trả lời gián tiếp số 1 (chưa quyết định/chưa biết): 'Địa điểm vẫn chưa được chốt.' Các đáp án B, C, D đều dính bẫy Yes/No hoặc lặp từ.",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'How much will it cost to repair the delivery van?' — Choose the best indirect response.",
@@ -4324,7 +6135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "At the downtown repair shop."
           },
           "ans": "A",
-          "expl": "Hỏi 'How much' nhưng đáp án đúng trả lời gián tiếp: 'Chúng tôi vẫn đang chờ bảng báo giá của thợ máy' (ngầm hiểu: chưa biết giá chính xác)."
+          "expl": "Hỏi 'How much' nhưng đáp án đúng trả lời gián tiếp: 'Chúng tôi vẫn đang chờ bảng báo giá của thợ máy' (ngầm hiểu: chưa biết giá chính xác).",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'Can you join us for lunch at the new Thai restaurant?' — Choose the best indirect response.",
@@ -4335,7 +6147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "I had Thai food last Friday."
           },
           "ans": "A",
-          "expl": "Mẫu trả lời gián tiếp số 4 (nêu trở ngại để từ chối khéo): 'Tôi phải làm xong bản đề xuất trước 1 giờ' → ngầm hiểu là không đi ăn trưa cùng được."
+          "expl": "Mẫu trả lời gián tiếp số 4 (nêu trở ngại để từ chối khéo): 'Tôi phải làm xong bản đề xuất trước 1 giờ' → ngầm hiểu là không đi ăn trưa cùng được.",
+          "skill": "grammar"
         },
         {
           "q": "Part 2 Practice: 'Who is giving the opening speech at Friday's seminar?' — Choose the best indirect response.",
@@ -4346,7 +6159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "In the grand ballroom."
           },
           "ans": "A",
-          "expl": "Mẫu trả lời gián tiếp số 2 (tra cứu nguồn khác): 'Để tôi xem lại chương trình in sẵn đã.'"
+          "expl": "Mẫu trả lời gián tiếp số 2 (tra cứu nguồn khác): 'Để tôi xem lại chương trình in sẵn đã.'",
+          "skill": "grammar"
         },
         {
           "q": "In a Part 2 reply, 'You should consult the accounting department' is closest in meaning to ___.",
@@ -4357,16 +6171,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "You should cancel accounting."
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: check with = consult / ask (hỏi lại, trao đổi với ai)."
+          "expl": "Cặp đồng nghĩa hôm nay: check with = consult / ask (hỏi lại, trao đổi với ai).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'When does the new intern start?' Đáp án nào là câu Trả lời Gián tiếp ĐÚNG?",
+          "opts": {
+            "A": "Human Resources hasn't confirmed the date yet.",
+            "B": "Yes, she started yesterday.",
+            "C": "At the reception desk.",
+            "D": "Because we need more staff."
+          },
+          "ans": "A",
+          "expl": "Câu A trả lời gián tiếp cực chuẩn: 'Phòng Nhân sự vẫn chưa xác nhận ngày'. Loại B (Yes/No cho câu Wh-), C (nơi chốn), D (lý do).",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Where will the annual banquet be held?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "The details are in the email I sent you.",
+            "B": "Yes, it's held every year.",
+            "C": "About two hundred guests.",
+            "D": "Next Friday evening."
+          },
+          "ans": "A",
+          "expl": "Mẫu đẩy sang nguồn thông tin khác ('Chi tiết nằm trong email tôi gửi bạn rồi') trả lời đúng cho mọi câu hỏi Where/When/Who.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi: 'Can you help me move these boxes to the storage room?' Đáp án nào là câu từ chối gián tiếp hợp lý?",
+          "opts": {
+            "A": "I'm about to head into a client meeting.",
+            "B": "The box is very heavy.",
+            "C": "Yes, I moved here last year.",
+            "D": "On the third floor."
+          },
+          "ans": "A",
+          "expl": "Nêu trở ngại ('Tôi sắp phải vào họp với khách hàng') là cách từ chối gián tiếp rất lịch sự và phổ biến trong TOEIC Part 2.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d25_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 25",
-          "detail": "Chạm mốc 375 từ vựng ETS 2027! Học 15 từ mới Ngày 25 và đọc to theo audio.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 25
@@ -4374,58 +6225,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d25_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 25",
-          "detail": "Thuộc 5 cụm 'chuyên trị' câu trả lời gián tiếp (depend on, check with, announce, unavailable, update).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 25
-          }
-        },
-        {
-          "id": "d25_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: 5 Mẫu Trả lời Gián tiếp Part 2",
-          "detail": "Ghi nhớ trọn bộ 5 mẫu gián tiếp (chưa biết, hỏi người khác, tùy điều kiện, hỏi ngược, nêu trở ngại).",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 2 — 5 Mẫu Trả lời Gián tiếp (Indirect Answers)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 25
           }
         },
         {
-          "id": "d25_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Trả lời Gián tiếp Part 2",
-          "detail": "Luyện chọn đáp án gián tiếp chuẩn ETS cho 5 câu hỏi Wh- và Yes/No.",
+          "id": "d25_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: 5 Mẫu Trả lời Gián tiếp (Indirect Answers) ăn điểm cao Part 2",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 08 (Đục lỗ 1.0x · 5 mẫu trả lời gián tiếp)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 25
+          }
+        },
+        {
+          "id": "d25_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 05 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t05",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d25_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 08 (Đục lỗ 1.0x · 5 mẫu trả lời gián tiếp))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 8,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d25_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 25
           }
         },
         {
-          "id": "d25_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 2 Test 08 (tốc độ thi thật 1.0x)",
-          "detail": "Nghe đục lỗ Part 2 Test 08 ở tốc độ 1.0x, đặc biệt chú ý các câu cuối Q19–31 hay dùng trả lời gián tiếp.",
-          "min": 45,
+          "id": "d25_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 8,
             "part": "part2",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d25_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự liệt kê 5 mẫu câu trả lời gián tiếp Part 2 bằng trí nhớ và ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: 5 Mẫu Trả lời Gián tiếp (Indirect Answers) ăn điểm cao Part 2",
+        "summary": "Tự tin chọn đúng các câu trả lời gián tiếp — dạng đáp án chiếm tới 30-40% trong nửa sau Part 2 của đề TOEIC hiện đại.",
+        "points": [
+          "Mẫu 1 — Không biết / Không chắc: 'I'm not sure', 'I have no idea', 'It hasn't been decided yet'.",
+          "Mẫu 2 — Đẩy sang người khác / Nguồn khác: 'Ask Ms. Lin', 'Check the schedule on the wall', 'It's listed in the email'.",
+          "Mẫu 3 — Hỏi ngược lại hoặc Nêu trở ngại: 'Wasn't that canceled?', 'I'm still waiting for approval', 'It depends on the weather'."
+        ],
+        "soundTrap": "Tâm lý sợ chọn 'I don't know': Nhiều bạn thấy câu trả lời 'I'm not sure, let me check' tưởng là bẫy nên bỏ qua, nhưng trong TOEIC đây lại là đáp án đúng siêu phổ biến!",
+        "practiceGuide": "Bước 1: Mở Part 2 Test 08 chế độ Đục lỗ ở 1.0x. Bước 2: Đánh dấu sao (*) mọi câu có đáp án gián tiếp. Bước 3: Ghi lại 5 mẫu câu gián tiếp hay gặp nhất vào sổ tay. Bước 4: Shadowing 1.0x để thuộc lòng ngữ điệu tự nhiên của các mẫu này."
+      }
     },
     {
       "day": 26,
@@ -4487,7 +6373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Always in the middle after a pause"
           },
           "ans": "A",
-          "expl": "Theo quy luật trình tự Part 3, câu hỏi 1 (hỏi chủ đề/địa điểm/lý do gọi) hầu như luôn xuất hiện ở 1–2 lượt thoại đầu tiên."
+          "expl": "Theo quy luật trình tự Part 3, câu hỏi 1 (hỏi chủ đề/địa điểm/lý do gọi) hầu như luôn xuất hiện ở 1–2 lượt thoại đầu tiên.",
+          "skill": "grammar"
         },
         {
           "q": "Mini Part 3 Dialogue: Woman: 'Hi, I'm calling from BrightPrint. Your order of 500 business cards is ready, but we noticed a typo in the phone number.' — What is the woman calling about?",
@@ -4498,7 +6385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "A hotel room cancellation"
           },
           "ans": "B",
-          "expl": "'a typo in the phone number' (lỗi đánh máy số điện thoại) trên đơn danh thiếp = 'An error on a printing order' (lỗi trên đơn in ấn)."
+          "expl": "'a typo in the phone number' (lỗi đánh máy số điện thoại) trên đơn danh thiếp = 'An error on a printing order' (lỗi trên đơn in ấn).",
+          "skill": "grammar"
         },
         {
           "q": "Mini Part 3 Dialogue: Man: 'Could you check if Room 204 is available at 3:00?' Woman: 'It's booked, so let me reserve Room 310 for you instead.' — What does the woman offer to do?",
@@ -4509,7 +6397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Attend the meeting at 3:00"
           },
           "ans": "B",
-          "expl": "Giọng nữ nói 'let me reserve Room 310 for you instead' → reserve = book, Room 310 instead = an alternative meeting room."
+          "expl": "Giọng nữ nói 'let me reserve Room 310 for you instead' → reserve = book, Room 310 instead = an alternative meeting room.",
+          "skill": "grammar"
         },
         {
           "q": "When pre-reading a Part 3 question 'What does the MAN ask the woman to do?', what must you pay special attention to?",
@@ -4520,7 +6409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Counting how many seconds the audio lasts"
           },
           "ans": "B",
-          "expl": "Phân biệt rõ giọng NAM vs giọng NỮ giúp tránh bẫy chọn nhầm hành động của người còn lại."
+          "expl": "Phân biệt rõ giọng NAM vs giọng NỮ giúp tránh bẫy chọn nhầm hành động của người còn lại.",
+          "skill": "grammar"
         },
         {
           "q": "In a Part 3 question, 'What concern does the customer raise?' is closest in meaning to ___.",
@@ -4531,16 +6421,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "What update does the customer offer?"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: issue = problem / concern (vấn đề, mối lo ngại)."
+          "expl": "Cặp đồng nghĩa hôm nay: issue = problem / concern (vấn đề, mối lo ngại).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Khi áp dụng kỹ thuật Pre-reading trong Part 3 với thời gian ngắn (8–10 giây), ưu tiên số 1 của bạn là gì?",
+          "opts": {
+            "A": "Đọc nhanh 3 câu hỏi để nắm từ khóa chính (Ai / Cái gì / Vấn đề / Hành động tiếp theo).",
+            "B": "Dịch kỹ từng từ của cả 12 đáp án A-B-C-D.",
+            "C": "Không đọc gì cả, nhắm mắt nghe trước rồi mới đọc.",
+            "D": "Chỉ đọc câu hỏi số 3."
+          },
+          "ans": "A",
+          "expl": "Nắm chắc 3 câu hỏi giúp não bộ bật chế độ 'săn thông tin' đúng lúc băng đọc tới đoạn chứa đáp án.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong đoạn Part 3, nếu bạn lỡ không nghe kịp đáp án cho câu hỏi số 1, cách xử lý thông minh nhất là gì?",
+          "opts": {
+            "A": "Bỏ qua câu 1 (chọn tạm sau), lập tức tập trung nghe để ăn trọn câu 2 và câu 3.",
+            "B": "Cố nhớ lại đoạn đầu cho đến khi hết băng.",
+            "C": "Bỏ luôn cả 3 câu của đoạn đó.",
+            "D": "Dừng lại đọc lại câu 1 thật kỹ."
+          },
+          "ans": "A",
+          "expl": "Giữ bình tĩnh bỏ 1 câu để cứu 2 câu còn lại là kỹ năng sống còn trong Part 3–4.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trình tự thông tin chuẩn của 3 câu hỏi trong một đoạn hội thoại Part 3 thường là gì?",
+          "opts": {
+            "A": "Câu 1: Bối cảnh/Chủ đề → Câu 2: Chi tiết/Vấn đề → Câu 3: Hành động tiếp theo/Đề nghị.",
+            "B": "Câu 1: Kết thúc → Câu 2: Mở đầu → Câu 3: Ở giữa.",
+            "C": "Hoàn toàn ngẫu nhiên không có quy luật.",
+            "D": "Cả 3 câu đều nằm ở câu cuối cùng."
+          },
+          "ans": "A",
+          "expl": "Đa số đoạn Part 3 đi theo đúng dòng thời gian của hội thoại: Mở đầu (Câu 1) → Thân bài/Vấn đề (Câu 2) → Kết thúc/Hành động tiếp theo (Câu 3).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d26_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 26",
-          "detail": "Học 15 từ mới Ngày 26, tập tưởng tượng các tình huống hội thoại công sở sử dụng các từ này.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 26
@@ -4548,58 +6475,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d26_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 26",
-          "detail": "Thuộc 5 từ xuất hiện liên tục trong câu hỏi Part 3 (purpose, issue, offer, arrange, reserve).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 26
-          }
-        },
-        {
-          "id": "d26_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Quy luật 3 câu hỏi & Pre-reading Part 3",
-          "detail": "Nắm rõ bố cục Đầu–Giữa–Cuối của hội thoại và cách gạch từ khóa (Wh- + Man/Woman).",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 3 — Quy luật 3 câu hỏi & Kỹ thuật Đọc trước (Pre-reading)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 26
           }
         },
         {
-          "id": "d26_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Tư duy Part 3 & Đồng nghĩa",
-          "detail": "Thực hành 5 câu quiz làm quen hội thoại mini Part 3 và cách phân biệt giọng nam/nữ.",
+          "id": "d26_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Chiến thuật Đọc trước (Pre-reading) & Quy luật 3 câu hỏi Part 3",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 02 (Đục lỗ 0.95x · thực hành Pre-reading)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 26
+          }
+        },
+        {
+          "id": "d26_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 06 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t06",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d26_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 02 (Đục lỗ 0.95x · thực hành Pre-reading))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 2,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d26_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 26
           }
         },
         {
-          "id": "d26_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 3 Test 02 (tốc độ 0.95x · 4–5 đoạn)",
-          "detail": "Luyện nghe đục lỗ hội thoại Part 3 Test 02 để tai bắt nhịp được tốc độ giao tiếp tự nhiên.",
-          "min": 45,
+          "id": "d26_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
             "part": "part3",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d26_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Nhắc lại quy luật vị trí của Câu 1–2–3 trong Part 3 và ôn 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Chiến thuật Đọc trước (Pre-reading) & Quy luật 3 câu hỏi Part 3",
+        "summary": "Nắm vững kỹ thuật đọc trước câu hỏi trong 8–10 giây nghỉ giữa các đoạn Part 3 để luôn đi trước băng một bước thay vì chạy đuổi theo âm thanh.",
+        "points": [
+          "Quy trình 3 bước Pre-reading: Trong lúc băng đọc câu hỏi của đoạn trước, hãy tranh thủ đọc trước 3 câu hỏi của đoạn sắp tới và chỉ nhớ 3 TỪ KHÓA (Ví dụ: 1. Where? / 2. Man's problem? / 3. Woman do next?).",
+          "Không cần đọc hết cả 4 đáp án A-B-C-D nếu không kịp — chỉ cần nắm chắc 3 câu hỏi là đủ định vị thông tin khi nghe.",
+          "Áp dụng quy tắc 'Bỏ qua nếu lỡ': nếu lỡ mất câu 1, lập tức nhảy mắt xuống câu 2 để không bị kéo theo sai cả cụm 3 câu!"
+        ],
+        "soundTrap": "Bẫy đọc quá chậm: Cố dịch từng chữ của cả 3 câu hỏi và 12 đáp án khiến băng đã chạy hết lượt thoại đầu mà bạn vẫn chưa nghe!",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 02 (4–5 đoạn) chế độ Đục lỗ ở 0.95x. Bước 2: Tập bấm đồng hồ 10 giây đọc lướt 3 câu hỏi trước khi bấm Play. Bước 3: Nghe và điền từ khóa theo đúng thứ tự câu 1 → 2 → 3. Bước 4: Shadowing 0.95x."
+      }
     },
     {
       "day": 27,
@@ -4661,7 +6623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The hotel has no parking space."
           },
           "ans": "A",
-          "expl": "'don't charge ... for parking' (không thu phí đỗ xe) được paraphrase chuẩn TOEIC thành 'Parking is complimentary' (= free of charge)."
+          "expl": "'don't charge ... for parking' (không thu phí đỗ xe) được paraphrase chuẩn TOEIC thành 'Parking is complimentary' (= free of charge).",
+          "skill": "grammar"
         },
         {
           "q": "Part 3 Paraphrase: Audio says 'We ordered twenty new desks, ergonomic chairs, and filing cabinets.' — What did the company purchase?",
@@ -4672,7 +6635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Safety gear"
           },
           "ans": "B",
-          "expl": "Paraphrase khái quát hóa: desks, chairs, and filing cabinets (bàn, ghế, tủ hồ sơ) → gộp thành 'Office furniture' (nội thất văn phòng)."
+          "expl": "Paraphrase khái quát hóa: desks, chairs, and filing cabinets (bàn, ghế, tủ hồ sơ) → gộp thành 'Office furniture' (nội thất văn phòng).",
+          "skill": "grammar"
         },
         {
           "q": "Part 3 Paraphrase: Audio says 'Could we push our 2:00 P.M. budget review back to Thursday morning?' — What does the speaker want to do?",
@@ -4683,7 +6647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Print a new brochure"
           },
           "ans": "B",
-          "expl": "'push ... back to Thursday morning' (dời sang sáng thứ Năm) được paraphrase thành 'Reschedule a meeting'."
+          "expl": "'push ... back to Thursday morning' (dời sang sáng thứ Năm) được paraphrase thành 'Reschedule a meeting'.",
+          "skill": "grammar"
         },
         {
           "q": "Part 3 Paraphrase: Audio says 'Unfortunately, we sold the last pair of running shoes in size 9 this morning.' — What is the problem?",
@@ -4694,7 +6659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The customer lost the receipt."
           },
           "ans": "B",
-          "expl": "'sold the last pair' (đã bán đôi cuối cùng) = 'An item is out of stock' (hết hàng = sold out)."
+          "expl": "'sold the last pair' (đã bán đôi cuối cùng) = 'An item is out of stock' (hết hàng = sold out).",
+          "skill": "grammar"
         },
         {
           "q": "Which word is closest in meaning to 'a printed booklet describing tour packages'?",
@@ -4705,16 +6671,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "a venue"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: brochure = pamphlet / booklet (tập giới thiệu, tờ gấp)."
+          "expl": "Cặp đồng nghĩa hôm nay: brochure = pamphlet / booklet (tập giới thiệu, tờ gấp).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong băng Part 3, người nói bảo: 'We're going to need more tables, chairs, and bookshelves for the new lounge.' Đáp án đúng sẽ Paraphrase cụm này thành gì?",
+          "opts": {
+            "A": "Order additional furniture",
+            "B": "Hire more employees",
+            "C": "Repair the lighting",
+            "D": "Paint the walls"
+          },
+          "ans": "A",
+          "expl": "'tables, chairs, and bookshelves' được khái quát hóa (paraphrase cấp độ 2) thành 'furniture' (đồ nội thất).",
+          "skill": "listening"
+        },
+        {
+          "q": "Băng Part 3 nói: 'I'm afraid we've completely run out of the medium-sized jackets.' Đáp án nào diễn đạt lại chính xác nhất?",
+          "opts": {
+            "A": "An item is currently out of stock.",
+            "B": "A jacket is on sale.",
+            "C": "A delivery arrived early.",
+            "D": "A customer returned a coat."
+          },
+          "ans": "A",
+          "expl": "'run out of' (hết sạch) = 'out of stock' (hết hàng).",
+          "skill": "listening"
+        },
+        {
+          "q": "Băng nói: 'All guests will receive breakfast at no extra charge.' Từ nào trong đáp án đồng nghĩa với 'at no extra charge'?",
+          "opts": {
+            "A": "complimentary (miễn phí)",
+            "B": "expensive (đắt đỏ)",
+            "C": "delayed (bị trễ)",
+            "D": "mandatory (bắt buộc)"
+          },
+          "ans": "A",
+          "expl": "'at no extra charge / free of charge' luôn được paraphrase thành 'complimentary' trong đề TOEIC.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d27_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 27",
-          "detail": "Học 15 từ mới Ngày 27, tự nghĩ thêm 1 từ đồng nghĩa quen thuộc cho mỗi từ mới.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 27
@@ -4722,58 +6725,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d27_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 27",
-          "detail": "Thuộc 5 từ Paraphrase siêu kinh điển (complimentary, reschedule, out of stock, brochure, refund).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 27
-          }
-        },
-        {
-          "id": "d27_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: 3 Cấp độ Paraphrase trong Part 3",
-          "detail": "Nắm rõ Paraphrase đồng nghĩa trực tiếp, khái quát hóa (desk/chair → furniture) và đổi cách diễn đạt.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 3 — Bắt Từ khóa & Nhận diện Paraphrase",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 27
           }
         },
         {
-          "id": "d27_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu luyện Paraphrase Part 3",
-          "detail": "Thực hành chuyển đổi 5 câu thoại audio sang đáp án paraphrase chuẩn ETS.",
+          "id": "d27_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Nghệ thuật Paraphrase (Đồng nghĩa) trong Part 3",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 02 (Chép thoại 0.95x · săn Paraphrase)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 27
+          }
+        },
+        {
+          "id": "d27_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 07 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t07",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d27_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 02 (Chép thoại 0.95x · săn Paraphrase))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 2,
+            "part": "part3",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d27_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 27
           }
         },
         {
-          "id": "d27_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép thoại Part 3 Test 02 (tốc độ 0.95x · 4–5 đoạn)",
-          "detail": "Chép từng lượt thoại Part 3 Test 02, sau đó gạch chân các cụm có thể bị paraphrase trong đề thi.",
-          "min": 45,
+          "id": "d27_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
             "part": "part3",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d27_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự liệt kê 3 ví dụ Paraphrase khái quát hóa (ví dụ: flights + hotel → travel arrangements).",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Nghệ thuật Paraphrase (Đồng nghĩa) trong Part 3",
+        "summary": "Hiểu bản chất Paraphrase trong TOEIC Part 3: băng nói một kiểu nhưng đáp án đúng dùng từ đồng nghĩa khác, giúp bạn thoát bẫy 'nghe từ nào chọn từ đó'.",
+        "points": [
+          "Cấp độ 1 — Đồng nghĩa trực tiếp: băng nói 'buy' → đáp án 'purchase'; 'fix' → 'repair'; 'free' → 'complimentary'; 'delay' → 'postpone'.",
+          "Cấp độ 2 — Từ cụ thể sang từ khái quát: băng nói 'chairs, desks, and cabinets' → đáp án 'furniture'; 'apples, bread, milk' → 'groceries'; 'train, bus, flight' → 'transportation'.",
+          "Cấp độ 3 — Diễn đạt lại cả cụm: băng nói 'We don't have any left' → đáp án 'An item is out of stock'."
+        ],
+        "soundTrap": "Bẫy lặp từ trong Part 3: Đáp án sai thường nhặt nguyên xi 1 từ bạn vừa nghe trong băng nhưng ghép sai chủ ngữ hoặc sai hành động!",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 02 (4–5 đoạn) chế độ Chép thoại ở 0.95x. Bước 2: So sánh cụm từ trong script với đáp án đúng để lập bảng Paraphrase (Ví dụ: out of order = broken). Bước 3: Ôn lại bảng từ đồng nghĩa đó. Bước 4: Shadowing 0.95x → 1.0x."
+      }
     },
     {
       "day": 28,
@@ -4835,7 +6873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The meeting should be canceled."
           },
           "ans": "B",
-          "expl": "Câu 'It only seats thirty people' (phòng chỉ chứa được 30 người) khi nữ định mời 80 người → ngụ ý phòng đó quá nhỏ so với số lượng khách."
+          "expl": "Câu 'It only seats thirty people' (phòng chỉ chứa được 30 người) khi nữ định mời 80 người → ngụ ý phòng đó quá nhỏ so với số lượng khách.",
+          "skill": "grammar"
         },
         {
           "q": "Part 3 Implied Meaning: Man: 'I heard you're leading the new Tokyo client account!' Woman: 'Well, nothing is official yet.' — What does the woman mean?",
@@ -4846,7 +6885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The Tokyo office is closing soon."
           },
           "ans": "C",
-          "expl": "'Nothing is official yet' (vẫn chưa có gì chính thức) ngụ ý việc phân công chưa được xác nhận chắc chắn."
+          "expl": "'Nothing is official yet' (vẫn chưa có gì chính thức) ngụ ý việc phân công chưa được xác nhận chắc chắn.",
+          "skill": "grammar"
         },
         {
           "q": "Part 3 Next Action: Man: 'The projector bulb just burned out and the client arrives in ten minutes.' Woman: 'Don't worry, I'll go down to the supply closet and grab a spare one.' — What will the woman do next?",
@@ -4857,7 +6897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Call an outside repair company"
           },
           "ans": "C",
-          "expl": "Tín hiệu 'I'll go down... and grab a spare one' (lấy 1 bóng đèn dự phòng) → paraphrase thành 'Get a replacement bulb'."
+          "expl": "Tín hiệu 'I'll go down... and grab a spare one' (lấy 1 bóng đèn dự phòng) → paraphrase thành 'Get a replacement bulb'.",
+          "skill": "grammar"
         },
         {
           "q": "Which signal phrase at the end of a Part 3 dialogue most often introduces the answer to 'What will the speaker do next?'",
@@ -4868,7 +6909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "According to last week's report..."
           },
           "ans": "B",
-          "expl": "Cụm 'I'll go ahead and + V0' (Tôi sẽ tiến hành làm...) báo hiệu trực tiếp hành động tiếp theo của người nói."
+          "expl": "Cụm 'I'll go ahead and + V0' (Tôi sẽ tiến hành làm...) báo hiệu trực tiếp hành động tiếp theo của người nói.",
+          "skill": "grammar"
         },
         {
           "q": "In a customer service apology, 'sorry for any disruption' is closest in meaning to ___.",
@@ -4879,16 +6921,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "sorry for any purpose"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: inconvenience = trouble / disruption (sự bất tiện)."
+          "expl": "Cặp đồng nghĩa hôm nay: inconvenience = trouble / disruption (sự bất tiện).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Woman: 'Could you help me proofread this brochure before noon?' Man: 'I have back-to-back meetings all morning.' Người đàn ông ngụ ý gì khi nói câu trên?",
+          "opts": {
+            "A": "Anh ấy không thể giúp được vì quá bận.",
+            "B": "Anh ấy muốn mời cô ấy đi họp cùng.",
+            "C": "Anh ấy đã sửa xong tờ rơi rồi.",
+            "D": "Anh ấy thích tổ chức họp vào buổi sáng."
+          },
+          "ans": "A",
+          "expl": "Nêu lịch họp kín mít cả sáng ('back-to-back meetings all morning') là cách từ chối khéo lời nhờ vả.",
+          "skill": "listening"
+        },
+        {
+          "q": "Cuối đoạn hội thoại Part 3: Woman: 'Could you email me the updated floor plan?' Man: 'Sure, I'll send it over as soon as I get back to my desk.' Người đàn ông sẽ làm gì tiếp theo?",
+          "opts": {
+            "A": "Gửi email bản sơ đồ mặt bằng mới cho người phụ nữ.",
+            "B": "Mua một chiếc bàn làm việc mới.",
+            "C": "Đi ăn trưa với khách hàng.",
+            "D": "In bản sơ đồ và dán lên tường."
+          },
+          "ans": "A",
+          "expl": "Tín hiệu 'I'll send it over' (it = the updated floor plan) ở lượt thoại cuối chỉ rõ hành động tiếp theo của người nam.",
+          "skill": "listening"
+        },
+        {
+          "q": "Chiến thuật đúng khi làm câu hỏi Ngụ ý ('What does the speaker mean when he says \"...\"?') trong Part 3 là gì?",
+          "opts": {
+            "A": "Dựa vào ngữ cảnh 1 câu trước và 1 câu sau câu trích dẫn để suy ra ý định thật.",
+            "B": "Chọn đáp án lặp lại đúng từ vựng trong dấu ngoặc kép.",
+            "C": "Chỉ đọc câu trích dẫn mà không cần nghe đoạn hội thoại.",
+            "D": "Luôn chọn đáp án ngắn nhất."
+          },
+          "ans": "A",
+          "expl": "Câu ngụ ý luôn phụ thuộc vào ngữ cảnh xung quanh (lời mời, lời nhờ vả, vấn đề ngay trước đó).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d28_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 28",
-          "detail": "Học 15 từ mới Ngày 28, đọc to các câu giao tiếp có sắc thái lịch sự/ngụ ý.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 28
@@ -4896,58 +6975,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d28_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 28",
-          "detail": "Thuộc 5 từ cốt lõi cho câu Ngụ ý & Dịch vụ (imply, doubt, right away, assist, inconvenience).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 28
-          }
-        },
-        {
-          "id": "d28_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Câu Ngụ ý & Hành động tiếp theo Part 3",
-          "detail": "Nắm kỹ cách đọc ngữ cảnh trước/sau câu trích dẫn và bộ tín hiệu 'I'll / Let me' ở cuối thoại.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 3 — Câu hỏi Ngụ ý & Hành động tiếp theo (Next Action)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 28
           }
         },
         {
-          "id": "d28_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Ngụ ý & Next Action",
-          "detail": "Giải 5 câu quiz thực hành suy luận ngụ ý và bắt hành động tiếp theo.",
+          "id": "d28_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Ngụ ý (Implied Meaning) & Hành động tiếp theo Part 3",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 03 (Đục lỗ 1.0x · câu Ngụ ý & Hành động tiếp theo)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 28
+          }
+        },
+        {
+          "id": "d28_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 08 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t08",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d28_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 03 (Đục lỗ 1.0x · câu Ngụ ý & Hành động tiếp theo))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 3,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d28_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 28
           }
         },
         {
-          "id": "d28_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 3 Test 03 (chạm tốc độ thi thật 1.0x!)",
-          "detail": "Luyện đục lỗ Part 3 Test 03 ở tốc độ 1.0x (4–5 đoạn), đặc biệt tập trung nghe rõ 2 lượt thoại cuối.",
-          "min": 45,
+          "id": "d28_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
             "part": "part3",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d28_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Ôn lại 4 tín hiệu báo hành động tiếp theo trong Part 3 và 5 cặp đồng nghĩa hôm nay.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Câu hỏi Ngụ ý (Implied Meaning) & Hành động tiếp theo Part 3",
+        "summary": "Chạm tốc độ thi thật 1.0x cho Part 3! Giải mã dạng câu hỏi trích dẫn 'What does the speaker mean when she says...?' và chốt chuẩn câu số 3.",
+        "points": [
+          "Câu hỏi Ngụ ý ('What does the man mean when he says, \"The traffic is really heavy\"?'): Tuyệt đối KHÔNG dịch nghĩa đen câu trích dẫn — hãy nghe 1 câu TRƯỚC và 1 câu SAU câu trích dẫn đó để hiểu ý định thật (từ chối, đồng ý, cảnh báo sẽ đến trễ...).",
+          "Câu hỏi Hành động tiếp theo ('What will the woman probably do next?'): Nằm ở 1–2 lượt thoại CUỐI CÙNG, thường có dấu hiệu 'I'll...', 'Let me...', 'I'm going to...', 'Why don't I...'.",
+          "Nếu người A nói 'Can you call the supplier?' và người B đáp 'Sure, right away' → hành động tiếp theo của người B là gọi cho nhà cung cấp (dù câu 'call the supplier' do người A nói!)."
+        ],
+        "soundTrap": "Bẫy nghĩa đen ở câu Ngụ ý: Ví dụ người nói bảo 'I've got a lot on my plate this week' (Tôi có rất nhiều việc tuần này) → Đáp án bẫy sẽ nói về 'eating lunch' (ăn trưa)!",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 03 chế độ Đục lỗ ở tốc độ thi thật 1.0x! Bước 2: Tập trung đặc biệt vào các câu hỏi có dấu ngoặc kép (ngụ ý) và câu 'do next'. Bước 3: Xem lại ngữ cảnh trước-sau câu trích dẫn. Bước 4: Shadowing 1.0x."
+      }
     },
     {
       "day": 29,
@@ -5009,7 +7123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Consequently"
           },
           "ans": "B",
-          "expl": "Câu 1: chi nhánh đóng cửa (tiêu cực); Câu 2: cổng trực tuyến vẫn mở 24/7 (tích cực/tương phản) → chọn trạng từ nối tương phản 'However'."
+          "expl": "Câu 1: chi nhánh đóng cửa (tiêu cực); Câu 2: cổng trực tuyến vẫn mở 24/7 (tích cực/tương phản) → chọn trạng từ nối tương phản 'However'.",
+          "skill": "grammar"
         },
         {
           "q": "Part 6 Context: 'All hotel rooms were recently refurbished with modern furniture. ___, guests can now enjoy complimentary high-speed Wi-Fi throughout the building.'",
@@ -5020,7 +7135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Otherwise"
           },
           "ans": "C",
-          "expl": "Câu 1 nêu ưu điểm 1 (phòng mới cải tạo), Câu 2 bổ sung thêm ưu điểm 2 (Wi-Fi miễn phí) → chọn từ nối bổ sung 'Furthermore' (= In addition / Moreover)."
+          "expl": "Câu 1 nêu ưu điểm 1 (phòng mới cải tạo), Câu 2 bổ sung thêm ưu điểm 2 (Wi-Fi miễn phí) → chọn từ nối bổ sung 'Furthermore' (= In addition / Moreover).",
+          "skill": "grammar"
         },
         {
           "q": "Part 6 Sentence Insertion: 'Thank you for renewing your annual magazine subscription. [___]. Simply present it at any partner bookstore to claim your 15% savings.' — Which sentence best fits [___]?",
@@ -5031,7 +7147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The next issue will feature interviews with local chefs."
           },
           "ans": "B",
-          "expl": "Manh mối đại từ ở câu sau: 'Simply present IT ... to claim your 15% savings'. Chỉ câu B có vật để xuất trình ('a special member discount card') khớp hoàn toàn với 'it' và '15% savings'!"
+          "expl": "Manh mối đại từ ở câu sau: 'Simply present IT ... to claim your 15% savings'. Chỉ câu B có vật để xuất trình ('a special member discount card') khớp hoàn toàn với 'it' và '15% savings'!",
+          "skill": "grammar"
         },
         {
           "q": "Part 6 Context: 'Our factory offers several eco-friendly packaging options. ___, clients can choose biodegradable paper boxes or recycled glass jars.'",
@@ -5042,7 +7159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Otherwise"
           },
           "ans": "A",
-          "expl": "Câu 1 nói chung ('several eco-friendly options'), Câu 2 liệt kê ví dụ cụ thể (hộp giấy phân hủy sinh học, lọ thủy tinh tái chế) → chọn 'For instance' (= For example)."
+          "expl": "Câu 1 nói chung ('several eco-friendly options'), Câu 2 liệt kê ví dụ cụ thể (hộp giấy phân hủy sinh học, lọ thủy tinh tái chế) → chọn 'For instance' (= For example).",
+          "skill": "grammar"
         },
         {
           "q": "In a formal email, 'express regret for the shipping delay' is closest in meaning to ___.",
@@ -5053,16 +7171,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "reschedule the shipping delay"
           },
           "ans": "A",
-          "expl": "Cặp đồng nghĩa hôm nay: apologize = express regret / say sorry (xin lỗi)."
+          "expl": "Cặp đồng nghĩa hôm nay: apologize = express regret / say sorry (xin lỗi).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong đoạn Part 3 có 3 người nói, làm thế nào để không bị nhầm lẫn giữa 2 người cùng giới (ví dụ 2 nam)?",
+          "opts": {
+            "A": "Bám vào tên riêng họ gọi nhau và vai trò/nhiệm vụ mỗi người nhận trong cuộc hội thoại.",
+            "B": "Chỉ nghe giọng người nữ và bỏ qua 2 người nam.",
+            "C": "Đoán đại vì 2 người nam luôn nói giống nhau.",
+            "D": "Không cần đọc câu hỏi trước."
+          },
+          "ans": "A",
+          "expl": "Tên riêng được gọi trong hội thoại và vai trò cụ thể là mỏ neo tốt nhất giúp phân biệt nhân vật.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe đoạn 3 người: Woman: 'Mark, can you reserve the catering?' Mark: 'I'm actually out of town that day.' Tom: 'No problem, I'll handle the food order.' Ai sẽ đặt đồ ăn?",
+          "opts": {
+            "A": "Tom",
+            "B": "Mark",
+            "C": "The woman",
+            "D": "Không ai đặt cả"
+          },
+          "ans": "A",
+          "expl": "Mark từ chối vì đi công tác ('out of town'), sau đó Tom xung phong nhận việc ('I'll handle the food order' = reserve the catering).",
+          "skill": "listening"
+        },
+        {
+          "q": "Cụm từ 'reserve the catering' trong đoạn thoại trên được Paraphrase thành cụm nào?",
+          "opts": {
+            "A": "handle the food order (lo việc đặt đồ ăn)",
+            "B": "book a flight (đặt vé máy bay)",
+            "C": "rent a car (thuê xe hơi)",
+            "D": "clean the office (dọn văn phòng)"
+          },
+          "ans": "A",
+          "expl": "'catering' = dịch vụ cung cấp đồ ăn/tiệc cho sự kiện → đồng nghĩa với 'food order'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d29_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 29",
-          "detail": "Học 15 từ mới Ngày 29, chú ý các từ nối văn bản và cấu trúc viết email trang trọng.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 29
@@ -5070,58 +7225,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d29_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 29",
-          "detail": "Thuộc 5 từ nối & email Part 6 (furthermore, therefore, for instance, apologize, enclosed with).",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 29
-          }
-        },
-        {
-          "id": "d29_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Part 6 Từ nối mạch văn & Điền câu",
-          "detail": "Nắm 4 nhóm trạng từ nối đầu câu và mẹo săn đại từ 'this/it/they' cho câu Điền câu.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Part 6 — Đọc mạch văn, Từ nối & Kỹ thuật Điền câu",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 29
           }
         },
         {
-          "id": "d29_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu thực hành Part 6 (Từ nối & Điền câu)",
-          "detail": "Áp dụng mẹo đọc câu trước–sau chỗ trống trên 5 câu quiz chuẩn Part 6.",
+          "id": "d29_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Hội thoại 3 người (3 Speakers) & Bắt Vai trò trong Part 3",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 03 (Chép thoại 1.0x · hội thoại 3 người)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 29
+          }
+        },
+        {
+          "id": "d29_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 09 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t09",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d29_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 03 (Chép thoại 1.0x · hội thoại 3 người))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 3,
+            "part": "part3",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d29_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 29
           }
         },
         {
-          "id": "d29_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép thoại Part 3 Test 03 (tốc độ 1.0x · 4–5 đoạn)",
-          "detail": "Chép thoại Part 3 Test 03 ở tốc độ thi thật 1.0x, rà lại các cụm nối ý và hành động cuối đoạn.",
-          "min": 45,
+          "id": "d29_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
             "part": "part3",
-            "mode": "sentence"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d29_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm lại 5 cặp đồng nghĩa",
-          "detail": "Tự phân loại 4 nhóm từ nối Part 6 (Tương phản / Kết quả / Bổ sung / Ví dụ) và ôn 5 cặp đồng nghĩa.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Hội thoại 3 người (3 Speakers) & Bắt Vai trò trong Part 3",
+        "summary": "Làm quen đoạn hội thoại có 3 người nói (2 nam 1 nữ hoặc 2 nữ 1 nam) ở tốc độ 1.0x và cách bám sát tên riêng/vai trò để không bị loạn.",
+        "points": [
+          "Trong đoạn 3 người nói, đề thi thường chỉ rõ tên riêng hoặc dùng 'the woman / the men' — hãy chú ý khi các nhân vật gọi tên nhau (Ví dụ: 'Thanks, David', 'What do you think, Sarah?').",
+          "Hội thoại 3 người thường diễn ra trong cuộc họp nhóm, bàn giao công việc, hoặc tư vấn khách hàng → hay hỏi 'What is the purpose of the meeting?' và 'Who will do X?'.",
+          "Đừng cố phân biệt từng sắc thái giọng của 2 người cùng giới ngay lập tức — hãy bám vào TÊN RIÊNG và CHỨC NĂNG công việc họ đảm nhận trong cuộc họp."
+        ],
+        "soundTrap": "Bẫy gán nhầm việc giữa 3 người: Người A giao việc cho người B, nhưng người C lại xung phong làm thay — phải nghe hết lượt thoại xem ai là người chốt nhận việc!",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 03 (4–5 đoạn) chế độ Chép thoại ở 1.0x. Bước 2: Gạch chân tên riêng và vai trò của từng người nói. Bước 3: Tóm tắt ngắn gọn mỗi người phụ trách việc gì. Bước 4: Shadowing 1.0x toàn đoạn."
+      }
     },
     {
       "day": 30,
@@ -5183,7 +7373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "were recorded"
           },
           "ans": "C",
-          "expl": "Câu đã có động từ chính 'are'. Sau chỗ trống có 'by' (video ĐƯỢC quay bởi nhóm HR) → rút gọn MĐQH bị động: V3 'recorded'."
+          "expl": "Câu đã có động từ chính 'are'. Sau chỗ trống có 'by' (video ĐƯỢC quay bởi nhóm HR) → rút gọn MĐQH bị động: V3 'recorded'.",
+          "skill": "grammar"
         },
         {
           "q": "Phase 2 Review (Subjunctive & Inversion): ___ you need any assistance with the expense portal, it is vital that you ___ IT support right away.",
@@ -5194,7 +7385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "If / contacting"
           },
           "ans": "A",
-          "expl": "Kết hợp 2 cấu trúc vàng Chặng 2: Đảo ngữ loại 1 'Should you need...' và Thể giả định 'it is vital that you + V0 (contact)'."
+          "expl": "Kết hợp 2 cấu trúc vàng Chặng 2: Đảo ngữ loại 1 'Should you need...' và Thể giả định 'it is vital that you + V0 (contact)'.",
+          "skill": "grammar"
         },
         {
           "q": "Phase 2 Review (Gerund & Comparison): Our new logistics partner delivers parcels ___ faster, and we look forward to ___ our contract.",
@@ -5205,7 +7397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "so / extending"
           },
           "ans": "B",
-          "expl": "Nhấn mạnh so sánh hơn dùng 'much' (không dùng very/too/so) và 'look forward to + V-ing' → 'much / extending'."
+          "expl": "Nhấn mạnh so sánh hơn dùng 'much' (không dùng very/too/so) và 'look forward to + V-ing' → 'much / extending'.",
+          "skill": "grammar"
         },
         {
           "q": "Phase 2 Review (Part 2 Indirect): 'Would you rather schedule the client call for Monday or Tuesday?' — Choose the best response.",
@@ -5216,7 +7409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The client is from Monday."
           },
           "ans": "B",
-          "expl": "Câu hỏi lựa chọn 'A or B' → loại A, C (Yes/No). Đáp án B dùng mẫu trả lời gián tiếp 'It depends on...' hoàn hảo!"
+          "expl": "Câu hỏi lựa chọn 'A or B' → loại A, C (Yes/No). Đáp án B dùng mẫu trả lời gián tiếp 'It depends on...' hoàn hảo!",
+          "skill": "grammar"
         },
         {
           "q": "Which word is closest in meaning to 'a thorough and complete analysis'?",
@@ -5227,16 +7421,53 @@ window.TOEIC_ROADMAP_60 = {
             "D": "an unavailable analysis"
           },
           "ans": "B",
-          "expl": "Cặp đồng nghĩa hôm nay: comprehensive = thorough / complete (toàn diện, đầy đủ)."
+          "expl": "Cặp đồng nghĩa hôm nay: comprehensive = thorough / complete (toàn diện, đầy đủ).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Tổng kết quy tắc vàng Part 1–2–3: Phát biểu nào sau đây SAI?",
+          "opts": {
+            "A": "Trong Part 1, ảnh không có người thì loại ngay câu có 'is/are being V3'.",
+            "B": "Trong Part 2, câu hỏi 'A or B' luôn chọn đáp án bắt đầu bằng 'Yes' hoặc 'No'.",
+            "C": "Trong Part 3, đáp án thường xuất hiện theo trình tự câu 1 → 2 → 3.",
+            "D": "Trong Part 3, đáp án đúng thường dùng Paraphrase thay vì lặp nguyên từ."
+          },
+          "ans": "B",
+          "expl": "Phát biểu B SAI hoàn toàn: câu hỏi lựa chọn 'A or B' trong Part 2 TUYỆT ĐỐI loại các đáp án bắt đầu bằng Yes/No.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi nghe ở tốc độ thi thật 1.0x trong Part 3, dấu hiệu nào cho thấy bạn đang bắt đầu làm chủ kỹ thuật Pre-reading?",
+          "opts": {
+            "A": "Bạn luôn đọc xong 3 câu hỏi của đoạn mới trước khi băng bắt đầu đọc đoạn hội thoại đó.",
+            "B": "Bạn đợi băng đọc xong hết đoạn hội thoại mới bắt đầu đọc câu hỏi.",
+            "C": "Bạn chỉ nghe được từ cuối cùng của mỗi đoạn.",
+            "D": "Bạn phải dịch từng từ sang tiếng Việt mới hiểu."
+          },
+          "ans": "A",
+          "expl": "Đọc trước 3 câu hỏi trong thời gian nghỉ giúp bạn luôn đi trước băng 1 bước và bắt đúng thông tin cần tìm.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong 3 cặp từ sau, cặp nào là Paraphrase chuẩn thường gặp trong Part 3?",
+          "opts": {
+            "A": "postpone = put off / reschedule",
+            "B": "cancel = confirm",
+            "C": "complimentary = expensive",
+            "D": "out of stock = available"
+          },
+          "ans": "A",
+          "expl": "'postpone' (hoãn lại) đồng nghĩa với 'put off' hoặc 'reschedule'. Các cặp B, C, D đều trái nghĩa nhau.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d30_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 30",
-          "detail": "Chạm cột mốc 450 từ vựng ETS 2027 (nửa chặng đường)! Ôn lướt các từ gắn sao từ Ngày 16–29.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
             "type": "ets2027",
             "day": 30
@@ -5244,58 +7475,93 @@ window.TOEIC_ROADMAP_60 = {
         },
         {
           "id": "d30_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp đồng nghĩa Ngày 30 (chạm mốc 150 cặp!)",
-          "detail": "Thuộc 5 từ tổng kết (comprehensive, proficient, milestone, consolidate, steady) và rà nhanh 15 cặp gần nhất.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 30
-          }
-        },
-        {
-          "id": "d30_t3",
-          "block": "Kiến thức mới",
-          "title": "Hệ thống hóa 4 trụ cột kiến thức Chặng 2",
-          "detail": "Đọc kỹ bản tổng hợp 4 trụ cột (Ngữ pháp câu dài, Part 2 1.0x, Part 3 Paraphrase, Part 6 mạch văn).",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Tổng hợp & Hệ thống hóa Chặng 2 (350 → 450)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 30
           }
         },
         {
-          "id": "d30_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra tổng hợp Chặng 2",
-          "detail": "Chinh phục 5 câu tổng hợp kiến thức Chặng 2 — mục tiêu đạt 4/5 đến 5/5 câu!",
+          "id": "d30_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Tổng ôn Chặng 2 (Part 1–2–3) & Giữ nhịp bền bỉ ở tốc độ 1.0x",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 04 (Đục lỗ 1.0x · Tổng ôn Chặng 2)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 30
+          }
+        },
+        {
+          "id": "d30_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6 · ETS 2027 Test 10 (Chấm ngay · ngữ pháp + ngữ cảnh) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t10",
+            "parts": [
+              5,
+              6
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d30_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 04 (Đục lỗ 1.0x · Tổng ôn Chặng 2))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d30_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 30
           }
         },
         {
-          "id": "d30_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 3 Test 04 (tốc độ thi thật 1.0x)",
-          "detail": "Thử sức đục lỗ Part 3 Test 04 ở tốc độ 1.0x để cảm nhận sự tiến bộ rõ rệt của đôi tai sau 30 ngày.",
-          "min": 45,
+          "id": "d30_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
             "part": "part3",
-            "mode": "cloze"
+            "mode": "shadowing",
+            "rate": 1.0
           }
-        },
-        {
-          "id": "d30_t6",
-          "block": "Tổng kết",
-          "title": "Chốt sổ Chặng 2 (350 → 450) & sẵn sàng bứt phá Chặng 3",
-          "detail": "Tự thưởng cho mình sự kỷ luật suốt 30 ngày (90 giờ học thực chất!) và ghi lại 2 điểm mạnh nhất của bạn.",
-          "min": 15
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Tổng ôn Chặng 2 (Part 1–2–3) & Giữ nhịp bền bỉ ở tốc độ 1.0x",
+        "summary": "Hệ thống hóa toàn bộ kỹ thuật nghe Chặng 1 & Chặng 2 ở tốc độ thi thật 1.0x, rèn sức bền tập trung liên tục qua nhiều đoạn Part 3 mà không bị đuối.",
+        "points": [
+          "Kiểm tra 3 trụ cột đã đạt ở mốc 450+: (1) Part 1 không dính bẫy 'being' & số ít/nhiều; (2) Part 2 bắt chuẩn Wh-, loại Yes/No ở câu A or B, tự tin chọn câu gián tiếp; (3) Part 3 biết Pre-reading & nhận diện Paraphrase.",
+          "Kỹ thuật giữ nhịp 1.0x: Không dừng lại tiếc nuối câu đã qua; luôn dùng 8 giây nghỉ để đọc trước câu hỏi tiếp theo.",
+          "Sau buổi hôm nay, bạn đã sẵn sàng bước sang Chặng 3 (450→550+) với Part 3 có Biểu đồ/Bảng biểu (Graphic) và Part 4 (Bài nói ngắn)!"
+        ],
+        "soundTrap": "Bẫy mất tập trung nửa sau bài nghe: Sau 4–5 đoạn Part 3 liên tục ở 1.0x, tai dễ bị mệt và bỏ lỡ từ chuyển hướng ('but / actually / however') — hãy hít thở sâu ở mỗi khoảng nghỉ.",
+        "practiceGuide": "Bước 1: Mở Part 3 Test 04 chế độ Đục lỗ ở tốc độ thi thật 1.0x. Bước 2: Làm liền mạch không bấm dừng để đo sức bền tai nghe. Bước 3: Chấm điểm, tổng kết 3 lỗi nghe hay gặp nhất của bản thân ở Chặng 2. Bước 4: Shadowing 1.0x các đoạn còn vấp."
+      }
     },
     {
       "day": 31,
@@ -5357,7 +7623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "They need to put the products away."
           },
           "ans": "B",
-          "expl": "'put off' đồng nghĩa trực tiếp với 'postpone' (trì hoãn, dời sang thời điểm muộn hơn), không phải hủy bỏ (cancel)."
+          "expl": "'put off' đồng nghĩa trực tiếp với 'postpone' (trì hoãn, dời sang thời điểm muộn hơn), không phải hủy bỏ (cancel).",
+          "skill": "grammar"
         },
         {
           "q": "Bài đọc viết: 'Refreshments will be provided at no cost to all attendees.' Từ nào có thể thay thế cho 'at no cost'?",
@@ -5368,7 +7635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "competitive"
           },
           "ans": "C",
-          "expl": "'complimentary' = free of charge / at no cost (miễn phí). Các từ còn lại: compulsory (bắt buộc), confidential (bảo mật), competitive (cạnh tranh)."
+          "expl": "'complimentary' = free of charge / at no cost (miễn phí). Các từ còn lại: compulsory (bắt buộc), confidential (bảo mật), competitive (cạnh tranh).",
+          "skill": "grammar"
         },
         {
           "q": "Người nói liệt kê: 'Please bring your laptop, tablet, and charger to the IT desk.' Cách paraphrase theo kiểu khái quát hóa (Specific → General) nào đúng nhất?",
@@ -5379,7 +7647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "shipping invoices"
           },
           "ans": "B",
-          "expl": "Laptop, tablet và charger đều thuộc nhóm khái quát 'electronic devices' (thiết bị điện tử) — dạng paraphrase cực kỳ phổ biến của ETS."
+          "expl": "Laptop, tablet và charger đều thuộc nhóm khái quát 'electronic devices' (thiết bị điện tử) — dạng paraphrase cực kỳ phổ biến của ETS.",
+          "skill": "grammar"
         },
         {
           "q": "Câu nào đồng nghĩa với: 'Please let the reception desk know if you arrive after 8 P.M.'?",
@@ -5390,7 +7659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Please postpone your check-in until 8 P.M."
           },
           "ans": "C",
-          "expl": "'let ... know' được paraphrase thành 'notify' (thông báo), và 'reception desk' = 'front desk'."
+          "expl": "'let ... know' được paraphrase thành 'notify' (thông báo), và 'reception desk' = 'front desk'.",
+          "skill": "grammar"
         },
         {
           "q": "Băng nói: 'The safety officer will examine the machinery this afternoon.' Đáp án đổi từ loại (Verb → Noun) nào đúng?",
@@ -5401,81 +7671,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The inspection was postponed until tomorrow."
           },
           "ans": "A",
-          "expl": "Động từ 'examine' đồng nghĩa với 'inspect' và được chuyển thành danh từ 'inspection' (cuộc kiểm tra)."
+          "expl": "Động từ 'examine' đồng nghĩa với 'inspect' và được chuyển thành danh từ 'inspection' (cuộc kiểm tra).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong băng Part 3, người nam nói: 'The conference room projector stopped working, so I called IT to take a look at it.' Đáp án nào paraphrase chính xác nhất?",
+          "opts": {
+            "A": "The man wants to buy a new projector.",
+            "B": "Some presentation equipment needs repair.",
+            "C": "The conference room is currently being painted.",
+            "D": "The IT department canceled the meeting."
+          },
+          "ans": "B",
+          "expl": "'projector' được khái quát thành 'presentation equipment', còn 'stopped working / take a look at it' được paraphrase thành 'needs repair'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Người nữ nói: 'We're completely out of brochures for the trade show, and the event starts tomorrow morning.' Ý này tương đương với đáp án nào?",
+          "opts": {
+            "A": "Promotional materials are unavailable.",
+            "B": "The trade show has been postponed.",
+            "C": "The brochures were delivered early.",
+            "D": "The woman is designing a new logo."
+          },
+          "ans": "A",
+          "expl": "'brochures' = 'promotional materials' (tài liệu quảng bá), 'completely out of' = 'unavailable' (hết hàng/không có sẵn).",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi làm Part 3, vì sao đáp án lặp lại y hệt từ trong băng thường là bẫy?",
+          "opts": {
+            "A": "Vì ETS không bao giờ dùng từ vựng tiếng Anh thương mại trong đáp án.",
+            "B": "Vì băng đọc quá chậm nên thí sinh nghe nhầm.",
+            "C": "Vì ETS cố tình ghép từ giống băng vào một ý sai ngữ cảnh để bẫy người chỉ nghe bắt từ rời.",
+            "D": "Vì mọi đáp án đúng trong Part 3 đều dài hơn đáp án sai."
+          },
+          "ans": "C",
+          "expl": "ETS thường lấy đúng danh từ/động từ trong băng rồi đổi chủ thể hoặc tình huống để đánh lừa thí sinh không hiểu nghĩa cả câu.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d31_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 31",
-          "detail": "Học Flashcard + nghe phát âm + làm Mini-quiz 15 từ Ngày 31.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 31
           }
         },
         {
           "id": "d31_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa / Paraphrase Ngày 31",
-          "detail": "Ghi nhớ 5 cặp paraphrase cốt lõi và đọc to câu ví dụ.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 31
-          }
-        },
-        {
-          "id": "d31_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: 4 công thức Paraphrase của ETS",
-          "detail": "Đọc kỹ 4 kiểu biến đổi từ vựng & cấu trúc để nhận diện nhanh khi nghe/đọc.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: 4 công thức Paraphrase cốt lõi của ETS",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 31
           }
         },
         {
-          "id": "d31_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra kiến thức Paraphrase",
-          "detail": "Hoàn thành 5 câu quiz tương tác và đọc kỹ giải thích từng câu.",
+          "id": "d31_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Nhận diện Paraphrase trong hội thoại Part 3 (Nghe 1 kiểu – Chọn 1 kiểu)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 05 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 31
+          }
+        },
+        {
+          "id": "d31_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 01 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t01",
+            "parts": [
+              5,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d31_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 05 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d31_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 31
           }
         },
         {
-          "id": "d31_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 3 Test 05 (Trung bình · 1.0x)",
-          "detail": "Tập nghe rõ từ khóa gốc trong hội thoại Part 3 trước khi đối chiếu đáp án paraphrase.",
-          "min": 45,
+          "id": "d31_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 5,
-            "part": 3,
-            "mode": "cloze",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d31_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lỗi sai & nhẩm lại 5 cặp Paraphrase",
-          "detail": "Mở Sổ lỗi xem lại các câu hay nhầm từ vựng và tự đặt 1 câu cho mỗi từ mới.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Nhận diện Paraphrase trong hội thoại Part 3 (Nghe 1 kiểu – Chọn 1 kiểu)",
+        "summary": "Làm chủ 4 kiểu Paraphrase kinh điển của ETS trong Part 3 để bắt đúng đáp án diễn đạt lại thay vì dính bẫy lặp từ giống hệt băng.",
+        "points": [
+          "Đồng nghĩa trực tiếp (Synonym): băng nói 'fix the photocopier' → đáp án ghi 'repair office equipment'; băng nói 'postpone the meeting' → đáp án ghi 'reschedule an appointment'.",
+          "Khái quát hóa (Specific → General): băng liệt kê 'chairs, desks, and filing cabinets' → đáp án gom thành 'office furniture'; băng nói 'bus, train, or subway' → đáp án ghi 'public transportation'.",
+          "Đổi cấu trúc ngữ pháp: băng nói 'We ran out of ink cartridges' → đáp án ghi 'Some supplies are unavailable'; băng nói 'She is in charge of hiring' → đáp án ghi 'She manages recruitment'."
+        ],
+        "soundTrap": "Bẫy lặp từ nguyên văn (Word Repetition): đáp án chứa đúng từ vừa nghe trong băng (như 'photocopier', 'Monday') nhưng bị đảo chủ ngữ, đổi phủ định hoặc sai hành động. Đáp án đúng thường dùng từ đồng nghĩa.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 05 tốc độ 1.0x, chế độ Đục lỗ (Cloze). Bước 2: Đọc trước 3 câu hỏi và gạch chân từ khóa chính. Bước 3: Nghe 1 lượt điền chỗ trống, chú ý cách người nói diễn đạt ý. Bước 4: Bật Shadowing A-B lặp lại 2 câu chứa từ đồng nghĩa và ghi chép cặp paraphrase vào sổ tay."
+      }
     },
     {
       "day": 32,
@@ -5537,7 +7873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "At a real estate office"
           },
           "ans": "B",
-          "expl": "Các từ khóa bối cảnh 'reservation under your name' và 'how many nights will you be staying' chỉ rõ quầy lễ tân khách sạn (hotel front desk)."
+          "expl": "Các từ khóa bối cảnh 'reservation under your name' và 'how many nights will you be staying' chỉ rõ quầy lễ tân khách sạn (hotel front desk).",
+          "skill": "grammar"
         },
         {
           "q": "Người nữ mở đầu: 'Hi, I'm calling to ask about the catering packages for our company picnic.' Mục đích cuộc gọi là gì?",
@@ -5548,7 +7885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "To confirm a flight itinerary"
           },
           "ans": "B",
-          "expl": "'ask about' được paraphrase thành 'inquire about' (hỏi thăm thông tin về dịch vụ tiệc)."
+          "expl": "'ask about' được paraphrase thành 'inquire about' (hỏi thăm thông tin về dịch vụ tiệc).",
+          "skill": "grammar"
         },
         {
           "q": "Từ nào đồng nghĩa với 'venue' trong câu: 'The organizer is looking for a suitable venue for 300 guests'?",
@@ -5559,7 +7897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "attendee"
           },
           "ans": "A",
-          "expl": "'venue' = location / site / facility (địa điểm tổ chức sự kiện)."
+          "expl": "'venue' = location / site / facility (địa điểm tổ chức sự kiện).",
+          "skill": "grammar"
         },
         {
           "q": "Trong Part 3, câu hỏi đầu tiên hỏi: 'What are the speakers mainly discussing?' Thông tin trả lời thường xuất hiện ở đâu?",
@@ -5570,7 +7909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Không bao giờ được nhắc đến"
           },
           "ans": "B",
-          "expl": "Theo quy tắc thứ tự của Part 3, câu hỏi ý chính/chủ đề (câu số 1) gần như luôn nằm ở 1–2 lượt lời mở đầu."
+          "expl": "Theo quy tắc thứ tự của Part 3, câu hỏi ý chính/chủ đề (câu số 1) gần như luôn nằm ở 1–2 lượt lời mở đầu.",
+          "skill": "grammar"
         },
         {
           "q": "Băng nói: 'The downtown branch is currently being remodeled.' Câu nào diễn đạt lại đúng ý?",
@@ -5581,81 +7921,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The branch is changing its travel schedule."
           },
           "ans": "B",
-          "expl": "'be remodeled' đồng nghĩa với 'be renovated / undergo renovation' (đang được cải tạo, tu sửa)."
+          "expl": "'be remodeled' đồng nghĩa với 'be renovated / undergo renovation' (đang được cải tạo, tu sửa).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe 2 lượt đầu: M: 'Welcome to ClearView. Do you have an appointment for your eye exam?' — W: 'Yes, under Sarah Lin. I also want to look at some new frames.' Hội thoại diễn ra ở đâu?",
+          "opts": {
+            "A": "At a photography studio",
+            "B": "At an optometrist's office",
+            "C": "At an art gallery",
+            "D": "At a clothing boutique"
+          },
+          "ans": "B",
+          "expl": "Từ khóa 'eye exam' (khám mắt) và 'frames' (gọng kính) chỉ rõ bối cảnh phòng khám mắt / cửa hàng kính (optometrist's office). 'frames' dễ gây bẫy với 'art gallery' hoặc 'photography'.",
+          "skill": "listening"
+        },
+        {
+          "q": "W: 'Hi, I'm calling from Apex Logistics. Our driver is at your loading dock with twenty crates of ceramic tiles, but no one is answering the bell.' Người nam nhiều khả năng làm việc ở đâu?",
+          "opts": {
+            "A": "At a warehouse",
+            "B": "At a travel agency",
+            "C": "At a bank",
+            "D": "At a fitness center"
+          },
+          "ans": "A",
+          "expl": "Các từ khóa 'loading dock' (bến bốc dỡ hàng) và 'twenty crates' (20 thùng hàng) là dấu hiệu đặc trưng của nhà kho (warehouse).",
+          "skill": "listening"
+        },
+        {
+          "q": "M: 'Have you finished reviewing the quarterly budget before we head to the airport for the Chicago conference?' — W: 'Almost, just checking the travel expenses.' Họ đang ở đâu?",
+          "opts": {
+            "A": "At an airport gate",
+            "B": "On an airplane",
+            "C": "At a hotel lobby",
+            "D": "At an office"
+          },
+          "ans": "D",
+          "expl": "Cụm 'before we head to the airport' cho thấy họ CHƯA ra sân bay mà đang làm việc tại văn phòng (office). Đây là bẫy địa điểm phụ rất hay gặp.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d32_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 32",
-          "detail": "Học 15 từ mới Ngày 32 bằng Flashcard và làm Mini-quiz cuối buổi.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 32
           }
         },
         {
           "id": "d32_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 32",
-          "detail": "Nắm vững bộ từ bối cảnh hội thoại: inquire, venue, attendee, renovate, itinerary.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 32
-          }
-        },
-        {
-          "id": "d32_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Bắt ý chính & bối cảnh Part 3",
-          "detail": "Nắm quy tắc 2 lượt lời đầu và cách đọc trước câu hỏi trong 8 giây.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Chiến thuật ăn trọn câu đầu tiên của mỗi đoạn Part 3",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 32
           }
         },
         {
-          "id": "d32_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra kiến thức Part 3 Ý chính",
-          "detail": "Luyện chọn đúng bối cảnh & paraphrase mục đích hội thoại.",
+          "id": "d32_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt Ý chính, Bối cảnh & Nghề nghiệp ngay 2 lượt lời đầu Part 3",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 05 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 32
+          }
+        },
+        {
+          "id": "d32_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 02 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t02",
+            "parts": [
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d32_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 05 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part3",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d32_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 32
           }
         },
         {
-          "id": "d32_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 3 Test 05 (1.0x)",
-          "detail": "Chép kỹ 2 lượt lời mở đầu của các đoạn hội thoại Part 3 Test 05 để tai quen tốc độ thật.",
-          "min": 45,
+          "id": "d32_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 5,
-            "part": 3,
-            "mode": "sentence",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d32_t6",
-          "block": "Tổng kết",
-          "title": "Rà lại các từ khóa bối cảnh & Sổ lỗi",
-          "detail": "Ghi chú nhanh các địa điểm mới gặp (hotel, clinic, warehouse, agency...) vào trí nhớ.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bắt Ý chính, Bối cảnh & Nghề nghiệp ngay 2 lượt lời đầu Part 3",
+        "summary": "Xác định nhanh địa điểm (Where), nghề nghiệp (Who) và mục đích hội thoại (Why) ngay trong 10 giây đầu tiên của mỗi đoạn Part 3.",
+        "points": [
+          "Câu hỏi đầu tiên trong nhóm 3 câu (Q32, Q35, Q38...) thường hỏi ý chính: 'What are the speakers discussing?', 'Where does the conversation take place?', 'Who most likely is the man?'.",
+          "Bắt cụm từ gợi ý bối cảnh (Context Clues): 'prescription / dosage' → hiệu thuốc; 'boarding pass / gate' → sân bay; 'menu / reservation' → nhà hàng; 'blueprint / contractor' → công ty xây dựng.",
+          "Chú ý lời chào và câu mở đầu: 'Thanks for calling...', 'Welcome to...', 'Hi, I'm here to pick up...' luôn chứa đáp án cho câu hỏi đầu tiên."
+        ],
+        "soundTrap": "Bẫy địa điểm phụ được nhắc thoáng qua: ví dụ hai nhân viên văn phòng nói chuyện về việc 'đi ăn trưa ở nhà hàng' hoặc 'đặt vé máy bay' — địa điểm thật vẫn là văn phòng, không phải nhà hàng hay sân bay.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 05 tốc độ 1.0x, chế độ Chép câu (Dictation). Bước 2: Tập trung chép thật chuẩn 2 lượt lời đầu tiên của mỗi hội thoại. Bước 3: Tự đoán bối cảnh/nghề nghiệp trước khi xem script. Bước 4: Dùng Shadowing A-B đọc lại lời mở đầu với ngữ điệu tự nhiên."
+      }
     },
     {
       "day": 33,
@@ -5717,7 +8123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Cancel the handouts"
           },
           "ans": "C",
-          "expl": "Thông tin đầu ('print myself') bị bác bỏ bởi từ khóa đổi ý 'but... instead'. Hành động thực tế được yêu cầu là gửi file ra tiệm in (copy shop)."
+          "expl": "Thông tin đầu ('print myself') bị bác bỏ bởi từ khóa đổi ý 'but... instead'. Hành động thực tế được yêu cầu là gửi file ra tiệm in (copy shop).",
+          "skill": "grammar"
         },
         {
           "q": "Băng nói: 'I'm sorry, the blue jacket is completely sold out, though we have it in gray.' Đáp án nào đúng?",
@@ -5728,7 +8135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The customer wants a refund."
           },
           "ans": "A",
-          "expl": "'sold out' đồng nghĩa với 'out of stock' (hết hàng)."
+          "expl": "'sold out' đồng nghĩa với 'out of stock' (hết hàng).",
+          "skill": "grammar"
         },
         {
           "q": "Người nữ nói: 'Don't worry about the damaged box. I'll pay you back for the shipping fee right away.' Hành động nào mô tả đúng lời người nữ?",
@@ -5739,7 +8147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "She will find an alternative carrier."
           },
           "ans": "B",
-          "expl": "'pay back' = 'refund' (hoàn tiền), và 'shipping fee' = 'delivery charge'."
+          "expl": "'pay back' = 'refund' (hoàn tiền), và 'shipping fee' = 'delivery charge'.",
+          "skill": "grammar"
         },
         {
           "q": "Câu nào sử dụng từ 'resolve' đúng nghĩa nhất trong ngữ cảnh công sở TOEIC?",
@@ -5750,7 +8159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "She resolved a new laptop yesterday."
           },
           "ans": "A",
-          "expl": "'resolve an issue / problem' = giải quyết, khắc phục sự cố."
+          "expl": "'resolve an issue / problem' = giải quyết, khắc phục sự cố.",
+          "skill": "grammar"
         },
         {
           "q": "Trong băng, người nói bảo: 'Actually, instead of Tuesday, let's turn in the budget proposal on Wednesday.' Đáp án đúng là gì?",
@@ -5761,81 +8171,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "They need an alternative budget."
           },
           "ans": "B",
-          "expl": "Từ khóa đổi ý 'Actually, instead of Tuesday' loại bỏ thứ Ba; 'turn in' = 'submit' (nộp) vào thứ Tư."
+          "expl": "Từ khóa đổi ý 'Actually, instead of Tuesday' loại bỏ thứ Ba; 'turn in' = 'submit' (nộp) vào thứ Tư.",
+          "skill": "grammar"
+        },
+        {
+          "q": "M: 'Should we book the Grand Ballroom for Friday's dinner?' — W: 'It's already reserved. Actually, the Garden Terrace is available and has a nicer view. Let's go with that.' Họ sẽ chọn địa điểm nào?",
+          "opts": {
+            "A": "The Grand Ballroom",
+            "B": "The Garden Terrace",
+            "C": "A downtown restaurant",
+            "D": "The company cafeteria"
+          },
+          "ans": "B",
+          "expl": "Thông tin 'Grand Ballroom' bị bác bỏ ('already reserved'). Sau từ khóa 'Actually', người nữ đề xuất 'Garden Terrace' và chốt 'Let's go with that'.",
+          "skill": "listening"
+        },
+        {
+          "q": "M: 'I can print the handouts for the workshop.' — W: 'Thanks, I'll email the updated agenda to the participants right now.' Câu hỏi: What will the woman do next?",
+          "opts": {
+            "A": "Print the workshop handouts",
+            "B": "Reserve a meeting room",
+            "C": "Send a revised schedule by e-mail",
+            "D": "Call the workshop presenter"
+          },
+          "ans": "C",
+          "expl": "Người NAM in tài liệu (bẫy A). Người NỮ nói 'I'll email the updated agenda' = 'Send a revised schedule by e-mail'.",
+          "skill": "listening"
+        },
+        {
+          "q": "M: 'I was planning to take the 2:00 P.M. train to Boston, but the client moved our meeting up. I'd better catch the noon express instead.' Người nam sẽ đi chuyến tàu lúc mấy giờ?",
+          "opts": {
+            "A": "12:00 P.M.",
+            "B": "2:00 P.M.",
+            "C": "3:00 P.M.",
+            "D": "5:00 P.M."
+          },
+          "ans": "A",
+          "expl": "'2:00 P.M.' là kế hoạch cũ bị hủy sau 'but'. Chốt lại là 'the noon express instead' = 12:00 P.M.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d33_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 33",
-          "detail": "Học 15 từ vựng mới Ngày 33 và làm bài kiểm tra nhớ từ.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 33
           }
         },
         {
           "id": "d33_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 33",
-          "detail": "Thuộc lòng: resolve, out of stock, refund, alternative, submit.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 33
-          }
-        },
-        {
-          "id": "d33_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Bẫy đổi ý & Câu hỏi Chi tiết Part 3",
-          "detail": "Ghi nhớ các tín hiệu lật kèo (Actually, However, Instead) và tín hiệu hành động tiếp theo.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Bắt bẫy đổi ý & Câu hỏi Hành động tiếp theo trong Part 3",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 33
           }
         },
         {
-          "id": "d33_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Bẫy đổi ý Part 3",
-          "detail": "Thực hành phân tích 5 tình huống đổi ý kinh điển.",
+          "id": "d33_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Chi tiết, Hành động tiếp theo & Bẫy đổi ý (But / Actually / Instead)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 05 (Chế độ Test · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 33
+          }
+        },
+        {
+          "id": "d33_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 03 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t03",
+            "parts": [
+              5,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d33_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 05 (Chế độ Test · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part3",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d33_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 33
           }
         },
         {
-          "id": "d33_t5",
-          "block": "Luyện nghe",
-          "title": "Làm bài nghe Part 3 Test 05 (Chế độ Test · 1.0x)",
-          "detail": "Áp dụng kỹ thuật đọc trước câu hỏi và né bẫy đổi ý trên trọn bộ Part 3 Test 05.",
-          "min": 45,
+          "id": "d33_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 5,
-            "part": 3,
-            "mode": "test",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d33_t6",
-          "block": "Tổng kết",
-          "title": "Chữa lỗi sai Part 3 Test 05",
-          "detail": "Xem lại các câu bị lừa bởi bẫy đổi ý hoặc nghe nhầm nhân vật nam/nữ.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Câu hỏi Chi tiết, Hành động tiếp theo & Bẫy đổi ý (But / Actually / Instead)",
+        "summary": "Nắm bắt chính xác chi tiết giữa bài, hành động tiếp theo cuối bài và tránh sập bẫy thông tin bị phủ nhận ở vế sau.",
+        "points": [
+          "Từ khóa chuyển hướng (Pivot Words): 'Actually', 'However', 'But', 'Instead', 'Wait a minute', 'On second thought' — thông tin ĐÚNG gần như luôn nằm NGAY SAU các từ này.",
+          "Câu hỏi hành động tiếp theo ('What will the man/woman probably do next?'): luôn tập trung nghe kỹ lượt lời cuối cùng của đúng nhân vật được hỏi (man hay woman).",
+          "Các mẫu câu báo hiệu hành động tiếp theo: 'I'll go ahead and...', 'Let me check...', 'Why don't I...', 'I'd better call...'."
+        ],
+        "soundTrap": "Bẫy chọn nhầm nhân vật (Speaker Swap): câu hỏi hỏi 'What will the WOMAN do next?' nhưng đáp án nhiễu lại mô tả việc người NAM sẽ làm. Luôn khoanh tròn giới tính (Man/Woman) khi đọc trước câu hỏi.",
+        "practiceGuide": "Bước 1: Làm trọn Part 3 Test 05 chế độ Test tốc độ 1.0x trên Listening Lab. Bước 2: Đánh dấu mọi câu sai do nghe vế trước mà bỏ qua 'but/actually'. Bước 3: Mở lại đúng đoạn sai ở chế độ Nghe câu A-B và nhại theo chỗ chuyển hướng ngữ điệu. Bước 4: Ghi lại 3 mẫu câu hành động tiếp theo mới gặp."
+      }
     },
     {
       "day": 34,
@@ -5897,7 +8373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "She has finished reviewing the slides."
           },
           "ans": "B",
-          "expl": "'My morning is completely packed' (buổi sáng kín lịch) là cách từ chối khéo vì quá bận không thể giúp."
+          "expl": "'My morning is completely packed' (buổi sáng kín lịch) là cách từ chối khéo vì quá bận không thể giúp.",
+          "skill": "grammar"
         },
         {
           "q": "Người nữ nói: 'We need someone to lead the Seoul project.' Người nam đáp: 'Well, Min-jun has lived there for five years and speaks Korean fluently.' Người nam ngụ ý gì?",
@@ -5908,7 +8385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The project should be postponed."
           },
           "ans": "B",
-          "expl": "Người nam liệt kê kinh nghiệm sống và ngôn ngữ của Min-jun để gợi ý rằng anh ấy đủ năng lực (qualified) dẫn dắt dự án."
+          "expl": "Người nam liệt kê kinh nghiệm sống và ngôn ngữ của Min-jun để gợi ý rằng anh ấy đủ năng lực (qualified) dẫn dắt dự án.",
+          "skill": "grammar"
         },
         {
           "q": "Người nam bảo: 'The catering company just doubled their prices.' Người nữ thốt lên: 'You're kidding!' Hàm ý của người nữ là gì?",
@@ -5919,7 +8397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "She agrees to pay double."
           },
           "ans": "B",
-          "expl": "'You're kidding!' là cách biểu đạt sự ngạc nhiên (express surprise), không phải nghĩa đen 'bạn đang đùa'."
+          "expl": "'You're kidding!' là cách biểu đạt sự ngạc nhiên (express surprise), không phải nghĩa đen 'bạn đang đùa'.",
+          "skill": "grammar"
         },
         {
           "q": "Từ nào đồng nghĩa với 'turn down' trong câu: 'She turned down the job offer'?",
@@ -5930,7 +8409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "resolved"
           },
           "ans": "B",
-          "expl": "'turn down' = 'decline' (từ chối lời mời/đề nghị)."
+          "expl": "'turn down' = 'decline' (từ chối lời mời/đề nghị).",
+          "skill": "grammar"
         },
         {
           "q": "Khi làm câu hỏi Implied Meaning ('What does the speaker mean when he says \"...\"?'), bước nào quan trọng nhất?",
@@ -5941,81 +8421,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bỏ qua ngữ điệu của người nói"
           },
           "ans": "B",
-          "expl": "Áp dụng kỹ thuật 'kẹp bánh mì': đọc sẵn câu trích dẫn và nghe sát câu trước/sau cùng ngữ điệu để suy ra hàm ý."
+          "expl": "Áp dụng kỹ thuật 'kẹp bánh mì': đọc sẵn câu trích dẫn và nghe sát câu trước/sau cùng ngữ điệu để suy ra hàm ý.",
+          "skill": "grammar"
+        },
+        {
+          "q": "M: 'Could you take a look at this contract before noon?' — W: 'I'm buried in quarterly tax reports until three.' Câu hỏi: What does the woman mean when she says, 'I'm buried in quarterly tax reports until three'?",
+          "opts": {
+            "A": "She lost the tax reports.",
+            "B": "She cannot review the contract before noon.",
+            "C": "She needs help filing taxes.",
+            "D": "She already signed the contract."
+          },
+          "ans": "B",
+          "expl": "'I'm buried in...' nghĩa là đang ngập đầu trong công việc đến 3 giờ → hàm ý từ chối khéo việc xem hợp đồng trước buổi trưa.",
+          "skill": "listening"
+        },
+        {
+          "q": "W: 'The new accounting software is so much faster than the old one.' — M: 'Tell me about it! It cut my closing time in half.' Người nam có ý gì khi nói 'Tell me about it'?",
+          "opts": {
+            "A": "He wants the woman to explain the software.",
+            "B": "He disagrees with the woman's opinion.",
+            "C": "He strongly agrees with the woman.",
+            "D": "He has not used the new software yet."
+          },
+          "ans": "C",
+          "expl": "'Tell me about it!' là thành ngữ khẩu ngữ diễn tả sự đồng tình mạnh mẽ (chứ không phải yêu cầu 'kể cho tôi nghe' theo nghĩa đen A).",
+          "skill": "listening"
+        },
+        {
+          "q": "M: 'Are we still charging $50 for express shipping?' — W: 'Well, fuel prices did go up last month.' Người nữ ngụ ý điều gì?",
+          "opts": {
+            "A": "The shipping fee is likely higher now.",
+            "B": "Fuel prices are expected to drop soon.",
+            "C": "Express shipping has been discontinued.",
+            "D": "The man paid too much for gas."
+          },
+          "ans": "A",
+          "expl": "Khi được hỏi giá ship có còn $50 không, người nữ nhắc giá nhiên liệu đã tăng → ngụ ý phí vận chuyển có thể đã tăng lên.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d34_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 34",
-          "detail": "Học Flashcard + Quiz 15 từ ETS 2027 Ngày 34.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 34
           }
         },
         {
           "id": "d34_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 34",
-          "detail": "Ghi nhớ các động từ chỉ thái độ/hàm ý: decline, packed, hesitate, qualified, reassure.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 34
-          }
-        },
-        {
-          "id": "d34_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Câu hỏi Ngụ ý (Implied Meaning)",
-          "detail": "Nắm kỹ thuật 'kẹp bánh mì' và 4 hàm ý xuất hiện nhiều nhất trong Part 3.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giải mã câu hỏi trong ngoặc kép (Implied Meaning)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 34
           }
         },
         {
-          "id": "d34_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra hàm ý Part 3",
-          "detail": "Luyện đoán đúng ý ẩn sau câu trích dẫn trong ngoặc kép.",
+          "id": "d34_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Ngụ ý Part 3 (Implied Meaning — 'What does X mean when she says...?')",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 34
+          }
+        },
+        {
+          "id": "d34_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 04 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t04",
+            "parts": [
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d34_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 06 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d34_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 34
           }
         },
         {
-          "id": "d34_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 3 Test 06 (Trung bình · 1.0x)",
-          "detail": "Luyện nghe sâu hội thoại Test 06, chú ý ngữ điệu và các câu phản hồi gián tiếp.",
-          "min": 45,
+          "id": "d34_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 6,
-            "part": 3,
-            "mode": "cloze",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d34_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại các mẫu câu nói giảm/ngụ ý hay gặp",
-          "detail": "Đọc to lại 5 cặp từ đồng nghĩa hôm nay và xem lại Sổ lỗi.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Câu hỏi Ngụ ý Part 3 (Implied Meaning — 'What does X mean when she says...?')",
+        "summary": "Giải mã chính xác ý định thực sự ẩn sau câu nói trong ngoặc kép của Part 3 dựa trên ngữ cảnh trước-sau và ngữ điệu giọng nói.",
+        "points": [
+          "Không dịch nghĩa đen câu trong ngoặc kép: phải nghe kỹ 1 câu NGAY TRƯỚC (lời gợi ý/câu hỏi của đối phương) và 1 câu NGAY SAU câu trích dẫn.",
+          "Các nhóm ngụ ý kinh điển: Từ chối khéo ('I have a tight deadline' = không giúp được), Đồng ý nhiệt tình ('You can say that again' = hoàn toàn đồng ý), Ngạc nhiên/Nghi ngờ ('Really? That soon?' = không ngờ nhanh vậy), Trấn an ('That's the least I can do' = sẵn lòng giúp).",
+          "Chú ý ngữ điệu (Intonation): giọng lên cao cuối câu thường thể hiện sự ngạc nhiên hoặc nghi vấn; giọng nhấn mạnh từ phủ định thể hiện sự từ chối."
+        ],
+        "soundTrap": "Bẫy dịch đen từng chữ (Literal Meaning Trap): ví dụ băng nói 'My hands are full right now' — đáp án bẫy ghi 'She is carrying too many boxes', trong khi nghĩa thật là 'She is too busy to help'.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 06 tốc độ 1.0x, chế độ Đục lỗ. Bước 2: Tìm các câu hỏi có dấu ngoặc kép (\"...\") và đọc trước 4 đáp án để đoán sắc thái (đồng ý / từ chối / phàn nàn). Bước 3: Nghe kỹ cả câu trước và sau câu trích dẫn. Bước 4: Shadowing A-B bắt chước đúng ngữ điệu nhấn nhá của câu ngụ ý."
+      }
     },
     {
       "day": 35,
@@ -6077,7 +8623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Chỉ đọc tiêu đề bảng"
           },
           "ans": "B",
-          "expl": "Theo quy tắc 'Nghe cột A – Chọn cột B', đáp án cho cột Tên gói thì băng sẽ đọc dữ liệu ở cột Giá hoặc Mô tả để kiểm tra khả năng đối chiếu."
+          "expl": "Theo quy tắc 'Nghe cột A – Chọn cột B', đáp án cho cột Tên gói thì băng sẽ đọc dữ liệu ở cột Giá hoặc Mô tả để kiểm tra khả năng đối chiếu.",
+          "skill": "grammar"
         },
         {
           "q": "Trên sơ đồ triển lãm, người nói bảo: 'Let's set up our display booth right beside the registration desk.' Cụm từ nào đồng nghĩa với 'right beside'?",
@@ -6088,7 +8635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "revised from"
           },
           "ans": "B",
-          "expl": "'adjacent to' = next to / beside (ngay bên cạnh)."
+          "expl": "'adjacent to' = next to / beside (ngay bên cạnh).",
+          "skill": "grammar"
         },
         {
           "q": "Biểu đồ doanh thu cho thấy Q1: $10K, Q2: $15K, Q3: $22K, Q4: $18K. Băng nói: 'We need to review the quarter when revenue surpassed $20,000.' Đáp án là quý nào?",
@@ -6099,7 +8647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Quarter 4"
           },
           "ans": "C",
-          "expl": "'surpass' đồng nghĩa với 'exceed' (vượt quá). Chỉ có Q3 ($22K) vượt quá $20,000."
+          "expl": "'surpass' đồng nghĩa với 'exceed' (vượt quá). Chỉ có Q3 ($22K) vượt quá $20,000.",
+          "skill": "grammar"
         },
         {
           "q": "Băng nói: 'The entrance is facing the coffee shop on the map.' Cụm nào paraphrase đúng từ 'facing'?",
@@ -6110,7 +8659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "above"
           },
           "ans": "A",
-          "expl": "'facing' = opposite / across from (đối diện)."
+          "expl": "'facing' = opposite / across from (đối diện).",
+          "skill": "grammar"
         },
         {
           "q": "Câu nào dùng từ 'revised' đúng nghĩa trong ngữ cảnh lịch trình?",
@@ -6121,81 +8671,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Our shipping fee revised by 10%."
           },
           "ans": "A",
-          "expl": "'revised' = updated / modified (được chỉnh sửa, cập nhật lại)."
+          "expl": "'revised' = updated / modified (được chỉnh sửa, cập nhật lại).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Bảng giá giao hàng ghi: Standard ($10 - 5 days) | Express ($25 - 2 days) | Overnight ($45 - 1 day). Trong băng, khách nói: 'I need the package to arrive by tomorrow morning.' Câu hỏi: Look at the graphic. How much will the customer pay?",
+          "opts": {
+            "A": "$10",
+            "B": "$25",
+            "C": "$45",
+            "D": "$55"
+          },
+          "ans": "C",
+          "expl": "Nghe Cột A: 'arrive by tomorrow morning' = 1 day (Overnight) → đối chiếu sang Cột B (giá tiền) là $45.",
+          "skill": "listening"
+        },
+        {
+          "q": "Sơ đồ hội chợ: Gian hàng 1 (cạnh lối vào) | Gian hàng 2 (đối diện Quầy thông tin) | Gian hàng 3 (giữa Quán cà phê và Sân khấu) | Gian hàng 4 (cuối hành lang). Băng nói: 'Our booth is right across from the information desk.' Họ ở gian hàng nào?",
+          "opts": {
+            "A": "Booth 1",
+            "B": "Booth 2",
+            "C": "Booth 3",
+            "D": "Booth 4"
+          },
+          "ans": "B",
+          "expl": "'right across from the information desk' (ngay đối diện quầy thông tin) khớp chính xác với Booth 2.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi chuẩn bị nghe một câu hỏi Graphic Part 3 có bảng 4 dòng, bạn nên ưu tiên làm gì trong 5 giây đọc trước?",
+          "opts": {
+            "A": "Cố học thuộc lòng toàn bộ các con số trong bảng.",
+            "B": "Xem 4 đáp án A/B/C/D thuộc cột nào, rồi tập trung chờ nghe thông tin ở cột còn lại.",
+            "C": "Bỏ qua hình ảnh và chỉ nghe băng trước.",
+            "D": "Đọc kỹ câu hỏi số 3 trước rồi mới nhìn hình."
+          },
+          "ans": "B",
+          "expl": "Xác định nhanh cột đáp án (Cột B) giúp bạn biết chính xác phải lắng nghe dữ liệu nào ở Cột A để đối chiếu trong tích tắc.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d35_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 35",
-          "detail": "Học 15 từ mới Ngày 35 và hoàn thành Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 35
           }
         },
         {
           "id": "d35_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 35",
-          "detail": "Nắm chắc từ vựng vị trí & biểu đồ: adjacent to, across from, exceed, fee, revised.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 35
-          }
-        },
-        {
-          "id": "d35_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Chiến thuật Graphic Questions Part 3",
-          "detail": "Học quy tắc 'Nghe cột A – Chọn cột B' và mẹo đọc nhanh bản đồ/bảng biểu.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Quy tắc 'Nghe cột A – Chọn cột B' cho câu hỏi Graphic",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 35
           }
         },
         {
-          "id": "d35_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra đối chiếu biểu đồ/sơ đồ",
-          "detail": "Thực hành 5 câu quiz đối chiếu dữ liệu và giới từ vị trí.",
+          "id": "d35_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Kết hợp Biểu đồ / Bản đồ / Lịch trình (Part 3 Graphic)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Chế độ Test · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 35
+          }
+        },
+        {
+          "id": "d35_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 05 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t05",
+            "parts": [
+              5,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d35_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 06 (Chế độ Test · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part3",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d35_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 35
           }
         },
         {
-          "id": "d35_t5",
-          "block": "Luyện nghe",
-          "title": "Làm trọn Part 3 Test 06 (Chế độ Test · 1.0x)",
-          "detail": "Đặc biệt tập trung ăn trọn điểm 3 đoạn cuối có hình ảnh (Q62–70) của Test 06.",
-          "min": 45,
+          "id": "d35_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 6,
-            "part": 3,
-            "mode": "test",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d35_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai Part 3 Test 05–06",
-          "detail": "Kiểm tra Sổ lỗi để chốt vững toàn bộ kỹ năng Part 3 trước khi sang Part 4.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Câu hỏi Kết hợp Biểu đồ / Bản đồ / Lịch trình (Part 3 Graphic)",
+        "summary": "Xử lý gọn gàng 3 đoạn cuối Part 3 (Q62–70) có hình ảnh bằng quy tắc vàng 'Nghe cột A – Chọn cột B' và quét trước điểm khác biệt trên hình.",
+        "points": [
+          "Quy tắc 'Nghe cột A – Chọn cột B': đáp án trong 4 lựa chọn A/B/C/D nằm ở Cột B (ví dụ: Mã phòng, Giá tiền, Tên khu vực), nhưng băng sẽ KHÔNG đọc Cột B mà đọc thông tin tương ứng ở Cột A (ví dụ: Giờ họp, Số lượng người, Tên sự kiện).",
+          "Quét nhanh tiêu đề hình và 2 cột dữ liệu trong 5 giây trước khi băng chạy để biết mình cần lắng nghe loại thông tin nào (giờ, giá, tầng, tên đường).",
+          "Với dạng Bản đồ / Sơ đồ (Floor Plan / Map): chú ý các giới từ vị trí 'across from', 'next to', 'at the corner of', 'between... and...' để lần ra vị trí đánh số."
+        ],
+        "soundTrap": "Bẫy đọc thẳng đáp án nhiễu: băng có thể nhắc tới 1 mục trong bảng nhưng kèm điều kiện phủ định ('Room 204 is under renovation, so we need a room for 30 people') — phải dò đúng dòng '30 people' thay vì chọn Room 204.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, làm trọn Part 3 Test 06 chế độ Test tốc độ 1.0x, đặc biệt tập trung Q62–70. Bước 2: Với mỗi câu có hình, tự xác định Cột A (cần nghe) và Cột B (đáp án) trước khi bấm nghe. Bước 3: Kiểm tra lại câu sai và đọc script xem từ khóa nối 2 cột là gì. Bước 4: Shadowing A-B 2 lượt lời chứa thông tin bảng biểu."
+      }
     },
     {
       "day": 36,
@@ -6257,7 +8873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Museum visitors"
           },
           "ans": "B",
-          "expl": "Từ khóa 'passengers', 'express train', 'Platform 4' chỉ rõ hành khách đi tàu (train travelers)."
+          "expl": "Từ khóa 'passengers', 'express train', 'Platform 4' chỉ rõ hành khách đi tàu (train travelers).",
+          "skill": "grammar"
         },
         {
           "q": "Cuối bài thông báo có câu: 'Please head to the main auditorium for the keynote speech.' Động từ nào đồng nghĩa với 'head to'?",
@@ -6268,7 +8885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "decline to"
           },
           "ans": "A",
-          "expl": "'proceed to' = head to / go to (di chuyển tới)."
+          "expl": "'proceed to' = head to / go to (di chuyển tới).",
+          "skill": "grammar"
         },
         {
           "q": "Băng nói: 'Volunteers will hand out maps at the park entrance.' Câu nào paraphrase đúng?",
@@ -6279,7 +8897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Visitors must comply with park rules."
           },
           "ans": "B",
-          "expl": "'hand out' = 'distribute' (phát ra, phân phát)."
+          "expl": "'hand out' = 'distribute' (phát ra, phân phát).",
+          "skill": "grammar"
         },
         {
           "q": "Cụm 'temporary closure' trong thông báo bảo trì có nghĩa là gì?",
@@ -6290,7 +8909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Mở rộng quy mô"
           },
           "ans": "B",
-          "expl": "'temporary' = short-term / not permanent (tạm thời)."
+          "expl": "'temporary' = short-term / not permanent (tạm thời).",
+          "skill": "grammar"
         },
         {
           "q": "Thông báo nội bộ nói: 'All lab staff must adhere to the updated dress code.' Cụm 'adhere to' đồng nghĩa với từ nào?",
@@ -6301,81 +8921,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "postpone"
           },
           "ans": "C",
-          "expl": "'adhere to' = comply with / follow (tuân thủ quy định)."
+          "expl": "'adhere to' = comply with / follow (tuân thủ quy định).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe thông báo: 'Attention all passengers on Flight 218 to Seattle. Due to a minor mechanical check, boarding will begin at 4:30 instead of 4:00, and we have moved to Gate B7.' Lý do chuyến bay bị hoãn là gì?",
+          "opts": {
+            "A": "Severe weather in Seattle",
+            "B": "An equipment inspection",
+            "C": "A shortage of flight crew",
+            "D": "Heavy airport traffic"
+          },
+          "ans": "B",
+          "expl": "'a minor mechanical check' (kiểm tra kỹ thuật nhỏ) được paraphrase thành 'an equipment inspection'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Thông báo siêu thị: 'Good evening, shoppers. FreshMart will be closing in ten minutes. Please bring your items to the front registers now. Note that the bakery counter is already closed.' Người nghe được yêu cầu làm gì?",
+          "opts": {
+            "A": "Visit the bakery counter",
+            "B": "Wait for a special discount",
+            "C": "Proceed to the checkout area",
+            "D": "Leave their carts in the aisles"
+          },
+          "ans": "C",
+          "expl": "'bring your items to the front registers' (mang đồ ra quầy thu ngân phía trước) = 'Proceed to the checkout area'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Thông báo văn phòng: 'Before you leave today, please make sure to back up your files and shut down your computers, as IT will be installing a security update overnight.' Nhân viên cần làm gì trước khi về?",
+          "opts": {
+            "A": "Install a security update themselves",
+            "B": "Save their data and turn off their devices",
+            "C": "Stay late to assist the IT team",
+            "D": "Submit their timesheets to HR"
+          },
+          "ans": "B",
+          "expl": "'back up your files' = 'Save their data'; 'shut down your computers' = 'turn off their devices'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d36_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 36",
-          "detail": "Học 15 từ mới Ngày 36 và làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 36
           }
         },
         {
           "id": "d36_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 36",
-          "detail": "Thuộc 5 cụm hay gặp nhất trong Thông báo Part 4: proceed to, temporary, comply with, be aware of, distribute.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 36
-          }
-        },
-        {
-          "id": "d36_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Bài thông báo Part 4",
-          "detail": "Nắm cấu trúc 3 phần (Mở đầu – Thân bài – Lời kêu gọi) và mẹo chống trôi bài.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Cấu trúc 3 phần của Bài thông báo Part 4",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 36
           }
         },
         {
-          "id": "d36_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Thông báo Part 4",
-          "detail": "Làm 5 câu quiz nhận diện đối tượng nghe và paraphrase thông báo.",
+          "id": "d36_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Thông báo công cộng & Nội bộ (Airport / Store / Office Announcements)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 04 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 36
+          }
+        },
+        {
+          "id": "d36_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 06 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t06",
+            "parts": [
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d36_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 04 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part4",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d36_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 36
           }
         },
         {
-          "id": "d36_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 4 Test 04 (Trung bình · 1.0x)",
-          "detail": "Làm quen giọng đọc liên tục của Part 4 qua chế độ đục lỗ Test 04.",
-          "min": 45,
+          "id": "d36_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 4,
-            "part": 4,
-            "mode": "cloze",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d36_t6",
-          "block": "Tổng kết",
-          "title": "Ghi nhớ cụm mở đầu Part 4 & ôn Sổ lỗi",
-          "detail": "Nhẩm lại 5 cặp đồng nghĩa và các cụm tín hiệu mở đầu thông báo.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 4 — Thông báo công cộng & Nội bộ (Airport / Store / Office Announcements)",
+        "summary": "Nắm vững cấu trúc 3 phần của bài Thông báo Part 4 để bắt trọn đối tượng nghe, sự cố/thay đổi và hướng dẫn hành động.",
+        "points": [
+          "Cấu trúc chuẩn của Thông báo: (1) Lời chào & đối tượng ('Attention shoppers / passengers / staff...') → (2) Thông tin chính / thay đổi (đổi cổng, giảm giá, bảo trì hệ thống) → (3) Yêu cầu hành động ('Please proceed to...', 'Be sure to...').",
+          "Thứ tự 3 câu hỏi Part 4 luôn đi theo trình tự từ đầu đến cuối bài nói: Q1 ở 1–2 câu đầu, Q2 ở giữa bài, Q3 ở 1–2 câu cuối.",
+          "Bộ từ khóa sân bay/siêu thị/văn phòng: 'boarding gate', 'delayed due to', 'closing in 15 minutes', 'checkout counter', 'scheduled maintenance', 'server outage'."
+        ],
+        "soundTrap": "Bẫy thông tin cũ trước khi đổi: ví dụ 'Flight 402 originally scheduled for Gate 12 will now depart from Gate 19' — phải chờ nghe từ 'now / has been moved to' để lấy Gate 19.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 04 tốc độ 1.0x, chế độ Đục lỗ. Bước 2: Đọc trước 3 câu hỏi và xác định xem bài nói thuộc loại sân bay, siêu thị hay văn phòng. Bước 3: Nghe 1 lượt điền từ khóa hành động cuối bài. Bước 4: Shadowing A-B đoạn thông báo với tốc độ đều 1.0x."
+      }
     },
     {
       "day": 37,
@@ -6437,7 +9123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "A medical equipment supplier"
           },
           "ans": "C",
-          "expl": "Elena là người gọi từ phòng khám nha khoa; Mr. Tanaka là người nhận tin nhắn xác nhận lịch khám → bệnh nhân (patient)."
+          "expl": "Elena là người gọi từ phòng khám nha khoa; Mr. Tanaka là người nhận tin nhắn xác nhận lịch khám → bệnh nhân (patient).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu trên, cụm 'verify your checkup' có thể được paraphrase trong đáp án thành gì?",
@@ -6448,7 +9135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "request a quote"
           },
           "ans": "B",
-          "expl": "'verify' = 'confirm' (xác nhận); 'checkup' = 'appointment'."
+          "expl": "'verify' = 'confirm' (xác nhận); 'checkup' = 'appointment'.",
+          "skill": "grammar"
         },
         {
           "q": "Người gọi nói: 'You sent the contract, but page three was left out.' Từ nào đồng nghĩa với 'left out'?",
@@ -6459,7 +9147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "reached"
           },
           "ans": "C",
-          "expl": "'leave out' = 'omit' (bỏ sót, thiếu mất)."
+          "expl": "'leave out' = 'omit' (bỏ sót, thiếu mất).",
+          "skill": "grammar"
         },
         {
           "q": "Cuối tin nhắn: 'You can get in touch with me on my mobile anytime this afternoon.' Đáp án paraphrase đúng là gì?",
@@ -6470,7 +9159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The listener should visit the office in person."
           },
           "ans": "A",
-          "expl": "'get in touch with' = 'reach' (liên lạc với ai)."
+          "expl": "'get in touch with' = 'reach' (liên lạc với ai).",
+          "skill": "grammar"
         },
         {
           "q": "Người sửa chữa nói: 'I'll email you the approximate cost for replacing the windows by tonight.' Danh từ nào thay thế cho 'approximate cost'?",
@@ -6481,81 +9171,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "refund"
           },
           "ans": "C",
-          "expl": "'estimate' (hoặc 'quote') có nghĩa là bảng ước tính chi phí / báo giá."
+          "expl": "'estimate' (hoặc 'quote') có nghĩa là bảng ước tính chi phí / báo giá.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Nghe voicemail: 'Hello Ms. Patel, this is Mark from City Auto Repair. Your car's brake inspection is finished, and it's ready to be picked up. However, we close at six today, so please call us if you need to come tomorrow.' Mục đích cuộc gọi là gì?",
+          "opts": {
+            "A": "To confirm a car rental reservation",
+            "B": "To notify a customer that a vehicle is ready",
+            "C": "To apologize for a delayed part delivery",
+            "D": "To advertise a discount on oil changes"
+          },
+          "ans": "B",
+          "expl": "'Your car's brake inspection is finished, and it's ready to be picked up' = thông báo xe đã sửa xong và có thể đến lấy.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe ghi âm tự động: 'Thank you for calling Greenfield Clinic. If you are calling to reschedule an appointment, press one. To request a prescription refill, press two. For billing inquiries, press three.' Người muốn đổi lịch khám phải làm gì?",
+          "opts": {
+            "A": "Press one",
+            "B": "Press two",
+            "C": "Press three",
+            "D": "Stay on the line"
+          },
+          "ans": "A",
+          "expl": "'reschedule an appointment' (đổi lịch hẹn) tương ứng trực tiếp với 'press one'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Cuối tin nhắn thoại, người nói nhắc: 'I'll be in meetings all afternoon, so just shoot me an e-mail with the updated invoice number.' Người nhận nên làm gì?",
+          "opts": {
+            "A": "Visit the speaker's office in the afternoon",
+            "B": "Call the speaker's mobile phone",
+            "C": "Send an electronic message with a reference number",
+            "D": "Mail a paper copy of the invoice"
+          },
+          "ans": "C",
+          "expl": "'shoot me an e-mail with the updated invoice number' = gửi email kèm mã hóa đơn (electronic message with a reference number).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d37_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 37",
-          "detail": "Học 15 từ vựng ETS 2027 Ngày 37 + làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 37
           }
         },
         {
           "id": "d37_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 37",
-          "detail": "Ghi nhớ bộ từ Voicemail: confirm, omit, urgent, estimate, reach.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 37
-          }
-        },
-        {
-          "id": "d37_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Tin nhắn thoại & Ghi âm tự động Part 4",
-          "detail": "Phân biệt người gọi/người nghe và nắm cấu trúc Voicemail / Recorded message.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giải mã Tin nhắn thoại (Telephone / Recorded Messages)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 37
           }
         },
         {
-          "id": "d37_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Tin nhắn thoại Part 4",
-          "detail": "Luyện chọn đúng mục đích cuộc gọi và thông tin bị bỏ sót.",
+          "id": "d37_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Tin nhắn thoại & Ghi âm tự động (Voicemails & Recorded Messages)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 04 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 37
+          }
+        },
+        {
+          "id": "d37_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 07 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t07",
+            "parts": [
+              5,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d37_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 04 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part4",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d37_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 37
           }
         },
         {
-          "id": "d37_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 4 Test 04 (1.0x)",
-          "detail": "Chép câu các đoạn Tin nhắn thoại & Thông báo trong Part 4 Test 04 để bắt chắc tên riêng & số.",
-          "min": 45,
+          "id": "d37_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 4,
-            "part": 4,
-            "mode": "sentence",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d37_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm 5 cặp đồng nghĩa",
-          "detail": "Tổng hợp các cụm mở đầu tin nhắn thoại hay gặp nhất.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 4 — Tin nhắn thoại & Ghi âm tự động (Voicemails & Recorded Messages)",
+        "summary": "Bắt trọn tên người gọi, mục đích cuộc gọi, vấn đề đơn hàng/lịch hẹn và yêu cầu gọi lại trong dạng bài dễ ăn điểm nhất Part 4.",
+        "points": [
+          "Câu mở đầu tin nhắn thoại: 'Hi [Tên người nhận], this is [Tên người gọi] from [Công ty]. I'm calling to...' — chỉ cần tập trung 5 giây đầu là chốt được người gọi là ai và gọi làm gì.",
+          "Tin nhắn ghi âm tự động (Recorded Message): 'Thank you for calling [Tên cơ sở]. Our office is currently closed / Our regular hours are... Press 1 for..., Press 2 for...'",
+          "Câu cuối luôn là yêu cầu hành động (Call to Action): 'Please give me a call back at...', 'Could you send me the revised...', 'Please stay on the line to speak with...'."
+        ],
+        "soundTrap": "Bẫy nhầm tên người gọi và người nhận: 'Hi David, this is Rachel calling from Metro Dental' — người NÓI là Rachel (nhân viên nha khoa), còn David là bệnh nhân (người nghe).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 04 tốc độ 1.0x, chế độ Chép câu (Dictation). Bước 2: Chép chính xác câu mở đầu (ai gọi, từ đâu) và câu kết thúc (yêu cầu làm gì). Bước 3: Kiểm tra lại các động từ nối âm như 'calling about', 'get back to me'. Bước 4: Shadowing A-B 2 đoạn voicemail."
+      }
     },
     {
       "day": 38,
@@ -6617,7 +9373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "urgent"
           },
           "ans": "B",
-          "expl": "'acclaimed' = renowned / famous / well-known (nổi tiếng, được ca ngợi)."
+          "expl": "'acclaimed' = renowned / famous / well-known (nổi tiếng, được ca ngợi).",
+          "skill": "grammar"
         },
         {
           "q": "Hướng dẫn viên nói: 'Before we start our walk through the bottling plant, please put on these protective goggles. Also, taking photos is not allowed.' Điều gì bị cấm?",
@@ -6628,7 +9385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Walking in groups"
           },
           "ans": "C",
-          "expl": "'taking photos is not allowed' được paraphrase thành 'Photography is prohibited'."
+          "expl": "'taking photos is not allowed' được paraphrase thành 'Photography is prohibited'.",
+          "skill": "grammar"
         },
         {
           "q": "Băng nói: 'The ceremony will get underway promptly at 7 P.M.' Động từ nào đồng nghĩa với 'get underway'?",
@@ -6639,7 +9397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "omit"
           },
           "ans": "A",
-          "expl": "'commence' = begin / start / get underway (bắt đầu)."
+          "expl": "'commence' = begin / start / get underway (bắt đầu).",
+          "skill": "grammar"
         },
         {
           "q": "Trong bài giới thiệu nhân sự: 'Mr. Sato brings over 20 years of specialized knowledge in logistics.' Từ nào thay thế được cho 'specialized knowledge'?",
@@ -6650,7 +9409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "itinerary"
           },
           "ans": "C",
-          "expl": "'expertise' = specialized knowledge / skill (chuyên môn sâu)."
+          "expl": "'expertise' = specialized knowledge / skill (chuyên môn sâu).",
+          "skill": "grammar"
         },
         {
           "q": "Hướng dẫn viên bảo tàng nói: 'Our tour ends at the ancient pottery showcase on the east wing.' Từ 'showcase' đồng nghĩa với từ nào?",
@@ -6661,81 +9421,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "fee"
           },
           "ans": "A",
-          "expl": "'showcase' = exhibit / display (khu trưng bày, triển lãm)."
+          "expl": "'showcase' = exhibit / display (khu trưng bày, triển lãm).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Hướng dẫn viên nói: 'Welcome to the Maritime Museum. Please note that while you are welcome to take photos in the main hall, flash photography is prohibited in the antique map gallery.' Quy định nào được nêu ra?",
+          "opts": {
+            "A": "Visitors cannot enter the antique map gallery.",
+            "B": "No cameras are allowed anywhere in the museum.",
+            "C": "Using a camera flash is forbidden in one section.",
+            "D": "Guided tours are only available in the main hall."
+          },
+          "ans": "C",
+          "expl": "'flash photography is prohibited in the antique map gallery' = cấm dùng đèn flash ở một khu vực cụ thể (one section).",
+          "skill": "listening"
+        },
+        {
+          "q": "Người dẫn chương trình nói: 'It's my honor to introduce Dr. Kenji Sato, who led the development of our solar battery line. After his keynote address, please join us in the atrium for a light lunch.' Điều gì diễn ra ngay sau bài phát biểu?",
+          "opts": {
+            "A": "A product demonstration",
+            "B": "A meal in another area",
+            "C": "A question-and-answer session",
+            "D": "An award ceremony"
+          },
+          "ans": "B",
+          "expl": "'After his keynote address, please join us in the atrium for a light lunch' = dùng bữa nhẹ ở sảnh (a meal in another area).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong bài giới thiệu giải thưởng: 'This year's Community Service Award goes to Elena Gomez, who founded three neighborhood literacy centers over the past decade.' Vì sao Elena Gomez được vinh danh?",
+          "opts": {
+            "A": "She donated money to a local hospital.",
+            "B": "She established educational facilities.",
+            "C": "She wrote a best-selling novel.",
+            "D": "She organized a city marathon."
+          },
+          "ans": "B",
+          "expl": "'founded three neighborhood literacy centers' (thành lập 3 trung tâm xóa mù chữ/đọc viết) = 'established educational facilities'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d38_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 38",
-          "detail": "Học 15 từ mới Ngày 38 và kiểm tra bằng Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 38
           }
         },
         {
           "id": "d38_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 38",
-          "detail": "Nắm vững: renowned, exhibit, prohibit, commence, expertise.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 38
-          }
-        },
-        {
-          "id": "d38_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Bài phát biểu & Hướng dẫn tham quan Part 4",
-          "detail": "Học cách tách vai MC/Diễn giả và bắt đúng trình tự thời gian trong Tour.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Nhận diện Bài giới thiệu (Introduction) & Hướng dẫn tham quan (Tour)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 38
           }
         },
         {
-          "id": "d38_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Talks & Tours Part 4",
-          "detail": "Làm 5 câu quiz thực chiến và đọc kỹ giải thích.",
+          "id": "d38_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Hướng dẫn tham quan (Tours / Museums) & Giới thiệu diễn giả / Trao giải",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 04 (Chế độ Test · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 38
+          }
+        },
+        {
+          "id": "d38_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 08 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t08",
+            "parts": [
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d38_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 04 (Chế độ Test · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 4,
+            "part": "part4",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d38_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 38
           }
         },
         {
-          "id": "d38_t5",
-          "block": "Luyện nghe",
-          "title": "Làm bài nghe Part 4 Test 04 (Chế độ Test · 1.0x)",
-          "detail": "Kiểm tra khả năng áp dụng cấu trúc 3 phần trên trọn bộ 30 câu Part 4 Test 04.",
-          "min": 45,
+          "id": "d38_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 4,
-            "part": 4,
-            "mode": "test",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d38_t6",
-          "block": "Tổng kết",
-          "title": "Chữa sâu các đoạn Part 4 bị mất điểm",
-          "detail": "Mở Sổ lỗi xem lại những câu sai và đọc lại transcript đoạn đó.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 4 — Hướng dẫn tham quan (Tours / Museums) & Giới thiệu diễn giả / Trao giải",
+        "summary": "Bắt nhanh địa điểm tham quan, quy định cấm/cho phép, thành tích diễn giả và hoạt động diễn ra ngay sau bài phát biểu.",
+        "points": [
+          "Dạng Hướng dẫn tham quan (Tour): nghe kỹ 'Welcome to [Bảo tàng / Nhà máy / Vườn bách thảo]', điểm dừng đầu tiên ('First, we'll visit...'), và quy định ('Flash photography is not permitted', 'Please stay with the group').",
+          "Dạng Giới thiệu / Trao giải (Introduction / Award): nghe kỹ thành tích nổi bật ('She has spent 15 years...', 'His latest book won...'), chủ đề bài nói sắp tới ('Tonight she will talk about...'), và hoạt động sau đó ('Following the speech, refreshments will be served').",
+          "Chú ý các mốc trình tự: 'Before we begin...', 'Next...', 'After the tour...', 'Following the presentation...'."
+        ],
+        "soundTrap": "Bẫy nhầm hoạt động trước và sau: câu hỏi hỏi 'What will happen AFTER the tour?' nhưng băng có nhắc cả việc làm trước khi đi ('Before we start, grab a headset'). Phải bám chặt giới từ thời gian (before / after / following).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, làm trọn Part 4 Test 04 chế độ Test tốc độ 1.0x. Bước 2: Gạch chân các từ chỉ trình tự (before, first, next, after) khi chữa bài. Bước 3: Nghe lại các đoạn Tour/Speech bị sai ở chế độ A-B. Bước 4: Ghi lại 5 cụm từ vựng chuyên ngành bảo tàng & sự kiện."
+      }
     },
     {
       "day": 39,
@@ -6797,7 +9623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "urgent"
           },
           "ans": "B",
-          "expl": "'budget-friendly' = affordable / reasonably priced (giá cả phải chăng)."
+          "expl": "'budget-friendly' = affordable / reasonably priced (giá cả phải chăng).",
+          "skill": "grammar"
         },
         {
           "q": "Bản tin giao thông nói: 'Expect heavy traffic along Route 5 due to roadwork. Commuters are advised to use River Road instead.' Vấn đề trên tuyến Route 5 là gì?",
@@ -6808,7 +9635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "A store promotion"
           },
           "ans": "A",
-          "expl": "'heavy traffic' đồng nghĩa trực tiếp với 'congestion' (tắc nghẽn giao thông)."
+          "expl": "'heavy traffic' đồng nghĩa trực tiếp với 'congestion' (tắc nghẽn giao thông).",
+          "skill": "grammar"
         },
         {
           "q": "Cuối bản tin radio: 'Stay tuned—after a short commercial break, we'll air an interview with chef Marco Rossi.' Người nghe sẽ nghe gì tiếp theo?",
@@ -6819,7 +9647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "A store announcement"
           },
           "ans": "C",
-          "expl": "'air' = 'broadcast' (phát sóng) và tín hiệu 'after a short commercial break' báo hiệu nội dung tiếp theo."
+          "expl": "'air' = 'broadcast' (phát sóng) và tín hiệu 'after a short commercial break' báo hiệu nội dung tiếp theo.",
+          "skill": "grammar"
         },
         {
           "q": "Quảng cáo đồ gia dụng nhấn mạnh: 'Built with sturdy stainless steel that lasts for decades.' Tính từ nào đồng nghĩa với 'sturdy / lasts for decades'?",
@@ -6830,7 +9659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "revised"
           },
           "ans": "A",
-          "expl": "'durable' = long-lasting / sturdy (bền bỉ, dùng lâu dài)."
+          "expl": "'durable' = long-lasting / sturdy (bền bỉ, dùng lâu dài).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu: 'Customers who order online before Friday qualify for a special offer of 25% off', cụm 'special offer' đồng nghĩa với từ nào?",
@@ -6841,81 +9671,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "itinerary"
           },
           "ans": "B",
-          "expl": "'promotion' trong ngữ cảnh bán hàng/quảng cáo nghĩa là chương trình khuyến mãi (special offer / discount)."
+          "expl": "'promotion' trong ngữ cảnh bán hàng/quảng cáo nghĩa là chương trình khuyến mãi (special offer / discount).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Bản tin giao thông: 'Drivers heading north on Interstate 80 should expect twenty-minute delays near Exit 14 due to road resurfacing. Commuters are advised to use Oak Boulevard as an alternate route.' Người lái xe được khuyên làm gì?",
+          "opts": {
+            "A": "Delay their trip until tomorrow",
+            "B": "Take a different road",
+            "C": "Avoid Oak Boulevard",
+            "D": "Use public transit instead"
+          },
+          "ans": "B",
+          "expl": "'use Oak Boulevard as an alternate route' (đi đường thay thế) = 'Take a different road'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Quảng cáo Radio: 'Looking for a reliable catering service? Visit GreenLeaf.com and enter the promo code FRESH15 to receive fifteen percent off your first corporate order.' Khách hàng làm gì để được giảm giá?",
+          "opts": {
+            "A": "Call a toll-free number",
+            "B": "Visit a downtown store",
+            "C": "Use a discount code online",
+            "D": "Sign up for a newsletter"
+          },
+          "ans": "C",
+          "expl": "'Visit GreenLeaf.com and enter the promo code FRESH15' = dùng mã giảm giá trên mạng ('Use a discount code online').",
+          "skill": "listening"
+        },
+        {
+          "q": "Cuối bản tin thời tiết: 'Skies will clear up by Sunday afternoon. Coming up right after this short break, we'll have an exclusive chat with local chef Marco Rossi.' Thính giả sẽ nghe gì tiếp theo?",
+          "opts": {
+            "A": "A traffic update",
+            "B": "A weather forecast",
+            "C": "An interview with a culinary expert",
+            "D": "A live music performance"
+          },
+          "ans": "C",
+          "expl": "'an exclusive chat with local chef Marco Rossi' (trò chuyện với đầu bếp địa phương) = 'An interview with a culinary expert'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d39_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 39",
-          "detail": "Học 15 từ mới Ngày 39 và hoàn tất Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 39
           }
         },
         {
           "id": "d39_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 39",
-          "detail": "Ghi nhớ bộ từ Quảng cáo & Radio: affordable, durable, congestion, promotion, broadcast.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 39
-          }
-        },
-        {
-          "id": "d39_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Quảng cáo & Bản tin Radio Part 4",
-          "detail": "Nắm cụm tín hiệu khuyến mãi, giao thông và chuyển tiếp chương trình.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giải mã Quảng cáo (Advertisements) & Bản tin Radio (Broadcasts)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 39
           }
         },
         {
-          "id": "d39_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Ads & Media Part 4",
-          "detail": "Thực hành 5 câu quiz paraphrase quảng cáo và bản tin phát thanh.",
+          "id": "d39_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Bản tin Radio, Thời tiết, Giao thông & Quảng cáo (Broadcasts & Ads)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 05 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 39
+          }
+        },
+        {
+          "id": "d39_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 09 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t09",
+            "parts": [
+              5,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d39_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 05 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part4",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d39_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 39
           }
         },
         {
-          "id": "d39_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 4 Test 05 (Trung bình · 1.0x)",
-          "detail": "Luyện bắt chi tiết nhanh các bài Quảng cáo, Voicemail và Thông báo trong Test 05.",
-          "min": 45,
+          "id": "d39_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 5,
-            "part": 4,
-            "mode": "cloze",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d39_t6",
-          "block": "Tổng kết",
-          "title": "Tổng hợp lỗi sai Part 4 Test 04–05",
-          "detail": "Rà lại các đoạn nghe nhanh và nhẩm lại 5 cặp từ đồng nghĩa hôm nay.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 4 — Bản tin Radio, Thời tiết, Giao thông & Quảng cáo (Broadcasts & Ads)",
+        "summary": "Nhận diện nhanh loại chương trình phát sóng, nguyên nhân tắc đường/thời tiết, ưu đãi sản phẩm và cách thức nhận khuyến mãi.",
+        "points": [
+          "Bản tin giao thông / thời tiết: luôn có 3 yếu tố — (1) Khu vực/tuyến đường bị ảnh hưởng ('Highway 9', 'downtown'), (2) Nguyên nhân ('construction work', 'heavy rain'), (3) Lời khuyên thay thế ('take Route 5 instead', 'expect delays').",
+          "Quảng cáo (Advertisement): nghe kỹ sản phẩm/dịch vụ được quảng bá, điểm nổi bật ('24-hour support', 'organic ingredients'), và ưu đãi có điều kiện ('mention this ad for 20% off', 'offer ends Sunday').",
+          "Kết thúc bản tin Radio thường có câu chuyển tiếp: 'Stay tuned for...', 'Coming up next is an interview with...' — đây là đáp án kinh điển cho câu hỏi số 3."
+        ],
+        "soundTrap": "Bẫy chương trình tiếp theo vs chương trình hiện tại: câu hỏi hỏi 'What will listeners hear NEXT?' — đừng chọn nội dung vừa nghe (thời tiết/giao thông), hãy chờ câu cuối cùng sau 'Coming up next / Stay tuned for'.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 05 tốc độ 1.0x, chế độ Đục lỗ. Bước 2: Chú ý đặc biệt câu đầu và câu cuối của các đoạn Radio/Quảng cáo. Bước 3: Điền từ khóa ưu đãi và tuyến đường thay thế. Bước 4: Shadowing A-B 1 đoạn quảng cáo để quen nhịp đọc nhanh và hào hứng của phát thanh viên."
+      }
     },
     {
       "day": 40,
@@ -6977,7 +9873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "To announce a store renovation"
           },
           "ans": "B",
-          "expl": "Dòng Subject + cụm 'sincerely regret' (= apologize) chỉ rõ mục đích xin lỗi và đổi hàng lỗi."
+          "expl": "Dòng Subject + cụm 'sincerely regret' (= apologize) chỉ rõ mục đích xin lỗi và đổi hàng lỗi.",
+          "skill": "grammar"
         },
         {
           "q": "Cuối thư thương mại viết: 'Kindly review the accompanying brochure for our full product line.' Từ nào đồng nghĩa với 'accompanying'?",
@@ -6988,7 +9885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "urgent"
           },
           "ans": "A",
-          "expl": "'enclosed' / 'attached' = accompanying / included (đính kèm theo thư)."
+          "expl": "'enclosed' / 'attached' = accompanying / included (đính kèm theo thư).",
+          "skill": "grammar"
         },
         {
           "q": "Câu hỏi Part 7 hỏi: 'What is the recipient asked to do by Friday?' Thông tin này thường nằm ở vị trí nào trong email?",
@@ -6999,7 +9897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Không có trong email"
           },
           "ans": "B",
-          "expl": "Trong cấu trúc email công sở TOEIC, yêu cầu dành cho người nhận (recipient) hầu như luôn đặt ở đoạn cuối."
+          "expl": "Trong cấu trúc email công sở TOEIC, yêu cầu dành cho người nhận (recipient) hầu như luôn đặt ở đoạn cuối.",
+          "skill": "grammar"
         },
         {
           "q": "Email viết: 'Our billing team will resolve this error without delay.' Trạng từ nào đồng nghĩa với 'without delay'?",
@@ -7010,7 +9909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "partially"
           },
           "ans": "B",
-          "expl": "'promptly' = immediately / without delay (nhanh chóng, ngay lập tức)."
+          "expl": "'promptly' = immediately / without delay (nhanh chóng, ngay lập tức).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu hỏi: 'Who is the intended recipient of the e-mail?', từ 'recipient' chỉ ai?",
@@ -7021,81 +9921,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Người biên tập"
           },
           "ans": "B",
-          "expl": "'recipient' = addressee / receiver (người nhận thư/email, nằm ở mục To:)."
+          "expl": "'recipient' = addressee / receiver (người nhận thư/email, nằm ở mục To:).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trích đoạn họp: 'I called this quick meeting because customer complaints about our packaging have increased this month. We're going to switch to a sturdier box material starting next week.' Mục đích chính của cuộc họp là gì?",
+          "opts": {
+            "A": "To celebrate a rise in monthly sales",
+            "B": "To address a product packaging issue",
+            "C": "To hire new warehouse supervisors",
+            "D": "To reduce shipping costs"
+          },
+          "ans": "B",
+          "expl": "'customer complaints about our packaging have increased' → mục đích là giải quyết vấn đề bao bì ('address a product packaging issue').",
+          "skill": "listening"
+        },
+        {
+          "q": "Quản lý nói: 'Before we wrap up, I'm passing around a sign-up sheet for next Saturday's charity run. Participation is optional, so just write your name down if you'd like to join.' Điều gì đúng về sự kiện thứ Bảy?",
+          "opts": {
+            "A": "All employees are required to attend.",
+            "B": "It has been canceled due to rain.",
+            "C": "Employees can choose whether to participate.",
+            "D": "Registration must be completed online."
+          },
+          "ans": "C",
+          "expl": "'Participation is optional' (tham gia là tự nguyện) = 'Employees can choose whether to participate'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Cuối cuộc họp: 'I know we haven't finalized the Q3 budget yet, so let's reconvene on Thursday at ten with your department estimates.' Người nghe cần chuẩn bị gì cho thứ Năm?",
+          "opts": {
+            "A": "A list of new job candidates",
+            "B": "Projected cost figures for their teams",
+            "C": "A summary of last year's profits",
+            "D": "Client satisfaction surveys"
+          },
+          "ans": "B",
+          "expl": "'your department estimates' trong bối cảnh 'Q3 budget' = số liệu dự toán chi phí của bộ phận ('Projected cost figures for their teams').",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d40_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 40",
-          "detail": "Học 15 từ vựng ETS 2027 Ngày 40 và làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 40
           }
         },
         {
           "id": "d40_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 40",
-          "detail": "Thuộc bộ từ Email/Letter: recipient, enclosed, apologize, promptly, inconvenience.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 40
-          }
-        },
-        {
-          "id": "d40_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Kỹ thuật Skim & Scan cho Email Part 7",
-          "detail": "Nắm quy trình 3 bước đọc khung Email và tìm đúng dòng bằng chứng.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Quy trình Skim & Scan 3 bước cho Email / Letter Part 7",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 40
           }
         },
         {
-          "id": "d40_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra kỹ thuật đọc Email",
-          "detail": "Hoàn thành 5 câu quiz và đối chiếu giải thích chi tiết.",
+          "id": "d40_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Trích đoạn Cuộc họp & Giao việc nội bộ (Excerpts from Meetings)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 05 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
           "action": {
-            "type": "scroll_quiz",
+            "type": "scroll_lc_lesson",
             "day": 40
           }
         },
         {
-          "id": "d40_t5",
-          "block": "Luyện đọc",
-          "title": "Thực hành 15 câu đầu Part 7 ETS 2027 Test 04 (Đoạn đơn)",
-          "detail": "Bật Chấm ngay (không bấm giờ), chỉ làm các đoạn Email/Thư đầu Part 7 (Q147–161) và chỉ rõ dòng bằng chứng.",
-          "min": 45,
+          "id": "d40_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 10 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t04",
+            "type": "reading",
+            "id": "ets2027_t10",
             "parts": [
+              6,
               7
             ],
             "exam": false
           }
         },
         {
-          "id": "d40_t6",
-          "block": "Tổng kết",
-          "title": "Xem lại Sổ lỗi Reading & nhẩm từ đồng nghĩa",
-          "detail": "Ghi nhận 2–3 từ paraphrase mới gặp trong các đoạn Email vừa làm.",
-          "min": 15,
+          "id": "d40_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 05 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
           "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 5,
+            "part": "part4",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d40_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
+          "action": {
+            "type": "scroll_quiz",
+            "day": 40
+          }
+        },
+        {
+          "id": "d40_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 4 — Trích đoạn Cuộc họp & Giao việc nội bộ (Excerpts from Meetings)",
+        "summary": "Bắt trọn mục đích cuộc họp, vấn đề dự án đang gặp phải và phân công nhiệm vụ cho từng bộ phận trong bài nói nội bộ Part 4.",
+        "points": [
+          "Câu mở đầu trích đoạn cuộc họp: 'Thanks everyone for coming to today's staff meeting. First on the agenda is...' → chốt ngay chủ đề cuộc họp.",
+          "Nghe kỹ vấn đề (Problem) và giải pháp (Solution): 'Sales dipped last quarter, so we're launching...', 'Because of the supplier delay, we've decided to...'.",
+          "Câu cuối thường giao việc hoặc hẹn mốc thời gian: 'Please submit your feedback by Friday', 'I'll hand out the revised schedule now'."
+        ],
+        "soundTrap": "Bẫy nhầm bộ phận/nhân sự: người nói có thể khen một bộ phận ('Marketing did a great job') rồi mới chuyển sang yêu cầu bộ phận khác ('Now, I need the Design team to...'). Đừng vội chọn ngay bộ phận đầu tiên nghe thấy.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 05 tốc độ 1.0x, chế độ Chép câu (Dictation). Bước 2: Tập trung chép các câu chứa 'agenda', 'decided to', 'by Friday'. Bước 3: Tự tóm tắt 3 ý: Chủ đề – Vấn đề – Việc cần làm. Bước 4: Shadowing A-B 1 đoạn họp ngắn để quen giọng sếp/quản lý."
+      }
     },
     {
       "day": 41,
@@ -7157,7 +10123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Chính sách hoạt động rất hiệu quả"
           },
           "ans": "B",
-          "expl": "'Effective + [Ngày]' trong văn bản chính sách luôn có nghĩa là 'bắt đầu có hiệu lực từ ngày...'."
+          "expl": "'Effective + [Ngày]' trong văn bản chính sách luôn có nghĩa là 'bắt đầu có hiệu lực từ ngày...'.",
+          "skill": "grammar"
         },
         {
           "q": "Thông báo ghi: 'Completing the cybersecurity course is compulsory for every employee.' Từ nào đồng nghĩa với 'compulsory'?",
@@ -7168,7 +10135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "affordable"
           },
           "ans": "B",
-          "expl": "'compulsory' = mandatory / required (bắt buộc)."
+          "expl": "'compulsory' = mandatory / required (bắt buộc).",
+          "skill": "grammar"
         },
         {
           "q": "Chính sách nhân sự ghi: 'Workers who have completed six months of service are entitled to tuition reimbursement.' Cụm 'entitled to' đồng nghĩa với từ nào?",
@@ -7179,7 +10147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "adjacent to"
           },
           "ans": "B",
-          "expl": "'be entitled to' = 'be eligible for' (đủ điều kiện hưởng quyền lợi)."
+          "expl": "'be entitled to' = 'be eligible for' (đủ điều kiện hưởng quyền lợi).",
+          "skill": "grammar"
         },
         {
           "q": "Thông báo viết: 'Managers should submit shift schedules in advance of the monthly deadline.' Cụm nào thay thế cho 'in advance of'?",
@@ -7190,7 +10159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "instead of"
           },
           "ans": "A",
-          "expl": "'prior to' = before / in advance of (trước khi)."
+          "expl": "'prior to' = before / in advance of (trước khi).",
+          "skill": "grammar"
         },
         {
           "q": "Câu nào sử dụng động từ 'implement' đúng ngữ cảnh công sở TOEIC?",
@@ -7201,81 +10171,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Please implement your luggage at the gate."
           },
           "ans": "A",
-          "expl": "'implement a policy/schedule/system' = triển khai, đưa vào áp dụng."
+          "expl": "'implement a policy/schedule/system' = triển khai, đưa vào áp dụng.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Hội thoại 3 người: W: 'Welcome to the design review. Tom, how's the website layout?' — M1 (Tom): 'Almost done, just tweaking the colors.' — M2 (Ken): 'I can upload the product photos once you finish.' Ai sẽ tải ảnh sản phẩm lên?",
+          "opts": {
+            "A": "The woman",
+            "B": "Tom",
+            "C": "Ken",
+            "D": "An outside contractor"
+          },
+          "ans": "C",
+          "expl": "Người nữ gọi tên Tom (M1 trả lời về layout). Giọng nam thứ hai (M2 - Ken) nói 'I can upload the product photos'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi gặp đoạn hội thoại 3 người gồm 2 giọng nam và 1 giọng nữ, câu hỏi hỏi 'What does the woman say she will do?', chiến thuật nhanh nhất là gì?",
+          "opts": {
+            "A": "Bỏ qua câu này vì quá khó phân biệt.",
+            "B": "Tập trung lọc duy nhất giọng nữ và lắng nghe động từ hành động của cô ấy.",
+            "C": "Cố nhớ tên riêng của cả 2 người nam.",
+            "D": "Chỉ nghe lượt lời cuối cùng bất kể ai nói."
+          },
+          "ans": "B",
+          "expl": "Vì chỉ có 1 giọng nữ duy nhất, bạn hoàn toàn có thể lọc riêng giọng nữ để trả lời chính xác mà không sợ nhầm lẫn giữa 2 giọng nam.",
+          "skill": "listening"
+        },
+        {
+          "q": "M1: 'Should we cater from Bistro 9?' — W: 'Their portions are a bit small.' — M2: 'How about Olive Garden? They gave us a great corporate rate last month.' — M1: 'Sounds good, I'll call them.' Ai đề xuất nhà hàng cuối cùng được chọn?",
+          "opts": {
+            "A": "The first man",
+            "B": "The woman",
+            "C": "The second man",
+            "D": "A client"
+          },
+          "ans": "C",
+          "expl": "M2 (the second man) đề xuất Olive Garden và M1 đồng ý ('Sounds good, I'll call them').",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d41_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 41",
-          "detail": "Học Flashcard + Quiz 15 từ Ngày 41.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 41
           }
         },
         {
           "id": "d41_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 41",
-          "detail": "Thuộc bộ từ Chính sách/Memo: mandatory, implement, eligible, prior to, regulation.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 41
-          }
-        },
-        {
-          "id": "d41_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Đọc Notice, Memo & Chính sách Part 7",
-          "detail": "Nắm cách bắt ngày hiệu lực, mức độ bắt buộc và điều kiện ngoại lệ.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Bắt điểm chết trong Thông báo (Notice) & Bản ghi nhớ (Memo)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 41
           }
         },
         {
-          "id": "d41_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Notice & Memo",
-          "detail": "Làm 5 câu quiz và phân tích kỹ các cặp từ bắt buộc/điều kiện.",
+          "id": "d41_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Theo dõi Hội thoại 3 người trong Part 3 (3-Speaker Tracking)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
           "action": {
-            "type": "scroll_quiz",
+            "type": "scroll_lc_lesson",
             "day": 41
           }
         },
         {
-          "id": "d41_t5",
-          "block": "Luyện đọc",
-          "title": "Thực hành Part 7 ETS 2027 Test 04 (Q162–175 · Notice/Memo)",
-          "detail": "Đọc tiếp các đoạn đơn giữa Part 7 Test 04 (bật Chấm ngay, không bấm giờ).",
-          "min": 45,
+          "id": "d41_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 01 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t04",
+            "type": "reading",
+            "id": "ets2027_t01",
             "parts": [
+              5,
               7
             ],
             "exam": false
           }
         },
         {
-          "id": "d41_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại lỗi sai & nhẩm 5 cặp từ chính sách",
-          "detail": "Kiểm tra Sổ lỗi để đảm bảo không nhầm mandatory với optional.",
-          "min": 15,
+          "id": "d41_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 06 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
           "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 6,
+            "part": "part3",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d41_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
+          "action": {
+            "type": "scroll_quiz",
+            "day": 41
+          }
+        },
+        {
+          "id": "d41_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Theo dõi Hội thoại 3 người trong Part 3 (3-Speaker Tracking)",
+        "summary": "Không bị rối khi hội thoại Part 3 có 3 nhân vật (2 nam 1 nữ hoặc 2 nữ 1 nam) bằng kỹ thuật phân vai ngay lượt lời đầu tiên.",
+        "points": [
+          "Trong đề TOEIC, mỗi bài Part 3 có 2–3 đoạn hội thoại 3 người (thường có chữ 'speakers' hoặc tên riêng cụ thể trong câu hỏi).",
+          "Phân biệt 2 giọng cùng giới tính bằng: (1) Cao độ giọng nói (trầm vs thanh), (2) Vai trò công việc (sếp vs nhân viên, khách hàng vs 2 nhân viên), (3) Tên riêng được gọi trực tiếp ('What do you think, Brian?').",
+          "Khi câu hỏi có tên riêng (ví dụ: 'What does Lisa offer to do?'), hãy lắng nghe cực kỹ câu TRƯỚC khi Lisa nói (ai đó gọi tên Lisa) hoặc câu ngay sau khi cô ấy tự xưng."
+        ],
+        "soundTrap": "Bẫy gán nhầm ý kiến giữa 2 người cùng giới: khi có 2 nam 1 nữ, nếu câu hỏi hỏi 'What does the woman suggest?', chỉ cần lọc đúng giọng nữ duy nhất — cực kỳ dễ ăn điểm nếu không hoảng loạn.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 06 tốc độ 1.0x, chế độ Chép câu. Bước 2: Tìm các đoạn hội thoại 3 người, nghe và ghi nhanh tên/vai trò từng giọng ra nháp (M1, M2, W). Bước 3: Chép lại lượt lời chứa tên riêng. Bước 4: Shadowing A-B để tai quen tốc độ chuyển lượt nhanh giữa 3 người."
+      }
     },
     {
       "day": 42,
@@ -7337,7 +10373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "He cannot find Room 302."
           },
           "ans": "B",
-          "expl": "'On it!' là cách nói ngắn cực phổ biến trong chat công sở, mang nghĩa 'Tôi đang đi xử lý/kiểm tra ngay đây!' (= handle it)."
+          "expl": "'On it!' là cách nói ngắn cực phổ biến trong chat công sở, mang nghĩa 'Tôi đang đi xử lý/kiểm tra ngay đây!' (= handle it).",
+          "skill": "grammar"
         },
         {
           "q": "Trong chuỗi tin nhắn: [2:10 P.M. Sarah]: 'How about moving our review to 4 P.M.?' — [2:12 P.M. Tom]: 'Works for me.' Tom có ý gì?",
@@ -7348,7 +10385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "He prefers to cancel the review."
           },
           "ans": "B",
-          "expl": "'Works for me' = 'I agree / That time is convenient for me' (Tôi đồng ý với lịch đó)."
+          "expl": "'Works for me' = 'I agree / That time is convenient for me' (Tôi đồng ý với lịch đó).",
+          "skill": "grammar"
         },
         {
           "q": "Tin nhắn ghi: 'Traffic is terrible, so I'm running a bit behind.' Cụm nào đồng nghĩa với 'running a bit behind'?",
@@ -7359,7 +10397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "free of charge"
           },
           "ans": "B",
-          "expl": "'running behind' = behind schedule / delayed / late (đang bị trễ giờ)."
+          "expl": "'running behind' = behind schedule / delayed / late (đang bị trễ giờ).",
+          "skill": "grammar"
         },
         {
           "q": "Câu nào đồng nghĩa với: 'Could you lend a hand with carrying these boxes?'",
@@ -7370,7 +10409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Could you refund these boxes?"
           },
           "ans": "A",
-          "expl": "'lend a hand' = 'assist' / help (hỗ trợ, giúp một tay)."
+          "expl": "'lend a hand' = 'assist' / help (hỗ trợ, giúp một tay).",
+          "skill": "grammar"
         },
         {
           "q": "Trong đoạn chat nhóm, trưởng nhóm viết: 'Jason, please organize the catering and seating chart with the hotel.' Động từ nào thay thế đúng nhất cho 'organize ... with'?",
@@ -7381,81 +10421,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "exceed"
           },
           "ans": "B",
-          "expl": "'coordinate' = arrange / organize together with (phối hợp, điều phối sắp xếp)."
+          "expl": "'coordinate' = arrange / organize together with (phối hợp, điều phối sắp xếp).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong bài thi Part 4 thật, nếu bạn đã nghe xong bài nói số 71–73 nhưng vẫn phân vân giữa đáp án B và C của câu 73 khi băng bắt đầu đọc câu hỏi 73, bạn nên làm gì?",
+          "opts": {
+            "A": "Dừng lại suy nghĩ thêm 15 giây cho chắc chắn.",
+            "B": "Chọn nhanh đáp án có cảm giác đúng hơn rồi lập tức đọc trước câu hỏi 74–76.",
+            "C": "Bỏ trống câu 73 và quay lại làm sau khi hết Part 4.",
+            "D": "Đọc lại toàn bộ 12 đáp án của câu 71–73."
+          },
+          "ans": "B",
+          "expl": "Cân nhắc quá lâu sẽ làm bạn mất thời gian đọc trước Q74–76 và dễ trôi cả nhóm sau. Chọn nhanh và chuyển mắt ngay là quy tắc sống còn.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi chỉ còn 6 giây trước khi bài nói Part 4 bắt đầu, bạn nên ưu tiên đọc phần nào trước?",
+          "opts": {
+            "A": "Đọc kỹ cả 4 đáp án của câu hỏi đầu tiên.",
+            "B": "Đọc lướt 3 câu hỏi (gạch chân từ khóa hỏi gì: Who/Where/What next).",
+            "C": "Đọc câu hỏi số 3 trước vì câu 3 khó nhất.",
+            "D": "Không đọc gì cả, nhắm mắt nghe cho tập trung."
+          },
+          "ans": "B",
+          "expl": "Nắm được 3 câu hỏi giúp bạn biết chính xác cần săn thông tin nào ở đầu, giữa và cuối bài nói.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong Part 4, vị trí đáp án của 3 câu hỏi thường xuất hiện theo quy luật nào?",
+          "opts": {
+            "A": "Ngẫu nhiên hoàn toàn, không theo thứ tự.",
+            "B": "Câu 3 luôn ở đầu bài, câu 1 ở cuối bài.",
+            "C": "Tuần tự từ đầu đến cuối bài nói (Q1 ở đầu, Q2 ở giữa, Q3 ở cuối).",
+            "D": "Cả 3 đáp án đều nằm trong câu cuối cùng."
+          },
+          "ans": "C",
+          "expl": "ETS thiết kế 3 câu hỏi Part 4 bám sát trình tự thời gian của bài nói để thí sinh theo dõi mạch thông tin liên tục.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d42_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 42",
-          "detail": "Học 15 từ vựng ETS 2027 Ngày 42 và làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 42
           }
         },
         {
           "id": "d42_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 42",
-          "detail": "Ghi nhớ bộ từ Chat công sở: behind schedule, handle, coordinate, verify, assist.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 42
-          }
-        },
-        {
-          "id": "d42_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Tin nhắn chuỗi Part 7 (Text Message Chains)",
-          "detail": "Thuộc lòng các cụm nói ngắn kinh điển ('On it', 'Works for me', 'Running behind') và cách tra mốc giờ.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Mẹo ăn trọn điểm Tin nhắn chuỗi (Text Message Chains)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 42
           }
         },
         {
-          "id": "d42_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Tin nhắn chuỗi",
-          "detail": "Luyện giải mã hàm ý trong chuỗi chat công sở.",
+          "id": "d42_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Làm trọn 30 câu Part 4 liên tục & Giữ nhịp đọc trước câu hỏi",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 05 (Chế độ Test · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 42
+          }
+        },
+        {
+          "id": "d42_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 02 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t02",
+            "parts": [
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d42_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 05 (Chế độ Test · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 5,
+            "part": "part4",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d42_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 42
           }
         },
         {
-          "id": "d42_t5",
-          "block": "Luyện nghe",
-          "title": "Làm bài nghe Part 4 Test 05 (Chế độ Test · 1.0x)",
-          "detail": "Xen kẽ rèn tai Part 4 Test 05 (30 câu tốc độ thật) để giữ đà Listening ổn định.",
-          "min": 45,
+          "id": "d42_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 5,
-            "part": 4,
-            "mode": "test",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d42_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại Sổ lỗi & ghi nhớ cụm nói ngắn",
-          "detail": "Xem lại các câu sai Part 4 Test 05 và nhẩm 5 cặp từ đồng nghĩa hôm nay.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Làm trọn 30 câu Part 4 liên tục & Giữ nhịp đọc trước câu hỏi",
+        "summary": "Luyện sức bền nghe đơn 10 bài nói liên tiếp trong Part 4 Test 05 ở tốc độ 1.0x mà không bị mất dấu ở nửa cuối bài.",
+        "points": [
+          "Part 4 có 10 bài nói (Q71–100), mỗi bài 3 câu. Nửa cuối (Q86–100) là lúc tai dễ mỏi nhất — phải giữ nguyên kỷ luật đọc trước 3 câu hỏi.",
+          "Chỉ đọc câu hỏi (gạch từ khóa Wh-word + danh từ chính), KHÔNG cố đọc hết 12 đáp án dài nếu không kịp.",
+          "Ngay khi nghe xong ý của câu 3, tô đáp án ngay lập tức và chuyển mắt sang nhóm 3 câu kế tiếp trong lúc băng đọc câu hỏi."
+        ],
+        "soundTrap": "Bẫy đọc chậm đáp án khiến lỡ câu mở đầu bài mới: nhiều thí sinh mải cân nhắc giữa B và C của bài trước, đến khi ngẩng lên thì bài mới đã đọc qua câu 1 (ý chính).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, làm trọn Part 4 Test 05 chế độ Test tốc độ 1.0x (không bấm dừng giữa chừng). Bước 2: Chấm điểm và đếm xem mình sai nhiều hơn ở 15 câu đầu hay 15 câu cuối. Bước 3: Nghe lại 3 đoạn sai nhất bằng chế độ A-B. Bước 4: Ghi 3 cụm từ mở đầu mới vào sổ lỗi."
+      }
     },
     {
       "day": 43,
@@ -7517,7 +10623,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Workshops are held annually."
           },
           "ans": "B",
-          "expl": "Dấu sao `*` ở đáy bảng nêu rõ điều kiện: 'require advance registration' = must sign up beforehand (phải đăng ký trước)."
+          "expl": "Dấu sao `*` ở đáy bảng nêu rõ điều kiện: 'require advance registration' = must sign up beforehand (phải đăng ký trước).",
+          "skill": "grammar"
         },
         {
           "q": "Bài báo có tiêu đề: 'GreenLeaf Organics to Unveil New Eco-Friendly Packaging Next Month.' Động từ nào đồng nghĩa với 'Unveil'?",
@@ -7528,7 +10635,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "decline"
           },
           "ans": "A",
-          "expl": "'unveil' = launch / introduce / release (ra mắt sản phẩm mới)."
+          "expl": "'unveil' = launch / introduce / release (ra mắt sản phẩm mới).",
+          "skill": "grammar"
         },
         {
           "q": "Trong bài báo kinh doanh, đoạn 1 viết: 'Started in 2012 by Elena Gomez, FreshBrew has grown to 40 cafes.' Elena Gomez là ai?",
@@ -7539,7 +10647,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "A newspaper reporter"
           },
           "ans": "B",
-          "expl": "'Started in 2012 by Elena Gomez' → Elena Gomez chính là người sáng lập ('founder')."
+          "expl": "'Started in 2012 by Elena Gomez' → Elena Gomez chính là người sáng lập ('founder').",
+          "skill": "grammar"
         },
         {
           "q": "Khi đọc một bài báo (Article) dài 4 đoạn trong Part 7, cách đọc nào tiết kiệm thời gian và chính xác nhất?",
@@ -7550,7 +10659,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bỏ qua mọi câu trích dẫn trong ngoặc kép"
           },
           "ans": "B",
-          "expl": "Bài báo viết theo bố cục Kim tự tháp ngược: tiêu đề và đoạn 1 chứa ý chính, sau đó đọc câu hỏi để khoanh vùng đúng đoạn chứa chi tiết."
+          "expl": "Bài báo viết theo bố cục Kim tự tháp ngược: tiêu đề và đoạn 1 chứa ý chính, sau đó đọc câu hỏi để khoanh vùng đúng đoạn chứa chi tiết.",
+          "skill": "grammar"
         },
         {
           "q": "Đoạn báo viết: 'The museum is broadening its evening hours during the summer.' Động từ nào đồng nghĩa với 'broadening'?",
@@ -7561,81 +10671,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "hesitating"
           },
           "ans": "A",
-          "expl": "'expand' = broaden / extend / enlarge (mở rộng phạm vi hoặc khung giờ)."
+          "expl": "'expand' = broaden / extend / enlarge (mở rộng phạm vi hoặc khung giờ).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong băng, người quản lý nói: 'We had to call off the outdoor picnic because of the storm.' Đáp án nào paraphrase chính xác?",
+          "opts": {
+            "A": "The company event was canceled.",
+            "B": "The picnic was moved to a larger park.",
+            "C": "Employees called to confirm their attendance.",
+            "D": "The storm ended before the picnic started."
+          },
+          "ans": "A",
+          "expl": "'call off' là phrasal verb đồng nghĩa trực tiếp với 'cancel' (hủy bỏ).",
+          "skill": "listening"
+        },
+        {
+          "q": "Người nữ nói: 'I'll look into why the shipment hasn't arrived yet and get back to you this afternoon.' Người nữ sẽ làm gì?",
+          "opts": {
+            "A": "Order a new shipment immediately",
+            "B": "Investigate a delivery problem",
+            "C": "Inspect the warehouse shelves",
+            "D": "Cancel the customer's invoice"
+          },
+          "ans": "B",
+          "expl": "'look into' = 'investigate' (tìm hiểu/điều tra nguyên nhân); 'shipment hasn't arrived' = 'delivery problem'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong bài nói Part 4: 'Hardly any seats were left by the time the concert began.' Câu này đồng nghĩa với phương án nào?",
+          "opts": {
+            "A": "The concert was poorly attended.",
+            "B": "The venue was nearly full.",
+            "C": "Tickets were still widely available.",
+            "D": "The performance started late."
+          },
+          "ans": "B",
+          "expl": "'Hardly any seats were left' (hầu như không còn ghế trống nào) = 'The venue was nearly full' (khán phòng gần như kín chỗ).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d43_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 43",
-          "detail": "Học 15 từ mới Ngày 43 và làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 43
           }
         },
         {
           "id": "d43_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 43",
-          "detail": "Ghi nhớ bộ từ Hóa đơn & Bài báo: subtotal, expand, founder, annual, launch.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 43
-          }
-        },
-        {
-          "id": "d43_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Đọc Biểu mẫu, Lịch trình & Bài báo Part 7",
-          "detail": "Nắm cách đọc bảng chú thích `*` và bố cục Kim tự tháp ngược của Article.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Đọc thông minh Biểu mẫu (Forms/Schedules) & Bài báo (Articles)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 43
           }
         },
         {
-          "id": "d43_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Forms & Articles",
-          "detail": "Làm 5 câu quiz và đọc kỹ giải thích.",
+          "id": "d43_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Paraphrase nâng cao — Đổi loại từ (Danh ↔ Động) & Cụm đồng nghĩa công sở",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
           "action": {
-            "type": "scroll_quiz",
+            "type": "scroll_lc_lesson",
             "day": 43
           }
         },
         {
-          "id": "d43_t5",
-          "block": "Luyện đọc",
-          "title": "Thực hành 15 câu đầu Part 7 ETS 2027 Test 05 (Đoạn đơn)",
-          "detail": "Luyện Skim & Scan trên các đoạn đơn Part 7 Test 05 (bật Chấm ngay, không bấm giờ).",
-          "min": 45,
+          "id": "d43_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 03 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t05",
+            "type": "reading",
+            "id": "ets2027_t03",
             "parts": [
+              5,
               7
             ],
             "exam": false
           }
         },
         {
-          "id": "d43_t6",
-          "block": "Tổng kết",
-          "title": "Ôn lại Sổ lỗi Reading & 5 cặp đồng nghĩa",
-          "detail": "Kiểm tra lại những câu sai trong Test 05 và ghi nhớ dòng bằng chứng.",
-          "min": 15,
+          "id": "d43_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 06 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
           "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 6,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d43_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
+          "action": {
+            "type": "scroll_quiz",
+            "day": 43
+          }
+        },
+        {
+          "id": "d43_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Paraphrase nâng cao — Đổi loại từ (Danh ↔ Động) & Cụm đồng nghĩa công sở",
+        "summary": "Nâng cấp khả năng bắt Paraphrase bậc 2 trong Part 3–4 khi ETS chuyển đổi từ loại hoặc dùng cụm động từ (Phrasal Verbs) thay cho từ đơn.",
+        "points": [
+          "Chuyển đổi Danh từ ↔ Động từ: 'There was a delay in shipping' ↔ 'The delivery was delayed'; 'We need to make a reservation' ↔ 'They should book a table'.",
+          "Phrasal Verbs quen thuộc trong băng ↔ Động từ trang trọng trong đáp án: 'call off' = cancel; 'put off' = postpone; 'look into' = investigate; 'hand out' = distribute; 'turn down' = reject.",
+          "Diễn đạt phủ định kép / trái nghĩa: 'It's not very affordable' = 'It is expensive'; 'Hardly anyone attended' = 'Attendance was low'."
+        ],
+        "soundTrap": "Bẫy Phrasal Verb nghe quen nhưng hiểu sai: 'turn down' (từ chối lời mời / vặn nhỏ âm lượng) dễ bị nhầm với 'turn around' hoặc 'go down'; 'put off' (trì hoãn) dễ nhầm với 'put on' (mặc vào).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 06 tốc độ 1.0x, chế độ Đục lỗ. Bước 2: Chú ý mọi Phrasal Verb xuất hiện trong chỗ trống. Bước 3: Đối chiếu câu trong băng với đáp án đúng để thấy cách ETS đổi loại từ. Bước 4: Shadowing A-B 3 câu có Phrasal Verb."
+      }
     },
     {
       "day": 44,
@@ -7697,7 +10873,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Transportation to the airport"
           },
           "ans": "C",
-          "expl": "Loại trừ 3 ý có trong bài (đã paraphrase): Wi-Fi = Internet access, fitness center = gym, airport shuttles = transportation to the airport. Chỉ có C (swimming pool) không được nhắc đến."
+          "expl": "Loại trừ 3 ý có trong bài (đã paraphrase): Wi-Fi = Internet access, fitness center = gym, airport shuttles = transportation to the airport. Chỉ có C (swimming pool) không được nhắc đến.",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu: 'The registration fee covers lunch, workshop materials, and a certificate.' Từ 'covers' gần nghĩa nhất với từ nào?",
@@ -7708,7 +10885,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "delays"
           },
           "ans": "B",
-          "expl": "Lắp vào ngữ cảnh: phí đăng ký 'bao gồm' (includes) bữa trưa, tài liệu và chứng chỉ — tránh bẫy nghĩa đen 'che phủ' (hides/protects)."
+          "expl": "Lắp vào ngữ cảnh: phí đăng ký 'bao gồm' (includes) bữa trưa, tài liệu và chứng chỉ — tránh bẫy nghĩa đen 'che phủ' (hides/protects).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu: 'Our team is working hard to address the software bugs reported by users.' Từ 'address' gần nghĩa nhất với từ nào?",
@@ -7719,7 +10897,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "speak at"
           },
           "ans": "B",
-          "expl": "'address a bug / issue / concern' = deal with / resolve (giải quyết vấn đề)."
+          "expl": "'address a bug / issue / concern' = deal with / resolve (giải quyết vấn đề).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu: 'Mr. Kang has run the downtown bookstore since 2015.' Từ 'run' gần nghĩa nhất với từ nào?",
@@ -7730,7 +10909,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "visited"
           },
           "ans": "B",
-          "expl": "'run a business/store' = operate / manage (vận hành, điều hành cửa hàng)."
+          "expl": "'run a business/store' = operate / manage (vận hành, điều hành cửa hàng).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu: 'The autumn catalog features over 50 new kitchen appliances.' Từ 'features' có nghĩa gần nhất là gì?",
@@ -7741,81 +10921,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "borrows"
           },
           "ans": "A",
-          "expl": "'feature' (v) = include / showcase (có giới thiệu, bao gồm)."
+          "expl": "'feature' (v) = include / showcase (có giới thiệu, bao gồm).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Thông báo: 'The museum's special exhibit runs through Friday, May 15. Regular admission is $20, though senior citizens and students pay half price.' Sinh viên phải trả bao nhiêu tiền vé?",
+          "opts": {
+            "A": "$10",
+            "B": "$15",
+            "C": "$20",
+            "D": "$25"
+          },
+          "ans": "A",
+          "expl": "Giá gốc $20, sinh viên trả 'half price' (nửa giá) = $10. Con số '15' là ngày 15 tháng 5 (bẫy B).",
+          "skill": "listening"
+        },
+        {
+          "q": "Băng nói: 'Our shuttle bus departs from the hotel lobby every twenty minutes, starting at a quarter past six in the morning.' Chuyến xe đầu tiên khởi hành lúc mấy giờ?",
+          "opts": {
+            "A": "5:45 A.M.",
+            "B": "6:15 A.M.",
+            "C": "6:20 A.M.",
+            "D": "6:45 A.M."
+          },
+          "ans": "B",
+          "expl": "'a quarter past six' = 6 giờ 15 phút (6:15 A.M.). 'twenty minutes' là tần suất giữa các chuyến (bẫy C).",
+          "skill": "listening"
+        },
+        {
+          "q": "Quảng cáo: 'Enjoy free home delivery on all furniture orders over $300 placed before the end of the month.' Điều kiện để được miễn phí giao hàng là gì?",
+          "opts": {
+            "A": "Buying at least three items",
+            "B": "Spending more than a certain amount",
+            "C": "Living within five miles of the store",
+            "D": "Paying with a store credit card"
+          },
+          "ans": "B",
+          "expl": "'on all furniture orders over $300' = chi tiêu vượt một mức nhất định ('Spending more than a certain amount').",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d44_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 44",
-          "detail": "Học 15 từ vựng ETS 2027 Ngày 44 + Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 44
           }
         },
         {
           "id": "d44_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đa nghĩa kinh điển Ngày 44",
-          "detail": "Thuộc lòng nghĩa công sở của: address, cover, feature, operate, exceptional.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 44
-          }
-        },
-        {
-          "id": "d44_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Câu hỏi NOT / TRUE & Từ vựng ngữ cảnh",
-          "detail": "Nắm kỹ thuật khoanh danh sách liệt kê và cách thay thế từ vào câu gốc.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Xử lý gọn câu hỏi NOT / TRUE & Vocabulary-in-Context",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 44
           }
         },
         {
-          "id": "d44_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra NOT & Vocabulary-in-Context",
-          "detail": "Thực hành 5 câu quiz bẫy đa nghĩa và loại trừ nhanh.",
+          "id": "d44_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Bẫy Con số, Thời gian & Điều kiện trong Thông báo/Lịch trình Part 4",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 06 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
           "action": {
-            "type": "scroll_quiz",
+            "type": "scroll_lc_lesson",
             "day": 44
           }
         },
         {
-          "id": "d44_t5",
-          "block": "Luyện đọc",
-          "title": "Thực hành Part 7 ETS 2027 Test 05 (Q162–175 · Đoạn đơn)",
-          "detail": "Áp dụng chiến thuật câu hỏi NOT và Từ vựng ngữ cảnh trên Test 05 (bật Chấm ngay).",
-          "min": 45,
+          "id": "d44_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 6·7 · ETS 2027 Test 04 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t05",
+            "type": "reading",
+            "id": "ets2027_t04",
             "parts": [
+              6,
               7
             ],
             "exam": false
           }
         },
         {
-          "id": "d44_t6",
-          "block": "Tổng kết",
-          "title": "Ghi sổ các từ đa nghĩa hay gặp trong Part 7",
-          "detail": "Xem lại Sổ lỗi Reading để chốt các từ đa nghĩa vừa gặp.",
-          "min": 15,
+          "id": "d44_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 06 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
           "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 6,
+            "part": "part4",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d44_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
+          "action": {
+            "type": "scroll_quiz",
+            "day": 44
+          }
+        },
+        {
+          "id": "d44_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Bẫy Con số, Thời gian & Điều kiện trong Thông báo/Lịch trình Part 4",
+        "summary": "Không mất điểm oan ở các câu hỏi số lượng, ngày giờ, phần trăm và điều kiện áp dụng trong Part 4.",
+        "points": [
+          "Phân biệt cặp số dễ nhầm âm: 13–30 (thirteen vs thirty), 14–40, 15–50, 16–60 — số '-teen' nhấn trọng âm cuối và kéo dài, số '-ty' nhấn âm đầu và đọc ngắn.",
+          "Cách nói thời gian & tần suất: 'a quarter to four' (3:45), 'biweekly' (2 tuần/lần), 'fortnight' (2 tuần), 'every other Monday' (thứ Hai cách tuần).",
+          "Điều kiện kèm theo con số: 'free for orders over $50', 'valid only on weekdays', 'limited to the first 100 guests' — luôn nghe hết vế điều kiện trước khi chốt đáp án."
+        ],
+        "soundTrap": "Bẫy đọc nhiều con số liên tiếp: ví dụ 'Usually tickets cost $40, but members pay $25, and students get in for $15' — phải đối chiếu đúng đối tượng câu hỏi hỏi (members hay students).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 06 tốc độ 1.0x, chế độ Chép câu (Dictation). Bước 2: Tập trung chép chuẩn mọi con số, ngày tháng và giá tiền xuất hiện trong bài. Bước 3: Kiểm tra xem mình có hay nhầm '-teen' và '-ty' không. Bước 4: Shadowing A-B các câu chứa mốc thời gian."
+      }
     },
     {
       "day": 45,
@@ -7877,7 +11123,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "All attendees must join virtually."
           },
           "ans": "B",
-          "expl": "Từ 'Unlike last year's conference in Chicago...' suy luận 1 bậc chính xác rằng sự kiện năm ngoái ở thành phố khác (Chicago) và năm nay có thêm điểm mới. Loại C/D vì chứa từ cực đoan 'never', 'All'."
+          "expl": "Từ 'Unlike last year's conference in Chicago...' suy luận 1 bậc chính xác rằng sự kiện năm ngoái ở thành phố khác (Chicago) và năm nay có thêm điểm mới. Loại C/D vì chứa từ cực đoan 'never', 'All'.",
+          "skill": "grammar"
         },
         {
           "q": "Cho đoạn văn: 'Our downtown clinic is expanding its dental wing. — [1] — Construction begins on Monday and will last three weeks. — [2] — However, routine checkups will continue in the north wing. — [3] —' Câu cần điền: 'As a result, the main entrance will be closed during that period.' Vị trí đúng nhất là đâu?",
@@ -7888,7 +11135,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Đầu đoạn văn"
           },
           "ans": "B",
-          "expl": "'As a result' + 'during that period' nối trực tiếp với 'Construction begins on Monday and will last three weeks' (3 tuần thi công → kết quả là đóng cửa chính), và khớp với 'However, routine checkups will continue...' ngay sau đó."
+          "expl": "'As a result' + 'during that period' nối trực tiếp với 'Construction begins on Monday and will last three weeks' (3 tuần thi công → kết quả là đóng cửa chính), và khớp với 'However, routine checkups will continue...' ngay sau đó.",
+          "skill": "grammar"
         },
         {
           "q": "Từ nào đồng nghĩa với 'previously' trong câu: 'The café was previously known as Bean & Leaf'?",
@@ -7899,7 +11147,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "promptly"
           },
           "ans": "B",
-          "expl": "'formerly' = previously / in the past (trước đây)."
+          "expl": "'formerly' = previously / in the past (trước đây).",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu điền vị trí [1]–[4], nếu câu cần điền bắt đầu bằng 'Consequently, the delivery had to be rerouted', ta cần tìm câu phía trước nói về điều gì?",
@@ -7910,7 +11159,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Một câu hỏi tu từ"
           },
           "ans": "A",
-          "expl": "'Consequently' (= therefore / as a result) báo hiệu kết quả, nên câu ngay trước nó bắt buộc phải nêu nguyên nhân."
+          "expl": "'Consequently' (= therefore / as a result) báo hiệu kết quả, nên câu ngay trước nó bắt buộc phải nêu nguyên nhân.",
+          "skill": "grammar"
         },
         {
           "q": "Từ 'subsequently' trong câu 'He submitted the application and was subsequently invited for an interview' có nghĩa là gì?",
@@ -7921,81 +11171,147 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Miễn phí"
           },
           "ans": "B",
-          "expl": "'subsequently' = afterward / later / following that (sau đó)."
+          "expl": "'subsequently' = afterward / later / following that (sau đó).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong một đoạn Part 4 mức Khó, người nói đề cập: 'Originally, we planned to launch the app in March, but after user testing revealed a login glitch, we pushed the release back to May.' Nguyên nhân trì hoãn là gì?",
+          "opts": {
+            "A": "A technical issue was discovered.",
+            "B": "The marketing budget was cut.",
+            "C": "Not enough users joined the test.",
+            "D": "A competitor launched a similar app."
+          },
+          "ans": "A",
+          "expl": "'user testing revealed a login glitch' (phát hiện lỗi đăng nhập) = 'A technical issue was discovered'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi làm bài nghe Đục lỗ mức Khó mà gặp một từ đọc quá nhanh không nghe rõ hoàn toàn, cách xử lý hiệu quả nhất là gì?",
+          "opts": {
+            "A": "Bỏ trống ngay và không nghe lại.",
+            "B": "Kết hợp âm đầu/âm cuối nghe được với loại từ cần điền trong ngữ cảnh câu để suy luận.",
+            "C": "Giảm tốc độ xuống 0.5x cho cả bài.",
+            "D": "Mở đáp án xem luôn trước khi nghe hết câu."
+          },
+          "ans": "B",
+          "expl": "Kết hợp manh mối ngữ âm (âm đầu/cuối) với cấu trúc ngữ pháp (cần danh từ, động từ hay tính từ) giúp bạn giải mã từ nhanh như trong phòng thi thật.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trước khi bước sang Chặng 4 (520→550+), dấu hiệu nào cho thấy bạn đã làm chủ tốt kỹ năng nghe Chặng 3?",
+          "opts": {
+            "A": "Bạn dịch được từng chữ tiếng Việt của cả bài nói.",
+            "B": "Bạn bắt được ý chính, nhận ra bẫy đổi ý và chọn đúng đáp án paraphrase ở tốc độ 1.0x.",
+            "C": "Bạn chỉ làm đúng Part 1–2 còn bỏ qua Part 3–4.",
+            "D": "Bạn luôn nghe lại 5 lần mới chọn được đáp án."
+          },
+          "ans": "B",
+          "expl": "Mục tiêu Chặng 3 là nghe hiểu ý chính, tránh bẫy đổi ý và nhận diện paraphrase ở tốc độ chuẩn 1.0x mà không cần dịch từng chữ.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d45_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 45",
-          "detail": "Học 15 từ mới Ngày 45 (cán mốc 675 từ ETS 2027!) và làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 45
           }
         },
         {
           "id": "d45_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ nối & suy luận Ngày 45",
-          "detail": "Thuộc lòng: indicate, formerly, subsequently, consequently, obtain.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 45
-          }
-        },
-        {
-          "id": "d45_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Suy luận (Inference) & Điền câu [1]–[4]",
-          "detail": "Nắm quy tắc suy luận 1 bậc và 3 manh mối ghép câu vào đoạn văn.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Suy luận chuẩn ETS (Inference) & Điền câu [1]–[4]",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 45
           }
         },
         {
-          "id": "d45_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Suy luận & Điền câu",
-          "detail": "Hoàn thành 5 câu quiz chốt Chặng 3.",
+          "id": "d45_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Chốt Chặng 3 — Đục lỗ tổng hợp Part 3–4 mức Khó ở tốc độ 1.0x",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 06 (Đục lỗ mức Khó · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 45
+          }
+        },
+        {
+          "id": "d45_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5·7 · ETS 2027 Test 05 (Đọc hiểu + ngữ pháp) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t05",
+            "parts": [
+              5,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d45_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 06 (Đục lỗ mức Khó · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 6,
+            "part": "part4",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d45_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 45
           }
         },
         {
-          "id": "d45_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe đục lỗ Part 3–4 Test 06 (Mức Khó · 1.0x)",
-          "detail": "Thử sức nâng độ khó đục lỗ Part 4 Test 06 để tổng kết đà tiến bộ Chặng 3.",
-          "min": 45,
+          "id": "d45_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 6,
-            "part": 4,
-            "mode": "cloze",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d45_t6",
-          "block": "Tổng kết",
-          "title": "Xem Biểu đồ Phân tích Sổ lỗi chốt Chặng 3",
-          "detail": "Rà lại các dạng câu còn yếu để ưu tiên vá trong tuần đầu Chặng 4.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Chốt Chặng 3 — Đục lỗ tổng hợp Part 3–4 mức Khó ở tốc độ 1.0x",
+        "summary": "Tổng hợp toàn bộ kỹ năng Chặng 3 (Paraphrase, Bẫy đổi ý, Ngụ ý, Graphic, Part 4) qua bài nghe đục lỗ mức Khó để sẵn sàng bước vào Chặng 4 (520→550+).",
+        "points": [
+          "Kiểm tra 4 phản xạ cốt lõi đã đạt ở Chặng 3: (1) Đọc trước 3 câu hỏi kịp giờ, (2) Không dính bẫy lặp từ, (3) Chờ từ chuyển hướng 'but/actually', (4) Bắt đúng Cột A – Chọn Cột B.",
+          "Khi nghe đục lỗ mức Khó (ẩn nhiều cụm từ hơn), đừng chỉ nghe từng chữ rời mà hãy dựa vào ngữ pháp câu (danh từ/động từ/giới từ) kết hợp âm thanh để điền chính xác.",
+          "Tự đánh giá điểm yếu lớn nhất của bản thân giữa Part 3 (hội thoại) và Part 4 (nói đơn) để ưu tiên vá trong Chặng 4."
+        ],
+        "soundTrap": "Bẫy chủ quan khi thấy quen dạng bài: ở mức Khó, ETS thường ghép 2 bẫy trong cùng 1 đoạn (vừa đổi ý 'actually', vừa paraphrase mạnh ở đáp án đúng).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 06 tốc độ 1.0x, chế độ Đục lỗ (mức Khó). Bước 2: Hoàn thành ít nhất 5 đoạn nói đơn mà không xem script trước. Bước 3: Soát lỗi chính tả và các từ nối âm bị nghe sót. Bước 4: Shadowing A-B 2 đoạn khó nhất để chốt Chặng 3."
+      }
     },
     {
       "day": 46,
@@ -8057,7 +11373,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "efficiencies"
           },
           "ans": "C",
-          "expl": "Chỗ trống cần Trạng từ bổ nghĩa cho động từ 'process' (xử lý một cách hiệu quả hơn) → 'efficiently'."
+          "expl": "Chỗ trống cần Trạng từ bổ nghĩa cho động từ 'process' (xử lý một cách hiệu quả hơn) → 'efficiently'.",
+          "skill": "grammar"
         },
         {
           "q": "The number of applicants for the marketing internship _______ increased significantly this spring.",
@@ -8068,7 +11385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "were"
           },
           "ans": "B",
-          "expl": "Cấu trúc 'The number of + N(số nhiều)' luôn chia động từ SỐ ÍT → 'has'."
+          "expl": "Cấu trúc 'The number of + N(số nhiều)' luôn chia động từ SỐ ÍT → 'has'.",
+          "skill": "grammar"
         },
         {
           "q": "Each manager must submit a written _______ of their team's quarterly goals by Friday.",
@@ -8079,7 +11397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "evaluated"
           },
           "ans": "C",
-          "expl": "Sau cụm 'a written (Adj) + ___ + of' bắt buộc là Danh từ → 'evaluation' (= assessment)."
+          "expl": "Sau cụm 'a written (Adj) + ___ + of' bắt buộc là Danh từ → 'evaluation' (= assessment).",
+          "skill": "grammar"
         },
         {
           "q": "The company made a _______ investment in solar panels to lower electricity bills.",
@@ -8090,7 +11409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "substantiate"
           },
           "ans": "B",
-          "expl": "Trước danh từ 'investment' cần Tính từ bổ nghĩa → 'substantial' (= significant / considerable)."
+          "expl": "Trước danh từ 'investment' cần Tính từ bổ nghĩa → 'substantial' (= significant / considerable).",
+          "skill": "grammar"
         },
         {
           "q": "A full list of approved office supplies _______ available on the company intranet.",
@@ -8101,81 +11421,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "be"
           },
           "ans": "C",
-          "expl": "Chủ ngữ chính đứng trước 'of' là 'A full list' (số ít) → động từ chia số ít 'is'."
+          "expl": "Chủ ngữ chính đứng trước 'of' là 'A full list' (số ít) → động từ chia số ít 'is'.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong băng Part 3 tốc độ nhanh, người nam nói: 'I'll drop it off at the front desk before noon.' Vì sao nhiều thí sinh nghe sót cụm 'drop it off'?",
+          "opts": {
+            "A": "Vì 'drop it off' là từ vựng chuyên ngành hiếm gặp.",
+            "B": "Vì 3 từ bị nối âm liền nhau thành /drɒ-pɪ-dɒf/ ở tốc độ tự nhiên.",
+            "C": "Vì người nói không phát âm từ 'drop'.",
+            "D": "Vì cụm này luôn đứng ở cuối câu nên bị cắt."
+          },
+          "ans": "B",
+          "expl": "Phụ âm /p/ nối sang /ɪ/, /t/ kẹp giữa hai nguyên âm biến thành âm vỗ /d/ nối sang /ɒf/ tạo thành chuỗi liền mạch /drɒ-pɪ-dɒf/.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu: 'We hafta wrap up the audit by Friday, or the regional manager's gonna be upset.' Nghĩa chính xác của câu này là gì?",
+          "opts": {
+            "A": "We finished the audit last Friday.",
+            "B": "We must complete the audit by Friday.",
+            "C": "The regional manager will conduct the audit.",
+            "D": "The audit has been postponed until next week."
+          },
+          "ans": "B",
+          "expl": "'hafta' là dạng giảm âm của 'have to' (= must), và 'wrap up' = complete (hoàn thành).",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi phân biệt 'I can attend' và 'I can't attend' trong giọng Mỹ ở tốc độ 1.0x, dấu hiệu âm thanh đáng tin cậy nhất là gì?",
+          "opts": {
+            "A": "'can' luôn được đọc rất to và kéo dài hơn 'can't'.",
+            "B": "'can' thường bị giảm âm đọc lướt nhẹ /kən/, còn 'can't' được nhấn mạnh nguyên âm /æ/.",
+            "C": "Cả hai từ đọc giống hệt nhau 100%, không thể phân biệt.",
+            "D": "'can't' luôn có âm /t/ bật thật mạnh ở cuối câu."
+          },
+          "ans": "B",
+          "expl": "Trong tiếng Anh Mỹ, âm /t/ cuối 'can't' thường bị chặn (glottal stop), nên dấu hiệu rõ nhất là độ nhấn trọng âm: 'can' lướt nhẹ, 'can't' nhấn mạnh.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d46_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 46",
-          "detail": "Học 15 từ mới Ngày 46 và hoàn thành Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 46
           }
         },
         {
           "id": "d46_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 46",
-          "detail": "Thuộc bộ từ doanh nghiệp hay ra Part 5: evaluation, efficiently, substantial, reliable, allocate.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 46
-          }
-        },
-        {
-          "id": "d46_t3",
-          "block": "Kiến thức mới",
-          "title": "Tổng ôn lý thuyết: Từ loại, Cụm danh từ & Hòa hợp Chủ-Vị",
-          "detail": "Hệ thống lại các quy tắc chọn nhanh Word Family và bẫy chủ ngữ dài.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Hệ thống hóa 5 công thức ăn điểm chắc Part 5",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 46
           }
         },
         {
-          "id": "d46_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Ngữ pháp Cốt lõi Part 5",
-          "detail": "Luyện chọn đáp án chính xác dưới 20 giây/câu.",
+          "id": "d46_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Nối âm, Nuốt âm & Giảm âm tốc độ cao (High-Speed Connected Speech)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 07 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 46
+          }
+        },
+        {
+          "id": "d46_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 06 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t06",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d46_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 07 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d46_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 46
           }
         },
         {
-          "id": "d46_t5",
-          "block": "Luyện đọc",
-          "title": "Tổng ôn Part 5 ETS 2027 Test 06 (30 câu · Chấm ngay)",
-          "detail": "Làm trọn 30 câu Part 5 Test 06, tập trung áp dụng quy tắc Từ loại & Chủ-Vị (chưa bấm giờ full).",
-          "min": 45,
+          "id": "d46_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t06",
-            "parts": [
-              5
-            ],
-            "exam": false
-          }
-        },
-        {
-          "id": "d46_t6",
-          "block": "Tổng kết",
-          "title": "Chữa lỗi sai Part 5 Test 06 trong Sổ lỗi",
-          "detail": "Ghi nhớ các cấu trúc ngữ pháp vừa bị nhầm và mở Công thức nếu cần.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "retry"
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Nối âm, Nuốt âm & Giảm âm tốc độ cao (High-Speed Connected Speech)",
+        "summary": "Giải mã các hiện tượng nối âm (linking), nuốt âm (elision) và giảm âm (reduction) ở tốc độ 1.0x để không nghe sót từ khóa quan trọng trong Part 3–4.",
+        "points": [
+          "Nối âm phụ âm + nguyên âm: 'pick it up' nghe như 'pi-ki-dup'; 'check in at' nghe như 'che-ki-nat'; 'find out about' nghe như 'fain-dau-tə-baut'.",
+          "Giảm âm các từ chức năng: 'going to' → 'gonna'; 'want to' → 'wanna'; 'have to' → 'hafta'; 'kind of' → 'kinda'; 'could have' → 'coulda'.",
+          "Nuốt âm /t/, /d/ cuối từ khi đứng giữa hai phụ âm: 'next week' nghe như 'neks week'; 'last month' nghe như 'las month'; 'must be' nghe như 'mus be'."
+        ],
+        "soundTrap": "Bẫy nghe nhầm phủ định 'can't' vs khẳng định 'can': trong giọng Mỹ, 'can' thường đọc lướt cực nhẹ /kən/, còn 'can't' được nhấn mạnh nguyên âm /kænt/ và có âm chặn cuối. Hãy chú ý trọng âm câu và ngữ cảnh đi kèm.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 07 tốc độ 1.0x, chế độ Đục lỗ. Bước 2: Tập trung điền các cụm động từ hay bị nối âm ('drop it off', 'set it up'). Bước 3: Bật chế độ Shadowing A-B, nhại đúng nhịp nối âm của người bản xứ để tai tự động nhận diện lần sau. Bước 4: Ghi lại 5 cụm nối âm bạn vừa nghe trượt."
+      }
     },
     {
       "day": 47,
@@ -8237,7 +11624,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "to authorize"
           },
           "ans": "B",
-          "expl": "Chủ ngữ là vật ('forms'), ngay sau chỗ trống có giới từ 'by' → cần thể BỊ ĐỘNG: 'must be authorized'."
+          "expl": "Chủ ngữ là vật ('forms'), ngay sau chỗ trống có giới từ 'by' → cần thể BỊ ĐỘNG: 'must be authorized'.",
+          "skill": "grammar"
         },
         {
           "q": "The parking spaces _______ near the main entrance are reserved exclusively for clients.",
@@ -8248,7 +11636,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "location"
           },
           "ans": "B",
-          "expl": "Câu đã có động từ chính 'are reserved'. Chỗ trống rút gọn mệnh đề quan hệ mang nghĩa bị động ('which are located near...') → 'located'."
+          "expl": "Câu đã có động từ chính 'are reserved'. Chỗ trống rút gọn mệnh đề quan hệ mang nghĩa bị động ('which are located near...') → 'located'.",
+          "skill": "grammar"
         },
         {
           "q": "Over the past five years, GreenTech _______ three smaller battery manufacturers.",
@@ -8259,7 +11648,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "is acquiring"
           },
           "ans": "B",
-          "expl": "Dấu hiệu 'Over the past five years' đi với thì Hiện tại hoàn thành → 'has acquired'."
+          "expl": "Dấu hiệu 'Over the past five years' đi với thì Hiện tại hoàn thành → 'has acquired'.",
+          "skill": "grammar"
         },
         {
           "q": "Customers who are not completely _______ with their purchase may return it within 14 days.",
@@ -8270,7 +11660,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "satisfaction"
           },
           "ans": "B",
-          "expl": "Mô tả cảm giác của người ('Customers') → dùng tính từ phân từ đuôi -ed: 'satisfied'."
+          "expl": "Mô tả cảm giác của người ('Customers') → dùng tính từ phân từ đuôi -ed: 'satisfied'.",
+          "skill": "grammar"
         },
         {
           "q": "Từ nào đồng nghĩa với 'discontinue / end a contract' trong ngữ cảnh pháp lý TOEIC?",
@@ -8281,81 +11672,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "allocate"
           },
           "ans": "C",
-          "expl": "'terminate' = end / cancel / discontinue (chấm dứt hợp đồng/dịch vụ)."
+          "expl": "'terminate' = end / cancel / discontinue (chấm dứt hợp đồng/dịch vụ).",
+          "skill": "grammar"
+        },
+        {
+          "q": "W: 'Did you get the new printer installed? By the way, I love the new carpet in the lobby.' — M: 'Thanks! The lobby looks great. As for the printer, the technician is coming at two because we're missing a cable.' Câu hỏi: Why hasn't the printer been installed yet?",
+          "opts": {
+            "A": "The lobby is being renovated.",
+            "B": "A required component is missing.",
+            "C": "The technician forgot the appointment.",
+            "D": "The office ran out of paper."
+          },
+          "ans": "B",
+          "expl": "Thông tin về tấm thảm mới ở sảnh (lobby carpet) là nhiễu xã giao. Lý do thật là 'we're missing a cable' = 'A required component is missing'.",
+          "skill": "listening"
+        },
+        {
+          "q": "M: 'Last year we hired BrightMedia for our ad campaign, and they were pricey. This year, let's work with Nova Design instead—they offered a much better package.' Họ sẽ thuê công ty nào năm nay?",
+          "opts": {
+            "A": "BrightMedia",
+            "B": "Nova Design",
+            "C": "An in-house team",
+            "D": "Both companies"
+          },
+          "ans": "B",
+          "expl": "'BrightMedia' là thông tin quá khứ (Last year) gây nhiễu. Quyết định năm nay là 'work with Nova Design instead'.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong quá trình nghe Part 3, cách tốt nhất để không bị nhiễu bởi 70% thông tin phụ là gì?",
+          "opts": {
+            "A": "Cố gắng ghi nhớ toàn bộ mọi chi tiết từ đầu đến cuối.",
+            "B": "Đọc trước 3 câu hỏi và chỉ bật 'ra-đa' săn đúng từ khóa trả lời cho từng câu theo thứ tự.",
+            "C": "Chỉ nghe câu đầu tiên và câu cuối cùng của hội thoại.",
+            "D": "Dịch thầm từng câu sang tiếng Việt trong lúc nghe."
+          },
+          "ans": "B",
+          "expl": "Biết rõ mình đang tìm thông tin gì giúp não bộ tự động lọc bỏ lời xã giao và bắt chính xác 3 câu chứa đáp án.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d47_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 47",
-          "detail": "Học 15 từ mới Ngày 47 + Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 47
           }
         },
         {
           "id": "d47_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp động từ kinh doanh Ngày 47",
-          "detail": "Thuộc lòng: authorize, designate, acquire, maintain, terminate.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 47
-          }
-        },
-        {
-          "id": "d47_t3",
-          "block": "Kiến thức mới",
-          "title": "Tổng ôn lý thuyết: Ma trận Động từ (Thì · Bị động · Phân từ)",
-          "detail": "Nắm quy trình 3 bước xử lý mọi câu chia động từ trong Part 5–6.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Ma trận Động từ TOEIC (Thì · Bị động · V-ing/V-ed)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 47
           }
         },
         {
-          "id": "d47_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Động từ & Phân từ",
-          "detail": "Kiểm tra khả năng phân biệt chủ động/bị động và rút gọn mệnh đề.",
+          "id": "d47_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Lọc nhiễu & Thông tin gây phân tâm trong Part 3 (Distraction Filtering)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 07 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 47
+          }
+        },
+        {
+          "id": "d47_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 07 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t07",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d47_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 07 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d47_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 47
           }
         },
         {
-          "id": "d47_t5",
-          "block": "Luyện nghe",
-          "title": "Nghe chép câu Part 3 Test 07 (1.0x)",
-          "detail": "Rèn tai nghe chắc động từ chia thì & bị động trong hội thoại tốc độ thật Test 07.",
-          "min": 45,
+          "id": "d47_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 7,
-            "part": 3,
-            "mode": "sentence",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d47_t6",
-          "block": "Tổng kết",
-          "title": "Làm lại câu sai Động từ trong Sổ lỗi",
-          "detail": "Luyện lại các câu ngữ pháp còn yếu trong Sổ lỗi.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "retry"
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Lọc nhiễu & Thông tin gây phân tâm trong Part 3 (Distraction Filtering)",
+        "summary": "Giữ tập trung vào đúng thông tin câu hỏi yêu cầu, bỏ qua các chi tiết thừa, câu chuyện bên lề và thông tin đã bị bác bỏ trong hội thoại Part 3.",
+        "points": [
+          "Kỹ thuật 'Săn mục tiêu' (Target Filtering): mỗi đoạn Part 3 dài ~45 giây nhưng chỉ có 3 câu chứa đáp án — 70% còn lại là lời dẫn, xã giao và thông tin nhiễu.",
+          "Nhận diện 3 dạng nhiễu phổ biến: (1) Đề xuất bị từ chối ('What about Tuesday? — I'm out of town then'), (2) Trải nghiệm quá khứ không liên quan hiện tại, (3) Thông tin của nhân vật khác với nhân vật câu hỏi hỏi.",
+          "Khi đã nghe chắc chắn đáp án cho câu 1, lập tức dời toàn bộ sự chú ý sang từ khóa của câu 2 để không bị cuốn theo chi tiết phụ."
+        ],
+        "soundTrap": "Bẫy chi tiết hợp lý nhưng sai câu hỏi: băng có thể nói rất rõ về một con số hoặc lý do, khiến bạn tưởng đó là đáp án, nhưng thực ra nó trả lời cho một câu hỏi khác chứ không phải câu đang hỏi.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 3 Test 07 tốc độ 1.0x, chế độ Chép câu (Dictation). Bước 2: Sau khi chép xong 1 đoạn, tự gạch chân đâu là 3 câu chứa đáp án và đâu là câu nhiễu. Bước 3: Kiểm tra xem mình có hay bị phân tâm bởi lời xã giao không. Bước 4: Shadowing A-B đúng 3 câu chứa thông tin lõi."
+      }
     },
     {
       "day": 48,
@@ -8417,7 +11875,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Even though"
           },
           "ans": "B",
-          "expl": "Phía sau chỗ trống là Cụm danh từ ('the unexpected increase in material costs'), không có động từ chia thì → chọn Giới từ 'Despite'."
+          "expl": "Phía sau chỗ trống là Cụm danh từ ('the unexpected increase in material costs'), không có động từ chia thì → chọn Giới từ 'Despite'.",
+          "skill": "grammar"
         },
         {
           "q": "The software update will install automatically _______ your computer is connected to Wi-Fi.",
@@ -8428,7 +11887,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "regarding"
           },
           "ans": "A",
-          "expl": "Phía sau là mệnh đề điều kiện (S + V) → chọn liên từ điều kiện 'provided that' (= as long as / if)."
+          "expl": "Phía sau là mệnh đề điều kiện (S + V) → chọn liên từ điều kiện 'provided that' (= as long as / if).",
+          "skill": "grammar"
         },
         {
           "q": "Employees _______ badges have expired must visit the security desk for a replacement.",
@@ -8439,7 +11899,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "which"
           },
           "ans": "C",
-          "expl": "Ngay sau chỗ trống là danh từ 'badges' thuộc sở hữu của 'Employees' → dùng đại từ quan hệ sở hữu 'whose'."
+          "expl": "Ngay sau chỗ trống là danh từ 'badges' thuộc sở hữu của 'Employees' → dùng đại từ quan hệ sở hữu 'whose'.",
+          "skill": "grammar"
         },
         {
           "q": "Several trains were canceled this morning _______ severe winter storms.",
@@ -8450,7 +11911,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "moreover"
           },
           "ans": "B",
-          "expl": "Phía sau là Cụm danh từ ('severe winter storms') → chọn giới từ chỉ nguyên nhân 'owing to' (= due to / because of)."
+          "expl": "Phía sau là Cụm danh từ ('severe winter storms') → chọn giới từ chỉ nguyên nhân 'owing to' (= due to / because of).",
+          "skill": "grammar"
         },
         {
           "q": "The new conference center offers free parking; _______, it is located right next to the train station.",
@@ -8461,80 +11923,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "during"
           },
           "ans": "C",
-          "expl": "Đứng sau dấu chấm phẩy `;` và trước dấu phẩy `,` để bổ sung thêm ưu điểm → chọn trạng từ nối 'moreover' (= furthermore / in addition)."
+          "expl": "Đứng sau dấu chấm phẩy `;` và trước dấu phẩy `,` để bổ sung thêm ưu điểm → chọn trạng từ nối 'moreover' (= furthermore / in addition).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Biểu đồ doanh số 4 dòng sản phẩm: Laptops (45%), Tablets (25%), Headphones (20%), Chargers (10%). Trong băng Part 4, diễn giả nói: 'Our second-largest source of revenue this year will receive extra marketing funding.' Dòng sản phẩm nào được tăng ngân sách?",
+          "opts": {
+            "A": "Laptops",
+            "B": "Tablets",
+            "C": "Headphones",
+            "D": "Chargers"
+          },
+          "ans": "B",
+          "expl": "'second-largest source of revenue' (nguồn doanh thu lớn thứ hai) tương ứng với mức 25% trên biểu đồ là Tablets.",
+          "skill": "listening"
+        },
+        {
+          "q": "Phiếu giảm giá ghi: Code SAVE10 (10% off Books) | Code SAVE20 (20% off Electronics) | Code SAVE15 (15% off Apparel) | Code FREESHIP (Free Delivery). Băng nói: 'Customers buying winter coats this weekend can use our clothing discount.' Khách hàng dùng mã nào?",
+          "opts": {
+            "A": "SAVE10",
+            "B": "SAVE20",
+            "C": "SAVE15",
+            "D": "FREESHIP"
+          },
+          "ans": "C",
+          "expl": "'winter coats / clothing' = 'Apparel' (trang phục/quần áo) → mã giảm giá tương ứng là SAVE15.",
+          "skill": "listening"
+        },
+        {
+          "q": "Lịch trình hội thảo: 9:00 Registration | 10:00 Keynote Speech | 11:30 Panel Discussion | 1:00 Lunch. Người dẫn chương trình thông báo: 'Our guest speaker's flight was delayed, so we are swapping the 10:00 session with the 11:30 session.' Lúc 10:00 sẽ diễn ra hoạt động gì?",
+          "opts": {
+            "A": "Registration",
+            "B": "Keynote Speech",
+            "C": "Panel Discussion",
+            "D": "Lunch"
+          },
+          "ans": "C",
+          "expl": "'swapping the 10:00 session with the 11:30 session' (đổi chỗ phiên 10:00 và 11:30) → lúc 10:00 sẽ là Panel Discussion.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d48_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 48",
-          "detail": "Học 15 từ vựng ETS 2027 Ngày 48 và hoàn tất Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 48
           }
         },
         {
           "id": "d48_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ nối & giới từ Ngày 48",
-          "detail": "Thuộc lòng: regarding, provided that, despite, owing to, moreover.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 48
-          }
-        },
-        {
-          "id": "d48_t3",
-          "block": "Kiến thức mới",
-          "title": "Tổng ôn lý thuyết: Liên từ, Giới từ & Mệnh đề quan hệ",
-          "detail": "Phân biệt rõ 3 nhóm cấu trúc để xử lý nhanh trong 10 giây.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Phân biệt chuẩn xác Liên từ vs Giới từ vs Trạng từ nối",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 48
           }
         },
         {
-          "id": "d48_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Liên từ & Giới từ",
-          "detail": "Thực hành 5 câu quiz bẫy cấu trúc Although/Despite/Owing to.",
+          "id": "d48_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Câu hỏi Biểu đồ, Phiếu giảm giá & Sơ đồ (Graphic / Chart / Coupon)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 07 (Đục lỗ · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 48
+          }
+        },
+        {
+          "id": "d48_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 08 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t08",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d48_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 07 (Đục lỗ · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d48_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 48
           }
         },
         {
-          "id": "d48_t5",
-          "block": "Luyện đọc",
-          "title": "Tổng ôn Part 5 ETS 2027 Test 07 (30 câu · Chấm ngay)",
-          "detail": "Áp dụng toàn bộ 3 ngày tổng ôn ngữ pháp vào 30 câu Part 5 Test 07 (mục tiêu ≥22/30).",
-          "min": 45,
+          "id": "d48_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t07",
-            "parts": [
-              5
-            ],
-            "exam": false
-          }
-        },
-        {
-          "id": "d48_t6",
-          "block": "Tổng kết",
-          "title": "Xem lại Công thức & Sổ lỗi Part 5",
-          "detail": "Rà lại 1 lần cuối bảng Công thức ngữ pháp để khóa chặt phần Part 5.",
-          "min": 15,
-          "action": {
-            "type": "cheat"
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Part 4 — Câu hỏi Biểu đồ, Phiếu giảm giá & Sơ đồ (Graphic / Chart / Coupon)",
+        "summary": "Làm chủ 3 đoạn cuối Part 4 (Q92–100) có hình bảng biểu, biểu đồ cột/tròn, phiếu ưu đãi (Coupon) và lịch trình.",
+        "points": [
+          "Với Biểu đồ (Bar/Pie Chart): chú ý các từ chỉ thứ hạng và xu hướng — 'the highest / the largest share', 'the second most popular', 'dropped slightly', 'exceeded expectations'.",
+          "Với Phiếu giảm giá / Hóa đơn (Coupon / Receipt): kiểm tra kỹ mục 'Expiration Date', 'Code', 'Minimum Purchase', hoặc món hàng bị sai giá/hết hạn.",
+          "Áp dụng quy tắc 'Nghe thông tin ẩn – Đối chiếu hình': băng sẽ nói 'our best-selling item this quarter' (không đọc tên sản phẩm), bạn nhìn cột cao nhất trên biểu đồ để chọn tên sản phẩm."
+        ],
+        "soundTrap": "Bẫy đọc nhầm đơn vị hoặc mốc thời gian trên biểu đồ: biểu đồ có thể hiển thị dữ liệu theo Quý (Q1–Q4) hoặc theo Năm; băng nói 'in the third quarter' thì phải dò đúng cột Q3, không nhìn nhầm cột cao nhất.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 07 tốc độ 1.0x, chế độ Đục lỗ, tập trung 3 đoạn cuối có hình. Bước 2: Dành 5 giây quét tiêu đề hình và tìm điểm nổi bật nhất (cao nhất, thấp nhất, rẻ nhất). Bước 3: Nghe và đối chiếu ngay trong lúc băng chạy. Bước 4: Shadowing A-B câu chứa từ khóa đối chiếu biểu đồ."
+      }
     },
     {
       "day": 49,
@@ -8596,7 +12126,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Our cafeteria serves breakfast until 10 A.M."
           },
           "ans": "B",
-          "expl": "'During this two-hour window' nối trực tiếp với 'from 2 A.M. to 4 A.M.' ở câu trước, và giải thích lý do cảm ơn sự kiên nhẫn ở câu sau."
+          "expl": "'During this two-hour window' nối trực tiếp với 'from 2 A.M. to 4 A.M.' ở câu trước, và giải thích lý do cảm ơn sự kiên nhẫn ở câu sau.",
+          "skill": "grammar"
         },
         {
           "q": "Đoạn Part 6: 'The new warehouse layout has streamlined packing times by 30%. _______, shipping errors have dropped to a record low.' Từ nối nào đúng nhất?",
@@ -8607,7 +12138,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Instead"
           },
           "ans": "B",
-          "expl": "Cả hai câu đều nêu lợi ích tích cực bổ sung cho nhau → chọn 'In addition' (thêm vào đó)."
+          "expl": "Cả hai câu đều nêu lợi ích tích cực bổ sung cho nhau → chọn 'In addition' (thêm vào đó).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'streamline' trong câu 'We aim to streamline the approval workflow' có nghĩa gần nhất là gì?",
@@ -8618,7 +12150,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "prohibit / ban"
           },
           "ans": "A",
-          "expl": "'streamline' = simplify / make more efficient (tinh giản, tối ưu hóa quy trình)."
+          "expl": "'streamline' = simplify / make more efficient (tinh giản, tối ưu hóa quy trình).",
+          "skill": "grammar"
         },
         {
           "q": "Câu nào đồng nghĩa với: 'Please make sure that all emergency exits remain clear at all times'?",
@@ -8629,7 +12162,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Please terminate all emergency exits."
           },
           "ans": "A",
-          "expl": "'make sure' = 'ensure' / guarantee (đảm bảo)."
+          "expl": "'make sure' = 'ensure' / guarantee (đảm bảo).",
+          "skill": "grammar"
         },
         {
           "q": "Tính từ nào đồng nghĩa với 'thorough and detailed' trong cụm 'a _______ training manual'?",
@@ -8640,82 +12174,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "former"
           },
           "ans": "B",
-          "expl": "'comprehensive' = thorough / complete / detailed (toàn diện, đầy đủ)."
+          "expl": "'comprehensive' = thorough / complete / detailed (toàn diện, đầy đủ).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong cuộc họp, quản lý nói: 'I know switching to a new payroll system sounds stressful. But remember, our IT team will be on-site all week to help.' Câu hỏi: Why does the speaker say, 'our IT team will be on-site all week to help'?",
+          "opts": {
+            "A": "To complain about IT costs",
+            "B": "To reassure the employees",
+            "C": "To announce a new IT manager",
+            "D": "To postpone the system upgrade"
+          },
+          "ans": "B",
+          "expl": "Trước đó quản lý thừa nhận việc chuyển đổi 'sounds stressful', rồi đưa ra thông tin IT hỗ trợ cả tuần nhằm trấn an nhân viên ('To reassure the employees').",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong bài thông báo sự kiện: 'Tickets for the annual charity gala are nearly sold out. Last year, fifty people were turned away at the door.' Người nói nhắc chuyện năm ngoái nhằm mục đích gì?",
+          "opts": {
+            "A": "To apologize for poor planning last year",
+            "B": "To encourage listeners to buy tickets soon",
+            "C": "To explain why the venue was changed",
+            "D": "To criticize guests who arrived late"
+          },
+          "ans": "B",
+          "expl": "Nhắc việc năm ngoái có 50 người phải ra về vì hết vé nhằm thúc giục người nghe mua vé sớm ('encourage listeners to buy tickets soon').",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong tin nhắn thoại: 'Hi Carla, I'm calling about the catering order for Friday. We originally asked for 40 lunches, right? Well, ten more clients just confirmed.' Người nói thêm câu 'ten more clients just confirmed' để làm gì?",
+          "opts": {
+            "A": "To cancel the catering order",
+            "B": "To explain why the order needs to be increased",
+            "C": "To complain about the food quality",
+            "D": "To ask for a discount on the bill"
+          },
+          "ans": "B",
+          "expl": "Việc thêm 10 khách xác nhận tham dự là lý do giải thích tại sao cần tăng số lượng suất ăn từ 40 lên 50.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d49_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 49",
-          "detail": "Học 15 từ mới Ngày 49 + Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 49
           }
         },
         {
           "id": "d49_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 49",
-          "detail": "Thuộc bộ từ Part 6: comprehensive, streamline, reimburse, disrupt, ensure.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 49
-          }
-        },
-        {
-          "id": "d49_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Ghép kỹ năng Part 5 + Part 6",
-          "detail": "Nắm quy tắc 'Đọc kẹp 3 câu' và chiến thuật phân bổ 21 phút cho 46 câu Part 5–6.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Chiến thuật ăn chắc 12–14/16 câu Part 6",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 49
           }
         },
         {
-          "id": "d49_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra mạch văn Part 6",
-          "detail": "Luyện chọn từ nối và câu điền mạch lạc.",
+          "id": "d49_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Ý định người nói trong Part 4 (Intent — 'Why does the speaker say...?')",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 07 (Chép câu · tốc độ 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 49
+          }
+        },
+        {
+          "id": "d49_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 09 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t09",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d49_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 07 (Chép câu · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d49_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 49
           }
         },
         {
-          "id": "d49_t5",
-          "block": "Luyện đọc",
-          "title": "Ghép bài tập Part 5 + Part 6 ETS 2027 Test 06 (46 câu · Chấm ngay)",
-          "detail": "Luyện liền mạch 46 câu Part 5–6 để rèn nhịp làm bài ổn định và chữa kỹ câu điền câu.",
-          "min": 45,
+          "id": "d49_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t06",
-            "parts": [
-              5,
-              6
-            ],
-            "exam": false
-          }
-        },
-        {
-          "id": "d49_t6",
-          "block": "Tổng kết",
-          "title": "Rà lại các câu sai Part 6 trong Sổ lỗi",
-          "detail": "Xem lại lý do sai ở các câu điền từ nối & điền câu.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Câu hỏi Ý định người nói trong Part 4 (Intent — 'Why does the speaker say...?')",
+        "summary": "Nắm bắt mục đích giao tiếp thực sự đằng sau câu trích dẫn trong ngoặc kép của bài nói đơn Part 4.",
+        "points": [
+          "Khác với Part 3 (hội thoại 2 người), câu hỏi Ý định trong Part 4 ('Why does the speaker say, \"...\"?') kiểm tra xem người nói dùng câu đó để: Nhấn mạnh sự cấp bách, Trấn an người nghe, Giải thích lý do, hay Khuyến khích hành động.",
+          "Đọc trước 4 đáp án bắt đầu bằng 'To...' (To express concern, To reassure listeners, To encourage attendance, To justify a decision) để nắm sẵn các kịch bản ý định.",
+          "Chú ý mạch lập luận ngay trước và sau câu trích dẫn: ví dụ nói về thay đổi lớn rồi thêm 'Don't worry, we've done this before' → mục đích là 'To reassure the staff' (trấn an nhân viên)."
+        ],
+        "soundTrap": "Bẫy chọn mục đích chung của cả bài nói thay vì mục đích riêng của câu trích dẫn: câu hỏi chỉ hỏi riêng câu trong ngoặc kép, nên phải bám sát đúng chức năng của câu đó tại vị trí nó xuất hiện.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 07 tốc độ 1.0x, chế độ Chép câu (Dictation). Bước 2: Tìm các đoạn có câu hỏi 'Why does the speaker say...' và chép nguyên 3 câu liên tiếp (trước – câu trích – sau). Bước 3: Phân tích động từ mục đích (To warn / To reassure / To apologize). Bước 4: Shadowing A-B bắt chước đúng sắc thái giọng nói."
+      }
     },
     {
       "day": 50,
@@ -8777,7 +12377,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Both Room A and Room B"
           },
           "ans": "C",
-          "expl": "Ghép dữ kiện chéo: 95 người cần phòng có thể chứa ('hold' = accommodate) ít nhất 95 người → chỉ có Room C (120 người) đáp ứng."
+          "expl": "Ghép dữ kiện chéo: 95 người cần phòng có thể chứa ('hold' = accommodate) ít nhất 95 người → chỉ có Room C (120 người) đáp ứng.",
+          "skill": "grammar"
         },
         {
           "q": "Văn bản 1 (Hóa đơn): 10 keyboards × $30 = $300. Văn bản 2 (Email): 'Thank you for the delivery, but two keyboards have broken keys.' Vấn đề khách hàng gặp là gì?",
@@ -8788,7 +12389,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "The keyboards are out of stock."
           },
           "ans": "B",
-          "expl": "'broken keys' được paraphrase thành 'defective' (bị lỗi, hỏng hóc)."
+          "expl": "'broken keys' được paraphrase thành 'defective' (bị lỗi, hỏng hóc).",
+          "skill": "grammar"
         },
         {
           "q": "Khi làm bộ Đoạn đôi Part 7 (5 câu hỏi), quy trình nào giúp tránh quá tải trí nhớ tốt nhất?",
@@ -8799,7 +12401,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Làm câu 5 trước rồi làm ngược lên câu 1"
           },
           "ans": "B",
-          "expl": "Chiến thuật 'Tách – Ghép' giúp xử lý gọn câu 1–2 ngay khi thông tin Văn bản 1 còn mới nguyên trong đầu."
+          "expl": "Chiến thuật 'Tách – Ghép' giúp xử lý gọn câu 1–2 ngay khi thông tin Văn bản 1 còn mới nguyên trong đầu.",
+          "skill": "grammar"
         },
         {
           "q": "Từ 'discrepancy' trong câu 'There is a discrepancy between the quoted price and the final bill' có nghĩa là gì?",
@@ -8810,7 +12413,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Sự phê duyệt"
           },
           "ans": "B",
-          "expl": "'discrepancy' = difference / mismatch (sự chênh lệch giữa báo giá và hóa đơn)."
+          "expl": "'discrepancy' = difference / mismatch (sự chênh lệch giữa báo giá và hóa đơn).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'accommodate' trong câu 'Our shuttle bus can accommodate 24 passengers' đồng nghĩa với từ nào?",
@@ -8821,81 +12425,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "exceed"
           },
           "ans": "A",
-          "expl": "'accommodate' trong ngữ cảnh không gian/phòng/xe nghĩa là 'có sức chứa' (hold / fit)."
+          "expl": "'accommodate' trong ngữ cảnh không gian/phòng/xe nghĩa là 'có sức chứa' (hold / fit).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong bài thi Listening thật, thời điểm tốt nhất để đọc trước 3 câu hỏi của nhóm kế tiếp (ví dụ Q35–37) là khi nào?",
+          "opts": {
+            "A": "Khi băng bắt đầu đọc đoạn hội thoại của Q35–37.",
+            "B": "Ngay khi đoạn hội thoại Q32–34 kết thúc và băng đang đọc 3 câu hỏi của Q32–34.",
+            "C": "Sau khi nghe xong toàn bộ hội thoại Q35–37.",
+            "D": "Trong lúc băng đang đọc hướng dẫn của Part 1."
+          },
+          "ans": "B",
+          "expl": "Tận dụng thời gian băng đọc câu hỏi của nhóm cũ (Q32–34) cho bạn tới ~20 giây để đọc trước nhóm mới (Q35–37).",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong cửa sổ 8 giây đọc trước, nếu 3 câu hỏi đều có đáp án rất dài, bạn nên đọc theo thứ tự ưu tiên nào?",
+          "opts": {
+            "A": "Đọc hết 4 đáp án của câu 1, bỏ qua câu 2 và câu 3.",
+            "B": "Đọc nhanh phần câu hỏi (stem) của cả 3 câu trước để biết cần săn thông tin gì ở đầu, giữa và cuối.",
+            "C": "Chỉ đọc đáp án A và B của từng câu.",
+            "D": "Không đọc gì cả để đỡ rối mắt."
+          },
+          "ans": "B",
+          "expl": "Nắm được cả 3 câu hỏi giúp bạn định vị được 3 điểm rơi thông tin xuyên suốt đoạn băng, hiệu quả hơn nhiều so với chỉ đọc kỹ câu 1.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi đọc trước câu hỏi: 'What does the man offer to do for the woman?', bạn nên ghi nhớ nhanh từ khóa cốt lõi nào trong đầu?",
+          "opts": {
+            "A": "What / does / for",
+            "B": "Man + offer (Người nam đề nghị giúp gì)",
+            "C": "Woman (chỉ nghe người nữ)",
+            "D": "To do (mọi động từ)"
+          },
+          "ans": "B",
+          "expl": "Tóm gọn thành 'Man + offer' giúp não bộ bật ra-đa ngay khi giọng nam nói các mẫu câu đề nghị như 'I can...', 'Let me...', 'Would you like me to...'.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d50_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 50",
-          "detail": "Học 15 từ mới Ngày 50 (cán mốc 750 từ!) và làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 50
           }
         },
         {
           "id": "d50_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 50",
-          "detail": "Thuộc bộ từ Đoạn đôi: discrepancy, inquire about, accommodate, defective, comply.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 50
-          }
-        },
-        {
-          "id": "d50_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Kỹ thuật 'Tách – Ghép' Đoạn đôi Part 7",
-          "detail": "Nắm quy luật thứ tự câu hỏi và cách ghép thông tin chéo 2 văn bản.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Chiến thuật 'Tách – Ghép' cho Đoạn đôi Part 7 (Double Passages)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 50
           }
         },
         {
-          "id": "d50_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra đối chiếu Đoạn đôi",
-          "detail": "Thực hành 5 câu quiz ghép dữ kiện 2 văn bản.",
+          "id": "d50_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Cửa sổ vàng 8 giây đọc trước câu hỏi (The 8-Second Pre-Read Window)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 07 (Chế độ Test · tốc độ 1.0x)).",
           "min": 25,
           "action": {
-            "type": "scroll_quiz",
+            "type": "scroll_lc_lesson",
             "day": 50
           }
         },
         {
-          "id": "d50_t5",
-          "block": "Luyện đọc",
-          "title": "Thực hành 2 bộ Đoạn đôi Part 7 ETS 2027 Test 06 (Q176–185)",
-          "detail": "Mở Part 7 Test 06 (Chấm ngay), nhảy thẳng tới Q176–185 để rèn riêng kỹ năng Đoạn đôi.",
-          "min": 45,
+          "id": "d50_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 10 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t06",
+            "type": "reading",
+            "id": "ets2027_t10",
             "parts": [
+              5,
+              6,
               7
             ],
             "exam": false
           }
         },
         {
-          "id": "d50_t6",
-          "block": "Tổng kết",
-          "title": "Ghi lại các điểm nối chéo vừa gặp trong Sổ lỗi",
-          "detail": "Xem lại câu nào cần ghép 2 văn bản và ghi nhớ cách tìm manh mối.",
-          "min": 15,
+          "id": "d50_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 · Test 07 (Chế độ Test · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
           "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d50_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
+          "action": {
+            "type": "scroll_quiz",
+            "day": 50
+          }
+        },
+        {
+          "id": "d50_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Cửa sổ vàng 8 giây đọc trước câu hỏi (The 8-Second Pre-Read Window)",
+        "summary": "Tối ưu hóa chính xác 8 giây nghỉ giữa mỗi nhóm câu hỏi Part 3–4 để luôn đi trước băng 1 bước và không bao giờ bị nghe thụ động.",
+        "points": [
+          "Trong đề thi TOEIC chuẩn, giữa 2 nhóm câu hỏi có khoảng 8 giây im lặng (cộng thêm ~12 giây băng đọc lại 3 câu hỏi của nhóm vừa xong = tổng cộng ~20 giây nếu bạn tô đáp án ngay trong lúc nghe).",
+          "Quy trình 3 bước trong cửa sổ 8 giây: (1) Tô nhanh 3 đáp án vừa nghe trong 3 giây đầu → (2) Quét 3 câu hỏi nhóm kế tiếp trong 5 giây (chỉ đọc Wh-word + chủ thể: Man/Woman/Speaker) → (3) Nếu còn 2 giây, liếc nhanh 4 đáp án ngắn nhất.",
+          "Tuyệt đối KHÔNG ngồi nghe lại băng đọc 3 câu hỏi của nhóm cũ — hãy dùng chính thời gian đó để đọc trước nhóm mới!"
+        ],
+        "soundTrap": "Bẫy chờ băng đọc xong câu hỏi mới tô đáp án: thói quen này khiến bạn mất trắng 20 giây vàng, dẫn đến phải nghe nhóm mới trong trạng thái mù thông tin.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, làm trọn Part 3 Test 07 chế độ Test tốc độ 1.0x. Bước 2: Ép bản thân tô xong 3 đáp án ngay khi hội thoại vừa dứt và chuyển mắt ngay sang nhóm sau. Bước 3: Tự chấm xem có bao nhiêu nhóm bạn kịp đọc trước cả 3 câu hỏi. Bước 4: Nghe lại 2 nhóm bị trễ nhịp để rút kinh nghiệm."
+      }
     },
     {
       "day": 51,
@@ -8957,7 +12628,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "$15"
           },
           "ans": "C",
-          "expl": "Ghép 3 neo: Đơn $115 (> $100) đáng lẽ miễn phí ship (VB1), nhưng hóa đơn tính $10 phí ship (VB2), nên khoản bị tính nhầm Minh đòi hoàn (VB3) chính là $10."
+          "expl": "Ghép 3 neo: Đơn $115 (> $100) đáng lẽ miễn phí ship (VB1), nhưng hóa đơn tính $10 phí ship (VB2), nên khoản bị tính nhầm Minh đòi hoàn (VB3) chính là $10.",
+          "skill": "grammar"
         },
         {
           "q": "Trong bài đánh giá khách hàng (Review), câu viết: 'I must praise the technician who arrived early and fixed our heater.' Động từ nào đồng nghĩa với 'praise'?",
@@ -8968,7 +12640,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "omit"
           },
           "ans": "A",
-          "expl": "'commend' = praise / compliment (khen ngợi)."
+          "expl": "'commend' = praise / compliment (khen ngợi).",
+          "skill": "grammar"
         },
         {
           "q": "Trên biểu mẫu đăng ký ghi: 'Applicants must state clearly which workshop track they prefer.' Động từ nào thay thế cho 'state clearly'?",
@@ -8979,7 +12652,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "expand"
           },
           "ans": "A",
-          "expl": "'specify' = state clearly / detail (nêu rõ cụ thể)."
+          "expl": "'specify' = state clearly / detail (nêu rõ cụ thể).",
+          "skill": "grammar"
         },
         {
           "q": "3 mối neo quan trọng nhất giúp liên kết nhanh 3 văn bản trong Triple Passages là gì?",
@@ -8990,7 +12664,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Đếm số đoạn văn"
           },
           "ans": "A",
-          "expl": "Tên riêng, mốc thời gian và mã số/giá tiền là 3 neo dữ liệu móc nối trực tiếp 3 văn bản trong Triple Passages."
+          "expl": "Tên riêng, mốc thời gian và mã số/giá tiền là 3 neo dữ liệu móc nối trực tiếp 3 văn bản trong Triple Passages.",
+          "skill": "grammar"
         },
         {
           "q": "Từ 'reputation' trong câu 'The restaurant enjoys an excellent standing in the local community' đồng nghĩa với từ nào trong câu?",
@@ -9001,81 +12676,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "local"
           },
           "ans": "B",
-          "expl": "'reputation' = standing / image (uy tín, danh tiếng)."
+          "expl": "'reputation' = standing / image (uy tín, danh tiếng).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Bạn đang làm Part 4 đến câu 83–85 thì bất ngờ mất tập trung và không nghe được đáp án câu 84. Băng đã đọc xong bài nói và bắt đầu đọc câu hỏi 83. Bạn nên làm gì?",
+          "opts": {
+            "A": "Cố nhớ lại toàn bộ nội dung bài nói trong 20 giây để đoán câu 84.",
+            "B": "Chọn nhanh 1 đáp án cho câu 84 trong 2 giây, bỏ qua nó hoàn toàn và lập tức đọc trước Q86–88.",
+            "C": "Bỏ trống câu 84 để cuối giờ làm Reading quay lại tô.",
+            "D": "Tô cùng lúc 2 đáp án cho câu 84 cho chắc."
+          },
+          "ans": "B",
+          "expl": "Chọn nhanh trong 2 giây để không bỏ trống (TOEIC không trừ điểm sai) và lập tức chuyển sang đọc trước Q86–88 để chặn đứng hiệu ứng domino.",
+          "skill": "listening"
+        },
+        {
+          "q": "Vì sao thí sinh mục tiêu 550+ cần đặc biệt rèn kỹ thuật Error-Recovery?",
+          "opts": {
+            "A": "Vì đề TOEIC không có câu khó.",
+            "B": "Vì ngay cả khi bỏ lỡ 1–2 câu khó, việc giữ bình tĩnh để ăn trọn các câu dễ phía sau vẫn đảm bảo vượt xa mốc 550+.",
+            "C": "Vì ETS cho phép thí sinh nghe lại những câu bị lỡ.",
+            "D": "Vì Part 4 không tính điểm vào tổng điểm Listening."
+          },
+          "ans": "B",
+          "expl": "Mốc 550+ cần khoảng 58–65/100 câu LC đúng. Giữ tâm lý ổn định để không mất chuỗi câu dễ quan trọng hơn nhiều so với cố bám 1 câu khó.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nếu bạn buộc phải đoán 1 câu bị lỡ hoàn toàn trong Part 3–4, nguyên tắc nào sau đây là ĐÚNG?",
+          "opts": {
+            "A": "Để trống phiếu trả lời để tránh bị trừ điểm.",
+            "B": "Loại nhanh 1–2 đáp án vô lý nếu có thể, chọn 1 đáp án duy nhất và không bao giờ để trống.",
+            "C": "Dành 30 giây phân tích ngữ pháp của 4 đáp án.",
+            "D": "Luôn chọn đáp án dài nhất mà không cần đọc."
+          },
+          "ans": "B",
+          "expl": "TOEIC không trừ điểm câu sai, nên luôn tô 1 đáp án duy nhất (ưu tiên loại nhanh phương án vô lý nếu kịp) và chuyển sang nhóm sau ngay.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d51_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 51",
-          "detail": "Học 15 từ mới Ngày 51 + làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 51
           }
         },
         {
           "id": "d51_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 51",
-          "detail": "Thuộc bộ từ Đoạn ba: correspond, reputation, specify, commend, resolve to.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 51
-          }
-        },
-        {
-          "id": "d51_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Giải mã Đoạn ba Part 7 bằng 3 Mối Neo",
-          "detail": "Nắm kỹ thuật bám tên riêng, ngày tháng, mã đơn và chiến lược ăn chắc 9–12/15 câu cuối.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giải mã Đoạn ba Part 7 (Triple Passages) bằng 3 Mối Neo",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 51
           }
         },
         {
-          "id": "d51_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra đối chiếu Đoạn ba",
-          "detail": "Thực hành 5 câu quiz móc nối dữ liệu 3 văn bản.",
+          "id": "d51_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Chiến thuật Phục hồi sau khi lỡ câu (Error-Recovery Strategy)",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 07 (Chế độ Test · tốc độ 1.0x)).",
           "min": 25,
           "action": {
-            "type": "scroll_quiz",
+            "type": "scroll_lc_lesson",
             "day": 51
           }
         },
         {
-          "id": "d51_t5",
-          "block": "Luyện đọc",
-          "title": "Thực hành 3 bộ Đoạn ba Part 7 ETS 2027 Test 06 (Q186–200)",
-          "detail": "Mở Part 7 Test 06 (Chấm ngay), tập trung xử lý 15 câu cuối Q186–200 theo phương pháp 3 Mối Neo.",
-          "min": 45,
+          "id": "d51_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 01 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t06",
+            "type": "reading",
+            "id": "ets2027_t01",
             "parts": [
+              5,
+              6,
               7
             ],
             "exam": false
           }
         },
         {
-          "id": "d51_t6",
-          "block": "Tổng kết",
-          "title": "Chữa lỗi sai Đoạn ba trong Sổ lỗi",
-          "detail": "Ghi nhận những cặp từ đồng nghĩa vừa xuất hiện ở 3 bộ Đoạn ba.",
-          "min": 15,
+          "id": "d51_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 4 · Test 07 (Chế độ Test · tốc độ 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
           "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d51_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
+          "action": {
+            "type": "scroll_quiz",
+            "day": 51
+          }
+        },
+        {
+          "id": "d51_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Chiến thuật Phục hồi sau khi lỡ câu (Error-Recovery Strategy)",
+        "summary": "Rèn bản lĩnh 'cắt lỗ ngay lập tức' khi nghe trượt 1 câu hoặc 1 đoạn, tuyệt đối không để hiệu ứng domino làm hỏng cả 2–3 nhóm câu hỏi tiếp theo.",
+        "points": [
+          "Hiệu ứng Domino trong Listening: 1 câu bị lỡ → thí sinh cố nhớ lại → không kịp đọc trước nhóm sau → lỡ tiếp 3 câu sau → mất tổng cộng 4–6 câu chỉ vì 1 giây tiếc nuối.",
+          "Quy tắc 3 giây cắt lỗ: nếu đã lỡ mất thông tin của 1 câu, chọn ngay đáp án hợp lý nhất (hoặc 1 chữ cái cố định khi đoán), buông bỏ 100% và hít sâu đọc trước nhóm mới.",
+          "Mục tiêu 550+ KHÔNG yêu cầu đúng 100/100 câu Listening — bạn chỉ cần đúng khoảng 58–65/100 câu LC. Bỏ qua 1 câu khó để giữ chắc 3 câu dễ phía sau là chiến thắng."
+        ],
+        "soundTrap": "Bẫy tâm lý cầu toàn: cố gắng nghe cố hoặc suy luận lại câu đã qua khi băng đã chuyển sang bài mới. Trong phòng thi, băng chỉ chạy 1 lần duy nhất và không chờ ai.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, làm trọn Part 4 Test 07 chế độ Test tốc độ 1.0x (cấm bấm tạm dừng). Bước 2: Nếu lỡ bất kỳ câu nào, áp dụng ngay quy tắc 3 giây cắt lỗ và chuyển sang nhóm kế tiếp. Bước 3: Kiểm tra xem sau khi cắt lỗ, bạn có làm đúng nhóm kế tiếp không. Bước 4: Ghi lại 2 đoạn khó nhất vào Sổ lỗi."
+      }
     },
     {
       "day": 52,
@@ -9137,7 +12879,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Quay lại kiểm tra đáp án Part 2"
           },
           "ans": "B",
-          "expl": "Quy tắc 'Bỏ câu lỡ trong 2 giây' giúp ngăn hiệu ứng domino làm hỏng cả đoạn hội thoại phía sau."
+          "expl": "Quy tắc 'Bỏ câu lỡ trong 2 giây' giúp ngăn hiệu ứng domino làm hỏng cả đoạn hội thoại phía sau.",
+          "skill": "grammar"
         },
         {
           "q": "Khi băng đang đọc phần hướng dẫn (Directions) dài ~30 giây trước khi vào Part 3 hoặc Part 4, bạn nên làm gì?",
@@ -9148,7 +12891,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Lật sang đọc trước bài Part 7"
           },
           "ans": "B",
-          "expl": "Tận dụng 30 giây Directions để đọc trước 2 đoạn đầu giúp bạn có lợi thế chủ động ngay từ khi băng bắt đầu."
+          "expl": "Tận dụng 30 giây Directions để đọc trước 2 đoạn đầu giúp bạn có lợi thế chủ động ngay từ khi băng bắt đầu.",
+          "skill": "grammar"
         },
         {
           "q": "Trong câu: 'Analysts expect attendance to reach 10,000 this year', động từ nào đồng nghĩa với 'expect'?",
@@ -9159,7 +12903,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "terminate"
           },
           "ans": "A",
-          "expl": "'anticipate' = expect / foresee (dự đoán, kỳ vọng)."
+          "expl": "'anticipate' = expect / foresee (dự đoán, kỳ vọng).",
+          "skill": "grammar"
         },
         {
           "q": "Từ 'fluctuate' trong câu 'Shipping rates fluctuate depending on the season' có nghĩa là gì?",
@@ -9170,7 +12915,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Được miễn phí"
           },
           "ans": "B",
-          "expl": "'fluctuate' = vary / rise and fall (biến động, dao động)."
+          "expl": "'fluctuate' = vary / rise and fall (biến động, dao động).",
+          "skill": "grammar"
         },
         {
           "q": "Cụm từ nào đồng nghĩa với 'keep a steady speed' trong bài thi?",
@@ -9181,81 +12927,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "decline a pace"
           },
           "ans": "A",
-          "expl": "'pace' = speed / rhythm (nhịp độ, tốc độ)."
+          "expl": "'pace' = speed / rhythm (nhịp độ, tốc độ).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Khi băng đang đọc phần hướng dẫn (Directions) dài khoảng 30 giây ở đầu Part 4, hành động khôn ngoan nhất là gì?",
+          "opts": {
+            "A": "Ngồi nghe kỹ hướng dẫn để không bỏ sót quy định.",
+            "B": "Quay lại kiểm tra xem Part 2 đã tô tròn ô chưa.",
+            "C": "Hít thở sâu 2 giây rồi đọc trước thật kỹ nhóm câu hỏi đầu tiên Q71–73.",
+            "D": "Lật sang xem trước bài đọc Part 5."
+          },
+          "ans": "C",
+          "expl": "Tận dụng 30 giây Directions đầu Part 4 để đọc trước Q71–73 giúp bạn khởi đầu Part 4 cực kỳ tự tin và bắt nhịp ngay lập tức (lưu ý: trong phòng thi thật không được lật sang Reading khi đang thi Listening).",
+          "skill": "listening"
+        },
+        {
+          "q": "Ở 15 phút cuối của bài thi Listening (Q85–100), mẹo vật lý nào giúp kéo sự tập trung khi tai bắt đầu mỏi?",
+          "opts": {
+            "A": "Nhắm mắt lại và chỉ nghe bằng tai.",
+            "B": "Dùng đầu bút chì chỉ thẳng vào từ khóa của câu hỏi đang săn thông tin.",
+            "C": "Đọc to câu hỏi thành tiếng.",
+            "D": "Ngồi ngả lưng thư giãn hoàn toàn."
+          },
+          "ans": "B",
+          "expl": "Dùng đầu bút chì dẫn mắt vào từ khóa câu hỏi giúp giữ liên kết mắt-tai-não, chống tình trạng đọc lướt mà không vào đầu.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong 4 phần của bài thi Listening, phần nào có nhịp chuyển câu nhanh nhất và đòi hỏi phản xạ 1 giây ngay từ đầu câu?",
+          "opts": {
+            "A": "Part 1",
+            "B": "Part 2",
+            "C": "Part 3",
+            "D": "Part 4"
+          },
+          "ans": "B",
+          "expl": "Part 2 gồm 25 câu hỏi-đáp ngắn không in trên đề, nhịp chuyển cực nhanh, đòi hỏi bắt ngay từ để hỏi (Wh-word/Trợ động từ) ở giây đầu tiên.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d52_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 52",
-          "detail": "Học 15 từ mới Ngày 52 + làm Mini-quiz.",
-          "min": 35,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 52
           }
         },
         {
           "id": "d52_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ đồng nghĩa Ngày 52",
-          "detail": "Ghi nhớ: anticipate, fluctuate, allocate time, distraction, pace.",
-          "min": 25,
-          "action": {
-            "type": "scroll_syn",
-            "day": 52
-          }
-        },
-        {
-          "id": "d52_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Điều phối năng lượng & Chống trôi bài Listening",
-          "detail": "Nắm quy tắc 2 giây, tận dụng 30 giây Directions và mẹo giữ tỉnh táo Part 4.",
-          "min": 35,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Chiến thuật điều phối năng lượng cho 45 phút Listening",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 52
           }
         },
         {
-          "id": "d52_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra chiến thuật Listening",
-          "detail": "Hoàn thành 5 câu quiz tình huống phòng thi.",
+          "id": "d52_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Ghép sức bền Part 1–2–3–4 & Chống tụt tập trung 15 phút cuối",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 + Part 4 · Test 07 (Ghép sức bền · 1.0x)).",
           "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 52
+          }
+        },
+        {
+          "id": "d52_t4",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 02 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t02",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d52_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 3 + Part 4 · Test 07 (Ghép sức bền · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part4",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d52_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 52
           }
         },
         {
-          "id": "d52_t5",
-          "block": "Luyện nghe",
-          "title": "Ghép luyện nghe Part 3 + Part 4 Test 07 (Test · 1.0x)",
-          "detail": "Luyện giữ nhịp đọc trước câu hỏi trên Part 4 Test 07 (30 câu liền mạch, tốc độ 1.0x).",
-          "min": 45,
+          "id": "d52_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 7,
-            "part": 4,
-            "mode": "test",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d52_t6",
-          "block": "Tổng kết",
-          "title": "Phân tích Sổ lỗi trước khi bước vào tuần Mini-Test & Full Check",
-          "detail": "Mở Biểu đồ Phân tích để xem điểm mạnh/yếu trước tuần về đích (Ngày 53–60).",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Ghép sức bền Part 1–2–3–4 & Chống tụt tập trung 15 phút cuối",
+        "summary": "Làm quen nhịp chuyển liên tục từ Part 1 → 2 → 3 → 4 và kỹ thuật giữ nhịp thở, chống mỏi tai trong 45 phút Listening.",
+        "points": [
+          "Phân bổ năng lượng 45 phút Listening: Part 1 (5 phút — khởi động, săn 5–6/6 câu) → Part 2 (10 phút — tập trung cao độ câu đầu) → Part 3 (17 phút — giữ nhịp đọc trước) → Part 4 (13 phút — nước rút cuối, dùng kỷ luật cắt lỗ).",
+          "Tận dụng thời gian đọc Direction (hướng dẫn) đầu Part 3 (~30 giây) và đầu Part 4 (~30 giây) để hít thở sâu, thả lỏng vai và đọc trước thật kỹ nhóm 3 câu đầu tiên (Q32–34 và Q71–73).",
+          "Khi mắt bắt đầu mỏi ở Q85–100: dùng đầu bút chì chỉ trực tiếp vào từ khóa câu hỏi để kéo sự tập trung trở lại."
+        ],
+        "soundTrap": "Bẫy tụt năng lượng khi chuyển từ Part 3 sang Part 4: nhiều thí sinh thở phào sau khi xong Part 3, lơ là lúc Direction Part 4, dẫn đến mất luôn 3 câu mở màn dễ nhất của Part 4 (Q71–73).",
+        "practiceGuide": "Bước 1: Mở Listening Lab, ghép làm liên tục Part 3 + Part 4 Test 07 chế độ Test tốc độ 1.0x (khoảng 30 phút không nghỉ). Bước 2: Dùng đầu bút chỉ từ khóa ở 15 câu cuối. Bước 3: Chấm điểm và ghi nhận thời điểm mình bắt đầu thấy mỏi tai. Bước 4: Mở Sổ lỗi phân tích nguyên nhân sai trước khi vào tuần Mini-Test."
+      }
     },
     {
       "day": 53,
@@ -9317,7 +13130,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "60 phút"
           },
           "ans": "B",
-          "expl": "Hoàn thành Part 5 (12–13 phút) + Part 6 (8–9 phút) = 20–22 phút sẽ để lại hơn 53 phút thoải mái cho 54 câu Part 7."
+          "expl": "Hoàn thành Part 5 (12–13 phút) + Part 6 (8–9 phút) = 20–22 phút sẽ để lại hơn 53 phút thoải mái cho 54 câu Part 7.",
+          "skill": "grammar"
         },
         {
           "q": "Khi chỉ còn 3 phút cuối giờ Reading mà bạn vẫn còn 6 câu Đoạn ba chưa đọc kịp, cách xử lý đúng nhất là gì?",
@@ -9328,7 +13142,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Nộp bài sớm"
           },
           "ans": "B",
-          "expl": "TOEIC không trừ điểm câu sai, nên tô kín các câu chưa kịp đọc giúp bạn có thêm ít nhất 25% cơ hội ăn điểm."
+          "expl": "TOEIC không trừ điểm câu sai, nên tô kín các câu chưa kịp đọc giúp bạn có thêm ít nhất 25% cơ hội ăn điểm.",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'prioritize' trong câu 'Managers must prioritize urgent client orders' có nghĩa là gì?",
@@ -9339,7 +13154,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Giảm giá"
           },
           "ans": "B",
-          "expl": "'prioritize' = put first / focus on first (ưu tiên hàng đầu)."
+          "expl": "'prioritize' = put first / focus on first (ưu tiên hàng đầu).",
+          "skill": "grammar"
         },
         {
           "q": "Tính từ nào đồng nghĩa với 'vital / critical' trong câu: 'Time management is _______ for reaching 550+'?",
@@ -9350,7 +13166,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "former"
           },
           "ans": "A",
-          "expl": "'crucial' = vital / essential / critical (thiết yếu, cực kỳ quan trọng)."
+          "expl": "'crucial' = vital / essential / critical (thiết yếu, cực kỳ quan trọng).",
+          "skill": "grammar"
         },
         {
           "q": "Mục tiêu 550+ TOEIC tương ứng khoảng bao nhiêu câu đúng trên tổng 200 câu?",
@@ -9361,48 +13178,116 @@ window.TOEIC_ROADMAP_60 = {
             "D": "160–170/200 câu"
           },
           "ans": "B",
-          "expl": "Đúng khoảng 110–125/200 câu (ví dụ ~60–65 câu LC + ~50–60 câu RC) tương đương mốc 550–620 điểm TOEIC."
+          "expl": "Đúng khoảng 110–125/200 câu (ví dụ ~60–65 câu LC + ~50–60 câu RC) tương đương mốc 550–620 điểm TOEIC.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong Part 2 Mini-Test, nghe câu hỏi: 'Where should I put the boxes of brochures?' Đáp án nào là câu trả lời gián tiếp ĐÚNG theo phong cách ETS?",
+          "opts": {
+            "A": "Yes, they arrived this morning.",
+            "B": "In the supply closet down the hall.",
+            "C": "Check with Sarah at the reception desk.",
+            "D": "Cả B và C đều có thể đúng tùy bộ đáp án."
+          },
+          "ans": "D",
+          "expl": "B là câu trả lời trực tiếp địa điểm, còn C ('Hỏi Sarah ở quầy lễ tân') là dạng trả lời gián tiếp kinh điển của ETS. Trong đề thật chỉ có 1 trong 2 xuất hiện cùng 2 đáp án sai.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nghe câu hỏi Part 2: 'Haven't you submitted the travel reimbursement form yet?' Đáp án nào hợp lý nhất?",
+          "opts": {
+            "A": "I'm waiting for my hotel receipt.",
+            "B": "To the Tokyo branch office.",
+            "C": "Yes, it was a great trip.",
+            "D": "About three hundred dollars."
+          },
+          "ans": "A",
+          "expl": "Câu hỏi phủ định về việc nộp đơn hoàn tiền công tác → đáp án A giải thích lý do chưa nộp ('Tôi đang chờ hóa đơn khách sạn') là chính xác.",
+          "skill": "listening"
+        },
+        {
+          "q": "Sau khi hoàn thành Mini-Test #1, cách chữa bài nào giúp tăng điểm nhanh nhất cho Full Test?",
+          "opts": {
+            "A": "Chỉ xem tổng điểm rồi bỏ qua.",
+            "B": "Phân loại lỗi sai (nghe sót từ / dính bẫy / trễ nhịp đọc trước) và nghe lại đúng câu sai ở tốc độ 1.0x.",
+            "C": "Làm lại ngay đề đó 3 lần liên tiếp để thuộc đáp án.",
+            "D": "Chỉ chữa Part 2 và bỏ qua Part 3."
+          },
+          "ans": "B",
+          "expl": "Phân loại đúng nguyên nhân sai giúp bạn sửa đúng gốc rễ (nối âm, bẫy hay tốc độ mắt) trước khi bước vào Full Test.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d53_t1",
-          "block": "Từ vựng",
+          "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 53",
-          "detail": "Học 15 từ gần cuối bộ ETS 2027 (Ngày 53) + Mini-quiz.",
-          "min": 30,
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 53
           }
         },
         {
           "id": "d53_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ chiến thuật Ngày 53",
-          "detail": "Thuộc lòng: prioritize, budget, skip, crucial, momentum.",
-          "min": 20,
-          "action": {
-            "type": "scroll_syn",
-            "day": 53
-          }
-        },
-        {
-          "id": "d53_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Bản đồ 75 phút Reading & Quy tắc Cắt lỗ",
-          "detail": "Nắm phân bổ thời gian từng Part và nguyên tắc tô kín 5 phút cuối.",
-          "min": 25,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Bản đồ 75 phút Reading cho mục tiêu 550+",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 53
           }
         },
         {
+          "id": "d53_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Mini-Test #1 — Giữ độ chính xác Part 2–3 dưới áp lực bấm giờ",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Mini-Test #1 · Part 2–3 Test 07 (1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 53
+          }
+        },
+        {
           "id": "d53_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra Chiến lược thời gian",
-          "detail": "Khóa chặt tư duy phân bổ thời gian mục tiêu 550+.",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 03 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t03",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d53_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Mini-Test #1 · Part 2–3 Test 07 (1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d53_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
           "min": 20,
           "action": {
             "type": "scroll_quiz",
@@ -9410,33 +13295,31 @@ window.TOEIC_ROADMAP_60 = {
           }
         },
         {
-          "id": "d53_t5",
-          "block": "Mini-Test",
-          "title": "Mini-Test #1: Nghe Part 2–3 Test 07 + Đọc Part 5–6 Test 07 (Bấm giờ nhẹ)",
-          "detail": "Tự canh 22 phút làm gọn 46 câu Part 5–6 ETS 2027 Test 07 (tắt Chấm ngay để quen cảm giác thi, xong chấm chữa kỹ).",
-          "min": 70,
+          "id": "d53_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "deck",
-            "id": "ets2027_t07",
-            "parts": [
-              5,
-              6
-            ],
-            "exam": true
-          }
-        },
-        {
-          "id": "d53_t6",
-          "block": "Tổng kết",
-          "title": "Chữa bài Mini-Test #1 trong Sổ lỗi",
-          "detail": "Ghi nhận tốc độ thực tế cho 46 câu Part 5–6 và xem lại câu sai.",
-          "min": 15,
-          "action": {
-            "type": "mistake",
-            "tab": "list"
+            "type": "listening",
+            "test": 7,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Mini-Test #1 — Giữ độ chính xác Part 2–3 dưới áp lực bấm giờ",
+        "summary": "Thực chiến Mini-Test #1 (Part 2–3 Test 07) ở tốc độ 1.0x để kiểm chứng khả năng chuyển nhịp từ hỏi-đáp ngắn sang hội thoại dài.",
+        "points": [
+          "Chuyển đổi trạng thái não bộ: Part 2 cần nghe bắt câu hỏi ngắn & loại bẫy đồng âm (3 giây/câu); sang Part 3 lập tức bật chế độ đọc trước 3 câu hỏi và săn paraphrase.",
+          "Mục tiêu Mini-Test #1 cho ngưỡng 550+: Part 2 đạt tối thiểu 18/25 câu đúng; Part 3 đạt tối thiểu 24/39 câu đúng.",
+          "Sau khi bấm nộp, phân loại ngay câu sai: Sai do không nghe ra từ, Sai do dính bẫy, hay Sai do không kịp đọc trước."
+        ],
+        "soundTrap": "Bẫy 'vẫn còn dư âm Part 2': vừa xong Part 2 không có chữ trên đề, nhiều bạn sang Part 3 quên mất việc dùng mắt đọc trước câu hỏi trong 30 giây Directions.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, làm liên tục Part 2 + Part 3 Test 07 chế độ Test tốc độ 1.0x. Bước 2: Chấm điểm và đối chiếu với mục tiêu (Part 2 ≥ 18/25, Part 3 ≥ 24/39). Bước 3: Mở Sổ lỗi chữa 5 câu sai đáng tiếc nhất. Bước 4: Shadowing A-B 2 câu Part 2 gián tiếp bị sai."
+      }
     },
     {
       "day": 54,
@@ -9498,7 +13381,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Không cần theo dõi thời gian"
           },
           "ans": "B",
-          "expl": "Hoàn thành Đoạn đơn (29 câu) trong 25–30 phút sẽ để lại 23–28 phút cho 2 bộ Đoạn đôi và 3 bộ Đoạn ba."
+          "expl": "Hoàn thành Đoạn đơn (29 câu) trong 25–30 phút sẽ để lại 23–28 phút cho 2 bộ Đoạn đôi và 3 bộ Đoạn ba.",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'eliminate' trong câu 'Rule out the two choices that contradict the passage' đồng nghĩa với cụm nào?",
@@ -9509,7 +13393,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "prioritize"
           },
           "ans": "A",
-          "expl": "'eliminate' = rule out / remove (loại trừ đáp án sai)."
+          "expl": "'eliminate' = rule out / remove (loại trừ đáp án sai).",
+          "skill": "grammar"
         },
         {
           "q": "Từ 'endurance' trong ngữ cảnh thi TOEIC 2 tiếng liên tục có nghĩa là gì?",
@@ -9520,7 +13405,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Sự từ chối"
           },
           "ans": "B",
-          "expl": "'endurance' = stamina / staying power (sức bền)."
+          "expl": "'endurance' = stamina / staying power (sức bền).",
+          "skill": "grammar"
         },
         {
           "q": "Từ nào đồng nghĩa với 'keep / remember' trong câu 'Spaced repetition helps learners _______ high-frequency words'?",
@@ -9531,7 +13417,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "disrupt"
           },
           "ans": "B",
-          "expl": "'retain' = keep / remember (giữ lại, ghi nhớ)."
+          "expl": "'retain' = keep / remember (giữ lại, ghi nhớ).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'milestone' trong câu 'Reaching 550 points will be a major milestone in my career' có nghĩa gần nhất là gì?",
@@ -9542,48 +13429,116 @@ window.TOEIC_ROADMAP_60 = {
             "D": "temporary closure"
           },
           "ans": "A",
-          "expl": "'milestone' = landmark / major achievement (cột mốc quan trọng)."
+          "expl": "'milestone' = landmark / major achievement (cột mốc quan trọng).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Tranh Part 1 chỉ có một căn phòng họp trống, ghế được xếp gọn quanh bàn, KHÔNG có người. Câu nào miêu tả ĐÚNG?",
+          "opts": {
+            "A": "Chairs are being arranged around a table.",
+            "B": "Chairs have been arranged around a table.",
+            "C": "Some people are seated around a table.",
+            "D": "A presenter is pointing at a whiteboard."
+          },
+          "ans": "B",
+          "expl": "Không có người trong tranh nên loại 'are being arranged' (đang được xếp) và C, D. 'have been arranged' diễn tả trạng thái ghế đã được xếp gọn sẵn.",
+          "skill": "listening"
+        },
+        {
+          "q": "Part 2: 'Who's leading the orientation session for the new interns?' Đáp án nào ĐÚNG?",
+          "opts": {
+            "A": "In Conference Room B.",
+            "B": "The HR director will handle it.",
+            "C": "Yes, they start on Monday.",
+            "D": "For about two hours."
+          },
+          "ans": "B",
+          "expl": "Câu hỏi 'Who' hỏi người → đáp án B chỉ chức danh 'The HR director' (Giám đốc nhân sự sẽ phụ trách).",
+          "skill": "listening"
+        },
+        {
+          "q": "Part 2: 'Why was the shipment to Denver delayed?' Đáp án nào là bẫy đồng âm/lặp từ cần loại?",
+          "opts": {
+            "A": "Because of a snowstorm at the airport.",
+            "B": "I'll ask the logistics manager.",
+            "C": "We're shipping it by train.",
+            "D": "There was a problem with the customs paperwork."
+          },
+          "ans": "C",
+          "expl": "Câu hỏi hỏi 'Why... delayed?' (tại sao bị trễ), còn C lặp từ 'shipment/shipping' nhưng trả lời phương tiện vận chuyển (sai trọng tâm câu hỏi).",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d54_t1",
-          "block": "Từ vựng",
-          "title": "Hoàn tất 15 từ vựng cuối ETS 2027 — Ngày 54!",
-          "detail": "Chúc mừng bạn cán mốc 100% bộ từ mới ETS 2027 (Ngày 1–54)! Làm Mini-quiz chốt sổ.",
-          "min": 30,
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 54",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 54
           }
         },
         {
           "id": "d54_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ sức bền & kiểm tra Ngày 54",
-          "detail": "Thuộc lòng: milestone, endurance, verify accuracy, eliminate, retain.",
-          "min": 20,
-          "action": {
-            "type": "scroll_syn",
-            "day": 54
-          }
-        },
-        {
-          "id": "d54_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Giữ sức bền 54 câu Part 7 trong 53 phút",
-          "detail": "Nắm mốc thời gian 30 phút Đoạn đơn + 23 phút Đa đoạn.",
-          "min": 25,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Giữ sức bền 54 câu Part 7 & Tránh bẫy 'Mệt mắt cuối giờ'",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 54
           }
         },
         {
+          "id": "d54_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật nghe: Khóa chặt 31 câu mở màn (Part 1–2) trước thềm Full Test #1",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 08 (Khởi động 31 câu mở màn · 1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 54
+          }
+        },
+        {
           "id": "d54_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra kỹ năng sức bền Part 7",
-          "detail": "Hoàn thành 5 câu quiz trước khi chạy thử Mini-Test #2.",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 04 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t04",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d54_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Part 2 · Test 08 (Khởi động 31 câu mở màn · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 8,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d54_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
           "min": 20,
           "action": {
             "type": "scroll_quiz",
@@ -9591,32 +13546,31 @@ window.TOEIC_ROADMAP_60 = {
           }
         },
         {
-          "id": "d54_t5",
-          "block": "Mini-Test",
-          "title": "Mini-Test #2: Chạy thử trọn 54 câu Part 7 ETS 2027 Test 07 (~55 phút)",
-          "detail": "Làm liền mạch Part 7 Test 07 (chế độ bấm giờ) để đo tốc độ đọc thực tế trước Full Test #1.",
-          "min": 65,
-          "action": {
-            "type": "deck",
-            "id": "ets2027_t07",
-            "parts": [
-              7
-            ],
-            "exam": true
-          }
-        },
-        {
-          "id": "d54_t6",
-          "block": "Tổng kết",
-          "title": "Ghi nhận điểm mạnh/yếu sau Mini-Test #2",
-          "detail": "Xem nhanh kết quả Part 7 Test 07 và số câu kịp làm trong 53 phút.",
+          "id": "d54_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
           "min": 20,
           "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "type": "listening",
+            "test": 8,
+            "part": "part2",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật nghe: Khóa chặt 31 câu mở màn (Part 1–2) trước thềm Full Test #1",
+        "summary": "Củng cố phản xạ 100% cho Part 1 (6 câu) và Part 2 (25 câu) — bệ phóng tâm lý và kho điểm an toàn nhất giúp bạn vượt mốc 550+.",
+        "points": [
+          "Part 1 (6 câu): luôn phân biệt 2 trạng thái 'is being + V3' (đang được ai đó làm — phải có người) vs 'has been + V3 / is + V3' (trạng thái tĩnh của đồ vật).",
+          "Part 2 (25 câu): nắm chắc quy tắc loại trừ 3 bẫy kinh điển — Bẫy Yes/No cho câu hỏi Wh-, Bẫy lặp từ / đồng âm (similar sound), và Bẫy sai thì (quá khứ vs tương lai).",
+          "Ghi nhớ: nếu đạt 5/6 Part 1 và 20/25 Part 2, bạn đã có sẵn 25 điểm nền tảng cực vững trước khi bước vào Part 3–4."
+        ],
+        "soundTrap": "Bẫy đồng âm Part 2 ở tốc độ 1.0x: ví dụ câu hỏi có 'copy' → đáp án bẫy có 'coffee'; câu hỏi có 'train' (tàu hỏa) → đáp án bẫy có 'training' (đào tạo); câu hỏi có 'check' → đáp án bẫy có 'jacket'.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 2 Test 08 chế độ Đục lỗ tốc độ 1.0x để làm nóng tai trước ngày mai. Bước 2: Tập trung nghe 2 từ đầu tiên của mỗi câu hỏi. Bước 3: Tự đọc to lý do loại 2 đáp án sai. Bước 4: Shadowing A-B 5 câu hỏi-đáp gián tiếp."
+      }
     },
     {
       "day": 55,
@@ -9678,7 +13632,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Tra từ điển từng câu trong lúc làm bài"
           },
           "ans": "B",
-          "expl": "Full Test #1 đóng vai trò benchmark (mốc đo) và công cụ diagnose (chẩn đoán) chính xác điểm rơi ở từng Part."
+          "expl": "Full Test #1 đóng vai trò benchmark (mốc đo) và công cụ diagnose (chẩn đoán) chính xác điểm rơi ở từng Part.",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'simulate' trong câu 'Try to simulate real exam timing' đồng nghĩa với từ nào?",
@@ -9689,7 +13644,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "terminate / end"
           },
           "ans": "A",
-          "expl": "'simulate' = replicate / imitate (mô phỏng giống thật)."
+          "expl": "'simulate' = replicate / imitate (mô phỏng giống thật).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'composure' trong câu 'She maintained her composure even when the audio sounded fast' có nghĩa là gì?",
@@ -9700,7 +13656,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Sự chậm trễ"
           },
           "ans": "B",
-          "expl": "'composure' = calmness / self-control (sự điềm tĩnh)."
+          "expl": "'composure' = calmness / self-control (sự điềm tĩnh).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'diagnose' trong câu 'Use the analytics chart to diagnose which part costs you the most points' gần nghĩa nhất với cụm nào?",
@@ -9711,7 +13668,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "memorize quickly"
           },
           "ans": "A",
-          "expl": "'diagnose' = identify the cause / pinpoint (chẩn đoán, chỉ ra nguyên nhân)."
+          "expl": "'diagnose' = identify the cause / pinpoint (chẩn đoán, chỉ ra nguyên nhân).",
+          "skill": "grammar"
         },
         {
           "q": "Tính từ 'consistent' trong câu 'Consistent effort over 60 days builds lasting skills' có nghĩa là gì?",
@@ -9722,94 +13680,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Quá tải"
           },
           "ans": "B",
-          "expl": "'consistent' = steady / uniform (đều đặn, ổn định)."
+          "expl": "'consistent' = steady / uniform (đều đặn, ổn định).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong bài thi Full Listening 100 câu (45 phút), nếu bạn gặp một đoạn Part 3 giọng Úc đọc rất nhanh và chỉ bắt được 1/3 câu, bạn nên xử lý thế nào?",
+          "opts": {
+            "A": "Dừng lại suy nghĩ kỹ 2 câu còn lại rồi mới chuyển sang nhóm sau.",
+            "B": "Chọn nhanh 2 câu chưa chắc theo linh cảm loại trừ, lập tức đọc trước nhóm câu hỏi tiếp theo.",
+            "C": "Tua lại băng để nghe cho rõ.",
+            "D": "Bỏ qua luôn cả phần Part 3 còn lại."
+          },
+          "ans": "B",
+          "expl": "Trong Full Test chuẩn thi thật không được tua lại; cắt lỗ nhanh để bảo toàn nhịp đọc trước cho các nhóm sau là chiến thuật tối ưu.",
+          "skill": "listening"
+        },
+        {
+          "q": "Để đạt tổng điểm 550+ TOEIC một cách an toàn, mức điểm Listening mục tiêu (trên 100 câu) hợp lý nhất cho Full Test #1 là bao nhiêu?",
+          "opts": {
+            "A": "30–35 câu đúng",
+            "B": "58–65 câu đúng (~290–330 điểm LC)",
+            "C": "95–100 câu đúng",
+            "D": "Chỉ cần làm đúng Part 1 là đủ"
+          },
+          "ans": "B",
+          "expl": "Đạt khoảng 58–65/100 câu LC (~290–330 điểm) kết hợp với ~250–270 điểm RC sẽ giúp bạn chạm và vượt mốc 550+ vững vàng.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi băng kết thúc câu 100 của phần Listening, bạn nên làm gì ngay lập tức?",
+          "opts": {
+            "A": "Ngồi kiểm tra lại toàn bộ câu 1 đến câu 100.",
+            "B": "Đảm bảo không có ô nào bị bỏ trống từ Q1–100 rồi chuyển ngay sang Part 5 Reading.",
+            "C": "Tẩy đi tô lại các câu Part 2 đã chọn.",
+            "D": "Nghỉ ngơi 5 phút trước khi đọc Part 5."
+          },
+          "ans": "B",
+          "expl": "Hết câu 100 là đồng hồ 75 phút Reading bắt đầu chạy ngay. Đảm bảo không bỏ trống ô nào và vào thẳng Part 5 để tiết kiệm từng giây.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d55_t1",
-          "block": "Từ vựng",
-          "title": "Tổng ôn Từ vựng ETS 2027 Đợt 1 — Ngày 55",
-          "detail": "Ôn nhanh Flashcard các từ gắn sao / hay quên (15 phút khởi động não).",
-          "min": 15,
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 55",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 55
           }
         },
         {
           "id": "d55_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ phòng thi Ngày 55",
-          "detail": "Nhẩm nhanh: benchmark, simulate, consistent, diagnose, composure.",
-          "min": 10,
-          "action": {
-            "type": "scroll_syn",
-            "day": 55
-          }
-        },
-        {
-          "id": "d55_t3",
-          "block": "Kiến thức mới",
-          "title": "Đọc hướng dẫn tâm thế Full Test #1",
-          "detail": "Chuẩn bị không gian yên tĩnh, tai nghe và đồng hồ cho 120 phút liên tục.",
-          "min": 10,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Tâm thế làm Full Test #1 — Đánh giá để vá, không phải để lo",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 55
           }
         },
         {
+          "id": "d55_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Chiến thuật Full Test #1 (ETS 2027 Test 08): Làm chủ 45 phút Listening 100 câu",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Full Test #1 · Listening ETS 2027 Test 08 (100 câu · 1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 55
+          }
+        },
+        {
           "id": "d55_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu quiz khởi động trước Full Test #1",
-          "detail": "Khởi động nhanh 5 câu kiểm tra từ vựng & tâm thế thi.",
-          "min": 15,
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 05 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t05",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d55_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Full Test #1 · Listening ETS 2027 Test 08 (100 câu · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 8,
+            "part": "part3",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d55_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 55
           }
         },
         {
-          "id": "d55_t5",
-          "block": "Full LC #1",
-          "title": "Full Listening ETS 2027 — Test 08 (100 câu · 1.0x · 45 phút)",
-          "detail": "Nghe liền mạch 4 Part tốc độ thi thật 1.0x, giữ vững quy tắc bỏ câu lỡ trong 2 giây.",
-          "min": 45,
-          "action": {
-            "type": "lc",
-            "test": 8,
-            "part": "all",
-            "mode": "test",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d55_t6",
-          "block": "Full RC #1",
-          "title": "Full Reading ETS 2027 — Test 08 (100 câu · Bấm giờ chuẩn 75 phút)",
-          "detail": "Áp dụng bản đồ 75 phút (P5: 13p · P6: 9p · P7: 53p) và tô kín trước khi hết giờ.",
-          "min": 75,
-          "action": {
-            "type": "deck",
-            "id": "ets2027_t08",
-            "parts": null,
-            "exam": true
-          }
-        },
-        {
           "id": "d55_t7",
-          "block": "Tổng kết",
-          "title": "Ghi nhận bảng điểm Full Test #1 theo từng Part",
-          "detail": "Mở Biểu đồ Phân tích Sổ lỗi xem tỷ lệ đúng P1–P7 (để ngày mai chữa sâu).",
-          "min": 10,
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "type": "listening",
+            "test": 8,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Chiến thuật Full Test #1 (ETS 2027 Test 08): Làm chủ 45 phút Listening 100 câu",
+        "summary": "Vận hành trọn vẹn toàn bộ chiến thuật Listening trong bài kiểm tra năng lực Full Test #1 (100 câu · 45 phút · 1.0x) để đo chuẩn mốc 550+.",
+        "points": [
+          "Trước giờ bấm máy: kiểm tra tai nghe/âm lượng vừa đủ rõ, chuẩn bị tâm thế 'không dừng, không tiếc nuối, bám sát nhịp băng'.",
+          "Kỷ luật tô đáp án: Part 1–2 tô ngay sau khi nghe xong 3–4 lựa chọn; Part 3–4 tô ngay trong lúc băng đang đọc câu hỏi để lấy trọn cửa sổ 8–20 giây đọc trước nhóm mới.",
+          "Mục tiêu điểm Listening Full Test #1: đạt tối thiểu 58–65/100 câu đúng (tương đương ~290–330 điểm LC) để tạo đà vững chắc cho tổng điểm 550+."
+        ],
+        "soundTrap": "Bẫy mất bình tĩnh ở giữa đề: nếu gặp 1–2 đoạn Part 3 khó bất ngờ (giọng Úc/Anh nhanh), hãy nhớ toàn đề có tới 100 câu — cắt lỗ ngay để giữ phong độ cho 60 câu còn lại.",
+        "practiceGuide": "Bước 1: Mở chế độ Full Listening ETS 2027 Test 08 (100 câu · 1.0x · 45 phút liền mạch). Bước 2: Làm nghiêm túc 1 mạch không tua lại, không xem script. Bước 3: Ghi lại bảng điểm chi tiết từng Part (P1/6, P2/25, P3/39, P4/30). Bước 4: Nghỉ 10 phút trước khi làm Full Reading Test 08."
+      }
     },
     {
       "day": 56,
@@ -9871,7 +13883,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Chỉ học lại các câu đã làm đúng"
           },
           "ans": "B",
-          "expl": "Áp dụng quy tắc 80/20: vá các câu dễ & trung bình bị sai oan giúp tăng 30–50 điểm nhanh và chắc chắn nhất."
+          "expl": "Áp dụng quy tắc 80/20: vá các câu dễ & trung bình bị sai oan giúp tăng 30–50 điểm nhanh và chắc chắn nhất.",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'rectify' trong câu 'We must rectify the billing mistake immediately' đồng nghĩa với từ nào?",
@@ -9882,7 +13895,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "simulate / copy"
           },
           "ans": "A",
-          "expl": "'rectify' = correct / fix / remedy (sửa chữa, khắc phục sai sót)."
+          "expl": "'rectify' = correct / fix / remedy (sửa chữa, khắc phục sai sót).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'oversight' trong câu 'Due to an oversight, the attachment was not included' có nghĩa là gì?",
@@ -9893,7 +13907,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bản báo giá chi tiết"
           },
           "ans": "B",
-          "expl": "'oversight' trong ngữ cảnh công sở TOEIC rất hay mang nghĩa 'sự sơ suất, lỗi bất cẩn' (careless mistake / omission)."
+          "expl": "'oversight' trong ngữ cảnh công sở TOEIC rất hay mang nghĩa 'sự sơ suất, lỗi bất cẩn' (careless mistake / omission).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'pinpoint' đồng nghĩa với cụm nào sau đây?",
@@ -9904,7 +13919,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "fluctuate wildly"
           },
           "ans": "A",
-          "expl": "'pinpoint' = locate precisely / identify accurately (xác định chính xác)."
+          "expl": "'pinpoint' = locate precisely / identify accurately (xác định chính xác).",
+          "skill": "grammar"
         },
         {
           "q": "Tính từ 'recurring' trong cụm 'a recurring technical problem' có nghĩa là gì?",
@@ -9915,48 +13931,116 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Không đáng kể"
           },
           "ans": "B",
-          "expl": "'recurring' = repeated / happening again (lặp đi lặp lại)."
+          "expl": "'recurring' = repeated / happening again (lặp đi lặp lại).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Khi chữa một câu sai trong bài thi Listening Full Test #1, bước ĐẦU TIÊN bạn nên làm là gì?",
+          "opts": {
+            "A": "Đọc ngay bản dịch tiếng Việt để hiểu nghĩa.",
+            "B": "Nghe lại đúng đoạn băng đó ở tốc độ 1.0x mà CHƯA nhìn script để xem mình có tự bắt được lỗi không.",
+            "C": "Ghi chép lại toàn bộ bài nghe ra vở.",
+            "D": "Bỏ qua và làm luôn Test 09."
+          },
+          "ans": "B",
+          "expl": "Nghe lại không script giúp bạn phân biệt rõ mình sai vì không biết từ/nối âm hay chỉ vì lúc thi bị trễ nhịp đọc trước.",
+          "skill": "listening"
+        },
+        {
+          "q": "Áp dụng quy tắc 80/20 khi chữa lỗi Listening Test 08, nhóm câu sai nào mang lại mức tăng điểm nhanh nhất cho Test 09?",
+          "opts": {
+            "A": "Những câu hoàn toàn không hiểu gì vì quá nhiều từ chuyên ngành hiếm.",
+            "B": "Những câu bạn nghe hiểu ý nhưng dính bẫy lặp từ, bẫy đổi ý hoặc nhầm nhân vật.",
+            "C": "Những câu đoán bừa may mắn đúng.",
+            "D": "Chỉ chữa 6 câu Part 1."
+          },
+          "ans": "B",
+          "expl": "Những câu sai do bẫy kỹ thuật hoặc paraphrase rất dễ khắc phục ngay lập tức và giúp tăng 5–10 câu đúng ngay ở bài test kế tiếp.",
+          "skill": "listening"
+        },
+        {
+          "q": "Vì sao việc chỉ đọc script mà không nghe lại âm thanh khi chữa bài Listening lại kém hiệu quả?",
+          "opts": {
+            "A": "Vì script thường bị in sai.",
+            "B": "Vì mắt hiểu từ nhưng tai chưa được nạp lại cách phát âm, trọng âm và nối âm thực tế của từ đó.",
+            "C": "Vì đọc script mất nhiều thời gian hơn nghe.",
+            "D": "Vì ETS không dùng lại từ vựng cũ."
+          },
+          "ans": "B",
+          "expl": "Listening là kỹ năng của tai; bạn cần nghe lại và nhại theo (Shadowing) để não bộ liên kết mặt chữ với âm thanh thật ở tốc độ 1.0x.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d56_t1",
-          "block": "Từ vựng",
-          "title": "Tổng ôn Từ vựng ETS 2027 Đợt 2 — Ngày 56",
-          "detail": "Làm Quiz nhanh các từ hay quên / gắn sao trong bộ ETS 2027.",
-          "min": 30,
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 56",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 56
           }
         },
         {
           "id": "d56_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ chữa lỗi Ngày 56",
-          "detail": "Thuộc lòng: rectify, recurring, oversight, pinpoint, reinforce.",
-          "min": 20,
-          "action": {
-            "type": "scroll_syn",
-            "day": 56
-          }
-        },
-        {
-          "id": "d56_t3",
-          "block": "Kiến thức mới",
-          "title": "Học lý thuyết: Quy trình Chữa đề 3 cột & Quy tắc 80/20",
-          "detail": "Phân loại lỗi sai Full Test #1 để vá đúng chỗ.",
-          "min": 25,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Quy trình Chữa đề '1 Đề Chữa Sâu = 5 Đề Làm Ẩu'",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 56
           }
         },
         {
+          "id": "d56_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật chữa đề: Mổ xẻ lỗi sai Listening Test 08 — Vá lỗ hổng Part 4 & Paraphrase",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Chữa sâu Part 4 · Test 08 (Đục lỗ mức Khó · 1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 56
+          }
+        },
+        {
           "id": "d56_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra kỹ thuật phân tích lỗi",
-          "detail": "Hoàn thành 5 câu quiz củng cố từ vựng & tư duy chữa đề.",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 06 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t06",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d56_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Chữa sâu Part 4 · Test 08 (Đục lỗ mức Khó · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 8,
+            "part": "part4",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d56_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
           "min": 20,
           "action": {
             "type": "scroll_quiz",
@@ -9964,32 +14048,31 @@ window.TOEIC_ROADMAP_60 = {
           }
         },
         {
-          "id": "d56_t5",
-          "block": "Chữa LC #1",
-          "title": "Chữa sâu Nghe đục lỗ Part 4 Test 08 (Mức Khó · 1.0x)",
-          "detail": "Nghe lại thật kỹ các đoạn Part 4 Test 08 bị mất điểm hôm qua ở chế độ đục lỗ.",
-          "min": 45,
+          "id": "d56_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 8,
-            "part": 4,
-            "mode": "cloze",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d56_t6",
-          "block": "Chữa RC #1",
-          "title": "Làm lại toàn bộ câu sai Reading Test 08 trong Sổ lỗi",
-          "detail": "Dùng chế độ Luyện lại Sổ lỗi để xử lý dứt điểm các câu sai Test 08.",
-          "min": 40,
-          "action": {
-            "type": "mistake",
-            "tab": "retry"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật chữa đề: Mổ xẻ lỗi sai Listening Test 08 — Vá lỗ hổng Part 4 & Paraphrase",
+        "summary": "Biến mọi câu sai trong Full Test #1 (Test 08) thành điểm số thật bằng quy trình chữa đề 3 cột: Sai từ vựng/nối âm – Sai bẫy – Sai tốc độ.",
+        "points": [
+          "Quy trình chữa 1 câu sai Listening: (1) Nghe lại KHÔNG nhìn script ở 1.0x xem có tự sửa được không → (2) Mở script đối chiếu từ khóa bị lỡ → (3) Ghi cặp Paraphrase hoặc cụm nối âm vào Sổ lỗi.",
+          "Quy tắc 80/20 khi chữa đề: ưu tiên chữa kỹ những câu bạn 'nghe hiểu 70% nhưng vẫn chọn sai' (lỗi bẫy/paraphrase) trước, vì đây là nhóm câu dễ chuyển hóa thành điểm nhất.",
+          "Tập trung vá riêng Part 4 Test 08 bằng chế độ Đục lỗ mức Khó để tai quen cấu trúc bài nói đơn dài."
+        ],
+        "soundTrap": "Bẫy chữa đề qua loa bằng cách chỉ đọc bản dịch tiếng Việt: đọc dịch mà không nghe lại âm thanh gốc sẽ khiến tai bạn vẫn không nhận ra từ đó ở đề tiếp theo.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 08 tốc độ 1.0x, chế độ Đục lỗ (mức Khó) để chữa sâu các đoạn sai hôm qua. Bước 2: Phân loại toàn bộ câu sai LC Test 08 vào 3 cột (Từ vựng / Bẫy / Tốc độ). Bước 3: Shadowing A-B 3 đoạn bị sai nhiều nhất. Bước 4: Tổng kết 5 cặp paraphrase mới học từ Test 08."
+      }
     },
     {
       "day": 57,
@@ -10051,7 +14134,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Đáp án chỉ tên người cho câu hỏi Who"
           },
           "ans": "B",
-          "expl": "ETS rất hay cài bẫy lặp từ hoặc từ phát âm gần giống (similar-sounding distractors) trong Part 2."
+          "expl": "ETS rất hay cài bẫy lặp từ hoặc từ phát âm gần giống (similar-sounding distractors) trong Part 2.",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'refine' trong câu 'We need to refine our time management before test day' có nghĩa là gì?",
@@ -10062,7 +14146,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bắt đầu lại từ con số 0"
           },
           "ans": "B",
-          "expl": "'refine' = fine-tune / polish / improve (tinh chỉnh cho tốt hơn)."
+          "expl": "'refine' = fine-tune / polish / improve (tinh chỉnh cho tốt hơn).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'surpass' trong câu 'Our team surpassed the quarterly sales target' đồng nghĩa với từ nào?",
@@ -10073,7 +14158,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "disrupt / interrupt"
           },
           "ans": "A",
-          "expl": "'surpass' = exceed / go beyond (vượt qua mục tiêu)."
+          "expl": "'surpass' = exceed / go beyond (vượt qua mục tiêu).",
+          "skill": "grammar"
         },
         {
           "q": "Trên phiếu trả lời thi thật, thói quen nào giúp tránh thảm họa 'tô lệch dòng'?",
@@ -10084,7 +14170,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Tô thật mờ rồi cuối giờ tô lại"
           },
           "ans": "B",
-          "expl": "Đối chiếu số câu trên phiếu trả lời sau mỗi 10 câu giúp phát hiện và chặn ngay lỗi tô lệch dòng."
+          "expl": "Đối chiếu số câu trên phiếu trả lời sau mỗi 10 câu giúp phát hiện và chặn ngay lỗi tô lệch dòng.",
+          "skill": "grammar"
         },
         {
           "q": "Từ 'distractor' trong thuật ngữ luyện thi TOEIC dùng để chỉ điều gì?",
@@ -10095,94 +14182,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Đoạn văn mở đầu"
           },
           "ans": "B",
-          "expl": "'distractor' = trap choice / misleading option (đáp án gây nhiễu)."
+          "expl": "'distractor' = trap choice / misleading option (đáp án gây nhiễu).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trước khi bấm máy làm Full Listening Test 09, tinh chỉnh nào sau đây giúp giảm ngay lỗi 'chọn nhầm nhân vật' trong Part 3?",
+          "opts": {
+            "A": "Đọc kỹ đáp án D trước tiên.",
+            "B": "Khi đọc trước câu hỏi, luôn chú ý ngay chữ 'man' hay 'woman' để bật ra-đa đúng giọng nói.",
+            "C": "Chỉ nghe giọng nam trong toàn bộ Part 3.",
+            "D": "Không đọc câu hỏi mà chỉ nghe hội thoại."
+          },
+          "ans": "B",
+          "expl": "Xác định rõ câu hỏi hỏi Man hay Woman giúp bạn tránh bẫy Speaker Swap cực kỳ phổ biến trong Part 3.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi so sánh kết quả Full Test #2 (Test 09) với Full Test #1 (Test 08), dấu hiệu nào cho thấy bạn đang tiến bộ bền vững hướng tới 550+?",
+          "opts": {
+            "A": "Điểm Part 3–4 tăng hoặc giữ ổn định, số lỗi sai do trễ nhịp đọc trước giảm rõ rệt.",
+            "B": "Bạn làm xong Part 1 sớm hơn 2 phút.",
+            "C": "Bạn đoán đúng nhiều câu hơn dù không nghe được gì.",
+            "D": "Bạn không cần chữa bài nữa."
+          },
+          "ans": "A",
+          "expl": "Sự ổn định ở Part 3–4 và giảm lỗi trễ nhịp chứng tỏ kỹ năng nghe và chiến thuật quản lý thời gian của bạn đã thực sự vững.",
+          "skill": "listening"
+        },
+        {
+          "q": "Ở 3 đoạn cuối Part 4 (Q92–100 có biểu đồ/hình ảnh), bạn nên dành 5 giây đọc trước để làm gì?",
+          "opts": {
+            "A": "Đọc kỹ từng chữ trong đoạn hướng dẫn.",
+            "B": "Nhìn tiêu đề hình, xác định cột đáp án (Cột B) và chuẩn bị nghe dữ liệu đối chiếu (Cột A).",
+            "C": "Đoán trước đáp án dựa vào hình mà không cần nghe.",
+            "D": "Kiểm tra lại câu 71–91."
+          },
+          "ans": "B",
+          "expl": "Quy tắc 'Nghe cột A – Chọn cột B' giúp bạn xử lý gọn gàng 3 câu Graphic cuối Part 4 ngay cả khi tai đã hơi mỏi.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d57_t1",
-          "block": "Từ vựng",
-          "title": "Tổng ôn Từ vựng ETS 2027 Đợt 3 — Ngày 57",
-          "detail": "Lướt nhanh Flashcard các từ đang học / gắn sao (15 phút khởi động).",
-          "min": 15,
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 57",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 57
           }
         },
         {
           "id": "d57_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ tinh chỉnh Ngày 57",
-          "detail": "Nhẩm nhanh: refine, surpass, distractor, steady, align.",
-          "min": 10,
-          "action": {
-            "type": "scroll_syn",
-            "day": 57
-          }
-        },
-        {
-          "id": "d57_t3",
-          "block": "Kiến thức mới",
-          "title": "Đọc 3 tinh chỉnh tăng điểm cho Full Test #2",
-          "detail": "Ghi nhớ 3 tinh chỉnh ở Part 2, Part 3–4 và mốc phút 22–50 của Reading.",
-          "min": 10,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: 3 tinh chỉnh nhỏ giúp Full Test #2 tăng ngay 30–50 điểm",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 57
           }
         },
         {
+          "id": "d57_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Chiến thuật Full Test #2 (ETS 2027 Test 09): Rèn sức bền & Nâng điểm ổn định 550+",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Full Test #2 · Listening ETS 2027 Test 09 (100 câu · 1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 57
+          }
+        },
+        {
           "id": "d57_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu quiz khởi động trước Full Test #2",
-          "detail": "Hoàn thành 5 câu kiểm tra chiến thuật tinh chỉnh.",
-          "min": 15,
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 07 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t07",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d57_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Full Test #2 · Listening ETS 2027 Test 09 (100 câu · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 9,
+            "part": "part3",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d57_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 57
           }
         },
         {
-          "id": "d57_t5",
-          "block": "Full LC #2",
-          "title": "Full Listening ETS 2027 — Test 09 (100 câu · 1.0x · 45 phút)",
-          "detail": "Áp dụng tinh chỉnh né bẫy Part 2 và giữ nhịp đọc trước câu hỏi Part 3–4.",
-          "min": 45,
-          "action": {
-            "type": "lc",
-            "test": 9,
-            "part": "all",
-            "mode": "test",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d57_t6",
-          "block": "Full RC #2",
-          "title": "Full Reading ETS 2027 — Test 09 (100 câu · Bấm giờ chuẩn 75 phút)",
-          "detail": "Giữ nhịp tốc độ ổn định, so sánh trực tiếp tiến bộ so với Test 08.",
-          "min": 75,
-          "action": {
-            "type": "deck",
-            "id": "ets2027_t09",
-            "parts": null,
-            "exam": true
-          }
-        },
-        {
           "id": "d57_t7",
-          "block": "Tổng kết",
-          "title": "So sánh điểm Full Test #2 vs Full Test #1",
-          "detail": "Mở Biểu đồ Phân tích xem Part nào đã tăng điểm và Part nào cần vá nốt ngày mai.",
-          "min": 10,
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "type": "listening",
+            "test": 9,
+            "part": "part3",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Chiến thuật Full Test #2 (ETS 2027 Test 09): Rèn sức bền & Nâng điểm ổn định 550+",
+        "summary": "Kiểm chứng hiệu quả vá lỗi sau Test 08 bằng Full Test #2 (ETS 2027 Test 09 · 100 câu · 1.0x), tập trung nâng độ ổn định ở Part 3–4.",
+        "points": [
+          "3 tinh chỉnh tăng điểm cho Full Test #2: (1) Không để mất điểm oan ở Part 1–2 (mục tiêu ≥ 25/31 câu), (2) Gạch/chỉ rõ giới tính Man/Woman ở Part 3, (3) Dùng quy tắc 3 giây cắt lỗ triệt để ở Part 4.",
+          "So sánh trực tiếp từng Part của Test 09 với Test 08 để thấy rõ sự tiến bộ sau khi chữa lỗi 3 cột.",
+          "Giữ nhịp thở đều và tập trung cao độ ở 3 đoạn Graphic cuối Part 3 (Q62–70) và 3 đoạn Graphic cuối Part 4 (Q92–100)."
+        ],
+        "soundTrap": "Bẫy chủ quan sau khi làm tốt Test 08: mỗi đề ETS có thể thay đổi tỉ lệ giọng Anh/Úc/Canada ở Part 2–4 — luôn giữ sự cảnh giác tối đa ngay từ câu số 1.",
+        "practiceGuide": "Bước 1: Mở chế độ Full Listening ETS 2027 Test 09 (100 câu · 1.0x · 45 phút). Bước 2: Áp dụng đúng 3 tinh chỉnh đã đề ra trước giờ thi. Bước 3: Chấm điểm và lập bảng so sánh Test 09 vs Test 08 theo từng Part. Bước 4: Nghỉ ngắn 10 phút rồi làm tiếp Full Reading Test 09."
+      }
     },
     {
       "day": 58,
@@ -10244,7 +14385,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "A projector is mounted on the ceiling."
           },
           "ans": "B",
-          "expl": "'are being arranged' (hiện tại tiếp diễn bị động) đòi hỏi phải có NGƯỜI đang thực hiện hành động trong tranh. Tranh không có người → loại ngay B!"
+          "expl": "'are being arranged' (hiện tại tiếp diễn bị động) đòi hỏi phải có NGƯỜI đang thực hiện hành động trong tranh. Tranh không có người → loại ngay B!",
+          "skill": "grammar"
         },
         {
           "q": "Chọn cụm danh từ ghép chuẩn TOEIC: 'All factory visitors must follow strict _______.'",
@@ -10255,7 +14397,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "safest regulating"
           },
           "ans": "B",
-          "expl": "'safety regulations' (quy định an toàn) là danh từ ghép (compound noun) kinh điển của TOEIC."
+          "expl": "'safety regulations' (quy định an toàn) là danh từ ghép (compound noun) kinh điển của TOEIC.",
+          "skill": "grammar"
         },
         {
           "q": "Cụm 'word for word' đồng nghĩa với trạng từ/tính từ nào?",
@@ -10266,7 +14409,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "recurring"
           },
           "ans": "A",
-          "expl": "'verbatim' = word for word (nguyên văn từng chữ)."
+          "expl": "'verbatim' = word for word (nguyên văn từng chữ).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'pitfall' trong câu 'Watch out for similar-sounding pitfalls in Part 2' có nghĩa gần nhất là gì?",
@@ -10277,7 +14421,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "venue / location"
           },
           "ans": "A",
-          "expl": "'pitfall' = trap / hazard (cạm bẫy dễ mắc phải)."
+          "expl": "'pitfall' = trap / hazard (cạm bẫy dễ mắc phải).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'contradict' trong câu 'Choice D contradicts the date stated in paragraph 1' có nghĩa là gì?",
@@ -10288,48 +14433,116 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bổ sung chi tiết"
           },
           "ans": "B",
-          "expl": "'contradict' = disagree with / oppose (mâu thuẫn, nói ngược lại)."
+          "expl": "'contradict' = disagree with / oppose (mâu thuẫn, nói ngược lại).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong Checklist 8 bẫy kinh điển Listening ETS, câu nào sau đây thuộc 'Bẫy dịch đen' (Literal Meaning Trap)?",
+          "opts": {
+            "A": "Băng nói 'copy', đáp án ghi 'coffee'.",
+            "B": "Băng nói 'I'll have to pass on the dinner tonight', đáp án bẫy ghi 'He will walk past the restaurant'.",
+            "C": "Băng nói 'Gate 12', rồi sửa thành 'Gate 19'.",
+            "D": "Tranh không có người nhưng đáp án dùng 'is being cleaned'."
+          },
+          "ans": "B",
+          "expl": "'pass on something' nghĩa là từ chối/bỏ qua, nhưng đáp án bẫy lại dịch đen thành 'walk past' (đi ngang qua).",
+          "skill": "listening"
+        },
+        {
+          "q": "Nếu cả Test 08 và Test 09 bạn đều sai nhiều ở câu hỏi cuối cùng của mỗi đoạn Part 3 ('What will the woman probably do next?'), bạn cần điều chỉnh thói quen nào?",
+          "opts": {
+            "A": "Nghe kỹ hơn câu mở đầu của đoạn hội thoại.",
+            "B": "Giữ tập trung đến tận lượt lời cuối cùng của đúng nhân vật được hỏi thay vì vội chuyển mắt quá sớm.",
+            "C": "Chỉ đọc đáp án A và B.",
+            "D": "Bỏ qua câu hỏi số 3 của mọi đoạn."
+          },
+          "ans": "B",
+          "expl": "Câu hỏi hành động tiếp theo luôn nằm ở 1–2 lượt lời cuối cùng; mất tập trung hoặc chuyển mắt quá sớm sẽ làm lỡ đáp án.",
+          "skill": "listening"
+        },
+        {
+          "q": "Trong Part 2, câu hỏi 'Do you want to review the contract now or after lunch?' thuộc dạng câu hỏi lựa chọn (Choice Question). Đáp án nào KHÔNG bao giờ đúng?",
+          "opts": {
+            "A": "After lunch would be better.",
+            "B": "Either time works for me.",
+            "C": "Yes, I reviewed it yesterday.",
+            "D": "Actually, let's do it tomorrow morning."
+          },
+          "ans": "C",
+          "expl": "Câu hỏi lựa chọn (A or B) KHÔNG trả lời bằng Yes/No. Các đáp án chọn 1 vế (A), chọn cả hai (B), hoặc đưa ra phương án thứ 3 (D) đều có thể đúng.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d58_t1",
-          "block": "Từ vựng",
-          "title": "Tổng ôn Từ vựng ETS 2027 Đợt 4 — Ngày 58",
-          "detail": "Củng cố toàn bộ từ gắn sao & từ dễ nhầm nghĩa trong ETS 2027.",
-          "min": 30,
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 58",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 58
           }
         },
         {
           "id": "d58_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ né bẫy Ngày 58",
-          "detail": "Thuộc lòng: pitfall, verbatim, contradict, thorough, prevail.",
-          "min": 20,
-          "action": {
-            "type": "scroll_syn",
-            "day": 58
-          }
-        },
-        {
-          "id": "d58_t3",
-          "block": "Kiến thức mới",
-          "title": "Tổng ôn Checklist 8 Bẫy Kinh Điển ETS (LC + RC)",
-          "detail": "Đọc kỹ 8 bẫy và kiểm tra xem mình từng dính bẫy nào ở Test 08–09.",
-          "min": 25,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Checklist 8 Bẫy Kinh Điển ETS (Cấm Dính Trong Phòng Thi!)",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 58
           }
         },
         {
+          "id": "d58_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Kỹ thuật chữa đề: Chữa sâu Test 09 & Quét sạch 8 bẫy kinh điển Listening ETS",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Chữa sâu Part 3–4 · Test 09 (Chép câu · 1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 58
+          }
+        },
+        {
           "id": "d58_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu kiểm tra né bẫy kinh điển",
-          "detail": "Chốt vững phản xạ nhận diện bẫy trong 5 giây.",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 08 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t08",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d58_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Chữa sâu Part 3–4 · Test 09 (Chép câu · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 9,
+            "part": "part4",
+            "mode": "dictation",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d58_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
           "min": 20,
           "action": {
             "type": "scroll_quiz",
@@ -10337,32 +14550,31 @@ window.TOEIC_ROADMAP_60 = {
           }
         },
         {
-          "id": "d58_t5",
-          "block": "Chữa LC #2",
-          "title": "Chữa sâu Nghe chép câu Part 3–4 Test 09 (1.0x)",
-          "detail": "Nghe chép lại các đoạn khó nhất của Part 4 Test 09 để tai thật sắc bén cho ngày mai.",
-          "min": 45,
+          "id": "d58_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 9,
-            "part": 4,
-            "mode": "sentence",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d58_t6",
-          "block": "Chữa RC #2",
-          "title": "Quét sạch câu sai Test 09 trong Sổ lỗi",
-          "detail": "Luyện lại toàn bộ câu sai Reading Test 09 đến khi đúng 100%.",
-          "min": 40,
-          "action": {
-            "type": "mistake",
-            "tab": "retry"
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Kỹ thuật chữa đề: Chữa sâu Test 09 & Quét sạch 8 bẫy kinh điển Listening ETS",
+        "summary": "Chữa triệt để các câu sai Listening Test 09 bằng kỹ thuật Chép câu (Dictation) và khóa chặt Checklist 8 bẫy kinh điển của ETS trước ngày Tổng duyệt.",
+        "points": [
+          "Checklist 4 bẫy Part 1–2: (1) Bẫy 'is being V3' khi tranh không có người, (2) Bẫy Yes/No cho câu hỏi Wh-, (3) Bẫy đồng âm / lặp từ (coffee vs copy), (4) Bẫy câu trả lời gián tiếp ('I'm not sure, ask Tom').",
+          "Checklist 4 bẫy Part 3–4: (5) Bẫy lặp từ nguyên văn nhưng sai ngữ cảnh, (6) Bẫy đổi ý sau 'but / actually / instead', (7) Bẫy đổi vai nhân vật (Man vs Woman), (8) Bẫy dịch đen câu ngụ ý trong ngoặc kép.",
+          "Chép câu (Dictation) đúng những đoạn bị mất điểm ở Test 09 giúp tai gỡ nút thắt nối âm cuối cùng."
+        ],
+        "soundTrap": "Bẫy lặp lại đúng lỗi cũ giữa Test 08 và Test 09: hãy đối chiếu Sổ lỗi 2 đề — nếu cùng sai 1 dạng (ví dụ câu Ngụ ý hoặc Graphic), hãy dành 15 phút ôn riêng dạng đó hôm nay.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, chọn Part 4 Test 09 tốc độ 1.0x, chế độ Chép câu (Dictation) cho các đoạn bị sai hôm qua. Bước 2: Đối chiếu từng câu sai với Checklist 8 bẫy kinh điển. Bước 3: Shadowing A-B 3 câu chứa từ khóa chuyển hướng ('actually', 'instead'). Bước 4: Đọc lướt lại toàn bộ Sổ lỗi Listening trước ngày Tổng duyệt."
+      }
     },
     {
       "day": 59,
@@ -10424,7 +14636,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bỏ trống toàn bộ đoạn đó"
           },
           "ans": "B",
-          "expl": "Đề TOEIC luôn có ~15% câu phân loại điểm cao 850+. Không sa lầy vào câu cực khó giúp bạn bảo toàn thời gian và tâm lý để gom trọn 550–650+."
+          "expl": "Đề TOEIC luôn có ~15% câu phân loại điểm cao 850+. Không sa lầy vào câu cực khó giúp bạn bảo toàn thời gian và tâm lý để gom trọn 550–650+.",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'proficiency' trong 'TOEIC measures English proficiency in the workplace' có nghĩa là gì?",
@@ -10435,7 +14648,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Phí đăng ký thi"
           },
           "ans": "A",
-          "expl": "'proficiency' = competence / mastery / skill level (trình độ thành thạo)."
+          "expl": "'proficiency' = competence / mastery / skill level (trình độ thành thạo).",
+          "skill": "grammar"
         },
         {
           "q": "Cụm 'dress rehearsal' / 'rehearsal' có nghĩa đồng nghĩa nào sau đây?",
@@ -10446,7 +14660,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "partial refund"
           },
           "ans": "A",
-          "expl": "'rehearsal' = practice run / trial run (buổi tổng duyệt, chạy thử)."
+          "expl": "'rehearsal' = practice run / trial run (buổi tổng duyệt, chạy thử).",
+          "skill": "grammar"
         },
         {
           "q": "Tính từ 'poised' trong câu 'She is poised to exceed her goal of 550 points' gần nghĩa nhất với từ nào?",
@@ -10457,7 +14672,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "confused / unsure"
           },
           "ans": "B",
-          "expl": "'be poised to + V' = be ready / prepared / confident to (sẵn sàng, vững vàng để làm gì)."
+          "expl": "'be poised to + V' = be ready / prepared / confident to (sẵn sàng, vững vàng để làm gì).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'accomplishment' đồng nghĩa với từ nào?",
@@ -10468,94 +14684,148 @@ window.TOEIC_ROADMAP_60 = {
             "D": "congestion"
           },
           "ans": "A",
-          "expl": "'accomplishment' = achievement / success (thành tựu, thành quả)."
+          "expl": "'accomplishment' = achievement / success (thành tựu, thành quả).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Trong bài Tổng duyệt Full Listening Test 10, điều gì quan trọng nhất để duy trì phong độ đều từ câu 1 đến câu 100?",
+          "opts": {
+            "A": "Cố gắng đạt 100% đúng ở mọi câu khó.",
+            "B": "Giữ nhịp thở ổn định, tuân thủ cửa sổ đọc trước 8 giây và cắt lỗ ngay khi lỡ câu.",
+            "C": "Ghi chép thật nhiều từ mới ra giấy nháp trong lúc nghe.",
+            "D": "Nghe xong cả 3 câu hỏi rồi mới bắt đầu nhìn đáp án."
+          },
+          "ans": "B",
+          "expl": "Kỷ luật nhịp độ (đọc trước + cắt lỗ) giúp bạn giữ phong độ ổn định suốt 45 phút mà không bị sập tâm lý.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi băng đang đọc 3 câu hỏi của nhóm Q68–70 (nhóm cuối cùng của Part 3), bạn nên làm gì tiếp theo?",
+          "opts": {
+            "A": "Ngồi nghỉ 1 phút chờ Part 4.",
+            "B": "Tô xong Q68–70 và chuẩn bị tinh thần tận dụng 30 giây Directions đầu Part 4 để đọc trước Q71–73.",
+            "C": "Xem lại Part 1 xem có sai không.",
+            "D": "Đọc trước Part 5."
+          },
+          "ans": "B",
+          "expl": "Chuyển nhịp mượt mà từ cuối Part 3 sang 30 giây Directions đầu Part 4 giúp bạn ăn chắc 3 câu mở màn Q71–73.",
+          "skill": "listening"
+        },
+        {
+          "q": "Sau khi hoàn thành bài Tổng duyệt Test 10, nếu tổng điểm đã vượt mốc 550+, bạn nên làm gì vào Ngày 60 (ngày cuối)?",
+          "opts": {
+            "A": "Làm thêm 3 đề Full Test nữa để ép điểm lên 800.",
+            "B": "Ôn nhẹ, làm nóng tai Part 1–2 và giữ tinh thần thoải mái, ngủ đủ giấc trước ngày thi thật.",
+            "C": "Học thuộc thêm 300 từ vựng hoàn toàn mới.",
+            "D": "Thức trắng đêm ôn lại toàn bộ ngữ pháp."
+          },
+          "ans": "B",
+          "expl": "Ngày cuối cùng là ngày giữ phong độ và phục hồi năng lượng não bộ; nhồi nhét quá sức chỉ làm giảm phản xạ nghe trong phòng thi.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d59_t1",
-          "block": "Từ vựng",
-          "title": "Tổng ôn Từ vựng ETS 2027 Đợt 5 — Ngày 59",
-          "detail": "Rà nhanh 15 phút các từ dễ nhầm nghĩa trước buổi tổng duyệt cuối.",
-          "min": 15,
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 59",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
+          "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 59
           }
         },
         {
           "id": "d59_t2",
-          "block": "Đồng nghĩa",
-          "title": "Học 5 cặp từ tổng duyệt Ngày 59",
-          "detail": "Nhẩm nhanh: proficiency, culminate, rehearsal, accomplishment, poised.",
-          "min": 10,
-          "action": {
-            "type": "scroll_syn",
-            "day": 59
-          }
-        },
-        {
-          "id": "d59_t3",
-          "block": "Kiến thức mới",
-          "title": "Đọc hướng dẫn Tổng duyệt cuối ETS 2027 Test 10",
-          "detail": "Chốt lại nhịp đồng hồ 45p LC + 75p RC và tâm lý vững vàng.",
-          "min": 10,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Tổng duyệt Test 10 — Đề sát format thi thật nhất",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
             "type": "scroll_lesson",
             "day": 59
           }
         },
         {
+          "id": "d59_t3",
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Tổng duyệt cuối Full Test #3 (ETS 2027 Test 10): Xác nhận vững vàng 550+",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Tổng duyệt cuối · Full Listening ETS 2027 Test 10 (100 câu · 1.0x)).",
+          "min": 25,
+          "action": {
+            "type": "scroll_lc_lesson",
+            "day": 59
+          }
+        },
+        {
           "id": "d59_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu quiz khởi động Tổng duyệt cuối",
-          "detail": "Làm 5 câu quiz ngắn lấy đà tự tin trước khi bấm giờ Test 10.",
-          "min": 15,
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 09 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t09",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d59_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Tổng duyệt cuối · Full Listening ETS 2027 Test 10 (100 câu · 1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 10,
+            "part": "part4",
+            "mode": "test",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d59_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
+          "min": 20,
           "action": {
             "type": "scroll_quiz",
             "day": 59
           }
         },
         {
-          "id": "d59_t5",
-          "block": "Full LC #3",
-          "title": "Full Listening ETS 2027 — Test 10 (100 câu · 1.0x · 45 phút)",
-          "detail": "Buổi tổng duyệt Listening cuối cùng — tự tin vượt mốc 65–75/100 câu!",
-          "min": 45,
-          "action": {
-            "type": "lc",
-            "test": 10,
-            "part": "all",
-            "mode": "test",
-            "diff": "hard",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d59_t6",
-          "block": "Full RC #3",
-          "title": "Full Reading ETS 2027 — Test 10 (100 câu · Bấm giờ chuẩn 75 phút)",
-          "detail": "Tổng duyệt Reading cuối cùng — khẳng định vững vàng mốc 550+!",
-          "min": 75,
-          "action": {
-            "type": "deck",
-            "id": "ets2027_t10",
-            "parts": null,
-            "exam": true
-          }
-        },
-        {
           "id": "d59_t7",
-          "block": "Tổng kết",
-          "title": "Chốt bảng điểm Tổng duyệt Test 10",
-          "detail": "Xem Biểu đồ Phân tích Sổ lỗi và ghi lại thành quả sau 59 ngày.",
-          "min": 10,
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "mistake",
-            "tab": "analytics"
+            "type": "listening",
+            "test": 10,
+            "part": "part4",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Tổng duyệt cuối Full Test #3 (ETS 2027 Test 10): Xác nhận vững vàng 550+",
+        "summary": "Thực hiện bài Tổng duyệt cuối cùng trên đề mới nhất ETS 2027 Test 10 (100 câu LC · 45 phút · 1.0x) với tâm thế phòng thi thật 100%.",
+        "points": [
+          "Mô phỏng chuẩn phòng thi: làm liền mạch 120 phút (45 phút Listening + 75 phút Reading), không điện thoại, không dừng giữa chừng.",
+          "Vận dụng tự động 5 phản xạ đã rèn suốt 58 ngày: (1) Khóa chặt Part 1–2, (2) Đọc trước trong 8 giây, (3) Bắt Paraphrase, (4) Chờ 'but/actually', (5) Cắt lỗ trong 3 giây.",
+          "Chốt bảng điểm Tổng duyệt Test 10 để xác nhận phong độ ổn định vượt mốc 550+."
+        ],
+        "soundTrap": "Bẫy tâm lý căng thẳng ở bài Tổng duyệt cuối: hãy coi Test 10 là buổi chạy thử để tự tin, giữ nhịp thở đều và tin vào phản xạ của đôi tai đã luyện suốt 2 tháng.",
+        "practiceGuide": "Bước 1: Mở Full Listening ETS 2027 Test 10 (100 câu · 1.0x · 45 phút). Bước 2: Hoàn thành 100% phiếu trả lời, không để trống bất kỳ câu nào. Bước 3: Chuyển thẳng sang Full Reading Test 10 (75 phút). Bước 4: Ghi nhận bảng điểm Tổng duyệt Test 10 và ăn mừng cột mốc 550+."
+      }
     },
     {
       "day": 60,
@@ -10617,7 +14887,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Bỏ bữa sáng hôm đi thi"
           },
           "ans": "B",
-          "expl": "Ôn nhẹ giữ cảm giác và ngủ đủ giấc giúp não bộ đạt trạng thái phản xạ và tập trung cao nhất trong 2 tiếng thi."
+          "expl": "Ôn nhẹ giữ cảm giác và ngủ đủ giấc giúp não bộ đạt trạng thái phản xạ và tập trung cao nhất trong 2 tiếng thi.",
+          "skill": "grammar"
         },
         {
           "q": "Tính từ 'punctual' trong câu 'Please be punctual for the 8:00 A.M. check-in' có nghĩa là gì?",
@@ -10628,7 +14899,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Vội vàng"
           },
           "ans": "B",
-          "expl": "'punctual' = on time / prompt (đúng giờ)."
+          "expl": "'punctual' = on time / prompt (đúng giờ).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'credentials' trong ngữ cảnh làm thủ tục thi hoặc xin việc có nghĩa là gì?",
@@ -10639,7 +14911,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Lịch trình bay"
           },
           "ans": "A",
-          "expl": "'credentials' = identification / qualifications (giấy tờ chứng minh nhân thân hoặc chứng chỉ năng lực)."
+          "expl": "'credentials' = identification / qualifications (giấy tờ chứng minh nhân thân hoặc chứng chỉ năng lực).",
+          "skill": "grammar"
         },
         {
           "q": "Động từ 'attained' trong câu 'She attained a score of 620 after two months of study' đồng nghĩa với từ nào?",
@@ -10650,7 +14923,8 @@ window.TOEIC_ROADMAP_60 = {
             "D": "omitted / skipped"
           },
           "ans": "A",
-          "expl": "'attain' = achieve / reach (đạt được mục tiêu/điểm số)."
+          "expl": "'attain' = achieve / reach (đạt được mục tiêu/điểm số).",
+          "skill": "grammar"
         },
         {
           "q": "Danh từ 'resilience' trong câu 'Your resilience over the past 60 days has built a rock-solid foundation' có nghĩa là gì?",
@@ -10661,47 +14935,116 @@ window.TOEIC_ROADMAP_60 = {
             "D": "Sự phân tâm"
           },
           "ans": "A",
-          "expl": "'resilience' = perseverance / grit (sự bền bỉ, kiên cường)."
+          "expl": "'resilience' = perseverance / grit (sự bền bỉ, kiên cường).",
+          "skill": "grammar"
+        },
+        {
+          "q": "Sáng ngày thi TOEIC thật, hoạt động nào sau đây tốt nhất để 'làm nóng tai' trước khi vào phòng thi?",
+          "opts": {
+            "A": "Làm gấp 1 bài Full Listening 45 phút.",
+            "B": "Nghe nhẹ 10 phút Part 1–2 quen thuộc ở tốc độ 1.0x để tai bắt nhịp tiếng Anh tự nhiên.",
+            "C": "Nghe bài giảng đại học tốc độ 1.5x.",
+            "D": "Học thuộc lòng 50 từ vựng mới chưa từng gặp."
+          },
+          "ans": "B",
+          "expl": "Nghe nhẹ 10 phút Part 1–2 ở tốc độ 1.0x giúp tai kích hoạt phản xạ tiếng Anh mà không gây mệt mỏi hay áp lực.",
+          "skill": "listening"
+        },
+        {
+          "q": "Khi vào phòng thi thật và giám thị bật đoạn âm thanh kiểm tra loa/tai nghe, bạn nên làm gì nếu thấy âm thanh hơi nhỏ hoặc rè?",
+          "opts": {
+            "A": "Im lặng chịu đựng vì ngại làm phiền.",
+            "B": "Giơ tay báo ngay cho giám thị trước khi bài thi chính thức bắt đầu.",
+            "C": "Chờ làm xong Part 1 rồi mới báo.",
+            "D": "Tự ý đổi chỗ ngồi mà không xin phép."
+          },
+          "ans": "B",
+          "expl": "Đoạn kiểm tra âm thanh được thiết kế để đảm bảo mọi thí sinh đều nghe rõ; báo ngay cho giám thị sẽ giúp bạn được hỗ trợ kịp thời.",
+          "skill": "listening"
+        },
+        {
+          "q": "Nhìn lại hành trình 60 ngày Listening (200 → 550+), yếu tố nào quyết định việc bạn giữ vững điểm số trong phòng thi thật?",
+          "opts": {
+            "A": "May mắn đoán trúng đáp án.",
+            "B": "Sự kết hợp giữa nền tảng từ vựng/paraphrase, kỷ luật đọc trước 8 giây và tâm lý bình tĩnh cắt lỗ khi gặp câu khó.",
+            "C": "Cố dịch từng từ sang tiếng Việt thật nhanh.",
+            "D": "Chỉ tập trung làm Part 4 và bỏ qua Part 1–2."
+          },
+          "ans": "B",
+          "expl": "Nền tảng vững chắc + chiến thuật đọc trước + tâm lý bình tĩnh chính là công thức giúp bạn chinh phục 550+ một cách bền vững.",
+          "skill": "listening"
         }
       ],
       "tasks": [
         {
           "id": "d60_t1",
-          "block": "Từ vựng",
-          "title": "Tổng ôn Từ vựng ETS 2027 Đợt cuối — Ngày 60",
-          "detail": "Lướt nhẹ 25 phút các từ gắn sao để giữ cảm giác từ vựng thật mượt mà.",
+          "block": "Ca 1 · Từ vựng",
+          "title": "Học 15 từ vựng ETS 2027 — Ngày 60",
+          "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
           "min": 25,
           "action": {
-            "type": "ets2027_vocab",
+            "type": "ets2027",
             "day": 60
           }
         },
         {
           "id": "d60_t2",
-          "block": "Đồng nghĩa",
-          "title": "Ôn 5 cặp từ về đích Ngày 60 (đủ 300 cặp!)",
-          "detail": "Chốt sổ 5 cặp cuối: credentials, punctual, attained, resilience, triumph.",
-          "min": 20,
+          "block": "Ca 2 · Ngữ pháp",
+          "title": "Lý thuyết: Kiến thức mới: Checklist Ngày Thi Thật & Bí quyết Giữ Phong Độ Đỉnh Cao",
+          "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
+          "min": 30,
           "action": {
-            "type": "scroll_syn",
+            "type": "scroll_lesson",
             "day": 60
           }
         },
         {
           "id": "d60_t3",
-          "block": "Kiến thức mới",
-          "title": "Đọc Checklist Ngày Thi Thật & Rà trọn bộ Công thức",
-          "detail": "Đọc bài hướng dẫn phòng thi + lướt nhẹ bảng Công thức Part 5–6 để yên tâm 100%.",
-          "min": 30,
+          "block": "Ca 3 · Luyện nghe",
+          "title": "Lý thuyết nghe: Về đích Ngày 60: Làm nóng tai nhẹ Part 1–2 & Tâm lý phòng thi Listening 550+",
+          "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Về đích · Làm nóng tai nhẹ Part 1–2 Test 10 (1.0x)).",
+          "min": 25,
           "action": {
-            "type": "cheat"
+            "type": "scroll_lc_lesson",
+            "day": 60
           }
         },
         {
           "id": "d60_t4",
-          "block": "Bài tập mới",
-          "title": "Làm 5 câu quiz chốt hành trình 60 ngày",
-          "detail": "Hoàn thành 5 câu cuối cùng trong tổng số 300 câu quiz lộ trình!",
+          "block": "Ca 4 · Bài tập Ngữ pháp",
+          "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
+          "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 10 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
+          "min": 30,
+          "action": {
+            "type": "reading",
+            "id": "ets2027_t10",
+            "parts": [
+              5,
+              6,
+              7
+            ],
+            "exam": false
+          }
+        },
+        {
+          "id": "d60_t5",
+          "block": "Ca 5 · Luyện nghe Lab",
+          "title": "Thực hành Nghe Đục lỗ / Chép câu (Về đích · Làm nóng tai nhẹ Part 1–2 Test 10 (1.0x))",
+          "detail": "Tốc độ 1.0x: Nghe mù 1 lần → Đục lỗ/Chép câu → Soi Transcript chuẩn ETS 2027.",
+          "min": 30,
+          "action": {
+            "type": "listening",
+            "test": 10,
+            "part": "part2",
+            "mode": "cloze",
+            "rate": 1.0
+          }
+        },
+        {
+          "id": "d60_t6",
+          "block": "Ca 6 · Đồng nghĩa & Quiz",
+          "title": "Học 5 cặp Đồng nghĩa + Làm 8 câu Bài tập hôm nay",
+          "detail": "Thuộc 5 cặp Paraphrase + hoàn thành đủ 8 câu (5 Ngữ pháp + 3 Kỹ thuật Nghe) đạt >= 7/8.",
           "min": 20,
           "action": {
             "type": "scroll_quiz",
@@ -10709,32 +15052,31 @@ window.TOEIC_ROADMAP_60 = {
           }
         },
         {
-          "id": "d60_t5",
-          "block": "Ôn nhẹ LC",
-          "title": "Làm nóng tai nhẹ Part 1–2 Test 10 (1.0x)",
-          "detail": "Nghe thư giãn Part 1–2 Test 10 và chữa nhanh các câu lấn cấn hôm qua để giữ tai sắc bén.",
-          "min": 45,
+          "id": "d60_t7",
+          "block": "Ca 7 · Shadowing",
+          "title": "Nhại Shadowing (3 lượt) + Tổng kết lỗi sai",
+          "detail": "Mở tab Shadowing lặp A–B đoạn khó 3 lượt để mở tai, rồi nhẩm lại công thức Ngữ pháp + 5 cặp đồng nghĩa.",
+          "min": 20,
           "action": {
-            "type": "lc",
+            "type": "listening",
             "test": 10,
-            "part": 2,
-            "mode": "test",
-            "diff": "medium",
-            "rate": 1
-          }
-        },
-        {
-          "id": "d60_t6",
-          "block": "Tổng kết",
-          "title": "Quét sạch Sổ lỗi lần cuối & Tự tin bùng nổ 550+!",
-          "detail": "Làm nhẹ 15–20 câu hay nhầm nhất trong Sổ lỗi, khóa chặt phong độ và nghỉ ngơi thật tốt!",
-          "min": 40,
-          "action": {
-            "type": "mistake",
-            "tab": "retry"
+            "part": "part2",
+            "mode": "shadowing",
+            "rate": 1.0
           }
         }
-      ]
+      ],
+      "listeningLesson": {
+        "topic": "Về đích Ngày 60: Làm nóng tai nhẹ Part 1–2 & Tâm lý phòng thi Listening 550+",
+        "summary": "Khép lại trọn vẹn hành trình 60 ngày (200 → 550+) bằng buổi làm nóng tai nhẹ nhàng trên Part 1–2 Test 10 và khóa chặt chiến thuật phòng thi thật.",
+        "points": [
+          "Làm nóng tai (Audio Warm-up) 10–15 phút sáng ngày thi hoặc tối hôm trước bằng 1 đoạn Part 1–2 quen thuộc ở tốc độ 1.0x để tai vào guồng tiếng Anh ngay từ câu số 1.",
+          "Kiểm tra thiết bị phòng thi (loa/tai nghe) ngay khi giám thị phát đoạn thử âm thanh; báo ngay nếu âm lượng quá nhỏ hoặc rè.",
+          "Tâm lý nhà vô địch 550+: Bạn đã hoàn thành trọn vẹn 60 ngày luyện tập, 810+ từ vựng ETS 2027 và 3 bài Full Test chuẩn — hãy bước vào phòng thi với sự tự tin và bình tĩnh tuyệt đối."
+        ],
+        "soundTrap": "Bẫy ôn nhồi sát giờ thi: nghe đề quá khó ngay sát giờ vào phòng thi dễ gây lo lắng không cần thiết. Chỉ nên nghe lại các đoạn ngắn quen thuộc (Part 1–2) để tạo cảm giác tự tin.",
+        "practiceGuide": "Bước 1: Mở Listening Lab, nghe nhẹ Part 1–2 Test 10 chế độ Đục lỗ tốc độ 1.0x trong 10–15 phút. Bước 2: Đọc lướt lại 5 cặp Paraphrase tâm đắc nhất trong Sổ lỗi. Bước 3: Gấp sách vở, nghỉ ngơi sớm và chuẩn bị giấy tờ thi. Bước 4: Tự tin bước vào phòng thi và chinh phục mốc 550+!"
+      }
     }
   ]
 };

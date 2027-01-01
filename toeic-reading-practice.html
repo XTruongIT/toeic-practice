@@ -13495,11 +13495,15 @@
         openRoadmapDayPanel(act.day || dayNum, "lesson", true);
         return;
       }
+      if (t === "scroll_lc_lesson") {
+        openRoadmapDayPanel(act.day || dayNum, "lc_lesson", true);
+        return;
+      }
       if (t === "scroll_syn") {
         openRoadmapDayPanel(act.day || dayNum, "syn", true);
         return;
       }
-      if (t === "scroll_quiz") {
+      if (t === "scroll_quiz" || t === "scroll_lc_quiz") {
         openRoadmapDayPanel(act.day || dayNum, "quiz", true);
         return;
       }
@@ -13576,9 +13580,9 @@
       const b = String(block || "").toLowerCase();
       if (b.includes("đồng nghĩa") || b.includes("paraphrase")) return "b-syn";
       if (b.includes("từ vựng")) return "b-vocab";
-      if (b.includes("kiến thức")) return "b-lesson";
+      if (b.includes("ngữ pháp") || b.includes("kiến thức")) return "b-lesson";
       if (b.includes("bài tập") || b.includes("quiz") || b.includes("kiểm tra")) return "b-quiz";
-      if (b.includes("nghe") || b.includes("listening")) return "b-listen";
+      if (b.includes("nghe") || b.includes("listening") || b.includes("shadowing")) return "b-listen";
       if (b.includes("đọc") || b.includes("reading") || b.includes("đề")) return "b-read";
       return "";
     }
@@ -13588,13 +13592,15 @@
       const act = t.action || t.act;
       if (!act || !act.type) return "";
       switch (act.type) {
-        case "scroll_lesson": return "📘 Mở bài học ↓";
+        case "scroll_lesson": return "📘 Lý thuyết Ngữ pháp ↓";
+        case "scroll_lc_lesson": return "🎧 Lý thuyết Nghe ↓";
         case "scroll_syn": return "🔁 Xem đồng nghĩa ↓";
-        case "scroll_quiz": return "📝 Làm quiz ↓";
+        case "scroll_quiz": return "📝 Làm bài tập ↓";
+        case "scroll_lc_quiz": return "🎧 Bài tập Nghe ↓";
         case "ets2027":
         case "ets2027_vocab": return "📘 Học từ vựng →";
         case "listening":
-        case "lc": return "🎧 Mở Listening →";
+        case "lc": return (act.mode === "shadowing") ? "🗣️ Mở Shadowing →" : "🎧 Mở Listening →";
         case "reading":
         case "deck": return "📄 Mở Reading →";
         case "cheat": return "📌 Mở Công thức →";
@@ -13607,7 +13613,7 @@
       const act = t.action || t.act;
       const tp = act && act.type;
       if (tp === "ets2027" || tp === "ets2027_vocab" || t.kind === "vocab") return " ets2027-btn";
-      if (tp === "listening" || tp === "lc" || t.kind === "dictation" || t.kind === "listening") return " lc-btn";
+      if (tp === "listening" || tp === "lc" || tp === "scroll_lc_lesson" || tp === "scroll_lc_quiz" || t.kind === "dictation" || t.kind === "listening") return " lc-btn";
       if (tp === "scroll_lesson" || tp === "scroll_syn" || tp === "scroll_quiz") return " roadmap-btn";
       return " primary";
     }
@@ -13687,6 +13693,44 @@
         return;
       }
 
+      if (activeTab === "lc_lesson" && d.listeningLesson) {
+        const ls = d.listeningLesson;
+        const wrap = ce("div", "rm-lesson-box");
+        if (ls.topic) {
+          const h = ce("div", "rm-lesson-topic");
+          h.textContent = "🎧 " + ls.topic;
+          wrap.appendChild(h);
+        }
+        if (ls.summary) {
+          const p = ce("p", "rm-lesson-summary");
+          p.textContent = ls.summary;
+          wrap.appendChild(p);
+        }
+        if (Array.isArray(ls.points) && ls.points.length) {
+          const ul = ce("ul", "rm-lesson-points");
+          ls.points.forEach(pt => {
+            const li = ce("li");
+            li.textContent = pt;
+            ul.appendChild(li);
+          });
+          wrap.appendChild(ul);
+        }
+        if (ls.soundTrap) {
+          const tr = ce("div", "rm-lesson-tip");
+          tr.style.borderLeftColor = "#ef4444";
+          tr.innerHTML = "⚠️ <b>Bẫy âm thanh / Paraphrase cần tránh:</b> " + escHtml(ls.soundTrap);
+          wrap.appendChild(tr);
+        }
+        if (ls.practiceGuide) {
+          const pg = ce("div", "rm-lesson-tip");
+          pg.style.marginTop = "8px";
+          pg.innerHTML = "🎯 <b>Thực hành trên Listening Lab:</b> " + escHtml(ls.practiceGuide);
+          wrap.appendChild(pg);
+        }
+        panelEl.appendChild(wrap);
+        return;
+      }
+
       if (activeTab === "syn" && Array.isArray(d.synonyms) && d.synonyms.length) {
         const grid = ce("div", "rm-syn-grid");
         d.synonyms.forEach(item => {
@@ -13723,8 +13767,17 @@
         const dayKey = String(d.day);
         const dayAns = root.roadmap60.quiz[dayKey] || {};
         const qList = ce("div", "rm-quiz-list");
+        let lastSkill = "";
 
         d.quiz.forEach((item, idx) => {
+          const sk = item.skill || "";
+          if (sk && sk !== lastSkill) {
+            lastSkill = sk;
+            const sh = ce("div");
+            sh.style.cssText = "font-size:13px;font-weight:800;margin:8px 0 4px;padding:6px 10px;border-radius:8px;background:" + (sk === "listening" ? "rgba(16,185,129,.12);color:#047857" : "rgba(37,99,235,.10);color:#1d4ed8");
+            sh.textContent = sk === "listening" ? "🎧 Phần B · Bài tập Kỹ thuật Nghe & Paraphrase" : "📘 Phần A · Bài tập Ngữ pháp & Từ vựng";
+            qList.appendChild(sh);
+          }
           const qCard = ce("div", "rm-quiz-item");
           const qStem = ce("div", "rm-quiz-q");
           qStem.textContent = "Câu " + (idx + 1) + ": " + (item.q || "");
@@ -14006,8 +14059,9 @@
         });
         card.appendChild(tWrap);
 
-        // Collapsible / tabbed study panels (Lesson, Synonyms, Daily Quiz)
-        if (hasLesson || hasSyn || hasQuiz) {
+        // Collapsible / tabbed study panels (Grammar Lesson, Listening Lesson, Synonyms, Daily Quiz)
+        const hasLcLesson = !!(d.listeningLesson && (d.listeningLesson.topic || d.listeningLesson.summary));
+        if (hasLesson || hasLcLesson || hasSyn || hasQuiz) {
           const bar = ce("div", "rm-study-bar");
           bar.id = "rmStudyBar_" + d.day;
           const panel = ce("div", "rm-study-panel");
@@ -14026,9 +14080,10 @@
             bar.appendChild(b);
           };
 
-          if (hasLesson) makeTab("lesson", "📘 Kiến thức mới");
+          if (hasLesson) makeTab("lesson", "📘 Lý thuyết Ngữ pháp");
+          if (hasLcLesson) makeTab("lc_lesson", "🎧 Lý thuyết Luyện nghe");
           if (hasSyn) makeTab("syn", "🔁 " + d.synonyms.length + " cặp đồng nghĩa");
-          if (hasQuiz) makeTab("quiz", "📝 Bài tập kiến thức mới (" + qSt.correct + "/" + qSt.total + ")", "rmTabQuiz_" + d.day);
+          if (hasQuiz) makeTab("quiz", "📝 Bài tập hôm nay (" + qSt.correct + "/" + qSt.total + ")", "rmTabQuiz_" + d.day);
 
           card.appendChild(bar);
           card.appendChild(panel);
