@@ -148,17 +148,17 @@
       { id: "practice", href: "practice.html", ic: "📄", label: "Luyện đề" }
     ];
 
-    // Topbar
+    // Topbar (slim, single-row)
     const top = document.createElement("header");
     top.className = "app-topbar";
     top.innerHTML =
       '<div class="app-topbar-in">'
       + '<a class="app-brand" href="index.html"><span>🎯 TOEIC 550+</span><span class="app-brand-badge">ETS 2027</span></a>'
-      + '<nav class="app-nav">'
-      + navItems.map(n => '<a href="' + n.href + '" class="' + (n.id === activePage ? 'active' : '') + '">' + n.ic + ' ' + n.label + '</a>').join("")
+      + '<nav class="app-nav" aria-label="Điều hướng chính">'
+      + navItems.map(n => '<a href="' + n.href + '" class="' + (n.id === activePage ? 'active' : '') + '">' + n.label + '</a>').join("")
       + '</nav>'
       + '<div class="app-top-acts">'
-      + '<button type="button" class="btn sm ghost" id="appThemeBtn" title="Đổi giao diện Sáng/Tối">' + (th === "dark" ? "☀️" : "🌙") + '</button>'
+      + '<button type="button" class="app-theme-btn" id="appThemeBtn" title="Đổi giao diện Sáng/Tối" aria-label="Đổi giao diện Sáng/Tối">' + (th === "dark" ? "☀️" : "🌙") + '</button>'
       + '</div></div>';
     document.body.prepend(top);
     document.getElementById("appThemeBtn").onclick = toggleTheme;
