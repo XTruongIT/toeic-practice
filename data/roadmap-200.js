@@ -4,12 +4,12 @@
 window.TOEIC_ROADMAP_60 = {
   "meta": {
     "title": "Lộ trình 60 ngày chinh phục TOEIC (200 → 550+)",
-    "subtitle": "3 tiếng/ngày (180 phút) · Xen kẽ Lý thuyết & Bài tập Ngữ pháp (Reading) ↔ Luyện nghe (Shadowing) · Từ 01/01/2027 đến 01/03/2027",
+    "subtitle": "Khoảng 2 tiếng/ngày (115–120 phút thực chất; ngày thi thử 180 phút) · Xen kẽ Từ vựng, Ngữ pháp, Luyện nghe & Shadowing",
     "startDate": "2027-01-01",
     "endDate": "2027-03-01",
     "startLevel": 200,
     "targetLevel": "550+",
-    "dailyMinutes": 180
+    "dailyMinutes": 115
   },
   "phases": [
     {
@@ -84,7 +84,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Danh từ (Noun) & Từ vựng văn phòng cơ bản",
       "goal": "Nhận diện chính xác vị trí và đuôi Danh từ trong câu Part 5, nắm 5 cặp từ đồng nghĩa văn phòng đầu tiên và nghe rõ âm đuôi trong tranh Part 1.",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Danh từ (Noun) — Đuôi nhận biết & 4 vị trí vàng",
         "summary": "Danh từ là nền tảng của mọi câu tiếng Anh và chiếm tới 25% số câu ngữ pháp Part 5. Chỉ cần thuộc đuôi danh từ và 4 vị trí đứng chuẩn, bạn có thể chọn đúng mà chưa cần dịch hết câu.",
@@ -97,8 +97,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Gặp câu Part 5 có mạo từ (a/an/the) + [chỗ trống] + giới từ (of/in/for/to), 95% chỗ trống là Danh từ! Ví dụ: 'the ___ of the project' → chọn completion (N).",
         "trap": "Bẫy ETS: Phân biệt Danh từ chỉ NGƯỜI (-er/-ant/-ee: applicant, assistant) với Danh từ chỉ VẬT/VIỆC (-tion/-ance/-ment: application, assistance). Luôn nhìn động từ/ngữ cảnh để tránh chọn nhầm người thay vật.",
         "examples": [
-          "The ___ of the merger will be announced on Friday. (A) approve (B) approval ✓ — the + N + of.",
-          "All ___ must submit their badges at the reception desk. (A) apply (B) applicants ✓ — chỉ NGƯỜI số nhiều."
+          "The ___ of the new policy will start next Monday. → implementation (N) — Dịch: Việc triển khai chính sách mới sẽ bắt đầu vào thứ Hai tới.",
+          "Please submit your ___ before 5:00 P.M. → application (N) — Dịch: Vui lòng nộp đơn ứng tuyển của bạn trước 5 giờ chiều.",
+          "The hotel provides modern ___ for all conference guests. → equipment (N không đếm được) — Dịch: Khách sạn cung cấp thiết bị hiện đại cho tất cả khách hội nghị."
+        ],
+        "quickCheck": [
+          {
+            "q": "The ___ of the annual budget requires the director's signature.",
+            "opts": {
+              "A": "approve",
+              "B": "approval",
+              "C": "approved",
+              "D": "approving"
+            },
+            "ans": "B",
+            "expl": "Cấu trúc 'The ___ of' luôn cần Danh từ → approval (sự phê duyệt)."
+          },
+          {
+            "q": "All new ___ must complete the safety training this week.",
+            "opts": {
+              "A": "employ",
+              "B": "employment",
+              "C": "employees",
+              "D": "employed"
+            },
+            "ans": "C",
+            "expl": "Động từ 'complete' đòi hỏi chủ ngữ chỉ NGƯỜI số nhiều (sau 'All new') → employees (nhân viên)."
+          }
         ]
       },
       "synonyms": [
@@ -245,7 +270,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 1",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 1
@@ -256,7 +281,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Danh từ (Noun) — Đuôi nhận biết & 4 vị trí vàng",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 1
@@ -267,7 +292,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Âm đuôi -s/-es & Nền tảng tả tranh Part 1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 01 (Đục lỗ 0.85x → Shadowing)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 1
@@ -278,7 +303,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 1 · 12 câu Từ loại (Danh từ) Part 5 ETS",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -294,7 +319,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 1 · Test 01 · Q1–3)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q1–3 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
@@ -314,7 +339,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 1
@@ -325,7 +350,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 01 · Q1–3) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q1–3 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nuốt âm đuôi /s/ và /z/: người mới học hay bỏ qua âm gió cuối câu, dẫn đến nhầm 'document'… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 1,
@@ -345,7 +370,7 @@ window.TOEIC_ROADMAP_60 = {
         "topic": "Kỹ thuật nghe: Âm đuôi -s/-es & Nền tảng tả tranh Part 1",
         "summary": "Làm quen nhịp nghe TOEIC Part 1 và rèn tai nghe rõ âm đuôi số nhiều -s/-es để phân biệt 1 vật/người với nhiều vật/người trong ảnh.",
         "points": [
-          "Âm đuôi -s/-es có 3 cách đọc: /s/ sau âm vô thanh (desks, reports), /z/ sau âm hữu thanh (chairs, documents), và /ɪz/ sau s/sh/ch/x/z (boxes, offices).",
+          "Âm đuôi -s/-es có 3 cách đọc: /s/ sau âm vô thanh /p, t, k, f, θ/ (desks, reports, documents), /z/ sau âm hữu thanh (chairs, tables, orders), và /ɪz/ sau s/sh/ch/x/z (boxes, offices).",
           "Trong Part 1, chỉ cần nghe sai số ít/số nhiều (a chair vs chairs, a woman vs some people) là có thể loại ngay đáp án sai.",
           "Tập trung nghe cấu trúc cốt lõi Subject + Verb (Ai đang làm gì / Vật gì ở đâu) thay vì cố dịch từng mạo từ nhỏ."
         ],
@@ -353,14 +378,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Mở Listening Lab Part 1 Test 01, chỉnh tốc độ 0.85x. Bước 2: Nghe và làm bài Đục lỗ (Cloze) tập trung điền danh từ số ít/nhiều. Bước 3: Bật script gạch chân các đuôi -s/-es. Bước 4: Bật Shadowing tốc độ 0.85x → 1.0x, đọc to rõ âm gió cuối từ.",
         "miniDrill": [
           {
-            "text": "One of the men is holding a clipboard.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy nuốt âm đuôi /s/ và /z/: người mới học hay bỏ qua âm gió cuối câu, dẫn đến nhầm 'document'…",
+            "text": "The reports and documents are stacked on the desks.",
+            "focus": "Nghe âm /s/ sau phụ âm vô thanh: reports /s/, documents /s/, desks /s/. Dịch: Các báo cáo và tài liệu được xếp chồng trên bàn.",
             "rate": 0.85
           },
           {
-            "text": "She's lifting her handbag.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "Several chairs have been arranged around the tables.",
+            "focus": "Nghe âm /z/ sau phụ âm hữu thanh: chairs /z/, tables /z/. Dịch: Vài chiếc ghế đã được xếp quanh bàn.",
             "rate": 0.85
+          },
+          {
+            "text": "Boxes are piled outside the offices.",
+            "focus": "Nghe âm /ɪz/ sau x/ce: boxes /ɪz/, offices /ɪz/. Dịch: Các thùng hàng chất đống bên ngoài văn phòng.",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Nghe câu sau và chọn danh từ ở dạng SỐ NHIỀU bạn nghe được:",
+            "audioText": "One of the men is organizing documents on a shelf.",
+            "opts": {
+              "A": "document (số ít)",
+              "B": "documents (số nhiều /s/)",
+              "C": "shelves (số nhiều)",
+              "D": "woman (số ít)"
+            },
+            "ans": "B",
+            "expl": "Băng đọc 'documents' có âm đuôi /s/ rõ (nhiều tài liệu), còn 'a shelf' là số ít."
+          },
+          {
+            "q": "Nghe câu tả tranh và xác định đúng số lượng:",
+            "audioText": "Some chairs are placed in front of the windows.",
+            "opts": {
+              "A": "Một chiếc ghế, một cửa sổ",
+              "B": "Nhiều ghế, nhiều cửa sổ",
+              "C": "Một chiếc ghế, nhiều cửa sổ",
+              "D": "Không có ghế trong phòng"
+            },
+            "ans": "B",
+            "expl": "Cả 'chairs' (/z/) và 'windows' (/z/) đều có đuôi số nhiều."
           }
         ]
       }
@@ -371,7 +427,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Động từ (Verb), Cấu trúc S–V–O & Hành động Part 1",
       "goal": "Nhận diện động từ chính trong câu, phân biệt ngoại động từ/nội động từ và thuộc nhóm động từ tả tranh Part 1 hay xuất hiện nhất.",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Động từ chính (Main Verb) & Động từ tả tranh Part 1",
         "summary": "Mỗi câu tiếng Anh hoàn chỉnh bắt buộc phải có ít nhất 1 Động từ chính chia theo thì. Biết tìm Động từ chính giúp bạn không bao giờ bị rối ở câu dài và nghe chuẩn hành động trong Part 1.",
@@ -384,8 +440,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Trong Part 1, khi nghe tranh có người, hãy tập trung tối đa vào ĐỘNG TỪ đuôi -ing (is holding, is typing, is pouring) vì đây là từ quyết định đáp án đúng hay sai.",
         "trap": "Bẫy ETS: Đừng nhầm V-ing đứng một mình (không có be) hoặc to-V là Động từ chính (Main Verb). Một câu đơn chuẩn phải có đúng 1 động từ chia thì khớp chủ ngữ.",
         "examples": [
-          "The marketing team ___ a new campaign every quarter. (A) launching (B) launches ✓ — cần V chính chia thì.",
-          "Ms. Park ___ the quarterly financial report yesterday. (A) finalized ✓ (B) finalization — cần V quá khứ sau S."
+          "The marketing team ___ a new campaign every quarter. → launches (V chia thì số ít) — Dịch: Nhóm tiếp thị ra mắt chiến dịch mới mỗi quý.",
+          "Our branch manager ___ the quarterly sales figures yesterday. → reviewed (V quá khứ) — Dịch: Quản lý chi nhánh đã xem xét số liệu bán hàng quý hôm qua.",
+          "The technicians ___ the air-conditioning system right now. → are inspecting (V hiện tại tiếp diễn) — Dịch: Các kỹ thuật viên đang kiểm tra hệ thống điều hòa ngay lúc này."
+        ],
+        "quickCheck": [
+          {
+            "q": "The regional manager ___ the monthly performance report every Friday.",
+            "opts": {
+              "A": "reviewing",
+              "B": "reviews",
+              "C": "review",
+              "D": "to review"
+            },
+            "ans": "B",
+            "expl": "Câu thiếu động từ chính chia thì; chủ ngữ số ít 'The regional manager' + 'every Friday' → reviews."
+          },
+          {
+            "q": "Several engineers ___ the new software update at the moment.",
+            "opts": {
+              "A": "are testing",
+              "B": "is testing",
+              "C": "tested",
+              "D": "tests"
+            },
+            "ans": "A",
+            "expl": "Chủ ngữ số nhiều 'Several engineers' + 'at the moment' → are testing."
+          }
         ]
       },
       "synonyms": [
@@ -532,7 +613,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 2",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 2
@@ -543,7 +624,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Động từ chính (Main Verb) & Động từ tả tranh Part 1",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 2
@@ -554,7 +635,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Động từ hành động -ing cốt lõi trong Part 1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 01 (Chép câu 0.85x · tập trung V-ing)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 2
@@ -565,7 +646,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 2 · 12 câu Động từ & Cấu trúc S-V-O Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p5_wordform) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -582,7 +663,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 1 · Test 01 · Q4–6)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q4–6 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
@@ -602,7 +683,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 2
@@ -613,7 +694,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 01 · Q4–6) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q4–6 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đồng âm gần giống: 'walking' (đi bộ) vs 'working' (làm việc); 'sitting' (ngồi) vs 'setting… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 1,
@@ -641,14 +722,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Mở Part 1 Test 01 chế độ Chép câu (Dictation) ở 0.85x. Bước 2: Nghe tối đa 2 lần mỗi câu, ưu tiên chép đúng động từ V-ing. Bước 3: So đáp án và ghi lại các động từ nghe nhầm. Bước 4: Shadowing 1.0x nhấn mạnh trọng âm động từ.",
         "miniDrill": [
           {
-            "text": "Some people are working in a garden.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy đồng âm gần giống: 'walking' (đi bộ) vs 'working' (làm việc); 'sitting' (ngồi) vs 'setting…",
+            "text": "A woman is holding a folder in her hand.",
+            "focus": "Động từ hành động tay: holding (đang cầm). Dịch: Một người phụ nữ đang cầm kẹp hồ sơ trên tay.",
             "rate": 0.85
           },
           {
-            "text": "One of the people is pulling some luggage.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "A man is reaching for a book on the top shelf.",
+            "focus": "Phân biệt reaching for (đang với lấy) ≠ holding (đang cầm sẵn). Dịch: Một người đàn ông đang với lấy cuốn sách trên kệ trên cùng.",
             "rate": 0.85
+          },
+          {
+            "text": "The workers are inspecting a piece of equipment.",
+            "focus": "Hành động mắt/tay: inspecting (đang kiểm tra). Dịch: Các công nhân đang kiểm tra một thiết bị.",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Nghe câu tả tranh và chọn hành động chính xác:",
+            "audioText": "She is putting on a safety helmet.",
+            "opts": {
+              "A": "Đang đội mũ lên (chưa đội xong)",
+              "B": "Đang đội sẵn mũ trên đầu (wearing)",
+              "C": "Đang tháo mũ ra (taking off)",
+              "D": "Đang cầm mũ trên tay"
+            },
+            "ans": "A",
+            "expl": "'putting on' là hành động ĐANG ĐỘI vào, khác 'wearing' (đang mang sẵn)."
+          },
+          {
+            "q": "Nghe câu sau — đây là hành động đang diễn ra hay trạng thái?",
+            "audioText": "Some laptops are being repaired on the counter.",
+            "opts": {
+              "A": "Trạng thái tĩnh (không cần người)",
+              "B": "Bị động đang diễn ra (PHẢI có người trong tranh)",
+              "C": "Quá khứ đã sửa xong",
+              "D": "Đề nghị sửa chữa"
+            },
+            "ans": "B",
+            "expl": "Cấu trúc 'are being + V3' chỉ hành động đang có người thực hiện; tranh không có người là loại ngay!"
           }
         ]
       }
@@ -659,7 +771,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Tính từ (Adjective) — Vị trí chuẩn & Đuôi nhận diện",
       "goal": "Nhận diện chính xác đuôi Tính từ, nắm 3 vị trí đứng của Tính từ (trước danh từ, sau linking verb, sau make/keep/find) và 5 cặp tính từ đồng nghĩa.",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Tính từ (Adjective) — Đuôi & 3 vị trí bắt buộc nhớ",
         "summary": "Tính từ dùng để mô tả tính chất của Danh từ. Trong TOEIC Part 5, bẫy phổ biến nhất là chọn nhầm giữa Tính từ và Trạng từ sau các động từ nối (linking verbs).",
@@ -672,8 +784,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Hễ thấy động từ 'remain / become / seem / make + O + ___' trong Part 5, hãy phản xạ chọn TÍNH TỪ ngay, đừng để bị lừa chọn trạng từ đuôi -ly!",
         "trap": "Bẫy ETS: Cẩn thận các tính từ đuôi -ly dễ nhầm thành trạng từ (friendly, timely, costly, weekly, monthly) và các cụm danh từ ghép (safety equipment) không đổi thành tính từ.",
         "examples": [
-          "We appreciate your ___ response to our inquiry. (A) timely ✓ (B) time — timely là Tính từ (kịp thời).",
-          "The renovated lobby looks much more ___ now. (A) spacious ✓ (B) spaciously — sau linking verb 'look' dùng Adj."
+          "We are looking for a ___ supplier for office furniture. → reliable (Adj trước N) — Dịch: Chúng tôi đang tìm một nhà cung cấp đáng tin cậy cho đồ nội thất văn phòng.",
+          "The new accounting software is very ___ for small teams. → useful (Adj sau to be + very) — Dịch: Phần mềm kế toán mới rất hữu ích cho các nhóm nhỏ.",
+          "Customer feedback remained ___ after the store renovation. → positive (Adj sau động từ nối remain) — Dịch: Phản hồi của khách hàng vẫn tích cực sau khi cải tạo cửa hàng."
+        ],
+        "quickCheck": [
+          {
+            "q": "The company signed a ___ contract with the logistics partner.",
+            "opts": {
+              "A": "profit",
+              "B": "profitable",
+              "C": "profitably",
+              "D": "profitability"
+            },
+            "ans": "B",
+            "expl": "Giữa mạo từ 'a' và danh từ 'contract' cần Tính từ → profitable (có lợi nhuận)."
+          },
+          {
+            "q": "The instructions in the manual are extremely ___.",
+            "opts": {
+              "A": "clarity",
+              "B": "clarify",
+              "C": "clear",
+              "D": "clearly"
+            },
+            "ans": "C",
+            "expl": "Sau 'are + extremely' cần Tính từ → clear (rõ ràng)."
+          }
         ]
       },
       "synonyms": [
@@ -820,7 +957,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 3",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 3
@@ -831,7 +968,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Tính từ (Adjective) — Đuôi & 3 vị trí bắt buộc nhớ",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 3
@@ -842,7 +979,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Nối âm Phụ âm + Nguyên âm (Linking Sounds)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 02 (Đục lỗ 0.85x · bắt nối âm)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 3
@@ -853,7 +990,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 3 · 12 câu Từ loại (Tính từ) Part 5 ETS",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -869,7 +1006,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 1 · Test 02 · Q1–3)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q1–3 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
@@ -889,7 +1026,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 3
@@ -900,7 +1037,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 02 · Q1–3) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q1–3 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy tưởng từ mới do nối âm: 'put it on' đọc nhanh thành /pʊ. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 2,
@@ -928,14 +1065,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Nghe Part 1 Test 02 chế độ Đục lỗ ở 0.85x. Bước 2: Đánh dấu các chỗ băng đọc dính liền phụ âm + nguyên âm. Bước 3: Nghe lại 1.0x để tai quen nhịp nối âm. Bước 4: Shadowing bắt chước đúng chỗ nối âm.",
         "miniDrill": [
           {
-            "text": "The men are looking in a drawer.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy tưởng từ mới do nối âm: 'put it on' đọc nhanh thành /pʊ.",
+            "text": "Pick up the package on a table.",
+            "focus": "Nối âm phụ âm + nguyên âm: 'Pick up' → /pɪ.kʌp/, 'on a' → /ɑː.nə/. Dịch: Nhặt gói hàng trên bàn.",
             "rate": 0.85
           },
           {
-            "text": "They're browsing a supermarket aisle.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "They are working in an office.",
+            "focus": "Nối âm 'in an office' → /ɪ.nə.nɑː.fɪs/. Dịch: Họ đang làm việc trong một văn phòng.",
             "rate": 0.85
+          },
+          {
+            "text": "Look at the sign next to a doorway.",
+            "focus": "Nối âm 'Look at' → /lʊ.kæt/. Dịch: Nhìn tấm biển cạnh lối ra vào.",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Nghe cụm nối âm và chọn đúng cụm từ được đọc:",
+            "audioText": "Please pick up the brochure on a desk.",
+            "opts": {
+              "A": "pick up ... on a desk",
+              "B": "pack up ... under a desk",
+              "C": "look up ... in a desk",
+              "D": "put up ... near a desk"
+            },
+            "ans": "A",
+            "expl": "Băng nối âm 'pick up' (/pɪ.kʌp/) và 'on a desk' (/ɑː.nə/)."
+          },
+          {
+            "q": "Nghe câu sau và chọn vị trí chính xác:",
+            "audioText": "A potted plant has been placed in an entryway.",
+            "opts": {
+              "A": "Ở ngoài sân vườn",
+              "B": "Ở lối vào (in an entryway)",
+              "C": "Trên mái nhà",
+              "D": "Trong nhà kho"
+            },
+            "ans": "B",
+            "expl": "Nối âm 'in an entryway' = ở lối vào."
           }
         ]
       }
@@ -946,7 +1114,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Trạng từ (Adverb) — Vị trí bổ nghĩa & Bẫy đuôi -ly",
       "goal": "Nắm vững 4 vị trí đứng của Trạng từ, phân biệt bẫy Tính từ có đuôi -ly (costly, friendly, timely) và học 5 trạng từ đồng nghĩa hay gặp nhất TOEIC.",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Trạng từ (Adverb) — Bổ nghĩa & Bẫy -ly kinh điển",
         "summary": "Trạng từ (thường tạo bằng Tính từ + -ly) dùng để bổ nghĩa cho Động từ, Tính từ, Trạng từ khác hoặc cả câu. Đây là dạng câu 'cho điểm' nhanh nhất trong Part 5 nếu bạn nhớ mẹo kẹp giữa.",
@@ -959,8 +1127,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Mẹo siêu tốc: Nếu câu đã đủ bộ S + V + O (hoặc S + be + V3/Adj) mà vẫn còn chỗ trống kẹp giữa hoặc ở cuối câu, 90% chỗ trống đó là TRẠNG TỪ!",
         "trap": "Bẫy ETS: Không phải cứ có -ly là chọn! Nếu trước chỗ trống là linking verb (be, become, remain, seem, look) + không có V3/Adj phía sau, chỗ trống phải là Tính từ chứ không phải Trạng từ.",
         "examples": [
-          "Sales increased ___ after the online store launched. (A) significant (B) significantly ✓ — Adv bổ nghĩa V 'increased'.",
-          "The shipment arrived ___ damaged due to poor packaging. (A) severe (B) severely ✓ — Adv bổ nghĩa Adj/V3 'damaged'."
+          "The delivery van arrived ___ despite the heavy rain. → promptly (Adv bổ nghĩa cho V) — Dịch: Xe giao hàng đến đúng giờ mặc dù trời mưa to.",
+          "Sales increased ___ during the holiday promotion. → significantly (Adv bổ nghĩa cho V) — Dịch: Doanh số tăng đáng kể trong đợt khuyến mãi lễ.",
+          "The conference room is ___ equipped with video projectors. → fully (Adv đứng trước V3/Adj) — Dịch: Phòng họp được trang bị đầy đủ máy chiếu video."
+        ],
+        "quickCheck": [
+          {
+            "q": "The technician ___ repaired the broken photocopier in ten minutes.",
+            "opts": {
+              "A": "quick",
+              "B": "quickness",
+              "C": "quickly",
+              "D": "quicken"
+            },
+            "ans": "C",
+            "expl": "Đứng trước động từ thường 'repaired' để bổ nghĩa cho hành động → Trạng từ quickly."
+          },
+          {
+            "q": "All travel expenses must be ___ documented with receipts.",
+            "opts": {
+              "A": "proper",
+              "B": "properly",
+              "C": "property",
+              "D": "properness"
+            },
+            "ans": "B",
+            "expl": "Giữa 'be' và phân từ 'documented' cần Trạng từ → properly."
+          }
         ]
       },
       "synonyms": [
@@ -1107,7 +1300,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 4",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 4
@@ -1118,7 +1311,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Trạng từ (Adverb) — Bổ nghĩa & Bẫy -ly kinh điển",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 4
@@ -1129,7 +1322,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Âm yếu (Weak Forms) & Từ chức năng bị lướt",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 02 (Chép câu 0.85x · phân biệt từ nhấn & từ lướt)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 4
@@ -1140,7 +1333,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 4 · 12 câu Từ loại (Trạng từ) Part 5 ETS",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -1156,7 +1349,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 1 · Test 02 · Q4–6)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q4–6 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
@@ -1176,7 +1369,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 4
@@ -1187,7 +1380,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 02 · Q4–6) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q4–6 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe 'for' (/fər/) nhầm thành 'four' (/fɔːr/), hoặc nghe 'to' (/tə/) nhầm thành 'two' (/tu… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 2,
@@ -1215,14 +1408,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Mở Part 1 Test 02 chế độ Chép câu ở 0.85x. Bước 2: Chép các từ khóa nhấn mạnh trước, sau đó điền các từ chức năng (a/the/of/to). Bước 3: Kiểm tra lại script xem từ nào bị đọc lướt. Bước 4: Shadowing 1.0x giữ đúng nhịp mạnh-nhẹ.",
         "miniDrill": [
           {
-            "text": "Several bicycles are lined up near a building's entrance.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy nghe 'for' (/fər/) nhầm thành 'four' (/fɔːr/), hoặc nghe 'to' (/tə/) nhầm thành 'two' (/tu…",
+            "text": "Vehicles are parked in a row along the street.",
+            "focus": "Trạng thái tĩnh 'are parked' (đang đỗ sẵn — đúng cho tranh không có người). Dịch: Xe cộ đỗ thành hàng dọc con phố.",
             "rate": 0.85
           },
           {
-            "text": "Some employees are wearing caps.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "Cars are being parked along the street.",
+            "focus": "Bẫy 'are being parked' (đang có tài xế lái vào đỗ — SAI nếu tranh không có người). Dịch: Xe đang được lái đỗ dọc phố.",
             "rate": 0.85
+          },
+          {
+            "text": "A canopy has been set up near the entrance.",
+            "focus": "Trạng thái 'has been set up' (đã được dựng sẵn). Dịch: Một mái che đã được dựng gần lối vào.",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Tranh chụp bãi đỗ xe TRỐNG KHÔNG CÓ NGƯỜI. Nghe và chọn câu ĐÚNG:",
+            "audioText": "Bicycles are lined up beside the building.",
+            "opts": {
+              "A": "Đúng — tả trạng thái tĩnh 'are lined up'",
+              "B": "Sai — vì có 'being'",
+              "C": "Sai — vì phải có người đạp xe",
+              "D": "Không liên quan"
+            },
+            "ans": "A",
+            "expl": "'are lined up' tả trạng thái tĩnh (được xếp hàng sẵn), hoàn toàn đúng cho tranh vật không có người."
+          },
+          {
+            "q": "Nghe câu sau — câu này có bẫy 'being + V3' không?",
+            "audioText": "A street sign is being installed on the corner.",
+            "opts": {
+              "A": "Không có bẫy",
+              "B": "Có bẫy 'is being installed' (cần thấy thợ đang lắp)",
+              "C": "Là câu tả trạng thái tĩnh",
+              "D": "Là thì quá khứ đơn"
+            },
+            "ans": "B",
+            "expl": "'is being installed' = đang được lắp đặt → phải có người thợ trong tranh mới chọn."
           }
         ]
       }
@@ -1233,7 +1457,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Đại từ (Pronouns) — Bảng 5 cột & Đại từ phản thân",
       "goal": "Làm chủ hoàn toàn bảng 5 loại Đại từ (chủ ngữ, tân ngữ, tính từ sở hữu, đại từ sở hữu, phản thân) để ăn trọn 100% câu đại từ Part 5.",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Đại từ (Pronouns) — 5 cột dễ ăn điểm nhất Part 5",
         "summary": "Mỗi đề TOEIC đều có 2–3 câu hỏi về Đại từ (he / him / his / himself). Chỉ cần xác định vị trí chỗ trống và danh từ đứng sau là bạn giải quyết gọn trong 5 giây.",
@@ -1246,8 +1470,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Nhìn ngay từ đứng SAU chỗ trống: nếu có Danh từ → chọn Tính từ sở hữu (his/her/their/its); nếu câu đã đủ nghĩa và có 'by ___' hoặc ở cuối câu nhấn mạnh → chọn Phản thân (-self/-selves)!",
         "trap": "Bẫy ETS: Phân biệt Đại từ sở hữu (mine/yours/ours/theirs — đứng 1 mình, KHÔNG có N sau) vs Tính từ sở hữu (my/your/our/their — BẮT BUỘC có N sau), và không dùng Đại từ phản thân (-self) làm chủ ngữ.",
         "examples": [
-          "Our proposal is more detailed than ___ . (A) their (B) theirs ✓ — đứng cuối câu không có N -> Đại từ sở hữu.",
-          "The director reviewed the final contract ___ . (A) him (B) himself ✓ — nhấn mạnh chủ ngữ 'the director'."
+          "Ms. Park revised ___ presentation before the board meeting. → her (Tính từ sở hữu + N) — Dịch: Cô Park đã chỉnh sửa bài thuyết trình của mình trước cuộc họp hội đồng.",
+          "Please send the updated schedule to ___ by noon. → us (Đại từ tân ngữ sau giới từ) — Dịch: Vui lòng gửi lịch trình cập nhật cho chúng tôi trước buổi trưa.",
+          "The director organized the charity banquet ___. → herself (Đại từ phản thân nhấn mạnh 'tự mình') — Dịch: Nữ giám đốc đã tự mình tổ chức buổi tiệc từ thiện."
+        ],
+        "quickCheck": [
+          {
+            "q": "Employees should submit ___ expense reports by the end of the month.",
+            "opts": {
+              "A": "they",
+              "B": "them",
+              "C": "their",
+              "D": "theirs"
+            },
+            "ans": "C",
+            "expl": "Trước cụm danh từ 'expense reports' cần Tính từ sở hữu → their."
+          },
+          {
+            "q": "Mr. Tanaka repaired the display cabinet ___ without calling maintenance.",
+            "opts": {
+              "A": "he",
+              "B": "him",
+              "C": "his",
+              "D": "himself"
+            },
+            "ans": "D",
+            "expl": "Chủ ngữ 'Mr. Tanaka' tự làm hành động (nhấn mạnh 'tự mình') → đại từ phản thân himself."
+          }
         ]
       },
       "synonyms": [
@@ -1394,7 +1643,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 5",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 5
@@ -1405,7 +1654,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Đại từ (Pronouns) — 5 cột dễ ăn điểm nhất Part 5",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 5
@@ -1416,7 +1665,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Âm đuôi -ed & Phân biệt trạng thái tĩnh Part 1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 03 (Đục lỗ 0.85x · bắt đuôi -ed)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 5
@@ -1427,7 +1676,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 5 · 12 câu Đại từ (5 cột & Phản thân) Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_pronoun) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -1443,7 +1692,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 1 · Test 03 · Q1–3)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q1–3 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
@@ -1463,7 +1712,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 5
@@ -1474,7 +1723,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 03 · Q1–3) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q1–3 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nuốt âm /t/ hoặc /d/ của đuôi -ed khi đứng trước phụ âm khác: 'parked cars' (/pɑːrk(t) kɑː… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 3,
@@ -1502,14 +1751,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Mở Part 1 Test 03 chế độ Đục lỗ ở 0.85x. Bước 2: Tập trung bắt các động từ/tính từ có đuôi -ed. Bước 3: Phân loại các từ nghe được vào 3 nhóm /t/, /d/, /ɪd/. Bước 4: Shadowing 0.85x → 1.0x bật rõ âm cuối -ed.",
         "miniDrill": [
           {
-            "text": "She's inspecting a box.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy nuốt âm /t/ hoặc /d/ của đuôi -ed khi đứng trước phụ âm khác: 'parked cars' (/pɑːrk(t) kɑː…",
+            "text": "The flyers were printed and folded neatly.",
+            "focus": "Đuôi -ed đọc /ɪd/ sau /t, d/: printed /ɪd/, folded /ɪd/. Dịch: Tờ rơi đã được in và gấp gọn gàng.",
             "rate": 0.85
           },
           {
-            "text": "Some pillows have been placed on a bench.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "Several boxes are stacked and placed by the door.",
+            "focus": "Đuôi -ed đọc /t/ sau âm vô thanh: stacked /t/, placed /t/. Dịch: Vài thùng hàng được xếp chồng và đặt cạnh cửa.",
             "rate": 0.85
+          },
+          {
+            "text": "The curtains have been opened and the chairs arranged.",
+            "focus": "Đuôi -ed đọc /d/ sau âm hữu thanh: opened /d/, arranged /d/. Dịch: Rèm đã mở và ghế đã được sắp xếp.",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Nghe và xác định từ có đuôi -ed đọc là /ɪd/:",
+            "audioText": "The brochure was printed yesterday and placed on the counter.",
+            "opts": {
+              "A": "printed (/ɪd/)",
+              "B": "placed (/t/)",
+              "C": "Cả hai đọc /ɪd/",
+              "D": "Không từ nào"
+            },
+            "ans": "A",
+            "expl": "'print' kết thúc bằng /t/ → printed đọc /ɪd/; còn 'place' kết thúc bằng /s/ → placed đọc /t/."
+          },
+          {
+            "q": "Nghe câu sau — từ 'parked' kết thúc bằng âm gì?",
+            "audioText": "A delivery truck is parked outside the warehouse.",
+            "opts": {
+              "A": "/ɪd/",
+              "B": "/t/",
+              "C": "/d/",
+              "D": "/z/"
+            },
+            "ans": "B",
+            "expl": "'park' kết thúc bằng âm vô thanh /k/ → parked đọc là /pɑːrkt/ (âm cuối /t/)."
           }
         ]
       }
@@ -1520,7 +1800,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Thì Hiện tại đơn & Hiện tại tiếp diễn (Part 1 & 5)",
       "goal": "Phân biệt chính xác Hiện tại đơn (thói quen, lịch trình) và Hiện tại tiếp diễn (đang diễn ra, kế hoạch tạm thời), đồng thời nghe chuẩn 'is/are + V-ing' trong Part 1.",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Thì Hiện tại đơn & Hiện tại tiếp diễn",
         "summary": "Hai thì hiện tại cơ bản nhất nhưng xuất hiện dày đặc trong cả Part 1 (tả hành động đang diễn ra) lẫn Part 5 (tần suất, lịch trình cố định và dự án đang triển khai).",
@@ -1533,8 +1813,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Gặp từ 'currently' hoặc 'at the moment' trong Part 5 → ưu tiên chia Hiện tại tiếp diễn (is/are + V-ing hoặc bị động is/are being + V3)!",
         "trap": "Bẫy ETS: Động từ trạng thái (know, own, belong, include, require) KHÔNG chia Hiện tại tiếp diễn dù có 'currently/now'; và lịch trình cố định (tàu/họp) thường chia Hiện tại đơn.",
         "examples": [
-          "The shuttle bus ___ from Gate B every twenty minutes. (A) departs ✓ (B) is departing — lịch trình lặp lại.",
-          "Engineers ___ the main server right now, so email is offline. (A) upgrade (B) are upgrading ✓ — hành động đang diễn ra."
+          "The shuttle bus ___ from the main lobby every 20 minutes. → departs (Hiện tại đơn — lịch trình) — Dịch: Xe buýt trung chuyển khởi hành từ sảnh chính mỗi 20 phút.",
+          "Last week, our department ___ two new graphic designers. → hired (Quá khứ đơn — Last week) — Dịch: Tuần trước, phòng chúng tôi đã tuyển 2 nhà thiết kế đồ họa mới.",
+          "The CEO ___ the new branch in Osaka next Tuesday. → will visit (Tương lai đơn — next Tuesday) — Dịch: Giám đốc điều hành sẽ thăm chi nhánh mới ở Osaka vào thứ Ba tới."
+        ],
+        "quickCheck": [
+          {
+            "q": "Our supplier ___ the revised invoice two days ago.",
+            "opts": {
+              "A": "sends",
+              "B": "sent",
+              "C": "will send",
+              "D": "is sending"
+            },
+            "ans": "B",
+            "expl": "Dấu hiệu 'two days ago' → chia Quá khứ đơn → sent."
+          },
+          {
+            "q": "The maintenance crew ___ the elevator tomorrow morning.",
+            "opts": {
+              "A": "inspected",
+              "B": "inspects",
+              "C": "will inspect",
+              "D": "has inspected"
+            },
+            "ans": "C",
+            "expl": "Dấu hiệu 'tomorrow morning' → chia Tương lai đơn → will inspect."
+          }
         ]
       },
       "synonyms": [
@@ -1681,7 +1986,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 6",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 6
@@ -1692,7 +1997,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Thì Hiện tại đơn & Hiện tại tiếp diễn",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 6
@@ -1703,7 +2008,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Phân biệt tranh tả Người (V-ing) vs Tả Vật (is/are + V3)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 03 (Chép câu 0.85x · is/are V-ing)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 6
@@ -1714,7 +2019,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 6 · 12 câu Thì Hiện tại đơn & Tiếp diễn Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -1730,7 +2035,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 1 · Test 03 · Q4–6)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q4–6 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
@@ -1750,7 +2055,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 6
@@ -1761,7 +2066,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 03 · Q4–6) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q4–6 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'man' (/mæn/) vs 'men' (/men/) và 'woman' (/ˈwʊm. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 3,
@@ -1789,14 +2094,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Mở Part 1 Test 03 chế độ Chép câu ở 0.85x. Bước 2: Nghe và ghi nhanh Chủ ngữ + Động từ của từng câu. Bước 3: Tự kiểm tra xem câu đó dùng tả người hay tả vật. Bước 4: Shadowing 1.0x chú ý phát âm chuẩn woman/women.",
         "miniDrill": [
           {
-            "text": "One of the women has her hand in her pocket.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy 'man' (/mæn/) vs 'men' (/men/) và 'woman' (/ˈwʊm.",
+            "text": "Who is in charge of ordering office supplies?",
+            "focus": "Khóa từ để hỏi 'Who' ngay 1 giây đầu → đáp án là tên người, chức danh hoặc phòng ban. Dịch: Ai phụ trách đặt mua văn phòng phẩm?",
             "rate": 0.85
           },
           {
-            "text": "They're walking through a forest.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "Who will lead the seminar on Friday?",
+            "focus": "Nghe 'Who' → loại ngay đáp án Yes/No hoặc nơi chốn/thời gian. Dịch: Ai sẽ dẫn buổi hội thảo thứ Sáu?",
             "rate": 0.85
+          },
+          {
+            "text": "Ask Ms. Lee in the human resources department.",
+            "focus": "Đáp án gián tiếp chuẩn ETS cho câu hỏi Who! Dịch: Hỏi cô Lee ở phòng nhân sự nhé.",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Nghe câu hỏi Part 2 và chọn hướng trả lời ĐÚNG:",
+            "audioText": "Who is organizing the client reception next week?",
+            "opts": {
+              "A": "Yes, it starts at three.",
+              "B": "The marketing coordinator is handling it.",
+              "C": "In the main auditorium.",
+              "D": "Next Tuesday afternoon."
+            },
+            "ans": "B",
+            "expl": "Câu hỏi 'Who' → chọn đáp án chỉ người/chức danh ('The marketing coordinator'). Loại A (Yes/No), C (nơi chốn), D (thời gian)."
+          },
+          {
+            "q": "Nghe câu hỏi Who — đáp án gián tiếp nào đúng?",
+            "audioText": "Who approved the travel budget?",
+            "opts": {
+              "A": "I'm not sure, let me check with finance.",
+              "B": "Yes, we approved it.",
+              "C": "By airplane.",
+              "D": "For three days."
+            },
+            "ans": "A",
+            "expl": "Câu 'I'm not sure, let me check...' là đáp án gián tiếp cực hay đúng trong Part 2."
           }
         ]
       }
@@ -1807,7 +2143,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Thì Quá khứ đơn & Tương lai đơn + Bắt đầu Part 2",
       "goal": "Nắm chắc dấu hiệu Quá khứ đơn và Tương lai đơn trong Part 5, nhận diện mốc thời gian khi nghe Part 2 (last week vs next week).",
-      "totalMin": 180,
+      "totalMin": 119,
       "lesson": {
         "topic": "Kiến thức mới: Thì Quá khứ đơn (Past Simple) & Tương lai đơn (Future Simple)",
         "summary": "Câu hỏi chia thì trong TOEIC luôn cài sẵn 'từ khóa thời gian' ở đầu hoặc cuối câu. Chỉ cần quét nhanh mốc thời gian là bạn chọn đúng ngay giữa Quá khứ và Tương lai.",
@@ -1820,8 +2156,33 @@ window.TOEIC_ROADMAP_60 = {
         "tip": "Mẹo ăn điểm bẫy tương lai: Hễ chỗ trống nằm ngay sau 'when / once / before / after / as soon as' và vế kia có 'will', chọn HIỆN TẠI ĐƠN ngay!",
         "trap": "Bẫy ETS: Trong mệnh đề thời gian (when, before, after, as soon as, until), KHÔNG dùng 'will' dù ý chỉ tương lai — phải chia Hiện tại đơn!",
         "examples": [
-          "The supplier ___ the defective units last Tuesday. (A) replaced ✓ (B) will replace — có mốc quá khứ 'last Tuesday'.",
-          "We will send the invoice as soon as the order ___ . (A) arrives ✓ (B) will arrive — mệnh đề 'as soon as' dùng HTĐ."
+          "Ms. Chen ___ at this engineering firm since 2021. → has worked (HTHT — since 2021) — Dịch: Cô Chen đã làm việc tại công ty kỹ thuật này từ năm 2021.",
+          "The accounting team ___ already finalized the annual audit. → has (HTHT — already) — Dịch: Nhóm kế toán đã hoàn tất cuộc kiểm toán thường niên rồi.",
+          "Our store ___ over 500 electric bicycles over the past year. → has sold (HTHT — over the past year) — Dịch: Cửa hàng chúng tôi đã bán hơn 500 xe đạp điện trong năm qua."
+        ],
+        "quickCheck": [
+          {
+            "q": "Over the past five years, the company ___ three regional warehouses.",
+            "opts": {
+              "A": "opens",
+              "B": "opened",
+              "C": "has opened",
+              "D": "will open"
+            },
+            "ans": "C",
+            "expl": "Dấu hiệu 'Over the past five years' → chia Hiện tại hoàn thành → has opened."
+          },
+          {
+            "q": "Mr. Lee ___ in the logistics division since he graduated.",
+            "opts": {
+              "A": "works",
+              "B": "has worked",
+              "C": "worked",
+              "D": "will work"
+            },
+            "ans": "B",
+            "expl": "Dấu hiệu 'since + mốc quá khứ' → chia Hiện tại hoàn thành → has worked."
+          }
         ]
       },
       "synonyms": [
@@ -1968,7 +2329,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 7",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 7
@@ -1979,7 +2340,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Thì Quá khứ đơn (Past Simple) & Tương lai đơn (Future Simple)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lesson",
             "day": 7
@@ -1990,7 +2351,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Chạm ngõ Part 2 — Bắt 3 từ đầu tiên & Mốc thời gian",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 01 (Đục lỗ 0.85x · 12 câu đầu)).",
-          "min": 15,
+          "min": 12,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 7
@@ -2001,7 +2362,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 7 · 12 câu Thì Quá khứ & Tương lai đơn Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -2017,7 +2378,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 01 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
@@ -2046,7 +2407,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 7
@@ -2057,7 +2418,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 01 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy trợ động từ bị đọc lướt: 'Did you' thường đọc nối thành /ˈdɪ. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 1,
@@ -2094,14 +2455,45 @@ window.TOEIC_ROADMAP_60 = {
         "practiceGuide": "Bước 1: Mở Part 2 Test 01 chế độ Đục lỗ ở 0.85x (12 câu đầu). Bước 2: Nghe câu hỏi, bấm dừng 2 giây đoán xem đáp án cần thông tin gì (Người/Nơi/Thời gian). Bước 3: Nghe 3 đáp án A-B-C và điền chỗ trống. Bước 4: Shadowing cả câu hỏi và đáp án đúng.",
         "miniDrill": [
           {
-            "text": "Do you have time to review the contract today or tomorrow? Let's do it now.",
-            "focus": "Nghe bắt từ khóa & nhịp đọc (0.85x) — chú ý: Bẫy trợ động từ bị đọc lướt: 'Did you' thường đọc nối thành /ˈdɪ.",
+            "text": "Where can I find the updated product catalog?",
+            "focus": "Khóa 'Where' → chờ giới từ nơi chốn (on the website, in the lobby, next to...). Dịch: Tôi có thể tìm danh mục sản phẩm mới ở đâu?",
             "rate": 0.85
           },
           {
-            "text": "Who do I ask about ordering office supplies? Giovanni, I believe.",
-            "focus": "Nghe lặp 2 lần (0.85x → 1.0x) và nhại theo ngữ điệu chuẩn ETS 2027.",
+            "text": "It is posted on the company intranet.",
+            "focus": "Đáp án Where dùng giới từ 'on' (trên mạng nội bộ). Dịch: Nó được đăng trên mạng nội bộ công ty.",
             "rate": 0.85
+          },
+          {
+            "text": "Where is the regional conference being held this year?",
+            "focus": "Nghe 'Where' → loại Yes/No và thời gian. Dịch: Hội nghị khu vực năm nay tổ chức ở đâu?",
+            "rate": 0.85
+          }
+        ],
+        "quickCheck": [
+          {
+            "q": "Nghe câu hỏi Part 2 và chọn đáp án đúng:",
+            "audioText": "Where should I leave these signed contracts?",
+            "opts": {
+              "A": "Yes, I signed them.",
+              "B": "On Mr. Sato's desk.",
+              "C": "Before five o'clock.",
+              "D": "Because they are urgent."
+            },
+            "ans": "B",
+            "expl": "Câu hỏi 'Where' → chọn giới từ nơi chốn 'On Mr. Sato's desk'."
+          },
+          {
+            "q": "Nghe câu hỏi Where — đáp án nào tránh được bẫy lặp từ?",
+            "audioText": "Where is the nearest copy shop?",
+            "opts": {
+              "A": "I need twenty copies.",
+              "B": "Just across the street from the bank.",
+              "C": "Yes, it is open.",
+              "D": "Yesterday morning."
+            },
+            "ans": "B",
+            "expl": "Loại A vì bẫy lặp từ 'copies' (Echo trap); chọn B chỉ địa điểm."
           }
         ]
       }
@@ -2112,7 +2504,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Thì Hiện tại hoàn thành & Quá khứ hoàn thành",
       "goal": "Dùng chuẩn 'have/has + V3' với since/for/over the past và phân biệt với Quá khứ hoàn thành (had + V3) khi có 2 mốc quá khứ.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Hiện tại hoàn thành (Present Perfect) & Quá khứ hoàn thành (Past Perfect)",
         "summary": "Thì Hoàn thành là một trong những điểm ngữ pháp xuất hiện nhiều nhất ở mức điểm 350–550+. Nắm rõ từ khóa 'since / for / over the last' và cặp 'before + V2' là bạn giải quyết gọn gàng.",
@@ -2273,7 +2665,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 8",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 8
@@ -2284,7 +2676,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Hiện tại hoàn thành (Present Perfect) & Quá khứ hoàn thành (Past Perfect)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 8
@@ -2295,7 +2687,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Dạng rút gọn 've / 's / 'd & Thì Hoàn thành trong Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 01 (Chép câu 0.85x · bắt dạng rút gọn)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 8
@@ -2306,7 +2698,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 8 · 12 câu Thì Hiện tại & Quá khứ hoàn thành",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -2322,7 +2714,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 01 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
@@ -2352,7 +2744,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 8
@@ -2363,7 +2755,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 01 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'Has he' đọc nối thành /ˈhæ. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 1,
@@ -2419,7 +2811,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Câu Bị động (Passive Voice) & Bẫy Part 1 'is being V3'",
       "goal": "Nhận diện nhanh câu Chủ động vs Bị động trong Part 5 và phân biệt rõ 'is being V3' (có người đang làm) với 'has been V3 / is V3' (trạng thái) trong Part 1.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Câu Bị động (be + V3/ed) — Part 5 & Part 1",
         "summary": "Câu bị động cực kỳ phổ biến trong văn phong công sở TOEIC (thông báo, quy định, giao hàng) và là bẫy số 1 ở tranh tả vật không có người trong Part 1.",
@@ -2580,7 +2972,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 9",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 9
@@ -2591,7 +2983,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Câu Bị động (be + V3/ed) — Part 5 & Part 1",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 9
@@ -2602,7 +2994,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bẫy Bị động 'is being V3' vs 'has been V3' trong Part 1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 04 (Đục lỗ 0.85x · săn bẫy being vs been)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 9
@@ -2613,7 +3005,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 9 · 12 câu Câu Bị động (Passive Voice) Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -2629,7 +3021,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 1 · Test 04 · Q1–3)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q1–3 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -2649,7 +3041,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 9
@@ -2660,7 +3052,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 04 · Q1–3) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q1–3 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe 'being' (/ˈbiː.ɪŋ/) nhầm với 'been' (/bɪn/ hoặc /biːn/): 'is being cleaned' (có người… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -2706,7 +3098,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Sự hòa hợp Chủ ngữ – Động từ (Subject–Verb Agreement)",
       "goal": "Xác định đúng danh từ chính trong cụm chủ ngữ dài có giới từ và chia động từ chuẩn với each/every, a number of vs the number of.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Sự hòa hợp Chủ ngữ – Động từ (S–V Agreement)",
         "summary": "TOEIC rất thích kéo dài chủ ngữ bằng cụm giới từ (of / in / for) để đánh lừa mắt bạn nhìn nhầm danh từ đứng gần động từ. Nắm 4 quy tắc dưới đây bạn sẽ không bao giờ chia sai số ít/số nhiều.",
@@ -2867,7 +3259,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 10",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 10
@@ -2878,7 +3270,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Sự hòa hợp Chủ ngữ – Động từ (S–V Agreement)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 10
@@ -2889,7 +3281,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt Chủ ngữ số ít/nhiều & Cụm danh từ dài trong Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 02 (Đục lỗ 0.85x · khớp chủ ngữ & đại từ)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 10
@@ -2900,7 +3292,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 10 · 12 câu Hòa hợp Chủ ngữ – Động từ (S-V)",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -2916,7 +3308,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 02 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
@@ -2945,7 +3337,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 10
@@ -2956,7 +3348,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 02 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe nhầm đại từ 'he' vs 'she' (/hiː/ vs /ʃiː/) và 'it's' vs 'they're' khi băng đọc nhanh. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 2,
@@ -3011,7 +3403,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Giới từ chỉ Thời gian — in / on / at / by / until / during",
       "goal": "Phân biệt chính xác cặp dễ nhầm nhất TOEIC (by vs until, during vs for, within vs throughout) và bắt chuẩn mốc thời gian khi nghe Part 2.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giới từ chỉ Thời gian (Prepositions of Time)",
         "summary": "Giới từ thời gian xuất hiện trong hầu hết các đề Part 5 và là chìa khóa cho câu hỏi 'When' ở Part 2. Chỉ cần nắm đúng 4 cặp đối lập là bạn không bao giờ mất điểm phần này.",
@@ -3172,7 +3564,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 11",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 11
@@ -3183,7 +3575,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giới từ chỉ Thời gian (Prepositions of Time)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 11
@@ -3194,7 +3586,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt mốc Thời gian & Số đếm trong Part 2 (When)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 02 (Chép câu 0.85x · bắt mốc thời gian & số)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 11
@@ -3205,7 +3597,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 11 · 12 câu Giới từ Thời gian (in/on/at/by/until)",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_prep_conj) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -3221,7 +3613,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 02 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
@@ -3251,7 +3643,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 11
@@ -3262,7 +3654,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 02 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy âm -teen vs -ty: giọng Mỹ đọc âm /t/ trong 'thirty, forty, fifty' rất mềm giống âm /d/ (/ˈ… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 2,
@@ -3318,7 +3710,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Giới từ Nơi chốn & Vị trí đồ vật (Part 1 & 5)",
       "goal": "Nắm chắc toàn bộ giới từ chỉ vị trí hay dùng tả tranh Part 1 (next to, across from, leaning against, stacked on) và phân biệt in/on/at địa điểm.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giới từ chỉ Nơi chốn & Vị trí (Prepositions of Place)",
         "summary": "Trong Part 1, chỉ cần nghe sai một giới từ vị trí (on vs under, next to vs across from) là bạn sẽ chọn nhầm bức tranh. Nắm vững nhóm giới từ không gian giúp ăn điểm cả Part 1 lẫn Part 5.",
@@ -3479,7 +3871,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 12",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 12
@@ -3490,7 +3882,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giới từ chỉ Nơi chốn & Vị trí (Prepositions of Place)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 12
@@ -3501,7 +3893,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Giới từ Vị trí & Không gian trong tranh Part 1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 1 · Test 04 (Chép câu 0.85x · giới từ vị trí)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 12
@@ -3512,7 +3904,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 12 · 12 câu Giới từ Nơi chốn & Vị trí Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_prep_conj) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -3528,7 +3920,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 1 · Test 04 · Q4–6)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q4–6 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -3548,7 +3940,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 12
@@ -3559,7 +3951,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 1 · Test 04 · Q4–6) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q4–6 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe 'in front of' (/ɪn ˈfrʌnt əv/) nối âm nhanh thành /ɪn ˈfrʌ. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -3605,7 +3997,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Liên từ vs Giới từ — because / although vs because of / despite",
       "goal": "Phân biệt tuyệt đối Liên từ (+ Mệnh đề S+V) với Giới từ (+ Cụm danh từ/V-ing) — dạng câu xuất hiện 3–4 câu trong MỌI đề TOEIC Part 5.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Liên từ (Conjunctions) vs Giới từ (Prepositions)",
         "summary": "Đây là câu hỏi 'tủ' có tỷ lệ ra thi 100% ở mọi kỳ thi TOEIC. Đề cho 2 từ cùng nghĩa (ví dụ: although và despite), chỉ khác nhau ở chỗ sau chỗ trống có Động từ chia thì hay không!",
@@ -3766,7 +4158,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 13",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 13
@@ -3777,7 +4169,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Liên từ (Conjunctions) vs Giới từ (Prepositions)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 13
@@ -3788,7 +4180,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt lý do (Why / Because / To V) trong Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 03 (Đục lỗ 0.85x · bắt câu hỏi Why & lý do)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 13
@@ -3799,7 +4191,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 13 · 12 câu Liên từ vs Giới từ (because/despite)",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_prep_conj) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -3815,7 +4207,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 03 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
@@ -3844,7 +4236,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 13
@@ -3855,7 +4247,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 03 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'Why don't we' đọc lướt rất nhanh thành /waɪ doʊnt wi/ — nhiều bạn nghe chữ 'Why' liền chọ… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 3,
@@ -3910,7 +4302,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Part 2 — Câu hỏi Who / Where / When & Né bẫy lặp từ",
       "goal": "Phản xạ nhanh 3 từ để hỏi dễ ăn điểm nhất Part 2 (Who, Where, When) và nhận diện 2 bẫy kinh điển: lặp lại từ trong câu hỏi & từ phát âm gần giống.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Chiến thuật Part 2 — Câu hỏi Who / Where / When",
         "summary": "Part 2 có 25 câu hỏi ngắn không in chữ trên đề. Câu hỏi bắt đầu bằng Who, Where, When là 'mỏ điểm' giúp người mới từ 200 kéo vọt điểm Listening nếu bắt chuẩn 3 chữ đầu.",
@@ -4071,7 +4463,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 14",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 14
@@ -4082,7 +4474,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Chiến thuật Part 2 — Câu hỏi Who / Where / When",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 14
@@ -4093,7 +4485,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 Who/Where/When & 2 Bẫy kinh điển (Lặp từ & Đồng âm)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 03 (Chép câu 0.85x · né bẫy lặp từ & gần âm)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 14
@@ -4104,7 +4496,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 14 · 12 câu Ôn tập Từ loại & Đại từ Part 5",
           "detail": "Luyện 12 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform, p5_pronoun) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -4121,7 +4513,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 03 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 0.85x (mức easy), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
@@ -4151,7 +4543,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 14
@@ -4162,7 +4554,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 03 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đồng âm/gần âm kinh điển trong Part 2: 'check' vs 'chair', 'meet' vs 'meat', 'mail' vs 'ma… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 3,
@@ -4218,7 +4610,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 1,
       "title": "Part 2 — Câu hỏi What / Why / How & Tổng kết Chặng 1",
       "goal": "Hoàn thiện trọn bộ 6 từ để hỏi Wh- (What, Why, How long/often/much/many) và hệ thống hóa toàn bộ nền móng Chặng 1 (200 → 350).",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 2 What / Why / How & Tổng ôn Chặng 1",
         "summary": "Ngày cuối Chặng 1! Hoàn tất 3 từ để hỏi cuối cùng (What, Why, How) giúp bạn xử lý trơn tru hơn một nửa số câu Part 2 trước khi bước sang Chặng 2 nâng cao.",
@@ -4379,7 +4771,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 15",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 15
@@ -4390,7 +4782,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 2 What / Why / How & Tổng ôn Chặng 1",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 15
@@ -4401,7 +4793,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 What / How (How long, How much, How often) & Tổng kết Chặng 1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 04 (Đục lỗ 0.85x · chốt bộ Wh- Chặng 1)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 15
@@ -4412,7 +4804,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 15 · 15 câu Tổng ôn Ngữ pháp Chặng 1",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform, p5_verb, p5_prep_conj, p5_pronoun) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -4431,7 +4823,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 04 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 0.85x (mức easy), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -4460,7 +4852,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 15
@@ -4471,7 +4863,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 04 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe 'How' xong bỏ lỡ từ phía sau: 'How long' (thời gian) rất dễ nhầm với 'How far' (khoản… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -4526,7 +4918,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Phân từ (V-ing vs V-ed) làm Tính từ & Rút gọn",
       "goal": "Khởi động Chặng 2 (350 → 450): Phân biệt chính xác tính từ đuôi -ing (chủ động/gây cảm xúc) và -ed (bị động/chịu tác động) trong Part 5.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Phân từ hiện tại (V-ing) & Phân từ quá khứ (V-ed)",
         "summary": "Bước sang Chặng 2, bạn sẽ chinh phục các cấu trúc câu nâng cao giúp nhảy vọt lên 450+. Phân từ V-ing vs V-ed là dạng câu xuất hiện 2–3 câu trong mỗi đề Part 5.",
@@ -4687,7 +5079,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 16",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 16
@@ -4698,7 +5090,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Phân từ hiện tại (V-ing) & Phân từ quá khứ (V-ed)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 16
@@ -4709,7 +5101,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Nâng tốc độ 0.9x & Bắt ngữ điệu lên/xuống Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 04 (Chép câu 0.9x · làm quen ngữ điệu & Flap T)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 16
@@ -4720,7 +5112,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 16 · 14 câu Phân từ (V-ing / V-ed) Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p5_wordform) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -4737,7 +5129,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 04 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 0.9x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -4767,7 +5159,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 16
@@ -4778,7 +5170,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 04 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Khi lên tốc độ 0.9x, các âm /t/ giữa hai nguyên âm trong giọng Mỹ (water, better, meeting, lat… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -4834,7 +5226,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Mệnh đề Quan hệ (who / whom / whose / which / where)",
       "goal": "Chọn chuẩn Đại từ quan hệ chỉ người, vật, sở hữu (whose + N) và nơi chốn (where + S + V) chỉ trong 5 giây ở Part 5–6.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Mệnh đề Quan hệ (Relative Clauses)",
         "summary": "Mệnh đề quan hệ giúp nối 2 ý ngắn thành 1 câu dài trang trọng trong email và hợp đồng TOEIC. Chỉ cần nhìn Danh từ đứng trước và cấu trúc đứng sau chỗ trống là chọn được ngay.",
@@ -4995,7 +5387,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 17",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 17
@@ -5006,7 +5398,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Mệnh đề Quan hệ (Relative Clauses)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 17
@@ -5017,7 +5409,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Làm quen Giọng Anh (British) & Giọng Úc (Australian) trong TOEIC",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 05 (Đục lỗ 0.9x · làm quen giọng Anh/Úc)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 17
@@ -5028,7 +5420,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 17 · 14 câu Mệnh đề Quan hệ Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_pronoun, p6_grammar) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -5045,7 +5437,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 05 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 0.9x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -5074,7 +5466,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 17
@@ -5085,7 +5477,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 05 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'can't' giọng Anh (/kɑːnt/) vs giọng Mỹ (/kænt/) và từ 'schedule' giọng Anh (/ˈʃed. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -5140,7 +5532,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Rút gọn Mệnh đề Quan hệ & Cách đọc câu dài Part 5–6",
       "goal": "Nhận diện nhanh mệnh đề quan hệ rút gọn (V-ing / V3) để không nhầm lẫn với động từ chính của câu — chìa khóa đọc hiểu câu dài không bị 'ngộp'.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Rút gọn Mệnh đề Quan hệ (Reduced Relative Clauses)",
         "summary": "Câu dài trong TOEIC Part 5–6–7 thường rút gọn bỏ 'who/which + be' để câu gọn hơn. Người mới hay bị lừa tưởng chỗ trống là động từ chính chia thì, dẫn đến sai nguyên câu!",
@@ -5301,7 +5693,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 18",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 18
@@ -5312,7 +5704,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Rút gọn Mệnh đề Quan hệ (Reduced Relative Clauses)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 18
@@ -5323,7 +5715,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Dài có Mệnh đề bổ sung trong Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 05 (Chép câu 0.9x · lọc lõi câu hỏi dài)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 18
@@ -5334,7 +5726,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 18 · 14 câu Rút gọn MĐQH & Ngữ pháp Part 6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p6_grammar) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -5351,7 +5743,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 05 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 0.9x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -5381,7 +5773,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 18
@@ -5392,7 +5784,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 05 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chèn thông tin phụ để gây nhiễu: câu hỏi nhắc tới 'the report from the London branch', đáp… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -5448,7 +5840,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Danh động từ (V-ing) & Động từ nguyên mẫu (to V)",
       "goal": "Thuộc nhóm động từ theo sau bởi V-ing vs to V kinh điển của TOEIC và tránh bẫy 'look forward to + V-ing' / 'be dedicated to + V-ing'.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Gerund (V-ing) & Infinitive (to V)",
         "summary": "Nhóm câu hỏi chọn V-ing hay to V xuất hiện đều đặn trong Part 5–6. Bạn không cần học thuộc cả từ điển — chỉ cần nắm 4 nhóm cốt lõi hay ra thi nhất dưới đây.",
@@ -5609,7 +6001,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 19",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 19
@@ -5620,7 +6012,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Gerund (V-ing) & Infinitive (to V)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 19
@@ -5631,7 +6023,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Đề nghị & Yêu cầu lịch sự (Could you / Would you mind / Should I)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 06 (Đục lỗ 0.95x · câu nhờ vả & đề nghị)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 19
@@ -5642,7 +6034,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 19 · 14 câu Gerund (V-ing) & To-V Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p6_grammar) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -5659,7 +6051,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 06 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 0.9x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -5688,7 +6080,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 19
@@ -5699,7 +6091,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 06 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'Could you' đọc nối thành /ˈkʊ. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -5754,7 +6146,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "So sánh bằng, So sánh hơn, So sánh nhất & Từ nhấn mạnh",
       "goal": "Làm chủ 3 cấp độ so sánh, nhóm từ nhấn mạnh so sánh hơn (much/far/even/significantly) và cấu trúc so sánh kép TOEIC.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Cấu trúc So sánh (Comparatives & Superlatives)",
         "summary": "Câu hỏi So sánh trong TOEIC rất dễ ăn điểm nếu bạn nhận ra đúng dấu hiệu 'as...as', 'than', 'the + ... + in/of' và thuộc bộ trạng từ nhấn mạnh trước so sánh hơn.",
@@ -5915,7 +6307,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 20",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 20
@@ -5926,7 +6318,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Cấu trúc So sánh (Comparatives & Superlatives)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 20
@@ -5937,7 +6329,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Từ nhấn mạnh, So sánh & Phủ định ẩn trong Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 06 (Chép câu 0.95x · so sánh & phủ định ẩn)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 20
@@ -5948,7 +6340,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 20 · 14 câu So sánh & Từ loại nâng cao Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform, p6_grammar) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -5965,7 +6357,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 06 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 0.9x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -5995,7 +6387,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 20
@@ -6006,7 +6398,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 06 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe 'more' vs 'most' và 'than' (/ðən/ đọc rất lướt) trong câu so sánh hơn: 'bigger than'… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -6062,7 +6454,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Câu Điều kiện (Loại 1–2–3) & Đảo ngữ 'Should' + Chạm ngõ Part 3",
       "goal": "Nắm chắc 3 loại câu điều kiện, thuộc lòng cấu trúc đảo ngữ 'Should you have any questions' siêu phổ biến trong email TOEIC và làm quen hội thoại Part 3.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Câu Điều kiện (Conditionals) & Đảo ngữ TOEIC",
         "summary": "Câu điều kiện không chỉ kiểm tra chia thì ở Part 5 mà còn xuất hiện ở cuối hầu hết các email công sở Part 6–7 dưới dạng đảo ngữ lịch sự 'Should you need...'.",
@@ -6223,7 +6615,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 21",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 21
@@ -6234,7 +6626,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Câu Điều kiện (Conditionals) & Đảo ngữ TOEIC",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 21
@@ -6245,7 +6637,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Chạm ngõ Part 3 — Nhận diện Giọng Nam/Nữ & Bối cảnh mở đầu",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 01 (Đục lỗ 0.9x · 4 đoạn đầu)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 21
@@ -6256,7 +6648,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 21 · 14 câu Câu Điều kiện & Đảo ngữ Should",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p5_prep_conj) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -6273,7 +6665,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 01 · Q32–49)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–49 ở tốc độ 0.9x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
@@ -6296,7 +6688,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 21
@@ -6307,7 +6699,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 01 · Q32–49) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–49 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe nhầm người nói: đề hỏi 'What does the WOMAN suggest?' nhưng bạn lại chọn hành động do… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 1,
@@ -6356,7 +6748,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Động từ khuyết thiếu (Modals) & Câu giả định (suggest that S + V0)",
       "goal": "Dùng chuẩn các động từ khuyết thiếu (must, should, may, might, could) và ăn trọn điểm bẫy câu giả định 'recommend/request that S + V0 (không chia s/es)'!",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Động từ khuyết thiếu & Thể Giả định (Subjunctive)",
         "summary": "Động từ khuyết thiếu giúp bạn hiểu sắc thái bắt buộc hay gợi ý trong thông báo công ty. Đặc biệt, Thể Giả định (recommend/insist/essential that S + V0) là câu 'bẫy' kinh điển giúp bạn vượt mốc 450+.",
@@ -6517,7 +6909,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 22",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 22
@@ -6528,7 +6920,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Động từ khuyết thiếu & Thể Giả định (Subjunctive)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 22
@@ -6539,7 +6931,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt Vấn đề (Problem) & Lời đề nghị (Suggestion) trong Part 3",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 01 (Chép thoại 0.9x · 4 đoạn đầu)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 22
@@ -6550,7 +6942,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 22 · 14 câu Modals & Thức Giả định Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p6_grammar) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -6567,7 +6959,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 3 · Test 01 · Q50–70)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q50–70 ở tốc độ 0.9x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 1,
@@ -6591,7 +6983,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 22
@@ -6602,7 +6994,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 01 · Q50–70) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q50–70 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đổi ý giữa chừng: Người nói ban đầu nêu 1 kế hoạch (A), nhưng ngay sau đó có từ 'Actually… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 1,
@@ -6652,7 +7044,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Part 2 — Câu hỏi Yes/No, Phủ định (Don't you...?) & Câu hỏi đuôi",
       "goal": "Làm chủ hoàn toàn 3 dạng câu hỏi xác nhận trong Part 2 ở tốc độ thi thật 1.0x và không bị bối rối khi đáp án đúng KHÔNG có chữ Yes/No.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 2 — Yes/No, Câu hỏi phủ định & Câu hỏi đuôi",
         "summary": "Ngoài câu hỏi Wh-, gần 40% câu hỏi Part 2 là câu hỏi xác nhận (Are you...?, Didn't we...?, ...isn't it?). Hiểu đúng cách người bản xứ trả lời giúp bạn tăng vọt tỷ lệ đúng ở tốc độ 1.0x.",
@@ -6813,7 +7205,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 23",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 23
@@ -6824,7 +7216,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 2 — Yes/No, Câu hỏi phủ định & Câu hỏi đuôi",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 23
@@ -6835,7 +7227,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 Yes/No, Câu hỏi Phủ định (Don't you...?) & Câu hỏi Đuôi (Tag)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 07 (Đục lỗ 1.0x · Yes/No, Phủ định & Câu hỏi đuôi)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 23
@@ -6846,7 +7238,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 23 · 14 câu Từ vựng Ngữ cảnh Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_vocab, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -6863,7 +7255,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 07 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 1.0x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -6892,7 +7284,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 23
@@ -6903,7 +7295,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 07 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'No' + thông tin tích cực hoặc 'Yes' + thông tin trái ngược — luôn kiểm tra nghĩa vế sau c… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -6958,7 +7350,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Part 2 — Câu hỏi Lựa chọn (A or B) & Câu Trần thuật (Statements)",
       "goal": "Xử lý gọn gàng câu hỏi lựa chọn 'A or B' (không chọn Yes/No!) và câu trần thuật dạng than phiền/thông báo trong Part 2 ở tốc độ 1.0x.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 2 — Câu hỏi Lựa chọn (Choice) & Câu Trần thuật (Statements)",
         "summary": "Hai dạng câu xuất hiện ngày càng nhiều ở đề TOEIC mới (đặc biệt từ câu 20–31 của Part 2). Biết trước 4 mẫu đáp án chuẩn giúp bạn bình tĩnh chọn đúng ở tốc độ 1.0x.",
@@ -7119,7 +7511,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 24",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 24
@@ -7130,7 +7522,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 2 — Câu hỏi Lựa chọn (Choice) & Câu Trần thuật (Statements)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 24
@@ -7141,7 +7533,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 2 Câu hỏi Lựa chọn (A or B) & Câu Trần thuật (Statements)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 07 (Chép câu 1.0x · A or B & Câu trần thuật)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 24
@@ -7152,7 +7544,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 24 · 14 câu Liên từ & Từ nối Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_prep_conj, p6_grammar) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -7169,7 +7561,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 2 · Test 07 · Q19–31)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q19–31 ở tốc độ 1.0x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -7199,7 +7591,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 24
@@ -7210,7 +7602,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 07 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy ngữ điệu câu Lựa chọn: lên giọng ở A (↗) và xuống giọng ở B (↘). Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -7266,7 +7658,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Part 2 — Nghệ thuật Trả lời Gián tiếp (Indirect Answers)",
       "goal": "Nhận diện và tự tin chọn 5 mẫu câu trả lời gián tiếp kinh điển của đề TOEIC mới (I'm not sure, Ask X, It depends, Hỏi ngược lại, Nêu trở ngại).",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 2 — 5 Mẫu Trả lời Gián tiếp (Indirect Answers)",
         "summary": "Ở các đề ETS gần đây, gần 40% đáp án đúng Part 2 là 'trả lời vòng vo/gián tiếp'. Người học chỉ biết câu trả lời trực tiếp sẽ bị mất điểm oan — học thuộc 5 mẫu dưới đây bạn sẽ mở khóa trọn bộ Part 2!",
@@ -7427,7 +7819,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 25",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 25
@@ -7438,7 +7830,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 2 — 5 Mẫu Trả lời Gián tiếp (Indirect Answers)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 25
@@ -7449,7 +7841,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: 5 Mẫu Trả lời Gián tiếp (Indirect Answers) ăn điểm cao Part 2",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 08 (Đục lỗ 1.0x · 5 mẫu trả lời gián tiếp)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 25
@@ -7460,7 +7852,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 25 · 14 câu Từ vựng & Paraphrase Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_vocab, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -7477,7 +7869,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 08 · Q7–18)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–18 ở tốc độ 1.0x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 8,
@@ -7506,7 +7898,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 25
@@ -7517,7 +7909,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 08 · Q7–18) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–18 vừa luyện ở Ca 5 · Chú ý bẫy: Tâm lý sợ chọn 'I don't know': Nhiều bạn thấy câu trả lời 'I'm not sure, let me check' tưởng l… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 8,
@@ -7574,7 +7966,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Làm quen Part 3 — Cấu trúc 3 câu hỏi & Kỹ thuật Đọc trước (Pre-reading)",
       "goal": "Hiểu rõ quy luật trình tự của 1 đoạn hội thoại Part 3 (Câu 1: Mở đầu/Bối cảnh → Câu 2: Chi tiết/Vấn đề → Câu 3: Hành động tiếp theo) và biết cách gạch chân từ khóa câu hỏi trước khi băng chạy.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 3 — Quy luật 3 câu hỏi & Kỹ thuật Đọc trước (Pre-reading)",
         "summary": "Part 3 gồm 13 đoạn hội thoại, mỗi đoạn có 3 câu hỏi. Bí quyết để người mới không bị 'nghe trôi tuột' không phải là cố dịch từng chữ, mà là ĐỌC TRƯỚC 3 câu hỏi để biết mình cần săn thông tin gì!",
@@ -7735,7 +8127,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 26",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 26
@@ -7746,7 +8138,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 3 — Quy luật 3 câu hỏi & Kỹ thuật Đọc trước (Pre-reading)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 26
@@ -7757,7 +8149,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Chiến thuật Đọc trước (Pre-reading) & Quy luật 3 câu hỏi Part 3",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 02 (Đục lỗ 0.95x · thực hành Pre-reading)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 26
@@ -7768,7 +8160,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 26 · 14 câu Mạch văn Ngữ pháp & Từ vựng Part 6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p6_grammar, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -7785,7 +8177,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 02 · Q32–49)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–49 ở tốc độ 1.0x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
@@ -7808,7 +8200,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 26
@@ -7819,7 +8211,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 02 · Q32–49) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–49 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đọc quá chậm: Cố dịch từng chữ của cả 3 câu hỏi và 12 đáp án khiến băng đã chạy hết lượt t… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 2,
@@ -7868,7 +8260,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Part 3 — Bắt Từ khóa (Keywords) & Nghệ thuật Paraphrase",
       "goal": "Hiểu bản chất Paraphrase trong Part 3 (băng nói 1 đằng, đáp án đúng dùng từ đồng nghĩa 1 nẻo) và luyện phản xạ chuyển đổi từ nghe được sang đáp án.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 3 — Bắt Từ khóa & Nhận diện Paraphrase",
         "summary": "Lý do lớn nhất khiến người học mức 350 nghe hiểu băng nhưng vẫn chọn sai đáp án Part 3 là vì ĐÁP ÁN ĐÚNG THƯỜNG PARAPHRASE (nói lại bằng từ đồng nghĩa), còn đáp án sai lại hay lặp nguyên từ trong băng!",
@@ -8029,7 +8421,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 27",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 27
@@ -8040,7 +8432,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 3 — Bắt Từ khóa & Nhận diện Paraphrase",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 27
@@ -8051,7 +8443,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Nghệ thuật Paraphrase (Đồng nghĩa) trong Part 3",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 02 (Chép thoại 0.95x · săn Paraphrase)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 27
@@ -8062,7 +8454,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 27 · 14 câu Từ khóa & Đồng nghĩa Part 5–6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_vocab, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -8079,7 +8471,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 3 · Test 02 · Q50–70)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q50–70 ở tốc độ 1.0x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 2,
@@ -8103,7 +8495,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 27
@@ -8114,7 +8506,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 02 · Q50–70) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q50–70 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy lặp từ trong Part 3: Đáp án sai thường nhặt nguyên xi 1 từ bạn vừa nghe trong băng nhưng g… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 2,
@@ -8164,7 +8556,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Part 3 — Câu hỏi Ngụ ý (Implied Meaning) & Hành động tiếp theo",
       "goal": "Giải mã chính xác dạng câu hỏi 'What does the speaker mean when she says...?' (ngụ ý) và săn chuẩn câu số 3 'What will the man/woman do next?'.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 3 — Câu hỏi Ngụ ý & Hành động tiếp theo (Next Action)",
         "summary": "Hai dạng câu hỏi giúp phân hóa điểm 400 vs 550+ ở Part 3! Chỉ cần biết lắng nghe câu NGAY TRƯỚC câu trích dẫn và các tín hiệu tương lai ở cuối hội thoại là bạn ăn trọn điểm.",
@@ -8325,7 +8717,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 28",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 28
@@ -8336,7 +8728,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 3 — Câu hỏi Ngụ ý & Hành động tiếp theo (Next Action)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 28
@@ -8347,7 +8739,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Ngụ ý (Implied Meaning) & Hành động tiếp theo Part 3",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 03 (Đục lỗ 1.0x · câu Ngụ ý & Hành động tiếp theo)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 28
@@ -8358,7 +8750,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 28 · 14 câu Điền câu & Từ vựng mạch văn Part 6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p6_sentence, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -8375,7 +8767,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 03 · Q32–49)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–49 ở tốc độ 1.0x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
@@ -8398,7 +8790,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 28
@@ -8409,7 +8801,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 03 · Q32–49) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–49 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghĩa đen ở câu Ngụ ý: Ví dụ người nói bảo 'I've got a lot on my plate this week' (Tôi có… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 3,
@@ -8458,7 +8850,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Làm quen Part 6 — Đọc mạch văn, Từ nối & Điền câu vào đoạn",
       "goal": "Nắm vững 3 dạng câu hỏi trong Part 6 (Ngữ pháp, Từ vựng/Từ nối theo mạch văn, và Điền cả câu vào đoạn) mà không cần dịch từng chữ cả bài.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Part 6 — Đọc mạch văn, Từ nối & Kỹ thuật Điền câu",
         "summary": "Part 6 gồm 4 đoạn văn ngắn (email, thông báo, thư, bài báo), mỗi đoạn 4 chỗ trống (tổng 16 câu). Trong đó có 12 câu giống hệt Part 5 và 4 câu ĐIỀN CẢ CÂU đòi hỏi nhìn mạch liên kết trước–sau.",
@@ -8619,7 +9011,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 29",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 29
@@ -8630,7 +9022,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Part 6 — Đọc mạch văn, Từ nối & Kỹ thuật Điền câu",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 29
@@ -8641,7 +9033,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Hội thoại 3 người (3 Speakers) & Bắt Vai trò trong Part 3",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 03 (Chép thoại 1.0x · hội thoại 3 người)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 29
@@ -8652,7 +9044,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 29 · 15 câu Trọn bộ Kỹ năng Part 6",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p6_sentence, p6_grammar, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -8670,7 +9062,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 3 · Test 03 · Q50–70)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q50–70 ở tốc độ 1.0x (mức medium), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 3,
@@ -8694,7 +9086,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 29
@@ -8705,7 +9097,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 03 · Q50–70) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q50–70 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy gán nhầm việc giữa 3 người: Người A giao việc cho người B, nhưng người C lại xung phong là… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 3,
@@ -8755,7 +9147,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 2,
       "title": "Tổng ôn Chặng 2 (Ngày 16–30) — Chốt vững nền tảng 450+",
       "goal": "Hệ thống hóa toàn bộ kiến thức nâng cao Chặng 2 (Phân từ, MĐQH, V-ing/to V, So sánh, Điều kiện, Giả định, Part 2 nâng cao, Part 3 Paraphrase & Part 6) trước khi bước vào Chặng 3 bứt phá.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Tổng hợp & Hệ thống hóa Chặng 2 (350 → 450)",
         "summary": "Chúc mừng bạn đã đi trọn nửa chặng đường (30/60 ngày — 450 từ vựng ETS 2027 & 150 cặp đồng nghĩa)! Hôm nay ta chốt lại 4 'trụ cột' quan trọng nhất của Chặng 2 để kiến thức gắn chặt vào phản xạ.",
@@ -8916,7 +9308,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 30",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 30
@@ -8927,7 +9319,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Tổng hợp & Hệ thống hóa Chặng 2 (350 → 450)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 30
@@ -8938,7 +9330,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Tổng ôn Chặng 2 (Part 1–2–3) & Giữ nhịp bền bỉ ở tốc độ 1.0x",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 04 (Đục lỗ 1.0x · Tổng ôn Chặng 2)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 30
@@ -8949,7 +9341,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 30 · 15 câu Tổng ôn Chặng 2 (Part 5–6)",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p5_wordform, p6_grammar, p6_sentence) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -8968,7 +9360,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 04 · Q32–52)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–52 ở tốc độ 1.0x (mức medium), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -8992,7 +9384,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 30
@@ -9003,7 +9395,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 04 · Q32–52) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–52 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy mất tập trung nửa sau bài nghe: Sau 4–5 đoạn Part 3 liên tục ở 1. Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -9053,7 +9445,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Nghệ thuật Paraphrase trong TOEIC (Nghe 1 kiểu – Chọn 1 kiểu)",
       "goal": "Nhận diện 4 kiểu Paraphrase kinh điển trong Listening & Reading để không bị đánh lừa bởi bẫy lặp từ giống hệt băng.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: 4 công thức Paraphrase cốt lõi của ETS",
         "summary": "Từ mức 450 lên 550+, đáp án đúng hiếm khi lặp nguyên văn từ trong băng hay bài đọc mà được diễn đạt lại bằng từ đồng nghĩa hoặc đổi cấu trúc.",
@@ -9214,7 +9606,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 31",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 31
@@ -9225,7 +9617,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: 4 công thức Paraphrase cốt lõi của ETS",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 31
@@ -9236,7 +9628,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Nhận diện Paraphrase trong hội thoại Part 3 (Nghe 1 kiểu – Chọn 1 kiểu)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 05 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 31
@@ -9247,7 +9639,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 31 · 14 câu Paraphrase & Từ đồng nghĩa Part 5–7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_vocab, p7_synonym) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -9264,7 +9656,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 05 · Q32–43)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–43 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -9285,7 +9677,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 31
@@ -9296,7 +9688,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 05 · Q32–43) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–43 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy lặp từ nguyên văn (Word Repetition): đáp án chứa đúng từ vừa nghe trong băng (như 'photoco… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -9343,7 +9735,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 3 — Câu hỏi Ý chính (Topic / Purpose / Location) & Bắt bối cảnh",
       "goal": "Xác định nhanh địa điểm, nghề nghiệp và mục đích hội thoại Part 3 ngay trong 2 lượt lời đầu tiên.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Chiến thuật ăn trọn câu đầu tiên của mỗi đoạn Part 3",
         "summary": "Câu hỏi đầu tiên trong nhóm 3 câu Part 3 thường hỏi về Địa điểm (Where), Nghề nghiệp (Who) hoặc Chủ đề/Mục đích (What are the speakers discussing / Why is the man calling).",
@@ -9504,7 +9896,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 32",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 32
@@ -9515,7 +9907,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Chiến thuật ăn trọn câu đầu tiên của mỗi đoạn Part 3",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 32
@@ -9526,7 +9918,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bắt Ý chính, Bối cảnh & Nghề nghiệp ngay 2 lượt lời đầu Part 3",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 05 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 32
@@ -9537,7 +9929,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 32 · 14 câu Ý chính (Main Idea) Part 7 & Part 6",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_main, p6_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -9554,7 +9946,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 3 · Test 05 · Q44–55)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q44–55 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -9575,7 +9967,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 32
@@ -9586,7 +9978,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 05 · Q44–55) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q44–55 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy địa điểm phụ được nhắc thoáng qua: ví dụ hai nhân viên văn phòng nói chuyện về việc 'đi ăn… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -9633,7 +10025,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 3 — Câu hỏi Chi tiết & Bẫy đổi ý (But / Actually / Instead)",
       "goal": "Bắt chính xác chi tiết, hành động tiếp theo (What will the speaker do next?) và tránh bẫy thông tin bị phủ nhận ở vế sau.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Bắt bẫy đổi ý & Câu hỏi Hành động tiếp theo trong Part 3",
         "summary": "Câu hỏi số 2 và số 3 trong Part 3 thường hỏi về vấn đề (problem), yêu cầu (request) hoặc việc người nói sẽ làm tiếp theo — đây là nơi ETS cài nhiều bẫy đổi ý nhất.",
@@ -9794,7 +10186,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 33",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 33
@@ -9805,7 +10197,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Bắt bẫy đổi ý & Câu hỏi Hành động tiếp theo trong Part 3",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 33
@@ -9816,7 +10208,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Chi tiết, Hành động tiếp theo & Bẫy đổi ý (But / Actually / Instead)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 05 (Chế độ Test · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 33
@@ -9827,7 +10219,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 33 · 14 câu Chi tiết (Detail) Part 7 & Part 5",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p5_vocab) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -9844,7 +10236,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 3 · Test 05 · Q56–70)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q56–70, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -9866,7 +10258,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 33
@@ -9877,7 +10269,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 05 · Q56–70) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q56–70 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chọn nhầm nhân vật (Speaker Swap): câu hỏi hỏi 'What will the WOMAN do next?' nhưng đáp án… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -9925,7 +10317,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 3 — Câu hỏi Ngụ ý (Implied Meaning / What does X mean when...)",
       "goal": "Hiểu đúng ý ẩn sau các câu nói gián tiếp trong ngoặc kép của Part 3 mà không dịch đen từng chữ.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giải mã câu hỏi trong ngoặc kép (Implied Meaning)",
         "summary": "Dạng câu hỏi 'What does the woman mean when she says, \"...\"?' chiếm 2–4 câu mỗi đề Part 3. Bạn phải dựa vào câu TRƯỚC và câu SAU câu trích dẫn để hiểu hàm ý.",
@@ -10086,7 +10478,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 34",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 34
@@ -10097,7 +10489,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giải mã câu hỏi trong ngoặc kép (Implied Meaning)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 34
@@ -10108,7 +10500,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Ngụ ý Part 3 (Implied Meaning — 'What does X mean when she says...?')",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 34
@@ -10119,7 +10511,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 34 · 14 câu Ngụ ý (Quote / Infer) Part 7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_quote, p7_infer) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -10136,7 +10528,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 06 · Q32–40)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–40 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -10156,7 +10548,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 34
@@ -10167,7 +10559,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 06 · Q32–40) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–40 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy dịch đen từng chữ (Literal Meaning Trap): ví dụ băng nói 'My hands are full right now' — đ… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -10213,7 +10605,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 3 — Câu hỏi Kết hợp Biểu đồ / Bản đồ / Lịch trình (Graphic)",
       "goal": "Xử lý gọn gàng 3 đoạn cuối Part 3 có hình bảng biểu/sơ đồ bằng quy tắc 'Nghe cột A – Chọn cột B'.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Quy tắc 'Nghe cột A – Chọn cột B' cho câu hỏi Graphic",
         "summary": "3 đoạn cuối của Part 3 (Q62–70) luôn có 1 hình minh họa (bảng giá, lịch trình, sơ đồ tầng, hóa đơn, biểu đồ cột). Đây thực chất là câu DỄ ĂN ĐIỂM nếu biết cách nhìn hình trước.",
@@ -10374,7 +10766,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 35",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 35
@@ -10385,7 +10777,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Quy tắc 'Nghe cột A – Chọn cột B' cho câu hỏi Graphic",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 35
@@ -10396,7 +10788,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Kết hợp Biểu đồ / Bản đồ / Lịch trình (Part 3 Graphic)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Chế độ Test · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 35
@@ -10407,7 +10799,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 35 · 14 câu Đọc Bảng biểu & Chi tiết Part 7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_main) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -10424,7 +10816,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 3 · Test 06 · Q41–49)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q41–49, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -10444,7 +10836,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 35
@@ -10455,7 +10847,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 06 · Q41–49) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q41–49 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đọc thẳng đáp án nhiễu: băng có thể nhắc tới 1 mục trong bảng nhưng kèm điều kiện phủ định… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -10501,7 +10893,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 4 — Thông báo công cộng & Nội bộ (Announcements & Broadcasts)",
       "goal": "Làm quen cấu trúc bài nói đơn Part 4 và nắm vững dạng Thông báo sân bay, siêu thị, sự kiện và công ty.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Cấu trúc 3 phần của Bài thông báo Part 4",
         "summary": "Khác với Part 3 (2–3 người nói), Part 4 chỉ có 1 người nói liên tục ~30–40 giây. Tuy nhiên cấu trúc bài nói cực kỳ rõ ràng và luôn đi theo đúng thứ tự câu hỏi 1 → 2 → 3.",
@@ -10662,7 +11054,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 36",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 36
@@ -10673,7 +11065,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Cấu trúc 3 phần của Bài thông báo Part 4",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 36
@@ -10684,7 +11076,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Thông báo công cộng & Nội bộ (Airport / Store / Office Announcements)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 04 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 36
@@ -10695,7 +11087,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 36 · 14 câu Đọc Thông báo (Main & Detail) Part 7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_main, p7_detail) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -10712,7 +11104,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 4 · Test 04 · Q71–79)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q71–79 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -10732,7 +11124,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 36
@@ -10743,7 +11135,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 04 · Q71–79) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q71–79 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy thông tin cũ trước khi đổi: ví dụ 'Flight 402 originally scheduled for Gate 12 will now de… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -10789,7 +11181,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 4 — Tin nhắn thoại & Ghi âm tự động (Voicemails & Recorded Messages)",
       "goal": "Bắt trọn tên người gọi, mục đích cuộc gọi, vấn đề đơn hàng/lịch hẹn và yêu cầu gọi lại trong Tin nhắn thoại Part 4.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giải mã Tin nhắn thoại (Telephone / Recorded Messages)",
         "summary": "Tin nhắn thoại là dạng bài chiếm tỷ lệ cao nhất trong Part 4 (2–3 đoạn/đề). Cấu trúc cực kỳ khuôn mẫu nên rất dễ ăn trọn 3/3 câu.",
@@ -10950,7 +11342,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 37",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 37
@@ -10961,7 +11353,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giải mã Tin nhắn thoại (Telephone / Recorded Messages)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 37
@@ -10972,7 +11364,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Tin nhắn thoại & Ghi âm tự động (Voicemails & Recorded Messages)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 04 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 37
@@ -10983,7 +11375,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 37 · 14 câu Chi tiết & Suy luận Part 7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_infer) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -11000,7 +11392,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 4 · Test 04 · Q80–88)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q80–88 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -11020,7 +11412,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 37
@@ -11031,7 +11423,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 04 · Q80–88) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q80–88 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nhầm tên người gọi và người nhận: 'Hi David, this is Rachel calling from Metro Dental' — n… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -11077,7 +11469,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 4 — Bài phát biểu, Giới thiệu diễn giả & Hướng dẫn tham quan",
       "goal": "Nắm bắt nhanh thành tích diễn giả, lịch trình tham quan (Tour) và các lưu ý quy định trong bài nói Part 4.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Nhận diện Bài giới thiệu (Introduction) & Hướng dẫn tham quan (Tour)",
         "summary": "Hai dạng bài nói rất quen thuộc trong Part 4 là Giới thiệu diễn giả/nhân viên mới (Speech/Introduction) và Hướng dẫn tham quan bảo tàng, nhà máy, thành phố (Tour).",
@@ -11238,7 +11630,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 38",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 38
@@ -11249,7 +11641,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Nhận diện Bài giới thiệu (Introduction) & Hướng dẫn tham quan (Tour)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 38
@@ -11260,7 +11652,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Hướng dẫn tham quan (Tours / Museums) & Giới thiệu diễn giả / Trao giải",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 04 (Chế độ Test · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 38
@@ -11271,7 +11663,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 38 · 14 câu Đọc Bài giới thiệu & Sự kiện Part 7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_main, p7_detail) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -11288,7 +11680,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 4 · Test 04 · Q89–100)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q89–100, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 4,
@@ -11309,7 +11701,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 38
@@ -11320,7 +11712,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 04 · Q89–100) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q89–100 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nhầm hoạt động trước và sau: câu hỏi hỏi 'What will happen AFTER the tour?' nhưng băng có… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 4,
@@ -11367,7 +11759,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 4 — Quảng cáo, Radio & Chương trình phát sóng (Ads & Media)",
       "goal": "Nắm trọn bộ từ khóa ưu đãi, tính năng sản phẩm, dự báo giao thông/thời tiết và lịch phát sóng trong Part 4.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giải mã Quảng cáo (Advertisements) & Bản tin Radio (Broadcasts)",
         "summary": "Quảng cáo và Bản tin phát thanh (thời tiết, giao thông, phỏng vấn radio) có tốc độ khá nhanh nhưng từ khóa rất lặp lại và dễ đoán cấu trúc.",
@@ -11528,7 +11920,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 39",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 39
@@ -11539,7 +11931,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giải mã Quảng cáo (Advertisements) & Bản tin Radio (Broadcasts)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 39
@@ -11550,7 +11942,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Bản tin Radio, Thời tiết, Giao thông & Quảng cáo (Broadcasts & Ads)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 05 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 39
@@ -11561,7 +11953,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 39 · 14 câu Quảng cáo & Đồng nghĩa Part 7",
           "detail": "Luyện 14 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_synonym) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -11578,7 +11970,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 4 · Test 05 · Q71–79)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q71–79 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -11598,7 +11990,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 39
@@ -11609,7 +12001,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 05 · Q71–79) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q71–79 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chương trình tiếp theo vs chương trình hiện tại: câu hỏi hỏi 'What will listeners hear NEX… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -11655,7 +12047,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 7 — Kỹ thuật Skim & Scan cho Email & Thư thương mại",
       "goal": "Đọc nhanh Email & Thư công sở Part 7 mà không cần dịch từng chữ bằng quy trình 3 bước: Tiêu đề → Câu hỏi → Khoanh vùng.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Quy trình Skim & Scan 3 bước cho Email / Letter Part 7",
         "summary": "Email và Thư thương mại là dạng văn bản chiếm nhiều câu nhất trong Part 7. Thay vì đọc dịch từ đầu đến cuối rồi quên sạch, hãy áp dụng quy trình Skim (đọc lướt lấy khung) & Scan (quét từ khóa).",
@@ -11816,7 +12208,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 40",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 40
@@ -11827,7 +12219,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Quy trình Skim & Scan 3 bước cho Email / Letter Part 7",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 40
@@ -11838,7 +12230,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Trích đoạn Cuộc họp & Giao việc nội bộ (Excerpts from Meetings)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 05 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 40
@@ -11849,7 +12241,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 40 · 15 câu Skim & Scan Email/Thư Part 7",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_main, p7_detail) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -11866,7 +12258,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 4 · Test 05 · Q80–88)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q80–88 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -11886,7 +12278,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 40
@@ -11897,7 +12289,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 05 · Q80–88) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q80–88 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nhầm bộ phận/nhân sự: người nói có thể khen một bộ phận ('Marketing did a great job') rồi… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -11943,7 +12335,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 7 — Thông báo, Memo & Chính sách công ty (Notices & Memos)",
       "goal": "Đọc hiểu nhanh các quy định nội bộ, thông báo thay đổi chính sách và điều kiện áp dụng (Effective date / Eligibility).",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Bắt điểm chết trong Thông báo (Notice) & Bản ghi nhớ (Memo)",
         "summary": "Notice và Memo dùng để truyền đạt quy định mới, lịch bảo trì hoặc chính sách nhân sự đến toàn thể nhân viên/khách hàng. Điểm ăn tiền nằm ở các mốc ngày hiệu lực và điều kiện ngoại lệ.",
@@ -12104,7 +12496,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 41",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 41
@@ -12115,7 +12507,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Bắt điểm chết trong Thông báo (Notice) & Bản ghi nhớ (Memo)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 41
@@ -12126,7 +12518,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Theo dõi Hội thoại 3 người trong Part 3 (3-Speaker Tracking)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 41
@@ -12137,7 +12529,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 41 · 15 câu Memo/Chính sách & Câu hỏi NOT Part 7",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_not) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -12154,7 +12546,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 3 · Test 06 · Q50–58)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q50–58 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -12174,7 +12566,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 41
@@ -12185,7 +12577,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 06 · Q50–58) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q50–58 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy gán nhầm ý kiến giữa 2 người cùng giới: khi có 2 nam 1 nữ, nếu câu hỏi hỏi 'What does the… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -12231,7 +12623,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 7 — Tin nhắn chuỗi & Hội thoại văn phòng (Text Message Chains)",
       "goal": "Xử lý nhanh, chính xác 100% dạng tin nhắn chat (Text Message Chain / Online Chat) — nguồn ăn điểm dễ nhất của Part 7.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Mẹo ăn trọn điểm Tin nhắn chuỗi (Text Message Chains)",
         "summary": "Mỗi đề Part 7 luôn có 1–2 đoạn tin nhắn chat ngắn (2–4 người nhắn qua lại kèm mốc giờ như `9:14 A.M.`). Dạng này ngắn, ngôn ngữ tự nhiên nhưng luôn có 1 câu hỏi Ngụ ý trong ngoặc kép!",
@@ -12392,7 +12784,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 42",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 42
@@ -12403,7 +12795,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Mẹo ăn trọn điểm Tin nhắn chuỗi (Text Message Chains)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 42
@@ -12414,7 +12806,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Làm trọn 30 câu Part 4 liên tục & Giữ nhịp đọc trước câu hỏi",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 05 (Chế độ Test · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 42
@@ -12425,7 +12817,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 42 · 15 câu Tin nhắn chuỗi & Ngụ ý Quote Part 7",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_quote, p7_detail) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -12442,7 +12834,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 4 · Test 05 · Q89–100)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q89–100, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 5,
@@ -12463,7 +12855,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 42
@@ -12474,7 +12866,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 05 · Q89–100) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q89–100 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đọc chậm đáp án khiến lỡ câu mở đầu bài mới: nhiều thí sinh mải cân nhắc giữa B và C của b… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 5,
@@ -12521,7 +12913,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 7 — Biểu mẫu, Lịch trình, Hóa đơn & Bài báo (Forms & Articles)",
       "goal": "Biết cách quét nhanh dữ liệu trong Biểu mẫu/Hóa đơn/Lịch trình và nắm bố cục Kim tự tháp ngược của Bài báo (Article).",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Đọc thông minh Biểu mẫu (Forms/Schedules) & Bài báo (Articles)",
         "summary": "Biểu mẫu, Hóa đơn và Lịch trình cần kỹ năng quét bảng (Scan), còn Bài báo/Thông cáo báo chí (Article / Press Release) cần kỹ năng đọc câu chủ đề từng đoạn (Skim).",
@@ -12682,7 +13074,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 43",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 43
@@ -12693,7 +13085,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Đọc thông minh Biểu mẫu (Forms/Schedules) & Bài báo (Articles)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 43
@@ -12704,7 +13096,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Paraphrase nâng cao — Đổi loại từ (Danh ↔ Động) & Cụm đồng nghĩa công sở",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 06 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 43
@@ -12715,7 +13107,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 43 · 15 câu Biểu mẫu, Lịch trình & Bài báo Part 7",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_main) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -12732,7 +13124,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 06 · Q59–70)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q59–70 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -12753,7 +13145,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 43
@@ -12764,7 +13156,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 06 · Q59–70) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q59–70 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy Phrasal Verb nghe quen nhưng hiểu sai: 'turn down' (từ chối lời mời / vặn nhỏ âm lượng) dễ… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -12811,7 +13203,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 7 — Chiến thuật Câu hỏi NOT / TRUE & Từ vựng theo ngữ cảnh",
       "goal": "Làm chủ 2 dạng câu hỏi 'ngốn thời gian' nhất Part 7 bằng kỹ thuật loại trừ nhanh 3 ý có trong bài và thay thế từ trong ngữ cảnh.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Xử lý gọn câu hỏi NOT / TRUE & Vocabulary-in-Context",
         "summary": "Câu hỏi NOT ('Which of the following is NOT mentioned...?') và câu hỏi Từ vựng ('The word \"run\" in paragraph 2 is closest in meaning to...') xuất hiện đều đặn 5–7 câu mỗi đề Part 7.",
@@ -12972,7 +13364,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 44",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 44
@@ -12983,7 +13375,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Xử lý gọn câu hỏi NOT / TRUE & Vocabulary-in-Context",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 44
@@ -12994,7 +13386,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Bẫy Con số, Thời gian & Điều kiện trong Thông báo/Lịch trình Part 4",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 06 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 44
@@ -13005,7 +13397,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 44 · 15 câu Câu hỏi NOT/TRUE & Từ vựng ngữ cảnh",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_not, p7_synonym) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -13022,7 +13414,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 4 · Test 06 · Q71–85)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q71–85 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -13044,7 +13436,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 44
@@ -13055,7 +13447,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 06 · Q71–85) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q71–85 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đọc nhiều con số liên tiếp: ví dụ 'Usually tickets cost $40, but members pay $25, and stud… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -13103,7 +13495,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 3,
       "title": "Part 7 — Câu hỏi Suy luận (Inference) & Điền câu [1]–[4] · Chốt Chặng 3",
       "goal": "Nắm quy tắc suy luận bám sát văn bản (không suy diễn quá đà) và kỹ thuật ghép câu vào vị trí [1]–[4] qua từ nối & đại từ.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Suy luận chuẩn ETS (Inference) & Điền câu [1]–[4]",
         "summary": "Hai dạng câu hỏi nâng điểm từ 480 lên 550+ trong Part 7 là Câu hỏi Suy luận ('What is suggested / implied / indicated about...?') và Câu hỏi Điền câu vào ô [1], [2], [3], [4].",
@@ -13264,7 +13656,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 45",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 45
@@ -13275,7 +13667,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Suy luận chuẩn ETS (Inference) & Điền câu [1]–[4]",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 45
@@ -13286,7 +13678,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Chốt Chặng 3 — Đục lỗ tổng hợp Part 3–4 mức Khó ở tốc độ 1.0x",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 06 (Đục lỗ mức Khó · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 45
@@ -13297,7 +13689,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 45 · 15 câu Suy luận & Điền câu [1]–[4] Part 7",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_infer, p7_insert) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -13314,7 +13706,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 4 · Test 06 · Q86–100)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q86–100 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 6,
@@ -13336,7 +13728,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 45
@@ -13347,7 +13739,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 06 · Q86–100) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q86–100 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chủ quan khi thấy quen dạng bài: ở mức Khó, ETS thường ghép 2 bẫy trong cùng 1 đoạn (vừa đ… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 6,
@@ -13395,7 +13787,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Tổng ôn Ngữ pháp Cốt lõi Part 5 — Từ loại, Cụm danh từ & Hòa hợp Chủ-Vị",
       "goal": "Khóa chặt 100% điểm ngữ pháp cơ bản Part 5 để đạt tốc độ 15–20 giây/câu mà không bị dính bẫy danh từ ghép hay chủ ngữ dài.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Hệ thống hóa 5 công thức ăn điểm chắc Part 5",
         "summary": "Bước sang Chặng 4, trước khi ghép đề dài ta cần tổng ôn lại bộ khung ngữ pháp Part 5 để đảm bảo không rơi những điểm dễ ăn nhất.",
@@ -13556,7 +13948,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 46",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 46
@@ -13567,7 +13959,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Hệ thống hóa 5 công thức ăn điểm chắc Part 5",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 46
@@ -13578,7 +13970,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Nối âm, Nuốt âm & Giảm âm tốc độ cao (High-Speed Connected Speech)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 07 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 46
@@ -13589,7 +13981,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 46 · 15 câu Tổng ôn Từ loại & Đại từ Part 5",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform, p5_pronoun) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -13606,7 +13998,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 3 · Test 07 · Q32–40)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q32–40 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -13626,7 +14018,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 46
@@ -13637,7 +14029,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 07 · Q32–40) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q32–40 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy nghe nhầm phủ định 'can't' vs khẳng định 'can': trong giọng Mỹ, 'can' thường đọc lướt cực… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -13683,7 +14075,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Tổng ôn Động từ — Thì, Bị động, Phân từ V-ing/V-ed & Rút gọn",
       "goal": "Phân biệt rạch ròi Động từ chính vs Phân từ rút gọn, Chủ động vs Bị động để không bao giờ chọn sai chia động từ.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Ma trận Động từ TOEIC (Thì · Bị động · V-ing/V-ed)",
         "summary": "Câu hỏi về Động từ chiếm tới 25–30% Part 5–6. Chỉ cần đi đúng 3 bước kiểm tra: (1) Câu đã có động từ chính chưa? (2) Chủ động hay Bị động? (3) Dấu hiệu thì là gì?",
@@ -13844,7 +14236,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 47",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 47
@@ -13855,7 +14247,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Ma trận Động từ TOEIC (Thì · Bị động · V-ing/V-ed)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 47
@@ -13866,7 +14258,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Lọc nhiễu & Thông tin gây phân tâm trong Part 3 (Distraction Filtering)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 07 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 47
@@ -13877,7 +14269,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 47 · 15 câu Tổng ôn Ma trận Động từ Part 5",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -13893,7 +14285,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 3 · Test 07 · Q41–49)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q41–49 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -13913,7 +14305,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 47
@@ -13924,7 +14316,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 07 · Q41–49) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q41–49 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chi tiết hợp lý nhưng sai câu hỏi: băng có thể nói rất rõ về một con số hoặc lý do, khiến… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -13970,7 +14362,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Tổng ôn Liên từ, Giới từ & Mệnh đề quan hệ (Although vs Despite)",
       "goal": "Không bao giờ mất điểm oan ở nhóm câu Liên từ – Giới từ – Trạng từ nối – Đại từ quan hệ (chiếm 6–8 câu mỗi đề RC).",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Phân biệt chuẩn xác Liên từ vs Giới từ vs Trạng từ nối",
         "summary": "ETS cực kỳ thích đặt 4 đáp án có nghĩa giống nhau (ví dụ: Although / Despite / However / Because) để kiểm tra bạn có phân biệt được CẤU TRÚC phía sau chỗ trống hay không.",
@@ -14131,7 +14523,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 48",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 48
@@ -14142,7 +14534,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Phân biệt chuẩn xác Liên từ vs Giới từ vs Trạng từ nối",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 48
@@ -14153,7 +14545,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Part 4 — Câu hỏi Biểu đồ, Phiếu giảm giá & Sơ đồ (Graphic / Chart / Coupon)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 07 (Đục lỗ · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 48
@@ -14164,7 +14556,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 48 · 15 câu Tổng ôn Liên từ, Giới từ & MĐQH",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_prep_conj, p5_pronoun) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -14181,7 +14573,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 4 · Test 07 · Q71–76)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q71–76 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -14200,7 +14592,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 48
@@ -14211,7 +14603,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 07 · Q71–76) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q71–76 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đọc nhầm đơn vị hoặc mốc thời gian trên biểu đồ: biểu đồ có thể hiển thị dữ liệu theo Quý… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -14256,7 +14648,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Ghép kỹ năng Part 5 + Part 6 — Liên kết đoạn văn & Điền câu mạch lạc",
       "goal": "Nâng tốc độ và độ chính xác khi ghép Part 5 + Part 6 (46 câu), đặc biệt làm chủ 4 câu điền cả câu trong Part 6.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Chiến thuật ăn chắc 12–14/16 câu Part 6",
         "summary": "Part 6 gồm 4 đoạn văn (mỗi đoạn 4 câu = 16 câu), trong đó có 3 câu ngữ pháp/từ vựng theo mạch văn và 1 câu điền trọn câu (Sentence Insertion). Điểm mấu chốt là KHÔNG đọc rời rạc từng câu như Part 5.",
@@ -14417,7 +14809,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 49",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 49
@@ -14428,7 +14820,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Chiến thuật ăn chắc 12–14/16 câu Part 6",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 49
@@ -14439,7 +14831,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Câu hỏi Ý định người nói trong Part 4 (Intent — 'Why does the speaker say...?')",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 07 (Chép câu · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 49
@@ -14450,7 +14842,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 49 · 15 câu Ghép kỹ năng Part 6 toàn diện",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p6_grammar, p6_vocab, p6_sentence) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -14468,7 +14860,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 4 · Test 07 · Q77–85)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q77–85 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -14488,7 +14880,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 49
@@ -14499,7 +14891,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 07 · Q77–85) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q77–85 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chọn mục đích chung của cả bài nói thay vì mục đích riêng của câu trích dẫn: câu hỏi chỉ h… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -14545,7 +14937,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Part 7 Đoạn đôi (Double Passages) — Kỹ thuật đối chiếu chéo 2 văn bản",
       "goal": "Làm chủ 2 bộ Đoạn đôi (10 câu, Q176–185) bằng cách xác định nhanh câu hỏi 1 văn bản vs câu hỏi kết nối 2 văn bản.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Chiến thuật 'Tách – Ghép' cho Đoạn đôi Part 7 (Double Passages)",
         "summary": "Mỗi bộ Đoạn đôi gồm 2 văn bản liên quan (ví dụ: Quảng cáo + Email phản hồi, Lịch trình + Email đổi lịch, Hóa đơn + Email khiếu nại) đi kèm 5 câu hỏi.",
@@ -14706,7 +15098,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 50",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 50
@@ -14717,7 +15109,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Chiến thuật 'Tách – Ghép' cho Đoạn đôi Part 7 (Double Passages)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 50
@@ -14728,7 +15120,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Cửa sổ vàng 8 giây đọc trước câu hỏi (The 8-Second Pre-Read Window)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 · Test 07 (Chế độ Test · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 50
@@ -14739,7 +15131,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 50 · 15 câu Luyện Đoạn đôi (Double Passages)",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_infer, p7_not) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -14757,7 +15149,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 3 · Test 07 · Q50–58)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q50–58, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -14777,7 +15169,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 50
@@ -14788,7 +15180,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 07 · Q50–58) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q50–58 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chờ băng đọc xong câu hỏi mới tô đáp án: thói quen này khiến bạn mất trắng 20 giây vàng, d… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -14834,7 +15226,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Part 7 Đoạn ba (Triple Passages) — Bắt mối nối Tên riêng, Ngày & Mã đơn",
       "goal": "Xóa nỗi sợ 3 bộ Đoạn ba cuối đề (Q186–200) bằng kỹ thuật bám 'Mối nối 3 neo': Tên riêng, Mốc ngày và Mã số.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giải mã Đoạn ba Part 7 (Triple Passages) bằng 3 Mối Neo",
         "summary": "15 câu cuối đề Reading (Q186–200) gồm 3 bộ Đoạn ba. Nhiều thí sinh bỏ trắng vì thấy dài, nhưng thực tế 3 văn bản luôn móc nối nhau rất rõ qua 3 loại 'neo' thông tin.",
@@ -14995,7 +15387,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 51",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 51
@@ -15006,7 +15398,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giải mã Đoạn ba Part 7 (Triple Passages) bằng 3 Mối Neo",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 51
@@ -15017,7 +15409,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Chiến thuật Phục hồi sau khi lỡ câu (Error-Recovery Strategy)",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 4 · Test 07 (Chế độ Test · tốc độ 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 51
@@ -15028,7 +15420,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 51 · 15 câu Luyện Đoạn ba (Triple Passages)",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p7_detail, p7_infer, p7_not) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -15046,7 +15438,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 4 · Test 07 · Q86–91)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q86–91, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -15065,7 +15457,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 51
@@ -15076,7 +15468,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 07 · Q86–91) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q86–91 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy tâm lý cầu toàn: cố gắng nghe cố hoặc suy luận lại câu đã qua khi băng đã chuyển sang bài… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -15121,7 +15513,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Ghép kỹ năng Nghe Part 1–2–3–4 — Chống tụt tập trung & Đọc trước câu hỏi",
       "goal": "Làm quen nhịp chuyển liên tục từ Part 1 → 2 → 3 → 4 và kỹ thuật giữ nhịp thở, chống mất tập trung ở 15 phút cuối Listening.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Chiến thuật điều phối năng lượng cho 45 phút Listening",
         "summary": "Nhiều người nghe riêng từng Part rất tốt nhưng khi ghép cả 4 Part lại bị tụt điểm mạnh ở Part 4 do mỏi tai và chậm nhịp đọc trước câu hỏi.",
@@ -15282,7 +15674,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 52",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 52
@@ -15293,7 +15685,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Chiến thuật điều phối năng lượng cho 45 phút Listening",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 52
@@ -15304,7 +15696,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Ghép sức bền Part 1–2–3–4 & Chống tụt tập trung 15 phút cuối",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 3 + Part 4 · Test 07 (Ghép sức bền · 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 52
@@ -15315,7 +15707,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 52 · 15 câu Ghép tốc độ Part 5–6–7",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_vocab, p6_sentence, p7_detail) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -15333,7 +15725,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 4 · Test 07 · Q92–100)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q92–100, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -15353,7 +15745,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 52
@@ -15364,7 +15756,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 07 · Q92–100) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q92–100 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy tụt năng lượng khi chuyển từ Part 3 sang Part 4: nhiều thí sinh thở phào sau khi xong Part… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -15410,7 +15802,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Mini-Test bấm giờ nhẹ #1 & Chiến lược phân bổ 75 phút Reading",
       "goal": "Làm quen áp lực đồng hồ một cách nhẹ nhàng bằng Mini-Test (Part 5–6 bấm giờ + Part 2–3 tốc độ 1.0x) và khóa chặt kỷ luật thời gian.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Bản đồ 75 phút Reading cho mục tiêu 550+",
         "summary": "Thay vì lao thẳng vào Full Test 200 câu gây sốc thời gian, 2 ngày 53–54 giúp bạn chạy thử Mini-Test bấm giờ nhẹ để quen đồng hồ và rèn chiến lược bỏ qua câu quá khó.",
@@ -15571,7 +15963,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 53",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 53
@@ -15582,7 +15974,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Bản đồ 75 phút Reading cho mục tiêu 550+",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 53
@@ -15593,7 +15985,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Mini-Test #1 — Giữ độ chính xác Part 2–3 dưới áp lực bấm giờ",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Mini-Test #1 · Part 2–3 Test 07 (1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 53
@@ -15604,7 +15996,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
           "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 03 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "reading",
             "id": "ets2027_t03",
@@ -15621,7 +16013,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Test (Part 3 · Test 07 · Q59–70)",
           "detail": "Làm bài Nghe chế độ Test tốc độ 1.0x (mức hard) nhóm Q59–70, sau đó đối chiếu script & giải thích bẫy ETS.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 7,
@@ -15642,7 +16034,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 53
@@ -15653,7 +16045,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 3 · Test 07 · Q59–70) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q59–70 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy 'vẫn còn dư âm Part 2': vừa xong Part 2 không có chữ trên đề, nhiều bạn sang Part 3 quên m… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 7,
@@ -15700,7 +16092,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Mini-Test bấm giờ nhẹ #2 (Part 7) & Hoàn tất 100% Từ vựng ETS 2027",
       "goal": "Cán mốc hoàn thành trọn bộ 54 ngày Từ vựng ETS 2027 (810 từ) và chạy thử sức bền 54 câu Part 7 trong 53 phút trước khi làm Full Test #1.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Giữ sức bền 54 câu Part 7 & Tránh bẫy 'Mệt mắt cuối giờ'",
         "summary": "Hôm nay bạn hoàn thành 100% bài học từ mới ETS 2027 và tập chạy riêng 54 câu Part 7 trong đúng khung 53 phút để sẵn sàng cho Full Test kiểm chứng đầu tiên vào ngày mai.",
@@ -15861,7 +16253,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 54",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 54
@@ -15872,7 +16264,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Giữ sức bền 54 câu Part 7 & Tránh bẫy 'Mệt mắt cuối giờ'",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 54
@@ -15883,7 +16275,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật nghe: Khóa chặt 31 câu mở màn (Part 1–2) trước thềm Full Test #1",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Part 2 · Test 08 (Khởi động 31 câu mở màn · 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 54
@@ -15894,7 +16286,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
           "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 04 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "reading",
             "id": "ets2027_t04",
@@ -15911,7 +16303,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 08 · Q19–31)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q19–31 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 8,
@@ -15941,7 +16333,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 54
@@ -15952,7 +16344,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 08 · Q19–31) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q19–31 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy đồng âm Part 2 ở tốc độ 1.0x: ví dụ câu hỏi có 'copy' → đáp án bẫy có 'coffee'; câu hỏi có… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 8,
@@ -16247,7 +16639,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Mổ xẻ lỗi sai Full Test #1 & Vá dứt điểm lỗ hổng Paraphrase / Part 4–7",
       "goal": "Biến mọi câu sai trong Full Test #1 thành điểm số thực tế bằng quy trình chữa đề 3 cột: Sai vì từ vựng / Sai vì bẫy / Sai vì thiếu giờ.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Quy trình Chữa đề '1 Đề Chữa Sâu = 5 Đề Làm Ẩu'",
         "summary": "Làm xong Full Test mà chỉ xem điểm rồi bỏ qua sẽ KHÔNG tăng điểm. Ngày hôm nay dành trọn để mổ xẻ Test 08 và vá đúng lỗ hổng của riêng bạn.",
@@ -16408,7 +16800,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 56",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 56
@@ -16419,7 +16811,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Quy trình Chữa đề '1 Đề Chữa Sâu = 5 Đề Làm Ẩu'",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 56
@@ -16430,7 +16822,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật chữa đề: Mổ xẻ lỗi sai Listening Test 08 — Vá lỗ hổng Part 4 & Paraphrase",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Chữa sâu Part 4 · Test 08 (Đục lỗ mức Khó · 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 56
@@ -16441,7 +16833,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 56 · 15 câu Vá lỗi trọng tâm sau Full Test #1",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_verb, p5_prep_conj, p6_sentence, p7_infer) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -16460,7 +16852,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 4 · Test 08 · Q71–85)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q71–85 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 8,
@@ -16482,7 +16874,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 56
@@ -16493,7 +16885,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 08 · Q71–85) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q71–85 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy chữa đề qua loa bằng cách chỉ đọc bản dịch tiếng Việt: đọc dịch mà không nghe lại âm thanh… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 8,
@@ -16780,7 +17172,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Chữa sâu Full Test #2 & Tổng ôn các bẫy kinh điển TOEIC LC + RC",
       "goal": "Chữa triệt để Full Test #2 (Test 09) và quét sạch danh sách 8 bẫy kinh điển của ETS trước kỳ tổng duyệt cuối cùng vào ngày mai.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Checklist 8 Bẫy Kinh Điển ETS (Cấm Dính Trong Phòng Thi!)",
         "summary": "Trước khi làm bài Tổng duyệt cuối cùng (Test 10 ngày mai), hãy rà lại đúng 8 chiếc bẫy mà ETS lặp đi lặp lại qua mọi bộ đề từ 2024 đến 2027.",
@@ -16941,7 +17333,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 58",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 58
@@ -16952,7 +17344,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Checklist 8 Bẫy Kinh Điển ETS (Cấm Dính Trong Phòng Thi!)",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 58
@@ -16963,7 +17355,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Kỹ thuật chữa đề: Chữa sâu Test 09 & Quét sạch 8 bẫy kinh điển Listening ETS",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Chữa sâu Part 3–4 · Test 09 (Chép câu · 1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 58
@@ -16974,7 +17366,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Luyện bài tập theo chủ điểm: Ngày 58 · 15 câu Tổng ôn 8 Bẫy kinh điển sau Full Test #2",
           "detail": "Luyện 15 câu chọn lọc xuyên đề ETS 2027 đúng chủ điểm hôm nay (nhóm p5_wordform, p5_vocab, p7_not, p7_synonym) và kiểm tra lại giải thích từng bẫy ETS.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "cross",
             "cats": [
@@ -16993,7 +17385,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Chép câu (Part 4 · Test 09 · Q71–85)",
           "detail": "Luyện nghe Chép câu (Sentence) nhóm Q71–85 ở tốc độ 1.0x (mức hard), chép trọn câu và phân tích hiện tượng nối âm/giảm âm.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 9,
@@ -17015,7 +17407,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 58
@@ -17026,7 +17418,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 4 · Test 09 · Q71–85) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q71–85 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy lặp lại đúng lỗi cũ giữa Test 08 và Test 09: hãy đối chiếu Sổ lỗi 2 đề — nếu cùng sai 1 dạ… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 9,
@@ -17313,7 +17705,7 @@ window.TOEIC_ROADMAP_60 = {
       "phase": 4,
       "title": "Về đích 01/03/2027 — Tổng kết 60 ngày, Ôn nhẹ & Chiến thuật phòng thi 550+",
       "goal": "Khép lại trọn vẹn hành trình 60 ngày (200 → 550+) bằng buổi ôn nhẹ giữ phong độ, quét sạch Sổ lỗi cuối cùng và sẵn sàng 100% cho ngày thi thật.",
-      "totalMin": 180,
+      "totalMin": 115,
       "lesson": {
         "topic": "Kiến thức mới: Checklist Ngày Thi Thật & Bí quyết Giữ Phong Độ Đỉnh Cao",
         "summary": "CHÚC MỪNG BẠN ĐÃ CHINH PHỤC TRỌN VẸN 60 NGÀY (01/01 → 01/03/2027)! Hôm nay KHÔNG làm đề nặng nữa — chỉ ôn nhẹ công thức, chữa nốt vài câu Test 10, làm nóng tai và chuẩn bị tâm lý thi thật.",
@@ -17474,7 +17866,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 1 · Từ vựng",
           "title": "Học 15 từ vựng ETS 2027 — Ngày 60",
           "detail": "Học Flashcard + nghe phát âm 15 từ mới để tạo nền vốn từ cho cả Nghe và Đọc.",
-          "min": 25,
+          "min": 20,
           "action": {
             "type": "ets2027",
             "day": 60
@@ -17485,7 +17877,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 2 · Ngữ pháp",
           "title": "Lý thuyết: Kiến thức mới: Checklist Ngày Thi Thật & Bí quyết Giữ Phong Độ Đỉnh Cao",
           "detail": "Đọc kỹ công thức, dấu hiệu nhận biết và mẹo tránh bẫy Part 5–6–7 ngay bên dưới.",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lesson",
             "day": 60
@@ -17496,7 +17888,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 3 · Luyện nghe",
           "title": "Lý thuyết nghe: Về đích Ngày 60: Làm nóng tai nhẹ Part 1–2 & Tâm lý phòng thi Listening 550+",
           "detail": "Nắm kỹ thuật nghe + bẫy âm thanh hôm nay rồi mở Listening Lab (Về đích · Làm nóng tai nhẹ Part 1–2 Test 10 (1.0x)).",
-          "min": 15,
+          "min": 10,
           "action": {
             "type": "scroll_lc_lesson",
             "day": 60
@@ -17507,7 +17899,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 4 · Bài tập Ngữ pháp",
           "title": "Làm 5 câu Ngữ pháp + Thực hành Reading",
           "detail": "Làm Phần A (5 câu Ngữ pháp bên dưới), sau đó mở Part 5–6–7 · ETS 2027 Test 10 (Tổng ôn Reading) làm 10–15 câu áp dụng.",
-          "min": 40,
+          "min": 25,
           "action": {
             "type": "reading",
             "id": "ets2027_t10",
@@ -17524,7 +17916,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 5 · Luyện nghe Lab",
           "title": "Thực hành Nghe Đục lỗ (Part 2 · Test 10 · Q7–19)",
           "detail": "Luyện nghe Đục lỗ (Cloze) nhóm Q7–19 ở tốc độ 1.0x (mức hard), bắt chuẩn từ khóa, âm đuôi & cấu trúc paraphrase.",
-          "min": 35,
+          "min": 20,
           "action": {
             "type": "listening",
             "test": 10,
@@ -17554,7 +17946,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 6 · Đồng nghĩa & Quiz",
           "title": "5 Cặp Đồng nghĩa Paraphrase + 8 Câu Kiểm tra (Ngữ pháp & Nghe)",
           "detail": "Học 5 cặp từ đồng nghĩa kèm câu Paraphrase chuẩn ETS trước, sau đó hoàn thành 8 câu kiểm tra (5 Ngữ pháp + 3 Nghe có audio) để khóa kiến thức.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "scroll_syn",
             "day": 60
@@ -17565,7 +17957,7 @@ window.TOEIC_ROADMAP_60 = {
           "block": "Ca 7 · Shadowing",
           "title": "Shadowing 3 lượt (Part 2 · Test 10 · Q7–19) + Sổ tay câu sai",
           "detail": "Nhại theo 3 lượt (0.85x → 1.0x) đúng nhóm Q7–19 vừa luyện ở Ca 5 · Chú ý bẫy: Bẫy ôn nhồi sát giờ thi: nghe đề quá khó ngay sát giờ vào phòng thi dễ gây lo lắng không cần t… Cuối ca mở Sổ tay câu sai chốt lỗi.",
-          "min": 25,
+          "min": 15,
           "action": {
             "type": "listening",
             "test": 10,

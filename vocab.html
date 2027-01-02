@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Từ vựng ETS 2027 · Học từ &amp; Kiểm tra Nghe Gõ</title>
-  <link rel="stylesheet" href="assets/app-shell.css" />
+  <link rel="stylesheet" href="assets/app-shell.css?v=20270102" />
   <style>
     .v-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
     .v-bar h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
@@ -37,10 +37,11 @@
 <body>
   <main class="app-main" id="vocabApp"></main>
 
-  <script src="assets/app-shell.js"></script>
-  <script src="data/ets2027-vocab.js"></script>
-  <script src="data/ets2027-ipa.js"></script>
-  <script src="data/ets2027-vocab-rich.js"></script>
+  <script src="assets/app-shell.js?v=20270102"></script>
+  <script src="data/ets2027-vocab.js?v=20270102"></script>
+  <script src="data/ets2027-ipa.js?v=20270102"></script>
+  <script src="data/ets2027-audio.js?v=20270102"></script>
+  <script src="data/ets2027-vocab-rich.js?v=20270102"></script>
   <script>
     TOEIC_APP.renderShell("vocab");
     (function () {
@@ -63,8 +64,17 @@
       });
 
       const PER_DAY = 15;
+      const CORE_DAYS = 60;
       const TOTAL_DAYS = Math.ceil(ALL_WORDS.length / PER_DAY);
       const sp = new URLSearchParams(window.location.search);
+      const SEEN_STORAGE_KEY = "toeic_vocab_seen_v1";
+
+      function loadSeenMap() {
+        try { return JSON.parse(localStorage.getItem(SEEN_STORAGE_KEY) || "{}") || {}; } catch (e) { return {}; }
+      }
+      function saveSeenMap(m) {
+        try { localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify(m)); } catch (e) { }
+      }
 
       const st = {
         tab: "flashcard", // flashcard | schedule | list
@@ -73,7 +83,7 @@
         idx: 0,
         step: 1, // 1 = Học hết từ của ngày, 2 = Kiểm tra Nghe & Gõ cuối ngày (+ SRS ngắt quãng)
         flipped: false,
-        seen: {},
+        seen: loadSeenMap(),
         mixSrs: true, // Kết hợp ôn từ đến hạn ngắt quãng SRS vào bài kiểm tra cuối ngày
         test: null,   // { items: [{...word, isSrs}], idx, passed: [], wrong: [], okNow, autoSpokenIdx }
         search: ""
@@ -120,7 +130,6 @@
         st.idx = 0;
         st.step = 1;
         st.flipped = false;
-        st.seen = {};
         st.test = null;
       }
 
@@ -153,12 +162,17 @@
         const masteredAll = ALL_WORDS.filter(w => progMap[w.key] && progMap[w.key].status === "mastered").length;
         const dueAll = ALL_WORDS.filter(w => A.isWordDue(progMap[w.key])).length;
 
+        const accent = A.getVoiceAccent();
         const app = document.getElementById("vocabApp");
         let html =
           '<div class="v-bar">'
           + '<h1>📘 Từ vựng ETS 2027</h1>'
           + '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">'
           + '<span class="pill ok">✓ ' + masteredAll + '/' + ALL_WORDS.length + '</span>'
+          + '<div class="tabs" style="margin:0" title="Chọn giọng phát âm & phiên âm IPA (mặc định US)">'
+          + '<button type="button" class="tab ' + (accent === "us" ? "active" : "") + '" data-accent="us">🇺🇸 US</button>'
+          + '<button type="button" class="tab ' + (accent === "uk" ? "active" : "") + '" data-accent="uk">🇬🇧 UK</button>'
+          + '</div>'
           + (dueAll > 0 ? '<button type="button" class="btn sm purple" id="vDueBtn">🔔 Ôn ' + dueAll + ' từ SRS</button>' : '')
           + '<div class="tabs" style="margin:0">'
           + '<button type="button" class="tab ' + (st.tab === "flashcard" ? "active" : "") + '" data-vtab="flashcard">🃏 Học từ</button>'
@@ -175,10 +189,21 @@
             + '<div class="v-toolbar">'
             + '<select class="select" id="vDaySel">'
             + '<option value="due"' + (st.filter === "due" ? ' selected' : '') + '>🔔 Đến hạn ôn SRS (' + dueAll + ' từ)</option>'
-            + Array.from({ length: TOTAL_DAYS }, (_, i) => {
+            + '<optgroup label="📅 Lộ trình chính 60 ngày (900 từ cốt lõi)">'
+            + Array.from({ length: Math.min(CORE_DAYS, TOTAL_DAYS) }, (_, i) => {
               const dn = i + 1;
               return '<option value="day:' + dn + '"' + (st.filter === "day" && st.day === dn ? ' selected' : '') + '>📅 Ngày ' + dn + ' (15 từ)</option>';
             }).join("")
+            + '</optgroup>'
+            + (TOTAL_DAYS > CORE_DAYS
+              ? '<optgroup label="📚 Kho mở rộng / Ôn thêm (470 từ · Bộ 61–' + TOTAL_DAYS + ')">'
+                + Array.from({ length: TOTAL_DAYS - CORE_DAYS }, (_, i) => {
+                  const dn = CORE_DAYS + i + 1;
+                  const cnt = ALL_WORDS.slice((dn - 1) * PER_DAY, dn * PER_DAY).length;
+                  return '<option value="day:' + dn + '"' + (st.filter === "day" && st.day === dn ? ' selected' : '') + '>📚 Mở rộng #' + (i + 1) + ' (Bộ ' + dn + ' · ' + cnt + ' từ)</option>';
+                }).join("")
+                + '</optgroup>'
+              : '')
             + '</select>'
             + (st.filter === "day" && dueAll > 0
               ? '<label style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer"><input type="checkbox" id="vMixSrsCb"' + (st.mixSrs ? ' checked' : '') + ' /> Kèm ' + srsExtra.length + ' từ ôn ngắt quãng SRS</label>'
@@ -190,23 +215,29 @@
           } else {
             if (st.idx >= list.length) st.idx = 0;
             if (st.idx < 0) st.idx = list.length - 1;
-            const seenCnt = list.filter(w => st.seen[w.key]).length;
+            // Mark current card seen BEFORE computing counts so Bước 1 chip & card header always match!
+            if (st.step === 1 && list[st.idx] && !st.seen[list[st.idx].key]) {
+              st.seen[list[st.idx].key] = true;
+              saveSeenMap(st.seen);
+            }
+            const seenNow = list.filter(w => st.seen[w.key]).length;
             const testDone = !!(st.test && st.test.idx >= st.test.items.length);
 
             html += '<div class="step-ind">'
-              + '<button type="button" class="step-chip ' + (st.step === 1 ? 'active' : 'done') + '" id="vGoStep1">Bước 1 · Học hết từ (' + Math.max(seenCnt, st.step === 1 ? 1 : seenCnt) + '/' + list.length + ')</button>'
+              + '<button type="button" class="step-chip ' + (st.step === 1 ? 'active' : 'done') + '" id="vGoStep1">Bước 1 · Học hết từ (' + seenNow + '/' + list.length + ')</button>'
               + '<button type="button" class="step-chip ' + (testDone ? 'done' : (st.step === 2 ? 'active' : '')) + '" id="vGoStep2">Bước 2 · Kiểm tra Nghe &amp; Gõ (' + totalTestCnt + ' từ' + (srsExtra.length ? ' · +' + srsExtra.length + ' SRS' : '') + ')</button>'
               + '</div>';
 
             // ===== BƯỚC 1: HỌC HẾT TỪ CỦA NGÀY (KHÔNG BẮT GÕ XEN KẼ) =====
             if (st.step === 1) {
               const item = list[st.idx];
-              st.seen[item.key] = true;
-              const seenNow = list.filter(w => st.seen[w.key]).length;
               const isLast = st.idx === list.length - 1;
               const prog = progMap[item.key] || { status: "new", srsLv: 0 };
-              const ipa = IPA[item.key] || "";
+              const ipa = A.getWordIpa(item.en, accent);
+              const audMeta = (window.ETS2027_AUDIO && window.ETS2027_AUDIO[item.key]) || null;
               const rich = RICH[item.key] || null;
+              const posTag = (audMeta && audMeta.pos) || (rich && rich.pos) || "";
+              const srcBadge = audMeta ? (accent === "uk" && audMeta.uk ? "🇬🇧 UK bản xứ" : (audMeta.usSource === "wiktionary" ? "🇺🇸 US bản xứ" : "🇺🇸 US Neural")) : "";
 
               html += '<div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);font-weight:700;margin-bottom:6px">'
                 + '<span>Thẻ ' + (st.idx + 1) + ' / ' + list.length + ' · Đã xem ' + seenNow + '/' + list.length + '</span>'
@@ -215,13 +246,16 @@
                 + '<div class="prog-track" style="margin-bottom:12px"><div class="prog-fill" style="width:' + Math.round((st.idx + 1) / list.length * 100) + '%"></div></div>'
                 + '<div class="fc-card" id="vFcCard">'
                 + '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">'
+                + '<div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">'
                 + '<span class="pill">' + (prog.status === "mastered" ? ('✅ SRS Lv.' + (prog.srsLv || 1)) : A.escHtml(item.test || "ETS 2027")) + '</span>'
+                + (srcBadge ? '<span class="pill" style="font-size:11px">' + srcBadge + '</span>' : '')
+                + '</div>'
                 + '<div style="display:flex;gap:6px">'
                 + '<button type="button" class="btn sm" id="vSpkNorm">🔊 Nghe</button>'
-                + '<button type="button" class="btn sm ghost" id="vSpkSlow">🐢 0.72x</button>'
+                + '<button type="button" class="btn sm ghost" id="vSpkSlow">🐢 0.75x</button>'
                 + '</div></div>'
                 + '<div class="fc-word">' + A.escHtml(item.en) + '</div>'
-                + (ipa ? '<div class="fc-ipa">' + A.escHtml(ipa) + (rich && rich.pos ? (' · ' + A.escHtml(rich.pos)) : '') + '</div>' : '');
+                + ((ipa || posTag) ? '<div class="fc-ipa">' + A.escHtml(ipa) + (posTag ? (' · <span style="color:var(--muted)">(' + A.escHtml(posTag) + ')</span>') : '') + '</div>' : '');
 
               if (st.flipped) {
                 html += '<div class="fc-vi">' + A.escHtml(item.vi) + '</div>';
@@ -290,7 +324,7 @@
                   + '<div><span class="pill ' + (item.isSrs ? 'purple' : 'brand') + '">' + (item.isSrs ? ('🔔 Ôn ngắt quãng SRS · Lv.' + (prog.srsLv || 1)) : ('📅 Từ Ngày ' + st.day)) + '</span></div>'
                   + '<div style="display:flex;gap:6px">'
                   + '<button type="button" class="btn sm primary" id="vRcSpk">🔊 Nghe từ</button>'
-                  + '<button type="button" class="btn sm ghost" id="vRcSlow">🐢 0.72x</button>'
+                  + '<button type="button" class="btn sm ghost" id="vRcSlow">🐢 0.75x</button>'
                   + '</div></div>'
                   + '<div style="font-size:13px;color:var(--muted);margin-bottom:10px">Từ và nghĩa đang ẩn — hãy nghe phát âm rồi gõ lại <b>cả Tiếng Anh + Tiếng Việt</b>:</div>'
                   + '<div class="grid-2" style="gap:10px;margin-bottom:10px">'
@@ -327,7 +361,7 @@
           html += '<div class="grid-2">' + showL.map(w => {
             const p = progMap[w.key];
             return '<div class="card" style="padding:12px;display:flex;justify-content:space-between;align-items:center;gap:8px">'
-              + '<div><strong>' + A.escHtml(w.en) + '</strong> <span style="font-size:12px;color:var(--brand)">' + A.escHtml(IPA[w.key] || "") + '</span><div style="font-size:13px;color:var(--muted)">' + A.escHtml(w.vi) + '</div></div>'
+              + '<div><strong>' + A.escHtml(w.en) + '</strong> <span style="font-size:12px;color:var(--brand)">' + A.escHtml(A.getWordIpa(w.en, accent)) + '</span><div style="font-size:13px;color:var(--muted)">' + A.escHtml(w.vi) + '</div></div>'
               + '<div style="display:flex;gap:6px;align-items:center">'
               + (p && p.status === "mastered" ? '<span class="pill ok">✓</span>' : '')
               + '<button type="button" class="btn sm ghost" data-wsay="' + A.escHtml(w.en) + '">🔊</button></div></div>';
@@ -338,6 +372,9 @@
 
         const bDue = document.getElementById("vDueBtn");
         if (bDue) bDue.onclick = () => { st.tab = "flashcard"; st.filter = "due"; resetDaySession(); render(); };
+        app.querySelectorAll("[data-accent]").forEach(b => {
+          b.onclick = () => { A.setVoiceAccent(b.dataset.accent); render(); };
+        });
         app.querySelectorAll("[data-vtab]").forEach(b => {
           b.onclick = () => { st.tab = b.dataset.vtab; render(); };
         });
@@ -366,8 +403,8 @@
               const item = list[st.idx];
               const isLast = st.idx === list.length - 1;
               document.getElementById("vFcCard").onclick = () => { st.flipped = !st.flipped; render(); };
-              document.getElementById("vSpkNorm").onclick = e => { e.stopPropagation(); A.speak(item.en, 0.92); };
-              document.getElementById("vSpkSlow").onclick = e => { e.stopPropagation(); A.speak(item.en, 0.72); };
+              document.getElementById("vSpkNorm").onclick = e => { e.stopPropagation(); A.playWordAudio(item.en, { rate: 1.0, btnEl: e.currentTarget }); };
+              document.getElementById("vSpkSlow").onclick = e => { e.stopPropagation(); A.playWordAudio(item.en, { rate: 0.75, btnEl: e.currentTarget }); };
               document.getElementById("vPrevBtn").onclick = () => goWord(st.idx - 1, list.length);
               document.getElementById("vNextBtn").onclick = () => {
                 if (isLast) startRecallTest(root);
@@ -393,8 +430,8 @@
                 const bSkip = document.getElementById("vSkipBtn");
                 const bNextQ = document.getElementById("vNextQBtn");
 
-                document.getElementById("vRcSpk").onclick = () => A.speak(item.en, 0.92);
-                document.getElementById("vRcSlow").onclick = () => A.speak(item.en, 0.72);
+                document.getElementById("vRcSpk").onclick = e => A.playWordAudio(item.en, { rate: 1.0, btnEl: e.currentTarget });
+                document.getElementById("vRcSlow").onclick = e => A.playWordAudio(item.en, { rate: 0.75, btnEl: e.currentTarget });
 
                 const markWrongOnce = () => {
                   if (!t.wrong.some(w => w.key === item.key)) {
@@ -433,7 +470,7 @@
                     m.push(okVi ? "✅ Tiếng Việt đúng" : "❌ <b>Tiếng Việt</b> chưa khớp (Đáp án: <b>" + A.escHtml(item.vi) + "</b>)");
                     fb.innerHTML = m.join("<br>") + '<div style="margin-top:4px;font-size:12px;color:var(--muted)">Bạn có thể gõ lại cho đúng hoặc bấm "Câu tiếp theo →".</div>';
                     bNextQ.style.display = "";
-                    A.speak(item.en, 0.85);
+                    A.playWordAudio(item.en, { rate: 0.85 });
                   }
                 };
 
@@ -444,17 +481,17 @@
                   fb.style.display = "block";
                   fb.style.background = "var(--warn-soft, rgba(245,158,11,.14))";
                   fb.style.color = "var(--text)";
-                  fb.innerHTML = "👁 <b>Đáp án:</b> <code>" + A.escHtml(item.en) + "</code> " + A.escHtml(IPA[item.key] || "") + " — <b>" + A.escHtml(item.vi) + "</b> (đã thêm vào danh sách ôn lại cuối bài)";
+                  fb.innerHTML = "👁 <b>Đáp án:</b> <code>" + A.escHtml(item.en) + "</code> " + A.escHtml(A.getWordIpa(item.en, accent)) + " — <b>" + A.escHtml(item.vi) + "</b> (đã thêm vào danh sách ôn lại cuối bài)";
                   bSkip.style.display = "none";
                   bNextQ.style.display = "";
-                  A.speak(item.en, 0.85);
+                  A.playWordAudio(item.en, { rate: 0.85 });
                 };
                 inpEn.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); inpVi.focus(); } };
                 inpVi.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); doCheck(); } };
 
                 if (t.autoSpokenIdx !== t.idx) {
                   t.autoSpokenIdx = t.idx;
-                  setTimeout(() => { A.speak(item.en, 0.92); inpEn.focus(); }, 120);
+                  setTimeout(() => { A.playWordAudio(item.en, { rate: 1.0 }); inpEn.focus(); }, 120);
                 }
               }
             }
@@ -466,7 +503,7 @@
         } else {
           const si = document.getElementById("vSearchInp");
           if (si) si.oninput = () => { st.search = si.value; render(); const x = document.getElementById("vSearchInp"); if (x) { x.focus(); x.setSelectionRange(x.value.length, x.value.length); } };
-          app.querySelectorAll("[data-wsay]").forEach(b => { b.onclick = () => A.speak(b.dataset.wsay, 0.92); });
+          app.querySelectorAll("[data-wsay]").forEach(b => { b.onclick = () => A.playWordAudio(b.dataset.wsay, { rate: 1.0, btnEl: b }); });
         }
       }
       render();

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Trang chủ · TOEIC 550+ (ETS 2027)</title>
-  <link rel="stylesheet" href="assets/app-shell.css" />
+  <link rel="stylesheet" href="assets/app-shell.css?v=20270102" />
   <style>
     .home-wrap { max-width: 900px; }
 
@@ -78,8 +78,8 @@
 <body>
   <main class="app-main home-wrap" id="homeApp"></main>
 
-  <script src="assets/app-shell.js"></script>
-  <script src="data/roadmap-200.js"></script>
+  <script src="assets/app-shell.js?v=20270102"></script>
+  <script src="data/roadmap-200.js?v=20270102"></script>
   <script>
     TOEIC_APP.renderShell("home");
     (function () {
@@ -123,14 +123,14 @@
       });
 
       const streak = (root.studyStreak && root.studyStreak.count) || 0;
-      const estScore = A.getEstimatedScore(root);
+      const scoreInfo = A.getScoreInfo(root);
       const pct = totalTasks ? Math.round((doneTasks / totalTasks) * 100) : 0;
       const nextCa = (nextDay.tasks || [])[nextCaIdx];
       const nextCaLabel = nextCa ? (nextCa.block || ("Ca " + (nextCaIdx + 1))) : ("Ca " + (nextCaIdx + 1));
       const nextCaMin = nextCa && nextCa.min ? (" (" + nextCa.min + " phút)") : "";
 
       const metaRight = [
-        "~" + estScore + " điểm",
+        scoreInfo.label,
         streak > 0 ? ("🔥 " + streak + " ngày") : null
       ].filter(Boolean).join(" · ");
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lộ trình 60 ngày · TOEIC 200 → 550+</title>
-  <link rel="stylesheet" href="assets/app-shell.css" />
+  <link rel="stylesheet" href="assets/app-shell.css?v=20270102" />
   <style>
     .rm-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
     .rm-bar h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
@@ -45,9 +45,11 @@
 <body>
   <main class="app-main" id="roadmapApp"></main>
 
-  <script src="assets/app-shell.js"></script>
-  <script src="data/roadmap-200.js"></script>
-  <script src="data/ets2027-ipa.js"></script>
+  <script src="assets/app-shell.js?v=20270102"></script>
+  <script src="data/roadmap-200.js?v=20270102"></script>
+  <script src="data/ets2027-vocab.js?v=20270102"></script>
+  <script src="data/ets2027-ipa.js?v=20270102"></script>
+  <script src="data/ets2027-audio.js?v=20270102"></script>
   <script>
     TOEIC_APP.renderShell("roadmap");
     (function () {
@@ -62,8 +64,20 @@
         day: parseInt(sp.get("day") || "0", 10) || 0,
         ca: sp.has("ca") ? (parseInt(sp.get("ca"), 10) || 0) : -1,
         tab: null,
-        showDocs: false
+        showDocs: false,
+        dayComplete: 0,
+        qcAns: {}
       };
+      const ALL_VOCAB_KEYS = (() => {
+        const rawV = window.ETS2027_VOCAB_DATA || { tests: [] };
+        const s = new Set(), arr = [];
+        (rawV.tests || []).forEach(t => (t.words || []).forEach(w => {
+          const en = Array.isArray(w) ? w[0] : (w && w.en);
+          const k = String(en || "").trim().toLowerCase();
+          if (k && !s.has(k)) { s.add(k); arr.push(k); }
+        }));
+        return arr;
+      })();
       const timer = { sec: 0, run: false, handle: null, taskId: null };
 
       function stopTimer() {
@@ -90,8 +104,16 @@
         if (act.type === "ets2027" || act.type === "ets2027_vocab") {
           return "vocab.html?day=" + (act.day || d.day) + back;
         }
+        if (act.type === "cross") {
+          const cats = Array.isArray(act.cats) ? act.cats.join(",") : String(act.cats || "");
+          const limit = act.limit || 12;
+          const scope = act.scope || "ets2027";
+          const label = act.label || task.title || ("Ngày " + d.day + " · Luyện chuyên đề");
+          return "toeic-reading-practice.html?mode=cross&cats=" + encodeURIComponent(cats) + "&limit=" + limit + "&scope=" + encodeURIComponent(scope) + "&label=" + encodeURIComponent(label) + back;
+        }
         if (act.type === "listening" || act.type === "lc") {
-          const p = String(act.part || 1).replace(/[^0-9]/g, "") || "1";
+          const rawPart = String(act.part || "1").toLowerCase();
+          const p = rawPart === "all" ? "all" : (rawPart.replace(/[^0-9]/g, "") || "1");
           return "listening.html?test=" + (act.test || 1) + "&part=" + p + "&mode=" + encodeURIComponent(act.mode || "cloze") + "&rate=" + (act.rate || 0.85) + back;
         }
         if (act.type === "reading" || act.type === "deck") {
@@ -104,32 +126,81 @@
         return null;
       }
 
+      function renderQuickChecks(dayNum, prefix, list) {
+        if (!Array.isArray(list) || !list.length) return "";
+        let h = '<div style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--border)">'
+          + '<div style="font-size:13px;font-weight:800;color:var(--brand);margin-bottom:8px">⚡ Kiểm tra nhanh tại chỗ (' + list.length + ' câu):</div>';
+        list.forEach((q, idx) => {
+          const qKey = dayNum + ":" + prefix + ":" + idx;
+          const picked = state.qcAns[qKey] || null;
+          h += '<div class="quiz-item" style="margin-bottom:8px">'
+            + '<div style="font-weight:700;font-size:13.5px;margin-bottom:4px">Câu ' + (idx + 1) + ': ' + A.escHtml(q.q) + '</div>'
+            + (q.audioText ? '<div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0"><button type="button" class="btn sm primary" data-say-text="' + A.escHtml(q.audioText) + '" data-rate="0.92">🔊 Nghe câu hỏi</button><button type="button" class="btn sm ghost" data-say-text="' + A.escHtml(q.audioText) + '" data-rate="0.8">🐢 Nghe chậm 0.8x</button></div>' : '');
+          ["A", "B", "C", "D"].forEach(lt => {
+            if (!q.opts || q.opts[lt] === undefined) return;
+            let cls = "";
+            if (picked) {
+              if (lt === q.ans) cls = " correct";
+              else if (lt === picked && picked !== q.ans) cls = " wrong";
+            }
+            h += '<button type="button" class="quiz-opt' + cls + '" data-qckey="' + qKey + '" data-qcans="' + lt + '"><b>' + lt + '.</b> ' + A.escHtml(q.opts[lt]) + '</button>';
+          });
+          if (picked) {
+            const ok = picked === q.ans;
+            h += '<div style="margin-top:6px;font-size:12.5px;padding:7px 10px;border-radius:8px;background:' + (ok ? 'var(--ok-soft);color:var(--ok)' : 'var(--bad-soft);color:var(--bad)') + '">'
+              + (ok ? '✅ <b>Chính xác!</b> ' : '❌ <b>Chưa đúng</b> (Đáp án: <b>' + q.ans + '</b>). ') + A.escHtml(q.expl || "") + '</div>';
+          }
+          h += '</div>';
+        });
+        return h + '</div>';
+      }
+
       function renderStudyPanel(d, root) {
         const tab = state.tab;
         if (!tab) return "";
         if (tab === "lesson" && d.lesson) {
           const ls = d.lesson;
+          const exHtml = (Array.isArray(ls.examples) && ls.examples.length)
+            ? '<div style="margin-top:10px"><div style="font-size:13px;font-weight:800;margin-bottom:4px">📝 Ví dụ mẫu TOEIC:</div><ul>' + ls.examples.map(e => '<li>' + A.escHtml(e) + '</li>').join("") + '</ul></div>'
+            : '';
           return '<div class="lesson-box">'
             + '<h3>📘 ' + A.escHtml(ls.topic || "Lý thuyết Ngữ pháp") + '</h3>'
             + '<p style="margin:0 0 8px;font-size:13.5px;color:var(--muted)">' + A.escHtml(ls.summary || "") + '</p>'
             + '<ul>' + (ls.points || []).map(p => '<li>' + A.escHtml(p) + '</li>').join("") + '</ul>'
+            + exHtml
+            + (ls.trap ? '<div class="tip-box" style="border-left-color:var(--bad)">⚠️ <b>Bẫy ETS hay gặp:</b> ' + A.escHtml(ls.trap) + '</div>' : '')
             + (ls.tip ? '<div class="tip-box">💡 <b>Mẹo TOEIC:</b> ' + A.escHtml(ls.tip) + '</div>' : '')
+            + renderQuickChecks(d.day, "gr", ls.quickCheck)
             + '</div>';
         }
         if (tab === "lc_lesson" && d.listeningLesson) {
           const ls = d.listeningLesson;
+          const mdHtml = (Array.isArray(ls.miniDrill) && ls.miniDrill.length)
+            ? '<div style="margin-top:10px"><div style="font-size:13px;font-weight:800;margin-bottom:6px">🔊 Ví dụ nghe trực tiếp (bấm để luyện tai):</div>'
+              + ls.miniDrill.map(m => '<div style="padding:8px 10px;border-radius:9px;background:var(--bg);border:1px solid var(--border);margin-bottom:6px">'
+                + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">'
+                + '<strong style="font-size:13.5px">“' + A.escHtml(m.text || "") + '”</strong>'
+                + '<div style="display:flex;gap:4px">'
+                + '<button type="button" class="btn sm primary" data-say-text="' + A.escHtml(m.text || "") + '" data-rate="' + (m.rate || 0.92) + '">🔊 Nghe</button>'
+                + '<button type="button" class="btn sm ghost" data-say-text="' + A.escHtml(m.text || "") + '" data-rate="0.8">🐢 0.8x</button>'
+                + '</div></div>'
+                + (m.focus ? '<div style="font-size:12.5px;color:var(--muted);margin-top:4px">' + A.escHtml(m.focus) + '</div>' : '')
+                + '</div>').join("") + '</div>'
+            : '';
           return '<div class="lesson-box">'
             + '<h3>🎧 ' + A.escHtml(ls.topic || "Lý thuyết Luyện nghe") + '</h3>'
             + '<p style="margin:0 0 8px;font-size:13.5px;color:var(--muted)">' + A.escHtml(ls.summary || "") + '</p>'
             + '<ul>' + (ls.points || []).map(p => '<li>' + A.escHtml(p) + '</li>').join("") + '</ul>'
+            + mdHtml
             + (ls.soundTrap ? '<div class="tip-box" style="border-left-color:var(--bad)">⚠️ <b>Bẫy âm thanh / Paraphrase:</b> ' + A.escHtml(ls.soundTrap) + '</div>' : '')
             + (ls.practiceGuide ? '<div class="tip-box" style="border-left-color:var(--teal)">🎯 <b>Thực hành Listening Lab:</b> ' + A.escHtml(ls.practiceGuide) + '</div>' : '')
+            + renderQuickChecks(d.day, "lc", ls.quickCheck)
             + '</div>';
         }
         if (tab === "syn" && Array.isArray(d.synonyms)) {
           return '<div class="grid-2" style="margin-top:10px">'
             + d.synonyms.map(s => {
-              const ipa = IPA[String(s.word || "").toLowerCase()] || "";
+              const ipa = A.getWordIpa(s.word);
               return '<div class="syn-card">'
                 + '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px">'
                 + '<div><strong style="color:var(--brand)">' + A.escHtml(s.word) + '</strong> ' + (ipa ? '<span style="font-size:12px;color:var(--muted)">' + A.escHtml(ipa) + '</span> ' : '') + '↔ <strong>' + A.escHtml(s.syn) + '</strong></div>'
@@ -137,6 +208,7 @@
                 + '</div>'
                 + '<div style="font-size:13px;margin-top:4px">Nghĩa: <b>' + A.escHtml(s.vi || "") + '</b></div>'
                 + (s.example ? '<div style="font-size:12.5px;color:var(--muted);margin-top:4px;font-style:italic">“' + A.escHtml(s.example) + '”</div>' : '')
+                + (s.paraphrase ? '<div style="font-size:12px;color:var(--teal);margin-top:4px">' + A.escHtml(s.paraphrase) + '</div>' : '')
                 + '</div>';
             }).join("")
             + '</div>';
@@ -150,10 +222,11 @@
             if (sk && sk !== lastSk) {
               lastSk = sk;
               html += '<div style="font-size:13px;font-weight:800;margin:10px 0 6px;padding:6px 10px;border-radius:8px;background:' + (sk === "listening" ? 'var(--teal-soft);color:var(--teal)' : 'var(--brand-soft);color:var(--brand)') + '">'
-                + (sk === "listening" ? '🎧 Phần B · Kỹ thuật Nghe & Paraphrase' : '📘 Phần A · Ngữ pháp & Từ vựng') + '</div>';
+                + (sk === "listening" ? '🎧 Phần B · Kỹ thuật Nghe & Paraphrase (bấm loa nghe trước khi chọn)' : '📘 Phần A · Ngữ pháp & Từ vựng') + '</div>';
             }
             const picked = ansMap[String(idx)] || null;
-            html += '<div class="quiz-item"><div style="font-weight:700;font-size:14px">Câu ' + (idx + 1) + ': ' + A.escHtml(q.q) + '</div>';
+            html += '<div class="quiz-item"><div style="font-weight:700;font-size:14px">Câu ' + (idx + 1) + ': ' + A.escHtml(q.q) + '</div>'
+              + (q.audioText ? '<div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0"><button type="button" class="btn sm primary" data-say-text="' + A.escHtml(q.audioText) + '" data-rate="0.92">🔊 Nghe audio câu này</button><button type="button" class="btn sm ghost" data-say-text="' + A.escHtml(q.audioText) + '" data-rate="0.8">🐢 Nghe chậm 0.8x</button></div>' : '');
             ["A", "B", "C", "D"].forEach(lt => {
               if (!q.opts || q.opts[lt] === undefined) return;
               let cls = "";
@@ -189,7 +262,10 @@
         const d = days.find(x => x.day === state.day) || days[0];
         state.day = d.day;
         const tasks = d.tasks || [];
-        if (state.ca < 0 || state.ca >= tasks.length) {
+        if (state.ca >= tasks.length && tasks.length > 0 && tasks.every(t => !!checks[t.id])) {
+          state.dayComplete = d.day;
+          state.ca = tasks.length - 1;
+        } else if (state.ca < 0 || state.ca >= tasks.length) {
           const u = tasks.findIndex(t => !checks[t.id]);
           state.ca = u >= 0 ? u : 0;
         }
@@ -200,21 +276,44 @@
         const doneTasksAll = days.reduce((s, x) => s + (x.tasks || []).filter(t => !!checks[t.id]).length, 0);
         const totalTasksAll = days.reduce((s, x) => s + (x.tasks || []).length, 0);
         const pctAll = totalTasksAll ? Math.round(doneTasksAll / totalTasksAll * 100) : 0;
+        const scoreInfo = A.getScoreInfo(root);
 
         const app = document.getElementById("roadmapApp");
         let html =
           '<div class="rm-bar">'
           + '<h1>🗺️ Lộ trình 60 ngày</h1>'
           + '<div class="rm-meta">'
-          + '<span class="pill ok">~' + A.getEstimatedScore(root) + 'đ</span>'
+          + '<span class="pill ok" title="Ước tính dựa trên tỉ lệ làm đúng thực tế">' + A.escHtml(scoreInfo.label) + '</span>'
           + '<span class="pill warn">🔥 ' + ((root.studyStreak && root.studyStreak.count) || 0) + 'd</span>'
-          + '<span class="pill brand">' + pctAll + '%</span>'
+          + '<span class="pill brand">' + pctAll + '% (' + doneTasksAll + '/' + totalTasksAll + ')</span>'
           + '<button type="button" class="btn sm ' + (state.view === "all" ? "primary" : "ghost") + '" id="rmToggleAll">'
           + (state.view === "all" ? '🎯 Quay lại Hôm nay' : '📅 Xem 60 ngày')
           + '</button>'
           + '</div></div>';
 
-        if (state.view === "focus") {
+        if (state.view === "focus" && state.dayComplete === d.day) {
+          const doneDayCnt = tasks.filter(t => !!checks[t.id]).length;
+          const qAns = (root.roadmap60.quiz && root.roadmap60.quiz[String(d.day)]) || {};
+          const qTotal = (d.quiz || []).length;
+          const qRight = (d.quiz || []).filter((q, i) => qAns[String(i)] === q.ans).length;
+          const dayVocab = ALL_VOCAB_KEYS.slice((d.day - 1) * 15, d.day * 15);
+          const vMast = dayVocab.filter(k => root.ets2027Progress[k] && root.ets2027Progress[k].status === "mastered").length;
+          html += '<div class="card" style="text-align:center;padding:24px 18px;border-color:var(--ok)">'
+            + '<div style="font-size:40px;margin-bottom:6px">🎉</div>'
+            + '<h2 style="margin:0 0 6px;font-size:20px">Chúc mừng! Bạn đã hoàn thành Ngày ' + d.day + '</h2>'
+            + '<p style="margin:0 0 16px;font-size:13.5px;color:var(--muted)">' + A.escHtml(d.title || "") + '</p>'
+            + '<div class="grid-3" style="margin-bottom:18px">'
+            + '<div class="kpi"><div class="kpi-lab">✅ Số Ca hoàn thành</div><div class="kpi-val" style="color:var(--ok)">' + doneDayCnt + '/' + tasks.length + '</div></div>'
+            + '<div class="kpi"><div class="kpi-lab">📝 Quiz đúng</div><div class="kpi-val" style="color:var(--brand)">' + qRight + '/' + qTotal + '</div></div>'
+            + '<div class="kpi"><div class="kpi-lab">📘 Từ vựng Ngày ' + d.day + '</div><div class="kpi-val" style="color:var(--teal)">' + vMast + '/' + dayVocab.length + '</div></div>'
+            + '</div>'
+            + '<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">'
+            + (d.day < days.length
+              ? '<button type="button" class="btn primary" id="rmGoNextDayBtn">🚀 Sang Ngày ' + (d.day + 1) + ' →</button>'
+              : '<span class="pill ok" style="font-size:14px;padding:8px 14px">🏆 Bạn đã hoàn thành trọn vẹn Lộ trình 60 ngày!</span>')
+            + '<button type="button" class="btn ghost" id="rmStayDayBtn">📖 Xem lại Ngày ' + d.day + '</button>'
+            + '</div></div>';
+        } else if (state.view === "focus") {
           if (curTask && timer.taskId !== curTask.id) {
             stopTimer();
             timer.taskId = curTask.id;
@@ -313,10 +412,15 @@
           render();
         };
 
-        if (state.view === "focus") {
-          document.getElementById("rmPrevDay").onclick = () => { stopTimer(); state.day = Math.max(1, state.day - 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
-          document.getElementById("rmNextDay").onclick = () => { stopTimer(); state.day = Math.min(days.length, state.day + 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
-          document.getElementById("rmSelDay").onchange = e => { stopTimer(); state.day = +e.target.value; state.ca = 0; state.tab = null; state.showDocs = false; render(); };
+        if (state.view === "focus" && state.dayComplete === d.day) {
+          const bN = document.getElementById("rmGoNextDayBtn");
+          if (bN) bN.onclick = () => { state.dayComplete = 0; state.day = Math.min(days.length, d.day + 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
+          const bS = document.getElementById("rmStayDayBtn");
+          if (bS) bS.onclick = () => { state.dayComplete = 0; render(); };
+        } else if (state.view === "focus") {
+          document.getElementById("rmPrevDay").onclick = () => { stopTimer(); state.dayComplete = 0; state.day = Math.max(1, state.day - 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
+          document.getElementById("rmNextDay").onclick = () => { stopTimer(); state.dayComplete = 0; state.day = Math.min(days.length, state.day + 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
+          document.getElementById("rmSelDay").onchange = e => { stopTimer(); state.dayComplete = 0; state.day = +e.target.value; state.ca = 0; state.tab = null; state.showDocs = false; render(); };
           app.querySelectorAll("[data-ca]").forEach(b => {
             b.onclick = () => { stopTimer(); state.ca = +b.dataset.ca; state.tab = null; state.showDocs = false; render(); };
           });
@@ -329,7 +433,13 @@
             b.onclick = () => { state.showDocs = true; state.tab = b.dataset.stab; render(); };
           });
           app.querySelectorAll("[data-say]").forEach(b => {
-            b.onclick = () => A.speak(b.dataset.say, 0.9);
+            b.onclick = () => A.playWordAudio(b.dataset.say, { rate: 1.0, btnEl: b });
+          });
+          app.querySelectorAll("[data-say-text]").forEach(b => {
+            b.onclick = () => A.speak(b.dataset.sayText, parseFloat(b.dataset.rate || "0.92") || 0.92, b);
+          });
+          app.querySelectorAll("[data-qckey]").forEach(b => {
+            b.onclick = () => { state.qcAns[b.dataset.qckey] = b.dataset.qcans; render(); };
           });
           app.querySelectorAll("[data-qidx]").forEach(b => {
             b.onclick = () => {
@@ -364,7 +474,7 @@
             A.touchStreak(cur);
             A.saveRoot(cur);
             if (state.ca < tasks.length - 1) { state.ca++; state.tab = null; state.showDocs = false; }
-            else if (state.day < days.length) { state.day++; state.ca = 0; state.tab = null; state.showDocs = false; A.showToast("🎉 Hoàn thành Ngày " + d.day + "!", "ok"); }
+            else { state.dayComplete = d.day; }
             render();
           };
         } else {

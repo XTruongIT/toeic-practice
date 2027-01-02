@@ -6167,35 +6167,35 @@
   </footer>
 
   <script>window.EXT_DECKS = window.EXT_DECKS || [];</script>
-  <script src="data/ets2027-test01.js"></script>
-  <script src="data/ets2027-test02.js"></script>
-  <script src="data/ets2027-test03.js"></script>
-  <script src="data/ets2027-test04.js"></script>
-  <script src="data/ets2027-test05.js"></script>
-  <script src="data/ets2027-test06.js"></script>
-  <script src="data/ets2027-test07.js"></script>
-  <script src="data/ets2027-test08.js"></script>
-  <script src="data/ets2027-test09.js"></script>
-  <script src="data/ets2027-test10.js"></script>
-  <script src="data/ets2026-test01.js"></script>
-  <script src="data/ets2026-test02.js"></script>
-  <script src="data/ets2026-test03.js"></script>
-  <script src="data/ets2026-test04.js"></script>
-  <script src="data/ets2026-test05.js"></script>
-  <script src="data/ets2026-test06.js"></script>
-  <script src="data/ets2026-test07.js"></script>
-  <script src="data/ets2026-test08.js"></script>
-  <script src="data/ets2026-test09.js"></script>
-  <script src="data/ets2026-test10.js"></script>
-  <script src="data/ldt-c1-test02.js"></script>
-  <script src="data/listening-tip-drills.js"></script>
+  <script src="data/ets2027-test01.js?v=20270102"></script>
+  <script src="data/ets2027-test02.js?v=20270102"></script>
+  <script src="data/ets2027-test03.js?v=20270102"></script>
+  <script src="data/ets2027-test04.js?v=20270102"></script>
+  <script src="data/ets2027-test05.js?v=20270102"></script>
+  <script src="data/ets2027-test06.js?v=20270102"></script>
+  <script src="data/ets2027-test07.js?v=20270102"></script>
+  <script src="data/ets2027-test08.js?v=20270102"></script>
+  <script src="data/ets2027-test09.js?v=20270102"></script>
+  <script src="data/ets2027-test10.js?v=20270102"></script>
+  <script src="data/ets2026-test01.js?v=20270102"></script>
+  <script src="data/ets2026-test02.js?v=20270102"></script>
+  <script src="data/ets2026-test03.js?v=20270102"></script>
+  <script src="data/ets2026-test04.js?v=20270102"></script>
+  <script src="data/ets2026-test05.js?v=20270102"></script>
+  <script src="data/ets2026-test06.js?v=20270102"></script>
+  <script src="data/ets2026-test07.js?v=20270102"></script>
+  <script src="data/ets2026-test08.js?v=20270102"></script>
+  <script src="data/ets2026-test09.js?v=20270102"></script>
+  <script src="data/ets2026-test10.js?v=20270102"></script>
+  <script src="data/ldt-c1-test02.js?v=20270102"></script>
+  <script src="data/listening-tip-drills.js?v=20270102"></script>
   <div id="lcImgModal" class="lc-img-ov" style="display:none" title="Bấm để đóng"><img id="lcImgModalPic" src="" alt=""></div>
 
-  <script src="data/ets2027-vocab.js"></script>
-  <script src="data/ets2027-ipa.js"></script>
-  <script src="data/ets2027-vocab-rich.js"></script>
-  <script src="data/ets2027-listening.js"></script>
-  <script src="data/roadmap-200.js"></script>
+  <script src="data/ets2027-vocab.js?v=20270102"></script>
+  <script src="data/ets2027-ipa.js?v=20270102"></script>
+  <script src="data/ets2027-vocab-rich.js?v=20270102"></script>
+  <script src="data/ets2027-listening.js?v=20270102"></script>
+  <script src="data/roadmap-200.js?v=20270102"></script>
   <script>
     const LS = "toeic_multi_v1";
     const CHEAT = `<div class="cheat">
@@ -6856,7 +6856,12 @@
       } else if (autoSaveFileHandle) {
         status.innerHTML = '<span>💾 <b>Đang tự ghi ra file:</b> <code>' + escHtml(autoSaveFileName) + '</code> · Đã lưu: <b>' + doneDecks + '</b> đề · <b>' + hCnt + '</b> lượt nộp · <b>' + mCnt + '</b> câu sai · <b>' + vCnt + '</b> từ vựng' + extraBits + '</span>';
       } else {
-        status.innerHTML = '<span>🛡️ <b>Đang mở trực tiếp file HTML</b> (trình duyệt có thể tự xóa khi tắt máy / Ẩn danh / dọn rác). Đã lưu: <b>' + doneDecks + '</b> đề, <b>' + hCnt + '</b> lượt nộp, <b>' + mCnt + '</b> câu sai, <b>' + vCnt + '</b> từ' + extraBits + '. <br><span style="color:var(--muted)">👉 Khuyên dùng: mở bằng file <b><code>D:\\English\\Chay-TOEIC-Tu-Luu.bat</code></b> để tự lưu vĩnh viễn ra ổ D: (không bao giờ mất kể cả khi tắt máy/xóa cache)!</span></span>';
+        const isRemoteWeb = /^https?:$/.test(location.protocol) && !/^(127\.0\.0\.1|localhost)$/i.test(location.hostname);
+        if (isRemoteWeb) {
+          status.innerHTML = '<span>☁️ <b>Đang học trên Web</b> — Tiến độ tự lưu trong trình duyệt. Đã lưu: <b>' + doneDecks + '</b> đề, <b>' + hCnt + '</b> lượt nộp, <b>' + mCnt + '</b> câu sai, <b>' + vCnt + '</b> từ' + extraBits + '. <span style="color:var(--muted)">(Mẹo: dùng nút Sao lưu JSON khi chuyển giữa điện thoại và máy tính.)</span></span>';
+        } else {
+          status.innerHTML = '<span>🛡️ <b>Đang mở trực tiếp file HTML</b> (trình duyệt có thể tự xóa khi tắt máy / Ẩn danh / dọn rác). Đã lưu: <b>' + doneDecks + '</b> đề, <b>' + hCnt + '</b> lượt nộp, <b>' + mCnt + '</b> câu sai, <b>' + vCnt + '</b> từ' + extraBits + '. <br><span style="color:var(--muted)">👉 Khuyên dùng: mở bằng file <b><code>D:\\English\\Chay-TOEIC-Tu-Luu.bat</code></b> để tự lưu vĩnh viễn ra ổ D: (không bao giờ mất kể cả khi tắt máy/xóa cache)!</span></span>';
+        }
       }
       const acts = ce("div", "save-bar-acts");
       if (diskServerActive) {
@@ -9439,6 +9444,55 @@
         timed: false
       });
     };
+
+    function launchDirectCrossSession(opts) {
+      const cats = new Set(Array.isArray(opts.cats) ? opts.cats.filter(Boolean) : []);
+      const limit = Math.max(1, parseInt(opts.limit || "12", 10) || 12);
+      const scope = opts.scope || "ets2027";
+      const ets27 = getEts2027Decks();
+      const etsAll = getAllEtsDecks();
+      const primaryDecks = scope === "ets2027" ? (ets27.length ? ets27 : etsAll)
+        : scope === "ets2026" ? (getEtsDecks().length ? getEtsDecks() : etsAll)
+        : etsAll;
+
+      function collectFrom(deckList, seenKeys) {
+        crossState.deckIds = deckList.map(d => d.id);
+        crossState.cats = cats.size ? cats : new Set(CAT_ORDER);
+        crossState.scope = "all";
+        crossState.shuffle = true;
+        crossState.immediate = true;
+        const rawPool = getCrossCandidates(false);
+        const out = [];
+        shuffleArr(rawPool).forEach(x => {
+          const k = (x.deck ? x.deck.id : "") + ":" + (x.q ? x.q.num : "");
+          if (!seenKeys.has(k)) { seenKeys.add(k); out.push(x); }
+        });
+        return out;
+      }
+
+      const seen = new Set();
+      let pool = collectFrom(primaryDecks, seen);
+      // If primary scope has fewer than limit, supplement from remaining ETS decks without duplicates
+      if (pool.length < limit && primaryDecks.length < etsAll.length) {
+        const extra = collectFrom(etsAll, seen);
+        pool = pool.concat(extra);
+      }
+      if (!pool.length) {
+        showToast("Không tìm thấy câu hỏi phù hợp bộ lọc chuyên đề!", "warn");
+        return false;
+      }
+      if (pool.length > limit) pool = pool.slice(0, limit);
+      const names = [...cats].map(catShort);
+      const summary = (names.length <= 4 ? names.join(" · ") : (names.slice(0, 3).join(" · ") + " + " + (names.length - 3) + " dạng")) + " (" + pool.length + " câu)";
+      launchVirtualSession(pool, {
+        type: "cross",
+        label: opts.label || "Luyện chuyên đề xuyên đề ETS",
+        metaSummary: summary,
+        immediate: true,
+        timed: false
+      });
+      return true;
+    }
 
     // === Export / Import JSON Progress Backup ===
     function exportBackup() {
@@ -15772,7 +15826,8 @@
       const sp = new URLSearchParams(window.location.search);
       const v = sp.get("view");
       const deckId = sp.get("deck");
-      const isFocused = !!(v || deckId || sp.get("from") === "roadmap");
+      const modeParam = sp.get("mode");
+      const isFocused = !!(v || deckId || modeParam === "cross" || sp.get("from") === "roadmap");
       if (sp.get("embed") === "1") document.body.classList.add("embed-mode");
       if (isFocused) {
         document.body.classList.add("focused-mode");
@@ -15798,6 +15853,13 @@
       });
       if (v === "mistake" && typeof openMistakeBank === "function") openMistakeBank("analytics");
       else if (v === "cheat" && typeof openCheatView === "function") openCheatView();
+      else if (modeParam === "cross" && typeof launchDirectCrossSession === "function") {
+        const cats = (sp.get("cats") || "").split(",").map(s => s.trim()).filter(Boolean);
+        const limit = parseInt(sp.get("limit") || "12", 10) || 12;
+        const scope = sp.get("scope") || "ets2027";
+        const label = sp.get("label") || "";
+        launchDirectCrossSession({ cats, limit, scope, label });
+      }
       else if (deckId && typeof runRoadmapAction === "function") {
         const partsStr = sp.get("parts") || "5";
         const parts = partsStr.split(",").map(x => parseInt(x, 10)).filter(n => n === 5 || n === 6 || n === 7);

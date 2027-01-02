@@ -1,0 +1,10 @@
+# Local progress & backup files (never overwrite user study data via git)
+toeic-progress.json
+toeic-progress.bak.json
+toeic-progress.json.tmp
+toeic-reading-backup-*.json
+
+# Python & tool caches
+__pycache__/
+*.pyc
+tools/.vocab_audio_cache.json

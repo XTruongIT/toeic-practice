@@ -4,7 +4,44 @@
  */
 (function () {
   const LS = "toeic_multi_v1";
+  const VOICE_ACCENT_KEY = "toeic_voice_accent";
   const SRS_INTERVALS = [1, 3, 7, 14, 30];
+
+  function getVoiceAccent() {
+    try {
+      const v = localStorage.getItem(VOICE_ACCENT_KEY);
+      return v === "uk" ? "uk" : "us";
+    } catch (e) { return "us"; }
+  }
+  function setVoiceAccent(acc) {
+    const v = acc === "uk" ? "uk" : "us";
+    try { localStorage.setItem(VOICE_ACCENT_KEY, v); } catch (e) { }
+    return v;
+  }
+
+  function formatIpa(ipa) {
+    if (!ipa) return "";
+    return String(ipa)
+      .replace(/ɫ/g, "l")
+      .replace(/ɹ/g, "r")
+      .replace(/ɝ/g, "ɜːr")
+      .replace(/ɚ/g, "ər")
+      .replace(/ɡ/g, "g")
+      .replace(/ːː/g, "ː")
+      .trim();
+  }
+
+  function getWordIpa(word, accent) {
+    const k = String(word || "").trim().toLowerCase();
+    const acc = accent || getVoiceAccent();
+    const aud = (window.ETS2027_AUDIO && window.ETS2027_AUDIO[k]) || null;
+    if (aud) {
+      if (acc === "uk" && aud.ipaUk) return formatIpa(aud.ipaUk);
+      if (aud.ipaUs) return formatIpa(aud.ipaUs);
+    }
+    const fallback = (window.ETS2027_IPA && window.ETS2027_IPA[k]) || "";
+    return formatIpa(fallback);
+  }
 
   function escHtml(s) {
     return String(s == null ? "" : s)
@@ -145,18 +182,184 @@
     return cur;
   }
 
-  function speak(text, rate) {
+  // === Explicit Voice Selection & Dictionary-Grade MP3 Audio Engine ===
+  let _voicesCache = [];
+  let _speakTimer = null;
+  let _sharedAudio = null;
+  let _activeBtnRestore = null;
+
+  function _refreshVoices() {
     try {
-      if (!("speechSynthesis" in window)) {
-        showToast("Trình duyệt không hỗ trợ đọc phát âm offline.", "warn");
-        return;
+      if ("speechSynthesis" in window) {
+        const list = window.speechSynthesis.getVoices();
+        if (list && list.length) _voicesCache = list;
       }
-      window.speechSynthesis.cancel();
-      const utt = new SpeechSynthesisUtterance(String(text || ""));
-      utt.lang = "en-US";
-      utt.rate = Math.max(0.5, Math.min(1.4, Number(rate) || 0.92));
-      window.speechSynthesis.speak(utt);
     } catch (e) { }
+    return _voicesCache;
+  }
+  _refreshVoices();
+  try {
+    if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
+      window.speechSynthesis.addEventListener("voiceschanged", _refreshVoices);
+    }
+  } catch (e) { }
+
+  function pickBestVoice(accent) {
+    const voices = _refreshVoices();
+    if (!voices || !voices.length) return null;
+    const acc = accent === "uk" ? "uk" : "us";
+    const norm = v => String((v && v.lang) || "").toLowerCase().replace("_", "-");
+    const name = v => String((v && v.name) || "").toLowerCase();
+
+    const enUS = voices.filter(v => norm(v).startsWith("en-us"));
+    const enGB = voices.filter(v => norm(v).startsWith("en-gb"));
+    const enAny = voices.filter(v => norm(v).startsWith("en"));
+
+    const matchName = (arr, patterns) => {
+      for (const p of patterns) {
+        const found = arr.find(v => name(v).includes(p));
+        if (found) return found;
+      }
+      return null;
+    };
+
+    if (acc === "uk") {
+      return matchName(enGB, ["google uk english", "microsoft libby", "microsoft sonia", "microsoft hazel", "daniel", "serena"])
+        || enGB[0]
+        || matchName(enUS, ["google us english", "microsoft aria", "microsoft jenny", "microsoft zira", "samantha"])
+        || enUS[0]
+        || enAny[0]
+        || null;
+    }
+    return matchName(enUS, ["google us english", "microsoft aria", "microsoft jenny", "microsoft zira", "samantha", "alex"])
+      || enUS[0]
+      || matchName(enGB, ["google uk english", "microsoft libby", "microsoft sonia", "daniel"])
+      || enGB[0]
+      || enAny[0]
+      || null;
+  }
+
+  function _clearActiveBtn() {
+    if (typeof _activeBtnRestore === "function") {
+      try { _activeBtnRestore(); } catch (e) { }
+      _activeBtnRestore = null;
+    }
+  }
+
+  function _markBtnPlaying(btnEl) {
+    _clearActiveBtn();
+    if (!btnEl || !(btnEl instanceof HTMLElement)) return () => {};
+    const origText = btnEl.textContent;
+    const origDisabled = btnEl.disabled;
+    btnEl.classList.add("is-speaking");
+    btnEl.disabled = true;
+    if (origText.trim().length <= 3) btnEl.textContent = "🔊…";
+    else if (!origText.includes("Đang đọc")) btnEl.textContent = "🔊 Đang đọc...";
+    const restore = () => {
+      btnEl.classList.remove("is-speaking");
+      btnEl.disabled = origDisabled;
+      btnEl.textContent = origText;
+      if (_activeBtnRestore === restore) _activeBtnRestore = null;
+    };
+    _activeBtnRestore = restore;
+    return restore;
+  }
+
+  function stopAllAudio() {
+    clearTimeout(_speakTimer);
+    if (_sharedAudio) {
+      try { _sharedAudio.pause(); _sharedAudio.currentTime = 0; } catch (e) { }
+    }
+    try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) { }
+    _clearActiveBtn();
+  }
+
+  function speak(text, rate, btnEl, accent) {
+    const clean = String(text || "").trim();
+    if (!clean) return;
+    stopAllAudio();
+    if (!("speechSynthesis" in window)) {
+      showToast("Trình duyệt không hỗ trợ đọc phát âm (speechSynthesis).", "warn");
+      return;
+    }
+    const acc = accent || getVoiceAccent();
+    const voice = pickBestVoice(acc);
+    if (!voice) {
+      showToast("⚠️ Máy chưa có giọng tiếng Anh (en-US/en-GB). Hãy kiểm tra cài đặt giọng đọc hệ thống.", "warn");
+    }
+    const restore = _markBtnPlaying(btnEl);
+    _speakTimer = setTimeout(() => {
+      try {
+        const utt = new SpeechSynthesisUtterance(clean);
+        if (voice) {
+          utt.voice = voice;
+          utt.lang = voice.lang || (acc === "uk" ? "en-GB" : "en-US");
+        } else {
+          utt.lang = acc === "uk" ? "en-GB" : "en-US";
+        }
+        utt.rate = Math.max(0.6, Math.min(1.4, Number(rate) || 0.95));
+        const guard = setTimeout(restore, Math.max(4000, clean.length * 140));
+        utt.onend = () => { clearTimeout(guard); restore(); };
+        utt.onerror = () => { clearTimeout(guard); restore(); };
+        window.speechSynthesis.speak(utt);
+      } catch (e) {
+        restore();
+      }
+    }, 100);
+  }
+
+  function playWordAudio(word, opts) {
+    const o = opts || {};
+    const clean = String(word || "").trim();
+    if (!clean) return;
+    const k = clean.toLowerCase();
+    const acc = o.accent || getVoiceAccent();
+    const rate = Math.max(0.6, Math.min(1.4, Number(o.rate) || 1.0));
+    const btnEl = o.btnEl || null;
+    const entry = (window.ETS2027_AUDIO && window.ETS2027_AUDIO[k]) || null;
+    // Default is ALWAYS US; only use UK when user explicitly chose UK and UK recording exists
+    const src = entry ? ((acc === "uk" && entry.uk) ? entry.uk : entry.us) : "";
+
+    if (!src) {
+      speak(clean, rate < 0.9 ? 0.8 : 0.95, btnEl, acc);
+      return;
+    }
+
+    stopAllAudio();
+    const restore = _markBtnPlaying(btnEl);
+    try {
+      if (!_sharedAudio) _sharedAudio = new Audio();
+      const au = _sharedAudio;
+      au.onended = null;
+      au.onerror = null;
+      au.src = src;
+      au.currentTime = 0;
+      au.playbackRate = rate;
+      try {
+        au.preservesPitch = true;
+        au.mozPreservesPitch = true;
+        au.webkitPreservesPitch = true;
+      } catch (e) { }
+      const guard = setTimeout(restore, 12000);
+      au.onended = () => { clearTimeout(guard); restore(); };
+      au.onerror = () => {
+        clearTimeout(guard);
+        restore();
+        showToast("⚠️ Không tải được file audio '" + clean + "' — đang đọc máy thay thế.", "warn");
+        speak(clean, rate < 0.9 ? 0.8 : 0.95, btnEl, acc);
+      };
+      const pr = au.play();
+      if (pr && pr.catch) {
+        pr.catch(() => {
+          clearTimeout(guard);
+          restore();
+          speak(clean, rate < 0.9 ? 0.8 : 0.95, btnEl, acc);
+        });
+      }
+    } catch (e) {
+      restore();
+      speak(clean, rate < 0.9 ? 0.8 : 0.95, btnEl, acc);
+    }
   }
 
   let toastTimer = null;
@@ -191,18 +394,49 @@
     if (btn) btn.textContent = next === "dark" ? "☀️" : "🌙";
   }
 
+  function getScoreInfo(r) {
+    let right = 0, total = 0;
+    // 1) Count ETS 2027 Vocab actual recall checks (right vs wrong)
+    Object.values((r && r.ets2027Progress) || {}).forEach(v => {
+      if (!v) return;
+      right += Number(v.right || 0);
+      total += Number(v.right || 0) + Number(v.wrong || 0);
+    });
+    // 2) Count Roadmap 60-day quiz actual right vs total answered (when roadmap data loaded)
+    const rmDays = (window.TOEIC_ROADMAP_60 && window.TOEIC_ROADMAP_60.days) || [];
+    const rmQuiz = (r && r.roadmap60 && r.roadmap60.quiz) || {};
+    rmDays.forEach(d => {
+      const ansMap = rmQuiz[String(d.day)] || {};
+      (d.quiz || []).forEach((q, i) => {
+        if (ansMap[String(i)] !== undefined) {
+          total++;
+          if (ansMap[String(i)] === q.ans) right++;
+        }
+      });
+    });
+    // 3) Count Listening Cloze/Sentence accuracy scores (actual graded attempts)
+    const lp = (r && r.lcProgress) || {};
+    ["cloze", "sentence"].forEach(k => {
+      Object.values(lp[k] || {}).forEach(rec => {
+        if (rec && typeof rec.acc === "number") {
+          total += 5;
+          right += Math.round((rec.acc / 100) * 5);
+        }
+      });
+    });
+
+    const acc = total > 0 ? (right / total) : 0;
+    const lowConfidence = total < 20;
+    // Honest accuracy-based TOEIC estimate (100..900 scale), never inflated by mere checkbox ticks
+    const score = total === 0 ? 0 : Math.max(100, Math.min(900, Math.round(100 + acc * 750)));
+    const label = total === 0
+      ? "Chưa có bài chấm"
+      : (lowConfidence ? ("~" + score + "đ (mới " + total + " câu · độ tin cậy thấp)") : ("~" + score + "đ (" + Math.round(acc * 100) + "% đúng)"));
+    return { score, right, total, accuracy: Math.round(acc * 100), lowConfidence, label };
+  }
+
   function getEstimatedScore(r) {
-    const checks = (r.roadmap60 && r.roadmap60.checks) || {};
-    const doneTasks = Object.values(checks).filter(Boolean).length;
-    const mastered = Object.values(r.ets2027Progress || {}).filter(v => v && v.status === "mastered").length;
-    const lp = r.lcProgress || {};
-    const lcDone = Object.values(lp.cloze || {}).filter(v => v && v.done).length
-      + Object.values(lp.sentence || {}).filter(v => v && v.done).length
-      + Object.values(lp.shadow || {}).filter(v => v && v.done).length;
-    const rmBoost = Math.min(200, Math.round((doneTasks / 420) * 200));
-    const vBoost = Math.min(90, Math.round(mastered / 10));
-    const lBoost = Math.min(60, Math.round(lcDone / 3));
-    return Math.min(750, 200 + rmBoost + vBoost + lBoost);
+    return getScoreInfo(r).score;
   }
 
   function renderShell(activePage) {
@@ -270,6 +504,8 @@
   window.TOEIC_APP = {
     LS, escHtml, todayISO, fmtShortVN,
     loadRoot, saveRoot, touchStreak, isWordDue, setVocabProg,
-    speak, showToast, toggleTheme, getEstimatedScore, renderShell
+    getVoiceAccent, setVoiceAccent, formatIpa, getWordIpa,
+    pickBestVoice, stopAllAudio, speak, playWordAudio,
+    showToast, toggleTheme, getScoreInfo, getEstimatedScore, renderShell
   };
 })();
