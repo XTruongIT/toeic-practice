@@ -40,9 +40,77 @@
     return r;
   }
 
-  function saveRoot(r) {
-    try { localStorage.setItem(LS, JSON.stringify(r)); } catch (e) { }
+  let _diskSaveTimer = null;
+  let _diskSynced = false;
+
+  function _countProgressWeight(obj) {
+    if (!obj || typeof obj !== "object") return 0;
+    let w = Object.keys(obj.mistakes || {}).length
+      + Object.keys(obj.vocabProgress || {}).length
+      + Object.keys(obj.ets2027Progress || {}).length
+      + Object.keys((obj.roadmap60 && obj.roadmap60.checks) || {}).length * 5;
+    const lp = obj.lcProgress || {};
+    w += Object.keys(lp.cloze || {}).length + Object.keys(lp.sentence || {}).length + Object.keys(lp.shadow || {}).length;
+    Object.values(obj.decks || {}).forEach(dk => { w += Object.keys((dk && dk.answers) || {}).length; });
+    return w;
   }
+
+  function _postToDisk(r, useBeacon) {
+    if (location.protocol !== "http:" && location.protocol !== "https:") return;
+    const payload = JSON.stringify({ exportedAt: new Date().toISOString(), data: r });
+    try {
+      if (useBeacon && navigator.sendBeacon) {
+        navigator.sendBeacon("/api/progress", new Blob([payload], { type: "application/json" }));
+        return;
+      }
+      fetch("/api/progress", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: payload
+      }).catch(() => {});
+    } catch (e) { }
+  }
+
+  function saveRoot(r) {
+    if (r && typeof r === "object") r.savedAt = Date.now();
+    try { localStorage.setItem(LS, JSON.stringify(r)); } catch (e) { }
+    clearTimeout(_diskSaveTimer);
+    _diskSaveTimer = setTimeout(() => _postToDisk(r, false), 350);
+  }
+
+  function syncFromDisk() {
+    if (_diskSynced || (location.protocol !== "http:" && location.protocol !== "https:")) return;
+    _diskSynced = true;
+    fetch("/api/progress", { cache: "no-store" })
+      .then(res => res.ok ? res.json() : null)
+      .then(j => {
+        if (!j || !j.ok || !j.exists || !j.payload) return;
+        const diskData = (j.payload && typeof j.payload.data === "object") ? j.payload.data : j.payload;
+        if (!diskData || typeof diskData !== "object") return;
+        const localData = loadRoot();
+        const diskW = _countProgressWeight(diskData);
+        const localW = _countProgressWeight(localData);
+        const diskTs = Number(diskData.savedAt || 0);
+        const localTs = Number(localData.savedAt || 0);
+        if (diskW > localW || (diskW === localW && diskTs > localTs)) {
+          try { localStorage.setItem(LS, JSON.stringify(diskData)); } catch (e) { }
+          const guardKey = "toeic_hydrated_" + diskW + "_" + diskTs;
+          if (!sessionStorage.getItem(guardKey)) {
+            sessionStorage.setItem(guardKey, "1");
+            location.reload();
+          }
+        }
+      })
+      .catch(() => {});
+  }
+
+  window.addEventListener("pagehide", () => {
+    if (_diskSaveTimer) {
+      clearTimeout(_diskSaveTimer);
+      _diskSaveTimer = null;
+      _postToDisk(loadRoot(), true);
+    }
+  });
 
   function touchStreak(r) {
     const today = todayISO();
@@ -138,6 +206,7 @@
   }
 
   function renderShell(activePage) {
+    syncFromDisk();
     const r = loadRoot();
     const th = applyTheme(r);
     const navItems = [
