@@ -53,10 +53,12 @@
       const ALL_WORDS = [];
       (raw.tests || []).forEach(t => {
         (t.words || []).forEach(w => {
-          const k = String(w.en || "").trim().toLowerCase();
+          const en = Array.isArray(w) ? w[0] : (w && w.en);
+          const vi = Array.isArray(w) ? w[1] : (w && w.vi);
+          const k = String(en || "").trim().toLowerCase();
           if (!k || seen.has(k)) return;
           seen.add(k);
-          ALL_WORDS.push({ key: k, en: w.en, vi: w.vi, test: t.label || t.id || "" });
+          ALL_WORDS.push({ key: k, en: String(en).trim(), vi: String(vi || "").trim(), test: t.title || t.label || t.id || "" });
         });
       });
 
