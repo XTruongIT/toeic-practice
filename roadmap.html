@@ -6,16 +6,19 @@
   <title>Lộ trình 60 ngày · TOEIC 200 → 550+</title>
   <link rel="stylesheet" href="assets/app-shell.css" />
   <style>
+    .rm-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .rm-bar h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+    .rm-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .stepper { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 14px; -webkit-overflow-scrolling: touch; }
     .step-pill {
       flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 2px;
       padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--border);
-      background: var(--bg); color: var(--ink); cursor: pointer; font-size: 12px; font-weight: 700; min-width: 74px;
+      background: var(--bg); color: var(--ink); cursor: pointer; font-size: 12px; font-weight: 700; min-width: 72px;
     }
     .step-pill.done { border-color: rgba(16,185,129,.55); background: var(--ok-soft); color: var(--ok); }
     .step-pill.active { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); box-shadow: 0 0 0 2px rgba(37,99,235,.18); }
     .step-pill small { font-size: 10.5px; opacity: .85; }
-    .ca-box { background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    .ca-box { background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
     .timer-box { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 10px; background: var(--brand-soft); font-size: 13px; font-weight: 800; color: var(--brand); }
     .lesson-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-top: 10px; }
     .lesson-box h3 { margin: 0 0 6px; font-size: 15px; font-weight: 800; }
@@ -36,6 +39,7 @@
       padding: 12px; display: flex; flex-direction: column; gap: 6px; cursor: pointer;
     }
     .day-mini:hover { border-color: var(--brand); }
+    .docs-toggle { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); }
   </style>
 </head>
 <body>
@@ -57,7 +61,8 @@
         phase: "all",
         day: parseInt(sp.get("day") || "0", 10) || 0,
         ca: sp.has("ca") ? (parseInt(sp.get("ca"), 10) || 0) : -1,
-        tab: null
+        tab: null,
+        showDocs: false
       };
       const timer = { sec: 0, run: false, handle: null, taskId: null };
 
@@ -68,6 +73,15 @@
       function fmtSec(s) {
         const n = Math.max(0, Math.floor(s || 0));
         return String(Math.floor(n / 60)).padStart(2, "0") + ":" + String(n % 60).padStart(2, "0");
+      }
+
+      function getInlineTabForTask(task) {
+        const tp = task && task.action && task.action.type;
+        if (tp === "scroll_lesson") return "lesson";
+        if (tp === "scroll_lc_lesson") return "lc_lesson";
+        if (tp === "scroll_syn") return "syn";
+        if (tp === "scroll_quiz" || tp === "scroll_lc_quiz") return "quiz";
+        return null;
       }
 
       function buildActionUrl(act, d, caIdx, task) {
@@ -114,7 +128,7 @@
         }
         if (tab === "syn" && Array.isArray(d.synonyms)) {
           return '<div class="grid-2" style="margin-top:10px">'
-            + d.synonyms.map((s, i) => {
+            + d.synonyms.map(s => {
               const ipa = IPA[String(s.word || "").toLowerCase()] || "";
               return '<div class="syn-card">'
                 + '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px">'
@@ -136,7 +150,7 @@
             if (sk && sk !== lastSk) {
               lastSk = sk;
               html += '<div style="font-size:13px;font-weight:800;margin:10px 0 6px;padding:6px 10px;border-radius:8px;background:' + (sk === "listening" ? 'var(--teal-soft);color:var(--teal)' : 'var(--brand-soft);color:var(--brand)') + '">'
-                + (sk === "listening" ? '🎧 Phần B · Bài tập Kỹ thuật Nghe & Paraphrase' : '📘 Phần A · Bài tập Ngữ pháp & Từ vựng') + '</div>';
+                + (sk === "listening" ? '🎧 Phần B · Kỹ thuật Nghe & Paraphrase' : '📘 Phần A · Ngữ pháp & Từ vựng') + '</div>';
             }
             const picked = ansMap[String(idx)] || null;
             html += '<div class="quiz-item"><div style="font-weight:700;font-size:14px">Câu ' + (idx + 1) + ': ' + A.escHtml(q.q) + '</div>';
@@ -168,7 +182,6 @@
         const days = rm.days || [];
         if (!days.length) return;
 
-        // Find default day
         if (!state.day) {
           const firstUndone = days.find(d => (d.tasks || []).some(t => !checks[t.id]));
           state.day = firstUndone ? firstUndone.day : 1;
@@ -181,15 +194,8 @@
           state.ca = u >= 0 ? u : 0;
         }
         const curTask = tasks[state.ca] || tasks[0];
-
-        // Auto-select matching inline tab if none chosen
-        if (!state.tab && curTask && curTask.action) {
-          const tp = curTask.action.type;
-          if (tp === "scroll_lesson") state.tab = "lesson";
-          else if (tp === "scroll_lc_lesson") state.tab = "lc_lesson";
-          else if (tp === "scroll_syn") state.tab = "syn";
-          else if (tp === "scroll_quiz" || tp === "scroll_lc_quiz") state.tab = "quiz";
-        }
+        const autoInlineTab = getInlineTabForTask(curTask);
+        if (state.tab === null && autoInlineTab) state.tab = autoInlineTab;
 
         const doneTasksAll = days.reduce((s, x) => s + (x.tasks || []).filter(t => !!checks[t.id]).length, 0);
         const totalTasksAll = days.reduce((s, x) => s + (x.tasks || []).length, 0);
@@ -197,18 +203,16 @@
 
         const app = document.getElementById("roadmapApp");
         let html =
-          '<div class="page-head">'
-          + '<div><h1>🗺️ Lộ trình 60 ngày (200 → 550+)</h1>'
-          + '<p>3 tiếng/ngày (7 Ca xen kẽ Ngữ pháp ↔ Luyện nghe) · Nắm vững kiến thức trước, khoan vội làm đề.</p></div>'
-          + '<div style="display:flex;gap:6px;flex-wrap:wrap">'
-          + '<span class="pill ok">📈 ~' + A.getEstimatedScore(root) + 'đ</span>'
-          + '<span class="pill warn">🔥 ' + ((root.studyStreak && root.studyStreak.count) || 0) + ' ngày</span>'
-          + '<span class="pill brand">' + pctAll + '% (' + doneTasksAll + '/' + totalTasksAll + ' Ca)</span>'
-          + '</div></div>'
-          + '<div class="tabs">'
-          + '<button type="button" class="tab ' + (state.view === "focus" ? "active" : "") + '" id="rmTabFocus">🎯 Hôm nay (Tập trung từng Ca)</button>'
-          + '<button type="button" class="tab ' + (state.view === "all" ? "active" : "") + '" id="rmTabAll">📅 Toàn bộ 60 ngày</button>'
-          + '</div>';
+          '<div class="rm-bar">'
+          + '<h1>🗺️ Lộ trình 60 ngày</h1>'
+          + '<div class="rm-meta">'
+          + '<span class="pill ok">~' + A.getEstimatedScore(root) + 'đ</span>'
+          + '<span class="pill warn">🔥 ' + ((root.studyStreak && root.studyStreak.count) || 0) + 'd</span>'
+          + '<span class="pill brand">' + pctAll + '%</span>'
+          + '<button type="button" class="btn sm ' + (state.view === "all" ? "primary" : "ghost") + '" id="rmToggleAll">'
+          + (state.view === "all" ? '🎯 Quay lại Hôm nay' : '📅 Xem 60 ngày')
+          + '</button>'
+          + '</div></div>';
 
         if (state.view === "focus") {
           if (curTask && timer.taskId !== curTask.id) {
@@ -221,12 +225,14 @@
           const qTotal = (d.quiz || []).length;
           const qRight = (d.quiz || []).filter((q, i) => qAns[String(i)] === q.ans).length;
           const actUrl = curTask ? buildActionUrl(curTask.action, d, state.ca, curTask) : null;
+          const hasDocs = !!(d.lesson || d.listeningLesson || (d.synonyms || []).length || qTotal);
+          const showDocTabs = state.showDocs || !!state.tab;
 
           html += '<div class="card">'
-            + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:12px">'
+            + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--border);margin-bottom:10px">'
             + '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">'
             + '<button type="button" class="btn sm" id="rmPrevDay"' + (d.day <= 1 ? ' disabled' : '') + '>←</button>'
-            + '<select class="select" id="rmSelDay" style="max-width:250px;font-weight:700">'
+            + '<select class="select" id="rmSelDay" style="max-width:260px;font-weight:700">'
             + days.map(x => {
               const xd = (x.tasks || []).length && (x.tasks || []).every(t => !!checks[t.id]);
               return '<option value="' + x.day + '"' + (x.day === d.day ? ' selected' : '') + '>' + (xd ? '✅ ' : '') + 'Ngày ' + x.day + ' (' + A.fmtShortVN(x.date) + ') · ' + A.escHtml(x.title) + '</option>';
@@ -234,9 +240,10 @@
             + '</select>'
             + '<button type="button" class="btn sm" id="rmNextDay"' + (d.day >= days.length ? ' disabled' : '') + '>→</button>'
             + '</div>'
-            + '<span class="pill ' + (doneDayCnt === tasks.length ? 'ok' : 'brand') + '">✅ ' + doneDayCnt + '/' + tasks.length + ' Ca · 180p</span>'
+            + '<span class="pill ' + (doneDayCnt === tasks.length ? 'ok' : 'brand') + '">✅ ' + doneDayCnt + '/' + tasks.length + ' Ca</span>'
             + '</div>'
-            + '<div style="font-size:13.5px;color:var(--muted);margin-bottom:12px">🎯 <b>Mục tiêu Ngày ' + d.day + ':</b> ' + A.escHtml(d.goal || d.title || "") + '</div>'
+
+            + '<div style="font-size:13px;color:var(--muted);margin-bottom:10px">🎯 <b>Mục tiêu:</b> ' + A.escHtml(d.goal || d.title || "") + '</div>'
 
             + '<div class="stepper">'
             + tasks.map((t, i) => {
@@ -246,30 +253,43 @@
             + '</div>'
 
             + '<div class="ca-box">'
-            + '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px">'
-            + '<div><span class="pill brand">' + A.escHtml(curTask.block || ('Ca ' + (state.ca + 1))) + '</span> <span class="pill">' + (curTask.min || 25) + ' phút</span>'
+            + '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:12px">'
+            + '<div>'
+            + '<span class="pill brand">' + A.escHtml(curTask.block || ('Ca ' + (state.ca + 1))) + '</span> '
+            + '<span class="pill">' + (curTask.min || 25) + ' phút</span>'
             + '<h2 style="margin:6px 0 4px;font-size:16px">' + A.escHtml(curTask.title || "") + '</h2>'
-            + '<div style="font-size:13px;color:var(--muted)">' + A.escHtml(curTask.detail || "") + '</div></div>'
+            + '<div style="font-size:13px;color:var(--muted)">' + A.escHtml(curTask.detail || "") + '</div>'
+            + '</div>'
             + '<div class="timer-box"><span id="rmTimerTxt">⏱ ' + fmtSec(timer.sec) + '</span>'
-            + '<button type="button" class="btn sm ' + (timer.run ? 'ghost' : 'primary') + '" id="rmTimerBtn">' + (timer.run ? '⏸ Dừng' : '▶ Bấm giờ') + '</button>'
-            + '<button type="button" class="btn sm ghost" id="rmTimerReset">↺</button></div>'
+            + '<button type="button" class="btn sm ' + (timer.run ? 'ghost' : 'primary') + '" id="rmTimerBtn">' + (timer.run ? '⏸' : '▶') + '</button>'
+            + '<button type="button" class="btn sm ghost" id="rmTimerReset" title="Đặt lại giờ">↺</button></div>'
             + '</div>'
-            + (actUrl ? '<div style="margin-bottom:12px"><a class="btn teal" href="' + actUrl + '">🚀 Mở trang thực hành Ca này →</a></div>' : '')
+            + (actUrl ? '<div style="margin-bottom:12px"><a class="btn teal" href="' + actUrl + '">🚀 Mở trang thực hành Ca này →</a></div>' : '');
 
-            + '<div class="tabs" style="margin-bottom:4px">'
-            + (d.lesson ? '<button type="button" class="tab ' + (state.tab === "lesson" ? "active" : "") + '" data-stab="lesson">📘 Lý thuyết Ngữ pháp</button>' : '')
-            + (d.listeningLesson ? '<button type="button" class="tab ' + (state.tab === "lc_lesson" ? "active" : "") + '" data-stab="lc_lesson">🎧 Lý thuyết Nghe</button>' : '')
-            + ((d.synonyms || []).length ? '<button type="button" class="tab ' + (state.tab === "syn" ? "active" : "") + '" data-stab="syn">🔁 ' + d.synonyms.length + ' cặp Đồng nghĩa</button>' : '')
-            + (qTotal ? '<button type="button" class="tab ' + (state.tab === "quiz" ? "active" : "") + '" data-stab="quiz">📝 Bài tập (' + qRight + '/' + qTotal + ')</button>' : '')
-            + '</div>'
-            + renderStudyPanel(d, root)
+          if (hasDocs) {
+            if (!showDocTabs) {
+              html += '<div class="docs-toggle"><button type="button" class="btn sm ghost" id="rmShowDocsBtn">📚 Mở tài liệu ngày ' + d.day + ' (Lý thuyết · Đồng nghĩa · Quiz)</button></div>';
+            } else {
+              html += '<div class="docs-toggle">'
+                + '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px">'
+                + '<div class="tabs" style="margin:0">'
+                + (d.lesson ? '<button type="button" class="tab ' + (state.tab === "lesson" ? "active" : "") + '" data-stab="lesson">📘 Ngữ pháp</button>' : '')
+                + (d.listeningLesson ? '<button type="button" class="tab ' + (state.tab === "lc_lesson" ? "active" : "") + '" data-stab="lc_lesson">🎧 Mẹo nghe</button>' : '')
+                + ((d.synonyms || []).length ? '<button type="button" class="tab ' + (state.tab === "syn" ? "active" : "") + '" data-stab="syn">🔁 Đồng nghĩa (' + d.synonyms.length + ')</button>' : '')
+                + (qTotal ? '<button type="button" class="tab ' + (state.tab === "quiz" ? "active" : "") + '" data-stab="quiz">📝 Quiz (' + qRight + '/' + qTotal + ')</button>' : '')
+                + '</div>'
+                + '<button type="button" class="btn sm ghost" id="rmHideDocsBtn">Thu gọn ▲</button>'
+                + '</div>'
+                + renderStudyPanel(d, root)
+                + '</div>';
+            }
+          }
 
-            + '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)">'
+          html += '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)">'
             + '<button type="button" class="btn sm ghost" id="rmPrevCa"' + (state.ca === 0 ? ' disabled' : '') + '>← Ca trước</button>'
             + '<button type="button" class="btn ok" id="rmDoneNextCa">' + (state.ca < tasks.length - 1 ? '✅ Xong Ca này & Sang Ca tiếp →' : '🎉 Hoàn thành Ngày ' + d.day + '!') + '</button>'
             + '</div></div></div>';
         } else {
-          // All 60 Days grid
           html += '<div class="tabs">'
             + '<button type="button" class="tab ' + (state.phase === "all" ? "active" : "") + '" data-ph="all">Tất cả 60 ngày</button>'
             + (rm.phases || []).map(p => '<button type="button" class="tab ' + (state.phase === p.id ? "active" : "") + '" data-ph="' + p.id + '">Chặng ' + p.id + ' (N' + p.days[0] + '–' + p.days[1] + ')</button>').join("")
@@ -288,19 +308,25 @@
 
         app.innerHTML = html;
 
-        // Wire events
-        document.getElementById("rmTabFocus").onclick = () => { state.view = "focus"; render(); };
-        document.getElementById("rmTabAll").onclick = () => { state.view = "all"; render(); };
+        document.getElementById("rmToggleAll").onclick = () => {
+          state.view = (state.view === "all") ? "focus" : "all";
+          render();
+        };
 
         if (state.view === "focus") {
-          document.getElementById("rmPrevDay").onclick = () => { stopTimer(); state.day = Math.max(1, state.day - 1); state.ca = 0; state.tab = null; render(); };
-          document.getElementById("rmNextDay").onclick = () => { stopTimer(); state.day = Math.min(days.length, state.day + 1); state.ca = 0; state.tab = null; render(); };
-          document.getElementById("rmSelDay").onchange = e => { stopTimer(); state.day = +e.target.value; state.ca = 0; state.tab = null; render(); };
+          document.getElementById("rmPrevDay").onclick = () => { stopTimer(); state.day = Math.max(1, state.day - 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
+          document.getElementById("rmNextDay").onclick = () => { stopTimer(); state.day = Math.min(days.length, state.day + 1); state.ca = 0; state.tab = null; state.showDocs = false; render(); };
+          document.getElementById("rmSelDay").onchange = e => { stopTimer(); state.day = +e.target.value; state.ca = 0; state.tab = null; state.showDocs = false; render(); };
           app.querySelectorAll("[data-ca]").forEach(b => {
-            b.onclick = () => { stopTimer(); state.ca = +b.dataset.ca; state.tab = null; render(); };
+            b.onclick = () => { stopTimer(); state.ca = +b.dataset.ca; state.tab = null; state.showDocs = false; render(); };
           });
+          const bShowD = document.getElementById("rmShowDocsBtn");
+          if (bShowD) bShowD.onclick = () => { state.showDocs = true; state.tab = d.lesson ? "lesson" : (d.listeningLesson ? "lc_lesson" : ((d.synonyms || []).length ? "syn" : "quiz")); render(); };
+          const bHideD = document.getElementById("rmHideDocsBtn");
+          if (bHideD) bHideD.onclick = () => { state.showDocs = false; state.tab = ""; render(); };
+
           app.querySelectorAll("[data-stab]").forEach(b => {
-            b.onclick = () => { state.tab = (state.tab === b.dataset.stab) ? null : b.dataset.stab; render(); };
+            b.onclick = () => { state.showDocs = true; state.tab = b.dataset.stab; render(); };
           });
           app.querySelectorAll("[data-say]").forEach(b => {
             b.onclick = () => A.speak(b.dataset.say, 0.9);
@@ -330,15 +356,15 @@
             render();
           };
           document.getElementById("rmTimerReset").onclick = () => { stopTimer(); timer.sec = (curTask.min || 25) * 60; render(); };
-          document.getElementById("rmPrevCa").onclick = () => { stopTimer(); state.ca = Math.max(0, state.ca - 1); state.tab = null; render(); };
+          document.getElementById("rmPrevCa").onclick = () => { stopTimer(); state.ca = Math.max(0, state.ca - 1); state.tab = null; state.showDocs = false; render(); };
           document.getElementById("rmDoneNextCa").onclick = () => {
             stopTimer();
             const cur = A.loadRoot();
             cur.roadmap60.checks[curTask.id] = true;
             A.touchStreak(cur);
             A.saveRoot(cur);
-            if (state.ca < tasks.length - 1) { state.ca++; state.tab = null; }
-            else if (state.day < days.length) { state.day++; state.ca = 0; state.tab = null; A.showToast("🎉 Hoàn thành Ngày " + d.day + "!", "ok"); }
+            if (state.ca < tasks.length - 1) { state.ca++; state.tab = null; state.showDocs = false; }
+            else if (state.day < days.length) { state.day++; state.ca = 0; state.tab = null; state.showDocs = false; A.showToast("🎉 Hoàn thành Ngày " + d.day + "!", "ok"); }
             render();
           };
         } else {
@@ -346,7 +372,7 @@
             b.onclick = () => { state.phase = b.dataset.ph === "all" ? "all" : +b.dataset.ph; render(); };
           });
           app.querySelectorAll("[data-openday]").forEach(el => {
-            el.onclick = () => { state.day = +el.dataset.openday; state.ca = -1; state.tab = null; state.view = "focus"; render(); };
+            el.onclick = () => { state.day = +el.dataset.openday; state.ca = -1; state.tab = null; state.showDocs = false; state.view = "focus"; render(); };
           });
         }
       }

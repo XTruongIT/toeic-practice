@@ -3,16 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luyện đề Reading · ETS 2026 &amp; 2027</title>
+  <title>Luyện đề Reading · ETS 2027, ETS 2026 &amp; Công cụ</title>
   <link rel="stylesheet" href="assets/app-shell.css" />
   <style>
+    .p-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .p-bar h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+    .sub-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+    .sub-pill {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted); font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .sub-pill.active { background: var(--brand-soft); color: var(--brand); border-color: var(--brand); }
     .test-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px;
+      padding: 14px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 9px;
     }
     .test-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     .test-top h3 { margin: 0; font-size: 15px; font-weight: 800; }
     .test-acts { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cheat-acc {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      margin-bottom: 10px; overflow: hidden;
+    }
+    .cheat-acc summary {
+      padding: 12px 14px; font-weight: 800; font-size: 14px; cursor: pointer;
+      background: var(--card2); list-style: none; display: flex; justify-content: space-between; align-items: center;
+    }
+    .cheat-acc summary::-webkit-details-marker { display: none; }
+    .cheat-acc summary::after { content: "▾"; color: var(--muted); }
+    .cheat-acc[open] summary::after { content: "▴"; }
+    .cheat-body { padding: 12px 14px; font-size: 13.5px; line-height: 1.6; }
+    .cheat-body ul { margin: 6px 0 0; padding-left: 18px; }
+    .cheat-body li { margin-bottom: 5px; }
+    .cheat-body code { background: var(--brand-soft); color: var(--brand); padding: 1px 5px; border-radius: 5px; font-size: 12.5px; }
   </style>
 </head>
 <body>
@@ -23,61 +46,249 @@
     TOEIC_APP.renderShell("practice");
     (function () {
       const A = TOEIC_APP;
-      const root = A.loadRoot();
-      let activeSet = "ets2027";
+      const sp = new URLSearchParams(window.location.search);
+
+      const rawTab = sp.get("tab") === "mistakes" ? "mistake" : sp.get("tab");
+      const st = {
+        tab: ["decks", "mistake", "cheat", "backup"].includes(rawTab) ? rawTab : "decks",
+        deckSet: ["ets2027", "ets2026", "extra"].includes(sp.get("set")) ? sp.get("set") : "ets2027"
+      };
 
       const SETS = {
         ets2027: Array.from({ length: 10 }, (_, i) => ({
           id: "ets2027_t" + String(i + 1).padStart(2, "0"),
           title: "ETS 2027 · Reading Test " + String(i + 1).padStart(2, "0"),
-          sub: "100 câu (Part 5: 30 · Part 6: 16 · Part 7: 54)"
+          sub: "100 câu (Part 5: 30 · Part 6: 16 · Part 7: 54)",
+          total: 100, parts: [5, 6, 7]
         })),
         ets2026: Array.from({ length: 10 }, (_, i) => ({
           id: "ets2026_t" + String(i + 1).padStart(2, "0"),
           title: "ETS 2026 · Reading Test " + String(i + 1).padStart(2, "0"),
-          sub: "100 câu (Part 5: 30 · Part 6: 16 · Part 7: 54)"
-        }))
+          sub: "100 câu (Part 5: 30 · Part 6: 16 · Part 7: 54)",
+          total: 100, parts: [5, 6, 7]
+        })),
+        extra: [
+          { id: "2112", title: "Đề thực chiến 21.12.2026", sub: "Full Reading Part 5 · 6 · 7", total: 100, parts: [5, 6, 7] },
+          { id: "1312", title: "Đề thực chiến 13.12.2026", sub: "Full Reading Part 5 · 6 · 7", total: 100, parts: [5, 6, 7] },
+          { id: "0812", title: "Đề thực chiến 08.12.2026", sub: "Full Reading Part 5 · 6 · 7", total: 100, parts: [5, 6, 7] },
+          { id: "0212", title: "Đề thực chiến 02.12.2026", sub: "Full Reading Part 5 · 6 · 7", total: 100, parts: [5, 6, 7] },
+          { id: "d24", title: "Đề TOEIC #24", sub: "Full Reading Part 5 · 6 · 7", total: 100, parts: [5, 6, 7] },
+          { id: "d21", title: "Đề TOEIC #21", sub: "Full Reading Part 5 · 6 · 7", total: 100, parts: [5, 6, 7] },
+          { id: "drillA", title: "Luyện dạng hay sai #1", sub: "Chuyên sâu Part 5 · 6", total: 46, parts: [5, 6] },
+          { id: "drillB", title: "Luyện dạng hay sai #2", sub: "Chuyên sâu Part 5 · 6", total: 46, parts: [5, 6] },
+          { id: "drillC", title: "Luyện dạng hay sai #3", sub: "Chuyên sâu Part 5 · 6", total: 46, parts: [5, 6] },
+          { id: "drillD", title: "Luyện dạng hay sai #4", sub: "Chuyên sâu Part 5 · 6", total: 46, parts: [5, 6] }
+        ]
       };
 
-      function render() {
-        const app = document.getElementById("practiceApp");
-        const list = SETS[activeSet] || [];
-        let html =
-          '<div class="page-head">'
-          + '<div><h1>📄 Luyện đề Reading (ETS 2026 &amp; 2027)</h1>'
-          + '<p>Chọn luyện riêng từng Part (Chấm ngay để học ngữ pháp) hoặc thi thử Full 75 phút.</p></div>'
-          + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
-          + '<a class="btn sm" href="toeic-reading-practice.html?view=mistake">📓 Sổ lỗi sai</a>'
-          + '<a class="btn sm" href="toeic-reading-practice.html?view=cheat">📌 Công thức TOEIC</a>'
-          + '</div></div>'
-          + '<div class="tabs">'
-          + '<button type="button" class="tab ' + (activeSet === "ets2027" ? "active" : "") + '" data-set="ets2027">✨ ETS 2027 (10 đề mới nhất)</button>'
-          + '<button type="button" class="tab ' + (activeSet === "ets2026" ? "active" : "") + '" data-set="ets2026">📚 ETS 2026 (10 đề)</button>'
-          + '</div>'
-          + '<div class="grid-2">';
+      const CHEAT_ITEMS = [
+        {
+          title: "1. Vị trí Từ loại (Word Form) — Nhìn trái & phải ô trống",
+          open: true,
+          points: [
+            "<code>a/an/the</code> hoặc tính từ sở hữu (<code>his/our/their</code>) + <b>___</b> + giới từ/V → <b>Danh từ (N)</b>.",
+            "<code>a/an/the</code> + <b>___</b> + N, hoặc sau <code>be/become/remain/seem</code> → <b>Tính từ (Adj)</b>.",
+            "Động từ thường + (O) + <b>___</b>, hoặc <b>___</b> + Adj/V3/V-ing → <b>Trạng từ (-ly)</b>.",
+            "Bẫy đuôi <code>-ly</code> là Tính từ: <i>friendly, timely, costly, likely, orderly</i>."
+          ]
+        },
+        {
+          title: "2. Chia động từ & Bị động (3 bước)",
+          points: [
+            "1 mệnh đề = 1 động từ chính chia thì. Nếu chưa có V chính → loại <code>V-ing</code> đứng 1 mình và <code>to V</code>.",
+            "Rút gọn MĐQH: chủ động dùng <code>V-ing</code>, bị động dùng <code>V3/ed</code>; sau <code>the first/last/only + N</code> dùng <code>to V</code>.",
+            "Chủ ngữ là VẬT + sau chỗ trống không có tân ngữ (có giới từ / to V) → 95% là <b>Bị động (be + V3)</b>.",
+            "Gạch bỏ cụm <code>of + ...</code> để chia động từ theo danh từ đứng trước <i>of</i> (VD: <i>The list of vendors <b>is</b>...</i>)."
+          ]
+        },
+        {
+          title: "3. Giới từ vs Liên từ vs Trạng từ nối",
+          points: [
+            "Sau chỗ trống là <b>S + V</b> → chọn <b>Liên từ</b> (<i>although, because, while, once, unless</i>).",
+            "Sau chỗ trống là <b>cụm N / V-ing</b> → chọn <b>Giới từ</b> (<i>despite, because of, due to, during, without</i>).",
+            "Đầu câu tách bằng dấu <code>.</code> / <code>;</code> + dấu <code>,</code> → <b>Trạng từ nối</b> (<i>However, Therefore, Meanwhile</i>).",
+            "<code>by</code> (hạn chót) ≠ <code>until</code> (kéo dài đến mốc); <code>during</code> (+ sự kiện) ≠ <code>for</code> (+ khoảng thời gian)."
+          ]
+        },
+        {
+          title: "4. Đại từ & Mệnh đề quan hệ",
+          points: [
+            "<b>___</b> + N → tính từ sở hữu (<code>my/his/our/their</code>); <b>___</b> + V → chủ ngữ; V/giới từ + <b>___</b> → tân ngữ.",
+            "<code>N1 + whose + N2</code> (sở hữu, N2 không có mạo từ). Sau giới từ chỉ dùng <code>which/whom</code>, KHÔNG dùng <code>that</code>.",
+            "Chủ ngữ và tân ngữ cùng 1 người → đại từ phản thân (<code>myself ... themselves</code>)."
+          ]
+        },
+        {
+          title: "5. Thời gian, Điều kiện & So sánh",
+          points: [
+            "Mệnh đề <code>When/Once/Before/After/Until</code> chỉ tương lai: KHÔNG dùng <code>will</code>, chia Hiện tại đơn.",
+            "Đảo ngữ điều kiện loại 1: <code>Should + S + V nguyên</code>, S + will/please...",
+            "Cặp tương liên: <code>Neither...nor</code> · <code>Either...or</code> · <code>Not only...but also</code> · <code>Both...and</code>.",
+            "Nhấn so sánh hơn: <code>much/far/significantly + Adj-er</code> (KHÔNG dùng <code>very</code>)."
+          ]
+        },
+        {
+          title: "6. Chiến thuật Part 6 & Part 7 (Đọc hiểu)",
+          points: [
+            "Part 6 (16 câu): Câu chèn cả câu → đọc kỹ câu TRƯỚC và câu SAU chỗ trống để bắt từ nối / đại từ chỉ định (<i>this, these, such</i>).",
+            "Part 7 (54 câu): Đọc câu hỏi trước → quét từ khóa (tên riêng, ngày tháng, số tiền) → đối chiếu Paraphrase (đồng nghĩa).",
+            "Câu NOT/EXCEPT: Làm sau cùng sau khi đã đọc các câu chi tiết khác của đoạn."
+          ]
+        }
+      ];
+
+      function renderDecks(root) {
+        const list = SETS[st.deckSet] || [];
+        let html = '<div class="sub-pills">'
+          + '<button type="button" class="sub-pill ' + (st.deckSet === "ets2027" ? "active" : "") + '" data-dset="ets2027">✨ ETS 2027 (10 đề)</button>'
+          + '<button type="button" class="sub-pill ' + (st.deckSet === "ets2026" ? "active" : "") + '" data-dset="ets2026">📚 ETS 2026 (10 đề)</button>'
+          + '<button type="button" class="sub-pill ' + (st.deckSet === "extra" ? "active" : "") + '" data-dset="extra">🧩 Bộ bổ trợ (10 đề)</button>'
+          + '</div><div class="grid-2">';
 
         list.forEach(t => {
           const dk = (root.decks && root.decks[t.id]) || {};
           const done = Object.keys(dk.answers || {}).length;
-          const pct = Math.min(100, done);
-          html +=
-            '<div class="test-card">'
-            + '<div class="test-top"><h3>' + A.escHtml(t.title) + '</h3><span class="pill ' + (done >= 100 ? 'ok' : (done > 0 ? 'brand' : '')) + '">' + done + '/100 câu</span></div>'
+          const pct = Math.min(100, Math.round(done / Math.max(1, t.total) * 100));
+          html += '<div class="test-card">'
+            + '<div class="test-top"><h3>' + A.escHtml(t.title) + '</h3><span class="pill ' + (done >= t.total ? 'ok' : (done > 0 ? 'brand' : '')) + '">' + done + '/' + t.total + ' câu</span></div>'
             + '<div style="font-size:12.5px;color:var(--muted)">' + t.sub + '</div>'
             + '<div class="prog-track"><div class="prog-fill" style="width:' + pct + '%"></div></div>'
             + '<div class="test-acts">'
-            + '<a class="btn sm primary" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5">Part 5 (Ngữ pháp)</a>'
+            + '<a class="btn sm primary" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5">Part 5</a>'
             + '<a class="btn sm" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5,6">Part 5–6</a>'
-            + '<a class="btn sm" href="toeic-reading-practice.html?deck=' + t.id + '&parts=7">Part 7 (Đọc hiểu)</a>'
-            + '<a class="btn sm purple" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5,6,7&exam=1">⏱ Full 75p</a>'
+            + (t.parts.includes(7) ? '<a class="btn sm" href="toeic-reading-practice.html?deck=' + t.id + '&parts=7">Part 7</a>' : '')
+            + (t.parts.includes(7) ? '<a class="btn sm purple" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5,6,7&exam=1">⏱ Full 75p</a>' : '')
             + '</div></div>';
         });
-
         html += '</div>';
-        app.innerHTML = html;
-        app.querySelectorAll(".tab").forEach(b => {
-          b.onclick = () => { activeSet = b.dataset.set; render(); };
+        return html;
+      }
+
+      function renderMistake(root) {
+        const decks = root.decks || {};
+        const deckIds = Object.keys(decks).filter(k => decks[k] && decks[k].answers && Object.keys(decks[k].answers).length > 0);
+        const totalAnswered = deckIds.reduce((s, k) => s + Object.keys(decks[k].answers || {}).length, 0);
+        const mistakesMap = root.mistakes || {};
+        const activeMistakes = Object.values(mistakesMap).filter(m => m && !m.mastered).length;
+        const starredCnt = Object.values(mistakesMap).filter(m => m && m.starred).length;
+
+        return '<div class="card">'
+          + '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px">'
+          + '<div><h2 style="margin:0 0 4px;font-size:17px">📓 Sổ tay câu sai &amp; Thống kê dạng yếu</h2>'
+          + '<p style="margin:0;font-size:13.5px;color:var(--muted)">Tự động gom mọi câu làm sai khi luyện đề để bạn ôn lại theo đúng 16 dạng bài TOEIC.</p></div>'
+          + '<a class="btn primary" href="toeic-reading-practice.html?view=mistake">🚀 Mở Sổ tay câu sai chi tiết →</a>'
+          + '</div>'
+          + '<div class="grid-3">'
+          + '<div class="kpi"><div class="kpi-lab">Câu sai chưa khắc phục</div><div class="kpi-val" style="color:var(--bad)">' + activeMistakes + '</div><div class="kpi-sub">Ưu tiên làm lại trước</div></div>'
+          + '<div class="kpi"><div class="kpi-lab">Câu đã đánh dấu 🔖</div><div class="kpi-val" style="color:var(--warn)">' + starredCnt + '</div><div class="kpi-sub">Lưu xem lại sau</div></div>'
+          + '<div class="kpi"><div class="kpi-lab">Tổng câu Reading đã làm</div><div class="kpi-val" style="color:var(--brand)">' + totalAnswered + '</div><div class="kpi-sub">Trên ' + deckIds.length + ' bộ đề</div></div>'
+          + '</div></div>';
+      }
+
+      function renderCheat() {
+        return '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">'
+          + '<span style="font-size:13.5px;color:var(--muted)">Tóm tắt nhanh công thức ngữ pháp Part 5 &amp; chiến thuật Part 6–7.</span>'
+          + '<a class="btn sm primary" href="toeic-reading-practice.html?view=cheat">📖 Mở bản đầy đủ &amp; Kho Collocation →</a>'
+          + '</div>'
+          + CHEAT_ITEMS.map(item =>
+            '<details class="cheat-acc"' + (item.open ? ' open' : '') + '>'
+            + '<summary>' + item.title + '</summary>'
+            + '<div class="cheat-body"><ul>' + item.points.map(p => '<li>' + p + '</li>').join("") + '</ul></div>'
+            + '</details>'
+          ).join("");
+      }
+
+      function renderBackup(root) {
+        const rmDone = Object.values((root.roadmap60 && root.roadmap60.checks) || {}).filter(Boolean).length;
+        const vocabDone = Object.values(root.ets2027Progress || {}).filter(v => v && v.status === "mastered").length;
+        const lp = root.lcProgress || {};
+        const lcDone = Object.values(lp.cloze || {}).filter(v => v && v.done).length
+          + Object.values(lp.sentence || {}).filter(v => v && v.done).length
+          + Object.values(lp.shadow || {}).filter(v => v && v.done).length;
+        const readDone = Object.values(root.decks || {}).reduce((s, d) => s + Object.keys((d && d.answers) || {}).length, 0);
+
+        return '<div class="card">'
+          + '<h2 style="margin:0 0 6px;font-size:17px">💾 Sao lưu &amp; Khôi phục tiến độ (JSON)</h2>'
+          + '<p style="margin:0 0 14px;font-size:13.5px;color:var(--muted)">Toàn bộ tiến độ Lộ trình, Từ vựng SRS, Luyện nghe và Đề Reading được lưu tự động trên trình duyệt. Hãy tải file JSON dự phòng khi đổi máy.</p>'
+          + '<div class="grid-4" style="margin-bottom:16px">'
+          + '<div class="kpi"><div class="kpi-lab">Lộ trình</div><div class="kpi-val">' + rmDone + '</div><div class="kpi-sub">Ca đã xong</div></div>'
+          + '<div class="kpi"><div class="kpi-lab">Từ vựng</div><div class="kpi-val">' + vocabDone + '</div><div class="kpi-sub">Từ đã thuộc</div></div>'
+          + '<div class="kpi"><div class="kpi-lab">Luyện nghe</div><div class="kpi-val">' + lcDone + '</div><div class="kpi-sub">Bài đã luyện</div></div>'
+          + '<div class="kpi"><div class="kpi-lab">Reading</div><div class="kpi-val">' + readDone + '</div><div class="kpi-sub">Câu đã làm</div></div>'
+          + '</div>'
+          + '<div style="display:flex;gap:10px;flex-wrap:wrap">'
+          + '<button type="button" class="btn primary" id="bkExportBtn">📤 Tải file sao lưu (.json)</button>'
+          + '<button type="button" class="btn" id="bkImportBtn">📥 Khôi phục từ file (.json)</button>'
+          + '<input type="file" id="bkFileInp" accept=".json,application/json" style="display:none" />'
+          + '</div></div>';
+      }
+
+      function render() {
+        const root = A.loadRoot();
+        const app = document.getElementById("practiceApp");
+        let bodyHtml = "";
+        if (st.tab === "decks") bodyHtml = renderDecks(root);
+        else if (st.tab === "mistake") bodyHtml = renderMistake(root);
+        else if (st.tab === "cheat") bodyHtml = renderCheat();
+        else bodyHtml = renderBackup(root);
+
+        app.innerHTML =
+          '<div class="p-bar">'
+          + '<h1>📄 Luyện đề Reading &amp; Công cụ</h1>'
+          + '<span class="pill brand">ETS 2027 · ETS 2026</span>'
+          + '</div>'
+          + '<div class="tabs">'
+          + '<button type="button" class="tab ' + (st.tab === "decks" ? "active" : "") + '" data-ptab="decks">📄 Bộ đề Reading</button>'
+          + '<button type="button" class="tab ' + (st.tab === "mistake" ? "active" : "") + '" data-ptab="mistake">📓 Sổ tay câu sai</button>'
+          + '<button type="button" class="tab ' + (st.tab === "cheat" ? "active" : "") + '" data-ptab="cheat">📌 Công thức bỏ túi</button>'
+          + '<button type="button" class="tab ' + (st.tab === "backup" ? "active" : "") + '" data-ptab="backup">💾 Sao lưu / Khôi phục</button>'
+          + '</div>'
+          + bodyHtml;
+
+        app.querySelectorAll("[data-ptab]").forEach(b => {
+          b.onclick = () => { st.tab = b.dataset.ptab; render(); };
         });
+        app.querySelectorAll("[data-dset]").forEach(b => {
+          b.onclick = () => { st.deckSet = b.dataset.dset; render(); };
+        });
+
+        const bExp = document.getElementById("bkExportBtn");
+        if (bExp) bExp.onclick = () => {
+          const dataStr = JSON.stringify(A.loadRoot(), null, 2);
+          const blob = new Blob([dataStr], { type: "application/json" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "toeic-backup-" + A.todayISO() + ".json";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          A.showToast("📤 Đã tải file sao lưu JSON!", "ok");
+        };
+
+        const bImp = document.getElementById("bkImportBtn");
+        const fInp = document.getElementById("bkFileInp");
+        if (bImp && fInp) {
+          bImp.onclick = () => fInp.click();
+          fInp.onchange = () => {
+            const f = fInp.files && fInp.files[0];
+            if (!f) return;
+            const rd = new FileReader();
+            rd.onload = () => {
+              try {
+                const parsed = JSON.parse(String(rd.result || "{}"));
+                if (!parsed || typeof parsed !== "object") throw new Error("Invalid JSON");
+                A.saveRoot(parsed);
+                A.showToast("📥 Khôi phục dữ liệu thành công!", "ok");
+                render();
+              } catch (err) {
+                A.showToast("❌ File JSON không hợp lệ!", "warn");
+              }
+            };
+            rd.readAsText(f);
+          };
+        }
       }
       render();
     })();

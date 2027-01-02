@@ -118,7 +118,7 @@ class ToeicHandler(SimpleHTTPRequestHandler):
                 "payload": data
             })
         if path == "/":
-            self.path = "/toeic-reading-practice.html"
+            self.path = "/index.html"
         return super().do_GET()
 
     def do_POST(self):
@@ -151,7 +151,7 @@ def main():
         if arg.isdigit():
             port = int(arg)
 
-    url = f"http://{HOST}:{port}/toeic-reading-practice.html"
+    url = f"http://{HOST}:{port}/index.html"
 
     # If server is already running, just open the browser to it
     if port == DEFAULT_PORT and port_in_use(port):
