@@ -40,6 +40,8 @@
   <script src="assets/app-shell.js?v=20270102"></script>
   <script src="data/ets2027-listening.js?v=20270102"></script>
   <script src="data/sentence-audio.js?v=20270102"></script>
+  <script src="data/listening-translations.js?v=20270102"></script>
+  <script src="data/listening-line-times.js?v=20270102"></script>
   <script>
     TOEIC_APP.renderShell("listening");
     (function () {
@@ -71,6 +73,47 @@
       function getTestObj() {
         return (data.tests || []).find(t => t.test === st.test) || (data.tests || [])[0];
       }
+
+
+      // --- Shadowing pronunciation coach: linking / elision / weak forms ---
+      const WEAK = { a:"ə", an:"ən", the:"ðə", of:"əv", to:"tə", for:"fər", and:"ən", can:"kən",
+        you:"jə", your:"jər", are:"ər", is:"ɪz", was:"wəz", were:"wər", have:"həv", has:"həz",
+        do:"də", does:"dəz", at:"ət", from:"frəm", them:"ðəm", him:"ɪm", her:"ər", it:"ɪt" };
+      function shadowNotes(text) {
+        const clean = String(text || "").replace(/^\([A-D]\)\s*/, "");
+        const words = clean.match(/[A-Za-z']+/g) || [];
+        const notes = [];
+        const vowel = /^[aeiou]/i, consEnd = /[^aeiou]$/i;
+        for (let i = 0; i < words.length - 1 && notes.length < 5; i++) {
+          const a = words[i], b = words[i + 1];
+          if (consEnd.test(a) && vowel.test(b) && !/^(a|an|the)$/i.test(a))
+            notes.push("🔗 Nối âm: <b>" + A.escHtml(a) + "‿" + A.escHtml(b) + "</b> — đọc liền, phụ âm cuối trượt sang từ sau, đừng ngắt");
+          else if (/[td]$/i.test(a) && !vowel.test(b) && a.length > 2)
+            notes.push("🤫 Nuốt âm: <b>" + A.escHtml(a.slice(0, -1)) + "(" + A.escHtml(a.slice(-1)) + ") " + A.escHtml(b) + "</b> — âm /" + a.slice(-1).toLowerCase() + "/ cuối gần như mất, chỉ chạm lưỡi rồi đi tiếp");
+          else if (a.slice(-1).toLowerCase() === b.charAt(0).toLowerCase() && consEnd.test(a))
+            notes.push("🔗 Gộp âm: <b>" + A.escHtml(a) + "‿" + A.escHtml(b) + "</b> — hai phụ âm giống nhau chỉ đọc một lần");
+        }
+        for (const w of words) {
+          if (notes.length >= 5) break;
+          if (/[aeiou]t[aeiou]/i.test(w) && w.length > 3)
+            notes.push("🇺🇸 Âm vỗ (flap): <b>" + A.escHtml(w) + "</b> — chữ t giữa hai nguyên âm đọc nhẹ như /d/ nhanh kiểu Mỹ");
+          else if (/nt$/i.test(w) && w.length > 4)
+            notes.push("🤫 Nuốt t: <b>" + A.escHtml(w) + "</b> — cụm /nt/ thường mất t, nghe như /n/ kéo dài");
+        }
+        const weak = [...new Set(words.map(w => w.toLowerCase()).filter(w => WEAK[w]))].slice(0, 4);
+        if (weak.length && notes.length < 5)
+          notes.push("🔉 Âm yếu: " + weak.map(w => "<b>" + w + "</b>→/" + WEAK[w] + "/").join(", ") + " — đọc lướt, không nhấn, để dành hơi cho từ chính");
+        return notes;
+      }
+      function shadowGuideHtml() {
+        return '<div style="padding:10px 12px;border-radius:10px;background:var(--warn-soft,rgba(245,158,11,.12));border:1px solid var(--warn,#f59e0b);font-size:13px;margin-bottom:12px;line-height:1.65">'
+          + '<b>🗣️ Cách shadowing cho đúng:</b><br/>'
+          + '1. Bấm 🔊 cạnh <b>từng câu</b> nghe đúng đoạn đó ở 0.8x, mắt nhìn chữ, tai bắt chỗ <b>nối âm (🔗)</b> và <b>nuốt âm (🤫)</b> ghi ngay dưới câu.<br/>'
+          + '2. Đọc chậm câu đó một mình, cố tình nối/nuốt đúng như ghi chú — đừng đọc tách từng từ.<br/>'
+          + '3. Bấm 🔊 lại và <b>nhại đuổi theo băng</b>, chậm hơn băng nửa nhịp, bắt chước cả nhịp và ngữ điệu.<br/>'
+          + '4. Tăng dần 0.8x → 0.9x → 1.0x; thuộc câu này mới sang câu kế. Đủ 3 lượt nhại cả bài thì bấm +1 Lượt nhại.</div>';
+      }
+      let lineStopAt = null;
 
       function getUnits(tObj) {
         if (!tObj) return [];
@@ -298,7 +341,15 @@
             + '<div style="padding:10px 12px;border-radius:10px;background:var(--brand-soft);font-size:13px;margin-bottom:12px"><b>' + curS.t + ':</b> ' + curS.h + '</div>'
             + (st.step === 1
               ? '<div style="text-align:center;padding:18px;color:var(--muted)">🙈 Đang ẩn Transcript (Bước 1 — Nghe mù)<br/><button type="button" class="btn sm primary" id="shGo2" style="margin-top:8px">Mở Transcript (Bước 2) →</button></div>'
-              : (unit.lines || []).map(ln => '<div class="tr-row"><button type="button" class="btn sm ghost" data-sayln="' + A.escHtml(ln.text) + '">🔊</button><div>' + (ln.lbl ? '<b style="color:var(--brand);margin-right:6px">' + A.escHtml(ln.lbl) + '</b>' : '') + A.escHtml(ln.text) + '</div></div>').join(""))
+              : shadowGuideHtml() + (unit.lines || []).map((ln, li) => {
+                  const vi = (window.LISTENING_TRANSLATIONS || {})[String(ln.text || "").trim()];
+                  const notes = shadowNotes(ln.text);
+                  return '<div class="tr-row"><button type="button" class="btn sm ghost" data-sayln="' + li + '" title="Nghe đúng câu này">🔊</button><div>'
+                    + (ln.lbl ? '<b style="color:var(--brand);margin-right:6px">' + A.escHtml(ln.lbl) + '</b>' : '') + A.escHtml(ln.text)
+                    + (vi ? '<div style="font-size:13px;color:var(--muted);margin-top:2px">🇻🇳 ' + A.escHtml(vi) + '</div>' : '')
+                    + (notes.length ? '<div style="font-size:12.5px;margin-top:4px;line-height:1.6">' + notes.join('<br/>') + '</div>' : '')
+                    + '</div></div>';
+                }).join(""))
             + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px">'
             + '<button type="button" class="btn ok" id="shRepBtn"' + (st.audioPlayedKey !== unit.key ? ' disabled title="Hãy phát audio câu này ít nhất 1 lượt trước"' : '') + '>🗣️ +1 Lượt nhại (' + (spRec.reps || 0) + '/3)</button>'
             + '<span class="pill ' + (spRec.done ? 'ok' : '') + '">' + (spRec.done ? '✅ Đã hoàn thành' : 'Chưa đủ 3 lượt') + '</span></div>'
@@ -306,7 +357,22 @@
           body.appendChild(card);
           card.querySelectorAll("[data-shs]").forEach(b => { b.onclick = () => { st.step = +b.dataset.shs; render(); }; });
           const g2 = document.getElementById("shGo2"); if (g2) g2.onclick = () => { st.step = 2; render(); };
-          card.querySelectorAll("[data-sayln]").forEach(b => { b.onclick = () => { markAudioPlayed(unit.key); const au = document.getElementById("lcAudioEl"); if (au) { au.currentTime = 0; au.playbackRate = st.rate; au.play().catch(() => {}); } }; });
+          card.querySelectorAll("[data-sayln]").forEach(b => { b.onclick = () => {
+            markAudioPlayed(unit.key);
+            const au = document.getElementById("lcAudioEl"); if (!au) return;
+            const seg = ((window.LISTENING_LINE_TIMES || {})[unit.key] || [])[+b.dataset.sayln];
+            au.playbackRate = st.rate;
+            if (seg) {
+              lineStopAt = seg[1];
+              au.currentTime = seg[0];
+              clearInterval(window._lineStopTimer);
+              window._lineStopTimer = setInterval(() => {
+                if (lineStopAt === null) { clearInterval(window._lineStopTimer); return; }
+                if (au.currentTime >= lineStopAt) { au.pause(); lineStopAt = null; clearInterval(window._lineStopTimer); }
+              }, 120);
+            } else { lineStopAt = null; au.currentTime = 0; }
+            au.play().catch(() => {});
+          }; });
           document.getElementById("shRepBtn").onclick = () => {
             if (st.audioPlayedKey !== unit.key) {
               A.showToast("🎧 Hãy phát audio câu này ít nhất 1 lượt trước khi tính lượt nhại!", "warn");
