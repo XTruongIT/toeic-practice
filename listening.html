@@ -3,20 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Listening Lab ETS 2027 · Test, Đục lỗ, Chép câu &amp; Shadowing</title>
+  <title>Luyện nghe ETS 2027 · Shadowing, Đục lỗ &amp; Chép câu</title>
   <link rel="stylesheet" href="assets/app-shell.css" />
   <style>
-    .lc-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-    .lc-bar h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
-    .lc-controls { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
     .sticky-audio {
       position: sticky; top: 58px; z-index: 35;
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 10px 12px; box-shadow: var(--shadow); margin-bottom: 12px;
+      padding: 10px 12px; box-shadow: var(--shadow); margin-bottom: 14px;
     }
     .sticky-audio audio { width: 100%; height: 38px; margin-bottom: 6px; }
     .audio-btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-    .ab-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
     .cloze-inp {
       display: inline-block; width: 110px; padding: 3px 7px; margin: 0 3px;
       border-radius: 6px; border: 1.5px solid var(--border); background: var(--bg);
@@ -50,11 +46,10 @@
       const st = {
         test: Math.max(1, Math.min(10, parseInt(sp.get("test") || "1", 10) || 1)),
         part: Math.max(1, Math.min(4, parseInt(sp.get("part") || "1", 10) || 1)),
-        mode: sp.get("mode") || "test", // test | cloze | sentence | shadowing
+        mode: sp.get("mode") || "shadowing", // shadowing | cloze | sentence | test
         rate: parseFloat(sp.get("rate") || "0.85") || 0.85,
         idx: 0,
         step: 1,
-        showAb: false,
         clozeInputs: {},
         clozeGraded: false,
         sentVal: "",
@@ -73,8 +68,7 @@
           (tObj.part1 || []).forEach(q => units.push({
             key: tObj.id + ":p1:q" + q.num, title: "Part 1 · Câu " + q.num,
             audioUrl: q.audioUrl, image: q.image, script: q.script, expl: q.expl,
-            lines: (q.lines || []).map(l => ({ lbl: "", text: l })),
-            qs: [{ num: q.num, stem: "Chọn mô tả đúng cho bức tranh:", options: { A: "(A)", B: "(B)", C: "(C)", D: "(D)" }, answer: q.answer, expl: q.expl }]
+            lines: (q.lines || []).map(l => ({ lbl: "", text: l })), qs: [{ num: q.num, stem: "Chọn mô tả đúng cho bức tranh:", options: { A: "(A)", B: "(B)", C: "(C)", D: "(D)" }, answer: q.answer, expl: q.expl }]
           }));
         } else if (st.part === 2) {
           (tObj.part2 || []).forEach(q => units.push({
@@ -104,12 +98,7 @@
         return Math.floor(n / 60) + ":" + String(n % 60).padStart(2, "0");
       }
 
-      function resetUnitState() {
-        st.step = 1; st.clozeInputs = {}; st.clozeGraded = false; st.sentVal = ""; st.sentChecked = false; st.reveal = false;
-      }
-
       function mountAudio(container, unit) {
-        const abVisible = st.showAb || (st.mode === "shadowing" && st.step === 3);
         const box = document.createElement("div");
         box.className = "sticky-audio";
         box.innerHTML =
@@ -118,14 +107,11 @@
           + '<button type="button" class="btn sm" id="lcBack3">↺ -3s</button>'
           + '<button type="button" class="btn sm" id="lcFwd3">+3s ↻</button>'
           + '<button type="button" class="btn sm" id="lcRep">🔁 Nghe lại</button>'
-          + '<button type="button" class="btn sm ghost" id="lcTts">🔊 Đọc máy</button>'
-          + '<button type="button" class="btn sm ' + (abVisible ? 'primary' : 'ghost') + '" id="lcToggleAb">🅰🅱 Lặp A–B</button>'
-          + '</div>'
-          + '<div class="ab-row" id="lcAbRow" style="display:' + (abVisible ? 'flex' : 'none') + '">'
-          + '<button type="button" class="btn sm" id="lcSetA">🅰 Đặt A</button>'
-          + '<button type="button" class="btn sm" id="lcSetB">🅱 Đặt B</button>'
+          + '<button type="button" class="btn sm ghost" id="lcSetA">🅰 Đặt A</button>'
+          + '<button type="button" class="btn sm ghost" id="lcSetB">🅱 Đặt B</button>'
           + '<span class="pill ok" id="lcAbPill" style="display:none"></span>'
           + '<button type="button" class="btn sm ghost" id="lcClrAb" style="display:none">✕ Tắt A–B</button>'
+          + '<button type="button" class="btn sm ghost" id="lcTts">🔊 Đọc máy</button>'
           + '</div>';
         container.appendChild(box);
 
@@ -141,19 +127,11 @@
         const syncAb = () => {
           const p = document.getElementById("lcAbPill"), c = document.getElementById("lcClrAb");
           if (aPt === null && bPt === null) { p.style.display = "none"; c.style.display = "none"; }
-          else { p.style.display = ""; c.style.display = ""; p.textContent = "🔁 " + (aPt !== null ? fmtSec(aPt) : "--") + " → " + (bPt !== null ? fmtSec(bPt) : "--"); }
+          else { p.style.display = ""; c.style.display = ""; p.textContent = "🔁 A–B: " + (aPt !== null ? fmtSec(aPt) : "--") + " → " + (bPt !== null ? fmtSec(bPt) : "--"); }
         };
         document.getElementById("lcBack3").onclick = () => { au.currentTime = Math.max(0, au.currentTime - 3); };
         document.getElementById("lcFwd3").onclick = () => { au.currentTime = Math.min(au.duration || 9999, au.currentTime + 3); };
         document.getElementById("lcRep").onclick = () => { au.currentTime = (on && aPt !== null) ? aPt : 0; au.playbackRate = st.rate; au.play().catch(() => A.speak(unit.script, st.rate)); };
-        document.getElementById("lcTts").onclick = () => A.speak(unit.script, st.rate);
-        document.getElementById("lcToggleAb").onclick = () => {
-          st.showAb = !st.showAb;
-          const row = document.getElementById("lcAbRow");
-          const btn = document.getElementById("lcToggleAb");
-          if (row) row.style.display = st.showAb ? "flex" : "none";
-          if (btn) btn.className = "btn sm " + (st.showAb ? "primary" : "ghost");
-        };
         document.getElementById("lcSetA").onclick = () => { aPt = au.currentTime || 0; if (bPt !== null && bPt <= aPt + 0.3) { bPt = null; on = false; } syncAb(); A.showToast("🅰 Đặt A tại " + fmtSec(aPt)); };
         document.getElementById("lcSetB").onclick = () => {
           const cur = au.currentTime || 0;
@@ -163,6 +141,7 @@
           A.showToast("🔁 Đang lặp " + fmtSec(aPt) + " → " + fmtSec(bPt), "ok");
         };
         document.getElementById("lcClrAb").onclick = () => { aPt = null; bPt = null; on = false; syncAb(); };
+        document.getElementById("lcTts").onclick = () => A.speak(unit.script, st.rate);
       }
 
       function render() {
@@ -174,8 +153,9 @@
         const app = document.getElementById("lcApp");
 
         app.innerHTML =
-          '<div class="lc-bar">'
-          + '<h1>🎧 Listening Lab ETS 2027</h1>'
+          '<div class="page-head">'
+          + '<div><h1>🎧 Luyện nghe ETS 2027 (10 đề · 1.000 câu)</h1>'
+          + '<p>Audio gốc YBM · Transcript &amp; Đáp án chuẩn Official PDF · Có lặp A–B &amp; Shadowing 4 bước.</p></div>'
           + '<div style="display:flex;gap:6px;flex-wrap:wrap">'
           + '<select class="select" id="lcSelTest">' + (data.tests || []).map(t => '<option value="' + t.test + '"' + (t.test === st.test ? ' selected' : '') + '>' + A.escHtml(t.label) + '</option>').join("") + '</select>'
           + '<select class="select" id="lcSelPart">'
@@ -183,42 +163,49 @@
           + '<option value="2"' + (st.part === 2 ? ' selected' : '') + '>Part 2 (25 câu)</option>'
           + '<option value="3"' + (st.part === 3 ? ' selected' : '') + '>Part 3 (39 câu)</option>'
           + '<option value="4"' + (st.part === 4 ? ' selected' : '') + '>Part 4 (30 câu)</option>'
-          + '</select>'
-          + '<select class="select" id="lcSelRate" title="Tốc độ phát">'
-          + SPEEDS.map(v => '<option value="' + v + '"' + (st.rate === v ? ' selected' : '') + '>⚡ ' + v + 'x</option>').join("")
-          + '</select>'
-          + '</div></div>'
+          + '</select></div></div>'
 
-          + '<div class="lc-controls">'
+          + '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px">'
           + '<div class="tabs" style="margin:0">'
-          + '<button type="button" class="tab ' + (st.mode === "test" ? "active" : "") + '" data-lmode="test">📝 Test</button>'
-          + '<button type="button" class="tab ' + (st.mode === "cloze" ? "active" : "") + '" data-lmode="cloze">🧩 Đục lỗ</button>'
-          + '<button type="button" class="tab ' + (st.mode === "sentence" ? "active" : "") + '" data-lmode="sentence">✍️ Chép câu</button>'
-          + '<button type="button" class="tab ' + (st.mode === "shadowing" ? "active" : "") + '" data-lmode="shadowing">🗣️ Shadowing</button>'
+          + '<button type="button" class="tab ' + (st.mode === "shadowing" ? "active" : "") + '" data-lmode="shadowing">🗣️ Shadowing (4 bước)</button>'
+          + '<button type="button" class="tab ' + (st.mode === "cloze" ? "active" : "") + '" data-lmode="cloze">🧩 Đục lỗ (Cloze)</button>'
+          + '<button type="button" class="tab ' + (st.mode === "sentence" ? "active" : "") + '" data-lmode="sentence">✍️ Chép cả câu</button>'
+          + '<button type="button" class="tab ' + (st.mode === "test" ? "active" : "") + '" data-lmode="test">📝 Làm đề Test</button>'
           + '</div>'
-          + (unit ? '<div style="display:flex;gap:6px;align-items:center">'
-            + '<button type="button" class="btn sm" id="lcPrevU"' + (st.idx === 0 ? ' disabled' : '') + '>←</button>'
-            + '<select class="select" id="lcSelUnit">' + units.map((u, i) => '<option value="' + i + '"' + (i === st.idx ? ' selected' : '') + '>' + A.escHtml(u.title) + ' (' + (i + 1) + '/' + units.length + ')</option>').join("") + '</select>'
-            + '<button type="button" class="btn sm" id="lcNextU"' + (st.idx >= units.length - 1 ? ' disabled' : '') + '>→</button>'
-            + '</div>' : '')
-          + '</div>'
+          + '<div style="display:flex;gap:4px;align-items:center"><span style="font-size:12px;font-weight:700;color:var(--muted)">Tốc độ:</span>'
+          + SPEEDS.map(sp => '<button type="button" class="btn sm ' + (st.rate === sp ? 'primary' : 'ghost') + '" data-sp="' + sp + '">' + sp + 'x</button>').join("")
+          + '</div></div>'
           + '<div id="lcBody"></div>';
 
-        document.getElementById("lcSelTest").onchange = e => { st.test = +e.target.value; st.idx = 0; resetUnitState(); render(); };
-        document.getElementById("lcSelPart").onchange = e => { st.part = +e.target.value; st.idx = 0; resetUnitState(); render(); };
-        document.getElementById("lcSelRate").onchange = e => {
-          st.rate = parseFloat(e.target.value) || 0.85;
-          const au = document.getElementById("lcAudioEl");
-          if (au) try { au.playbackRate = st.rate; } catch (err) { }
-        };
+        document.getElementById("lcSelTest").onchange = e => { st.test = +e.target.value; st.idx = 0; st.step = 1; st.clozeInputs = {}; st.clozeGraded = false; st.sentVal = ""; st.sentChecked = false; render(); };
+        document.getElementById("lcSelPart").onchange = e => { st.part = +e.target.value; st.idx = 0; st.step = 1; st.clozeInputs = {}; st.clozeGraded = false; st.sentVal = ""; st.sentChecked = false; render(); };
         app.querySelectorAll("[data-lmode]").forEach(b => { b.onclick = () => { st.mode = b.dataset.lmode; st.reveal = false; render(); }; });
+        app.querySelectorAll("[data-sp]").forEach(b => {
+          b.onclick = () => {
+            st.rate = parseFloat(b.dataset.sp);
+            const au = document.getElementById("lcAudioEl");
+            if (au) try { au.playbackRate = st.rate; } catch (e) { }
+            render();
+          };
+        });
 
         const body = document.getElementById("lcBody");
         if (!unit) return;
 
-        document.getElementById("lcSelUnit").onchange = e => { st.idx = +e.target.value; resetUnitState(); render(); };
-        document.getElementById("lcPrevU").onclick = () => { st.idx = Math.max(0, st.idx - 1); resetUnitState(); render(); };
-        document.getElementById("lcNextU").onclick = () => { st.idx = Math.min(units.length - 1, st.idx + 1); resetUnitState(); render(); };
+        // Unit nav bar
+        const nav = document.createElement("div");
+        nav.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px";
+        nav.innerHTML =
+          '<strong>' + A.escHtml(unit.title) + ' (' + (st.idx + 1) + '/' + units.length + ')</strong>'
+          + '<div style="display:flex;gap:6px;align-items:center">'
+          + '<select class="select" id="lcSelUnit">' + units.map((u, i) => '<option value="' + i + '"' + (i === st.idx ? ' selected' : '') + '>' + A.escHtml(u.title) + '</option>').join("") + '</select>'
+          + '<button type="button" class="btn sm" id="lcPrevU"' + (st.idx === 0 ? ' disabled' : '') + '>←</button>'
+          + '<button type="button" class="btn sm" id="lcNextU"' + (st.idx >= units.length - 1 ? ' disabled' : '') + '>→</button>'
+          + '</div>';
+        body.appendChild(nav);
+        document.getElementById("lcSelUnit").onchange = e => { st.idx = +e.target.value; st.step = 1; st.clozeInputs = {}; st.clozeGraded = false; st.sentVal = ""; st.sentChecked = false; st.reveal = false; render(); };
+        document.getElementById("lcPrevU").onclick = () => { st.idx = Math.max(0, st.idx - 1); st.step = 1; st.clozeInputs = {}; st.clozeGraded = false; st.sentVal = ""; st.sentChecked = false; st.reveal = false; render(); };
+        document.getElementById("lcNextU").onclick = () => { st.idx = Math.min(units.length - 1, st.idx + 1); st.step = 1; st.clozeInputs = {}; st.clozeGraded = false; st.sentVal = ""; st.sentChecked = false; st.reveal = false; render(); };
 
         if (unit.image) {
           const im = document.createElement("img");
@@ -236,8 +223,8 @@
           const spRec = (root.lcProgress.shadow && root.lcProgress.shadow[unit.key]) || { reps: 0, done: false };
           const steps = [
             { id: 1, t: "1️⃣ Nghe mù", h: "Chưa nhìn chữ. Nghe 1–2 lần ở 0.85x → 1.0x để nắm ý chính." },
-            { id: 2, t: "2️⃣ Soi chữ", h: "Mở Transcript chuẩn ETS 2027, bấm 🔊 cạnh từng câu để nghe rõ nối âm." },
-            { id: 3, t: "3️⃣ Lặp A–B", h: "Dùng nút 🅰 Đặt A và 🅱 Đặt B ngay trên thanh audio để lặp đoạn chưa rõ." },
+            { id: 2, t: "2️⃣ Soi chữ", h: "Mở Transcript chuẩn ETS 2027, bấm 🔊 cạnh từng câu để nghe rõ nối âm & âm cuối." },
+            { id: 3, t: "3️⃣ Lặp A–B", h: "Dùng nút 🅰 Đặt A và 🅱 Đặt B ngay trên thanh audio để lặp đoạn nghe chưa rõ." },
             { id: 4, t: "4️⃣ Nhại 3 lượt", h: "Đọc đuổi theo đúng nhịp băng 3 lượt để tai tự mở!" }
           ];
           const curS = steps.find(x => x.id === st.step) || steps[0];
@@ -290,7 +277,7 @@
           card.innerHTML = '<div style="font-size:13px;color:var(--muted);margin-bottom:10px">🧩 Nghe và điền từ còn thiếu vào chỗ trống:</div>'
             + renderedLines
             + '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">'
-            + '<button type="button" class="btn primary" id="czGrade">✅ Chấm điểm</button>'
+            + '<button type="button" class="btn primary" id="czGrade">✅ Chấm điểm Đục lỗ</button>'
             + '<button type="button" class="btn ghost" id="czReset">↺ Làm lại</button></div>';
           body.appendChild(card);
           card.querySelectorAll("[data-bid]").forEach(inp => { inp.oninput = () => { st.clozeInputs[inp.dataset.bid] = inp.value; }; });
@@ -309,7 +296,7 @@
             '<div style="font-size:13px;color:var(--muted);margin-bottom:8px">✍️ Nghe và chép lại toàn bộ câu / đoạn bạn nghe được:</div>'
             + '<textarea class="input" id="sentArea" rows="4" style="width:100%;resize:vertical" placeholder="Gõ lại câu bạn nghe được...">' + A.escHtml(st.sentVal) + '</textarea>'
             + '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">'
-            + '<button type="button" class="btn primary" id="sentCheck">✅ So sánh Transcript</button>'
+            + '<button type="button" class="btn primary" id="sentCheck">✅ So sánh với Transcript</button>'
             + '<button type="button" class="btn ghost" id="sentClear">↺ Xóa</button></div>'
             + (st.sentChecked ? '<div style="margin-top:12px;padding:12px;border-radius:10px;background:var(--card2);font-size:13.5px;white-space:pre-line"><b>📄 Transcript chuẩn ETS 2027:</b>\n' + A.escHtml(unit.script || "") + '</div>' : '');
           body.appendChild(card);
@@ -319,13 +306,14 @@
             const cur = A.loadRoot();
             cur.lcProgress.sentence[unit.key] = { done: true };
             A.touchStreak(cur); A.saveRoot(cur);
-            A.showToast("✍️ Đã lưu bài chép câu!", "ok");
+            A.showToast("✍️ Đã lưu bài chép câu! Đối chiếu kỹ các từ nghe sót nhé.", "ok");
             render();
           };
           document.getElementById("sentClear").onclick = () => { st.sentVal = ""; st.sentChecked = false; render(); };
         } else {
+          // Test mode
           const tp = (root.lcProgress.test && root.lcProgress.test[tObj.id]) || { answers: {} };
-          const qHtml = (unit.qs || []).map(q => {
+          let qHtml = (unit.qs || []).map(q => {
             const picked = (tp.answers && tp.answers[String(q.num)]) || null;
             return '<div style="margin-bottom:14px"><div style="font-weight:700;font-size:14px">Câu ' + q.num + ': ' + A.escHtml(q.stem || "") + '</div>'
               + Object.keys(q.options || {}).map(lt => {

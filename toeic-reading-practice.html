@@ -2161,71 +2161,6 @@
       align-items: center
     }
 
-    /* Decluttered Top Header Dropdown & Focused Mode */
-    .top-more {
-      position: relative
-    }
-    .top-more > summary {
-      list-style: none
-    }
-    .top-more > summary::-webkit-details-marker {
-      display: none
-    }
-    .top-more-pop {
-      position: absolute;
-      top: calc(100% + 6px);
-      left: 0;
-      z-index: 90;
-      min-width: 230px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 8px;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, .16);
-      display: flex;
-      flex-direction: column;
-      gap: 6px
-    }
-    .top-more-pop .btn {
-      width: 100%;
-      justify-content: space-between
-    }
-    body.focused-mode #topMoreMenu,
-    body.focused-mode #homeBtn {
-      display: none !important
-    }
-    body.embed-mode header.top,
-    body.embed-mode #mobileBottomNav {
-      display: none !important
-    }
-    .home-tools {
-      margin-bottom: 14px
-    }
-    .home-tools > summary {
-      cursor: pointer;
-      list-style: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--line);
-      background: var(--panel);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--muted)
-    }
-    .home-tools > summary::-webkit-details-marker {
-      display: none
-    }
-    .home-tools[open] > summary {
-      margin-bottom: 10px;
-      color: var(--ink)
-    }
-    #homePromoWrap {
-      display: none
-    }
-
     /* 5-Day Exam Sprint Card */
     .sprint-card {
       background: var(--panel);
@@ -5964,21 +5899,14 @@
 <body>
   <header class="top">
     <div class="top-in">
-      <div class="brand" id="brandHome" title="Về trang chủ">TOEIC Reading<small>ETS 2027 · ETS 2026</small></div>
-      <a class="btn sm ghost" id="backPracticeLink" href="practice.html" style="display:none;text-decoration:none">← Luyện đề</a>
-      <button class="btn sm" id="homeBtn" title="Về trang chủ" style="display:none">🏠 Danh sách đề</button>
+      <div class="brand" id="brandHome" title="Về trang chủ">TOEIC Reading<small>ETS 2027 · ETS 2026 · Part 5 · 6 · 7</small></div>
+      <button class="btn sm" id="homeBtn" title="Về trang chủ" style="display:none">🏠 Trang chủ</button>
       <button class="btn sm" id="cfgBtn" title="Chọn Part hoặc lọc theo dạng bài" style="display:none">🏷️ Chọn Part / Dạng</button>
-      <details class="top-more" id="topMoreMenu">
-        <summary class="btn sm ghost">☰ Chức năng</summary>
-        <div class="top-more-pop">
-          <a class="btn sm ghost" href="index.html" style="text-decoration:none">🏠 Trang chủ ứng dụng</a>
-          <button class="btn sm mistake-btn" id="mistakeNavBtn" title="Mở Sổ tay câu sai & Thống kê dạng yếu">📓 Sổ tay câu sai <span class="mbadge zero" id="navMistakeBadge">0</span></button>
-          <button class="btn sm vocab-btn" id="vocabNavBtn" title="Ôn từ vựng Flashcard & Mini-quiz">🧠 Từ vựng Reading <span class="vbadge" id="navVocabBadge">0</span></button>
-          <button class="btn sm ets2027-btn" id="ets2027NavBtn" title="Từ vựng ETS 2027 · Lộ trình 15 từ/ngày">📘 Từ vựng ETS 2027 <span class="vbadge" id="navEts2027Badge">0</span></button>
-          <button class="btn sm lc-btn" id="lcNavBtn" title="Listening Lab ETS 2027">🎧 Listening ETS 2027 <span class="vbadge" id="navLcBadge">0</span></button>
-          <button class="btn sm roadmap-btn" id="roadmapNavBtn" title="Lộ trình 60 ngày">🗺️ Lộ trình 60 ngày <span class="vbadge" id="navRoadmapBadge">0/60</span></button>
-        </div>
-      </details>
+      <button class="btn sm mistake-btn" id="mistakeNavBtn" title="Mở Sổ tay câu sai & Thống kê dạng yếu">📓 Sổ tay câu sai <span class="mbadge zero" id="navMistakeBadge">0</span></button>
+      <button class="btn sm vocab-btn" id="vocabNavBtn" title="Ôn từ vựng Flashcard & Mini-quiz">🧠 Từ vựng <span class="vbadge" id="navVocabBadge">0</span></button>
+      <button class="btn sm ets2027-btn" id="ets2027NavBtn" title="Từ vựng ETS 2027 · Lộ trình 15 từ/ngày (01/01–01/03/2027)">📘 Từ vựng ETS 2027 <span class="vbadge" id="navEts2027Badge">0</span></button>
+      <button class="btn sm lc-btn" id="lcNavBtn" title="Listening Lab ETS 2027 · Làm đề, Nghe đục lỗ & Chép cả câu">🎧 Listening ETS 2027 <span class="vbadge" id="navLcBadge">0</span></button>
+      <button class="btn sm roadmap-btn" id="roadmapNavBtn" title="Lộ trình 60 ngày chinh phục TOEIC (200 → 600+)">🗺️ Lộ trình 60 ngày <span class="vbadge" id="navRoadmapBadge">0/60</span></button>
       <div class="spacer"></div>
       <span id="quizCtrls" class="qc">
         <div id="timer" class="timer" title="Đồng hồ (75 phút)">75:00</div>
@@ -5990,33 +5918,26 @@
       <button class="btn sm ghost" id="themeBtn" title="Đổi giao diện Sáng / Tối">🌙</button>
     </div>
   </header>
-  <div id="rmReturnBar" style="display:none"></div>
 
   <div class="wrap">
     <section id="home" class="home" style="display:none">
       <div class="home-head">
         <div>
-          <h1 class="home-title">Luyện đề TOEIC Reading (ETS 2027 · 2026)</h1>
-          <p class="home-sub">Chọn đề để luyện theo Part hoặc thi thử Full 75 phút.</p>
+          <h1 class="home-title">TOEIC Reading &amp; Listening — Luyện đề ETS 2027 · 2026</h1>
+          <p class="home-sub">ETS 2027 (10 đề Reading + 10 đề Listening + Từ vựng) · ETS 2026 (10 đề) · Lộ trình 60 ngày mức 200đ</p>
         </div>
         <div class="home-actions">
-          <a class="btn sm primary" href="index.html" style="text-decoration:none">🏠 Về Trang chủ</a>
-          <button class="btn sm mistake-btn" id="homeMistakeBtn">📓 Sổ câu sai <span class="mbadge zero" id="homeMistakeBadge">0</span></button>
-          <button class="btn sm" id="homeCheatBtn">📌 Công thức</button>
-        </div>
-      </div>
-      <details class="home-tools">
-        <summary>🧰 Công cụ khác &amp; Sao lưu JSON ▾</summary>
-        <div class="home-actions">
-          <button class="btn sm roadmap-btn" id="homeRoadmapBtn">🗺️ Lộ trình 60 ngày <span class="vbadge" id="homeRoadmapBadge">0/60</span></button>
-          <button class="btn sm lc-btn" id="homeLcBtn">🎧 Listening ETS 2027 <span class="vbadge" id="homeLcBadge">0</span></button>
-          <button class="btn sm ets2027-btn" id="homeEts2027Btn">📘 Từ vựng ETS 2027 <span class="vbadge" id="homeEts2027Badge">0</span></button>
-          <button class="btn sm vocab-btn" id="homeVocabBtn">🧠 Ôn từ vựng <span class="vbadge" id="homeVocabBadge">0</span></button>
+          <button class="btn roadmap-btn" id="homeRoadmapBtn">🗺️ Lộ trình 60 ngày <span class="vbadge" id="homeRoadmapBadge">0/60</span></button>
+          <button class="btn lc-btn" id="homeLcBtn">🎧 Listening ETS 2027 <span class="vbadge" id="homeLcBadge">0</span></button>
+          <button class="btn ets2027-btn" id="homeEts2027Btn">📘 Từ vựng ETS 2027 <span class="vbadge" id="homeEts2027Badge">0</span></button>
+          <button class="btn mistake-btn" id="homeMistakeBtn">📓 Sổ tay câu sai <span class="mbadge zero" id="homeMistakeBadge">0</span></button>
+          <button class="btn vocab-btn" id="homeVocabBtn">🧠 Ôn từ vựng <span class="vbadge" id="homeVocabBadge">0</span></button>
+          <button class="btn" id="homeCheatBtn">📌 Công thức bỏ túi</button>
           <button class="btn sm" id="homeExportBtn" title="Xuất file sao lưu tiến độ JSON">📤 Sao lưu JSON</button>
           <button class="btn sm" id="homeImportBtn" title="Khôi phục tiến độ từ file JSON">📥 Khôi phục</button>
           <input type="file" id="importFileInput" accept=".json,application/json" style="display:none">
         </div>
-      </details>
+      </div>
       <div id="saveBarWrap"></div>
       <div id="sprintWrap"></div>
       <div id="historyWrap"></div>
@@ -15767,35 +15688,11 @@
 
     loadRoot(); mergeCustomVocabIntoIndex(); applyTheme(); updateSelTransBtn(); paint(); updateMistakeBadges(); updateVocabBadges(); updateEts2027Badges(); updateLcBadges(); updateRoadmapBadges(); showHome();
 
-    // Multi-page URL deep-link boot (?deck=...&parts=...&exam=1&view=mistake|cheat&from=roadmap&embed=1)
+    // Multi-page URL deep-link boot (?deck=...&parts=...&exam=1&view=mistake|cheat&from=roadmap)
     (function () {
       const sp = new URLSearchParams(window.location.search);
       const v = sp.get("view");
       const deckId = sp.get("deck");
-      const isFocused = !!(v || deckId || sp.get("from") === "roadmap");
-      if (sp.get("embed") === "1") document.body.classList.add("embed-mode");
-      if (isFocused) {
-        document.body.classList.add("focused-mode");
-        const backLink = document.getElementById("backPracticeLink");
-        if (backLink) {
-          backLink.style.display = "";
-          if (sp.get("from") === "roadmap") {
-            const d = parseInt(sp.get("day") || "1", 10) || 1;
-            const c = parseInt(sp.get("caIdx") || "0", 10) || 0;
-            backLink.href = "roadmap.html?day=" + d + "&ca=" + c;
-            backLink.textContent = "← Lộ trình";
-          } else if (v === "mistake") {
-            backLink.href = "practice.html?tab=mistakes";
-          } else if (v === "cheat") {
-            backLink.href = "practice.html?tab=cheat";
-          }
-        }
-      }
-      // Close top-more dropdown after clicking any menu item
-      const topMore = document.getElementById("topMoreMenu");
-      if (topMore) topMore.querySelectorAll("button, a").forEach(el => {
-        el.addEventListener("click", () => { topMore.open = false; });
-      });
       if (v === "mistake" && typeof openMistakeBank === "function") openMistakeBank("analytics");
       else if (v === "cheat" && typeof openCheatView === "function") openCheatView();
       else if (deckId && typeof runRoadmapAction === "function") {
@@ -15825,6 +15722,7 @@
       }
     })();
   </script>
+  <div id="rmReturnBar" style="display:none"></div>
   <nav id="mobileBottomNav" aria-label="Điều hướng điện thoại">
     <button type="button" class="mbn-btn" onclick="location.href='index.html'"><span class="mbn-ic">🏠</span><span>Trang chủ</span></button>
     <button type="button" class="mbn-btn" onclick="location.href='roadmap.html'"><span class="mbn-ic">🗺️</span><span>Lộ trình</span></button>

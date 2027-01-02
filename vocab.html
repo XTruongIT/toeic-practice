@@ -3,35 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Từ vựng ETS 2027 · Học từ &amp; Kiểm tra Nghe Gõ</title>
+  <title>Luyện từ vựng ETS 2027 · 15 từ/ngày + SRS</title>
   <link rel="stylesheet" href="assets/app-shell.css" />
   <style>
-    .v-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
-    .v-bar h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
-    .v-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-    .step-ind { display: flex; gap: 6px; margin-bottom: 12px; }
-    .step-chip {
-      flex: 1; text-align: center; padding: 8px 10px; border-radius: 10px;
-      border: 1.5px solid var(--border); background: var(--card); color: var(--muted);
-      font-size: 13px; font-weight: 700; cursor: pointer;
-    }
-    .step-chip.active { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); }
-    .step-chip.done { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
-    .fc-wrap { max-width: 660px; margin: 0 auto; }
     .fc-card {
       background: var(--card); border: 1.5px solid var(--border); border-radius: 18px;
-      padding: 22px 20px; text-align: center; box-shadow: var(--shadow); cursor: pointer;
+      padding: 20px; text-align: center; box-shadow: var(--shadow); cursor: pointer;
     }
-    .fc-word { font-size: 32px; font-weight: 800; letter-spacing: -0.4px; margin: 14px 0 4px; }
-    .fc-ipa { font-size: 14px; color: var(--brand); font-weight: 600; margin-bottom: 8px; }
+    .fc-word { font-size: 30px; font-weight: 800; letter-spacing: -0.4px; margin: 12px 0 4px; }
+    .fc-ipa { font-size: 14px; color: var(--brand); font-weight: 600; margin-bottom: 10px; }
     .fc-vi { font-size: 19px; font-weight: 700; color: var(--ok); margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border); }
     .rich-box { text-align: left; margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--card2); font-size: 13px; line-height: 1.55; }
-    .recall-card {
-      background: var(--card); border: 1.5px solid var(--border); border-radius: 18px;
-      padding: 20px; box-shadow: var(--shadow);
+    .recall-box {
+      margin-top: 14px; padding: 14px; border-radius: 14px;
+      border: 1.5px solid var(--border); background: var(--card);
     }
-    .recall-card.passed { border-color: var(--ok); background: var(--ok-soft); }
-    .fc-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+    .recall-box.passed { border-color: var(--ok); background: var(--ok-soft); }
   </style>
 </head>
 <body>
@@ -49,6 +36,7 @@
       const RICH = window.ETS2027_VOCAB_RICH || {};
       const raw = window.ETS2027_VOCAB_DATA || { tests: [] };
 
+      // Deduplicate words in order
       const seen = new Set();
       const ALL_WORDS = [];
       (raw.tests || []).forEach(t => {
@@ -67,16 +55,23 @@
       const st = {
         tab: "flashcard", // flashcard | schedule | list
         day: Math.max(1, Math.min(TOTAL_DAYS, parseInt(sp.get("day") || "1", 10) || 1)),
-        filter: sp.get("filter") === "due" ? "due" : "day",
+        filter: sp.get("filter") === "due" ? "due" : "day", // day | due | all
         idx: 0,
-        step: 1, // 1 = Học từ (Flashcard), 2 = Kiểm tra Nghe & Gõ
         flipped: false,
+        requireRecall: true,
+        hideCard: false,
         passed: {},
         search: ""
       };
 
       function getList(root) {
-        if (st.filter === "due") return ALL_WORDS.filter(w => A.isWordDue(root.ets2027Progress[w.key]));
+        if (st.filter === "due") {
+          return ALL_WORDS.filter(w => A.isWordDue(root.ets2027Progress[w.key]));
+        }
+        if (st.filter === "all") {
+          const q = st.search.trim().toLowerCase();
+          return q ? ALL_WORDS.filter(w => w.en.toLowerCase().includes(q) || w.vi.toLowerCase().includes(q)) : ALL_WORDS.slice(0, 100);
+        }
         const start = (st.day - 1) * PER_DAY;
         return ALL_WORDS.slice(start, start + PER_DAY);
       }
@@ -98,13 +93,6 @@
         return (uW.filter(w => tW.has(w)).length / uW.length) >= 0.65;
       }
 
-      function goWord(nextIdx, listLen) {
-        st.idx = (nextIdx + listLen) % listLen;
-        st.step = 1;
-        st.flipped = false;
-        render();
-      }
-
       function render() {
         const root = A.loadRoot();
         const progMap = root.ets2027Progress || {};
@@ -113,33 +101,36 @@
 
         const app = document.getElementById("vocabApp");
         let html =
-          '<div class="v-bar">'
-          + '<h1>📘 Từ vựng ETS 2027</h1>'
-          + '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">'
-          + '<span class="pill ok">✓ ' + masteredAll + '/' + ALL_WORDS.length + '</span>'
-          + (dueAll > 0 ? '<button type="button" class="btn sm purple" id="vDueBtn">🔔 Ôn ' + dueAll + ' từ SRS</button>' : '')
-          + '<div class="tabs" style="margin:0">'
-          + '<button type="button" class="tab ' + (st.tab === "flashcard" ? "active" : "") + '" data-vtab="flashcard">🃏 Học từ</button>'
-          + '<button type="button" class="tab ' + (st.tab === "schedule" ? "active" : "") + '" data-vtab="schedule">📅 60 ngày</button>'
-          + '<button type="button" class="tab ' + (st.tab === "list" ? "active" : "") + '" data-vtab="list">🔍 Tra từ</button>'
-          + '</div></div></div>';
+          '<div class="page-head">'
+          + '<div><h1>📘 Luyện từ vựng ETS 2027</h1>'
+          + '<p>15 từ/ngày · Phiên âm IPA · Nghe chậm 0.72x · Nghe &amp; Gõ lại Anh + Việt · Ôn tập ngắt quãng SRS.</p></div>'
+          + '<div style="display:flex;gap:6px;flex-wrap:wrap">'
+          + '<span class="pill ok">✓ Đã thuộc: ' + masteredAll + '/' + ALL_WORDS.length + '</span>'
+          + (dueAll > 0 ? '<button type="button" class="btn sm purple" id="vDueBtn">🔔 Ôn ' + dueAll + ' từ đến hạn SRS</button>' : '')
+          + '</div></div>'
+          + '<div class="tabs">'
+          + '<button type="button" class="tab ' + (st.tab === "flashcard" ? "active" : "") + '" data-vtab="flashcard">🃏 Học thẻ &amp; Gõ kiểm tra</button>'
+          + '<button type="button" class="tab ' + (st.tab === "schedule" ? "active" : "") + '" data-vtab="schedule">📅 Lịch 15 từ/ngày</button>'
+          + '<button type="button" class="tab ' + (st.tab === "list" ? "active" : "") + '" data-vtab="list">📋 Danh sách từ</button>'
+          + '</div>';
 
         if (st.tab === "flashcard") {
           const list = getList(root);
-          html += '<div class="fc-wrap">'
-            + '<div class="v-toolbar">'
+          html += '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px">'
+            + '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">'
             + '<select class="select" id="vDaySel">'
             + '<option value="due"' + (st.filter === "due" ? ' selected' : '') + '>🔔 Đến hạn ôn SRS (' + dueAll + ' từ)</option>'
             + Array.from({ length: TOTAL_DAYS }, (_, i) => {
               const dn = i + 1;
               return '<option value="day:' + dn + '"' + (st.filter === "day" && st.day === dn ? ' selected' : '') + '>📅 Ngày ' + dn + ' (15 từ)</option>';
             }).join("")
-            + '</select>'
-            + (list.length ? '<span class="pill brand">Từ ' + (st.idx + 1) + '/' + list.length + '</span>' : '')
+            + '</select></div>'
+            + '<label style="display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;cursor:pointer">'
+            + '<input type="checkbox" id="vReqCb"' + (st.requireRecall ? ' checked' : '') + ' /> 🔒 Bắt buộc Nghe &amp; Gõ Anh + Việt</label>'
             + '</div>';
 
           if (!list.length) {
-            html += '<div class="card" style="text-align:center;padding:30px"><h3>🎉 Không có từ nào cần ôn trong mục này!</h3><button type="button" class="btn primary" id="vBackDay1">Về Ngày 1</button></div>';
+            html += '<div class="card" style="text-align:center;padding:30px"><h3>🎉 Không có từ nào trong mục này!</h3><button type="button" class="btn primary" id="vBackDay1">Về Ngày 1</button></div>';
           } else {
             if (st.idx >= list.length) st.idx = 0;
             if (st.idx < 0) st.idx = list.length - 1;
@@ -148,78 +139,77 @@
             const ipa = IPA[item.key] || "";
             const rich = RICH[item.key] || null;
             const isPass = !!st.passed[item.key];
+            const isHide = st.hideCard && !isPass;
 
-            html += '<div class="prog-track" style="margin-bottom:12px"><div class="prog-fill" style="width:' + Math.round((st.idx + 1) / list.length * 100) + '%"></div></div>'
-              + '<div class="step-ind">'
-              + '<button type="button" class="step-chip ' + (st.step === 1 ? 'active' : 'done') + '" id="vGoStep1">Bước 1 · Học từ &amp; Nghe</button>'
-              + '<button type="button" class="step-chip ' + (isPass ? 'done' : (st.step === 2 ? 'active' : '')) + '" id="vGoStep2">Bước 2 · Kiểm tra Nghe &amp; Gõ' + (isPass ? ' ✓' : '') + '</button>'
-              + '</div>';
+            html += '<div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:6px">'
+              + '<span>Thẻ <b>' + (st.idx + 1) + '/' + list.length + '</b></span>'
+              + '<span>' + (prog.status === "mastered" ? ('✅ Đã thuộc · 🧠 SRS Lv.' + (prog.srsLv || 1)) : '🆕 Đang học') + '</span></div>'
+              + '<div class="prog-track" style="margin-bottom:12px"><div class="prog-fill" style="width:' + Math.round((st.idx + 1) / list.length * 100) + '%"></div></div>'
 
-            if (st.step === 1) {
-              html += '<div class="fc-card" id="vFcCard">'
-                + '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">'
-                + '<span class="pill">' + (prog.status === "mastered" ? ('✅ SRS Lv.' + (prog.srsLv || 1)) : A.escHtml(item.test || "ETS 2027")) + '</span>'
-                + '<div style="display:flex;gap:6px">'
-                + '<button type="button" class="btn sm" id="vSpkNorm">🔊 Nghe</button>'
-                + '<button type="button" class="btn sm ghost" id="vSpkSlow">🐢 0.72x</button>'
-                + '</div></div>'
-                + '<div class="fc-word">' + A.escHtml(item.en) + '</div>'
+              + '<div class="fc-card" id="vFcCard">'
+              + '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">'
+              + '<span class="pill">' + A.escHtml(item.test || "ETS 2027") + '</span>'
+              + '<div style="display:flex;gap:6px">'
+              + '<button type="button" class="btn sm" id="vSpkNorm">🔊 Nghe</button>'
+              + '<button type="button" class="btn sm ghost" id="vSpkSlow">🐢 Chậm</button>'
+              + '<button type="button" class="btn sm ' + (isHide ? 'ghost' : 'primary') + '" id="vToggleHide">' + (isHide ? '👁 Hiện thẻ' : '🎧 Ẩn thẻ để gõ') + '</button>'
+              + '</div></div>';
+
+            if (isHide) {
+              html += '<div class="fc-word" style="font-size:19px;color:var(--muted)">🎧 Đang ẩn chữ — Hãy nghe và gõ lại bên dưới</div>';
+            } else {
+              html += '<div class="fc-word">' + A.escHtml(item.en) + '</div>'
                 + (ipa ? '<div class="fc-ipa">' + A.escHtml(ipa) + (rich && rich.pos ? (' · ' + A.escHtml(rich.pos)) : '') + '</div>' : '');
-
               if (st.flipped) {
                 html += '<div class="fc-vi">' + A.escHtml(item.vi) + '</div>';
                 if (rich) {
                   html += '<div class="rich-box">'
                     + (rich.example ? '<div><b>Ví dụ:</b> ' + A.escHtml(rich.example) + '</div>' : '')
-                    + (rich.collocations && rich.collocations.length ? '<div><b>Cụm từ:</b> ' + A.escHtml(rich.collocations.join(" · ")) + '</div>' : '')
+                    + (rich.collocations && rich.collocations.length ? '<div><b>Cụm từ hay gặp:</b> ' + A.escHtml(rich.collocations.join(" · ")) + '</div>' : '')
                     + (rich.trap ? '<div style="color:var(--bad);margin-top:4px">⚠️ <b>Lưu ý ETS:</b> ' + A.escHtml(rich.trap) + '</div>' : '')
                     + '</div>';
                 }
               } else {
-                html += '<div style="font-size:13px;color:var(--muted);margin-top:12px">👆 Bấm vào thẻ để xem nghĩa &amp; ví dụ</div>';
+                html += '<div style="font-size:12.5px;color:var(--muted);margin-top:10px">👆 Bấm vào thẻ để xem nghĩa, ví dụ &amp; bẫy ETS</div>';
               }
-              html += '</div>'
-                + '<div class="fc-foot">'
-                + '<button type="button" class="btn sm ghost" id="vPrevBtn">← Từ trước</button>'
-                + '<button type="button" class="btn primary" id="vToStep2Btn">✍️ Sang Bước 2: Kiểm tra Nghe &amp; Gõ →</button>'
-                + '</div>';
-            } else {
-              html += '<div class="recall-card' + (isPass ? ' passed' : '') + '">'
-                + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px">'
-                + '<div><strong>' + (isPass ? '✅ Chính xác! Đã lưu SRS' : '🎧 Nghe và gõ lại Tiếng Anh + Tiếng Việt') + '</strong></div>'
-                + '<div style="display:flex;gap:6px">'
-                + '<button type="button" class="btn sm" id="vRcSpk">🔊 Nghe</button>'
-                + '<button type="button" class="btn sm ghost" id="vRcSlow">🐢 0.72x</button>'
-                + '</div></div>'
-                + '<div class="grid-2" style="gap:10px;margin-bottom:10px">'
-                + '<input type="text" class="input" id="vInpEn" placeholder="1. Gõ từ Tiếng Anh..." autocomplete="off" spellcheck="false" value="' + (isPass ? A.escHtml(item.en) : '') + '" />'
-                + '<input type="text" class="input" id="vInpVi" placeholder="2. Gõ nghĩa Tiếng Việt..." autocomplete="off" value="' + (isPass ? A.escHtml(item.vi) : '') + '" />'
-                + '</div>'
-                + '<div id="vRcFb" style="font-size:13px;margin-bottom:10px;display:none"></div>'
-                + '<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center">'
-                + '<button type="button" class="btn sm ghost" id="vBackStep1">👁 Xem lại thẻ (Bước 1)</button>'
-                + '<div style="display:flex;gap:8px">'
-                + '<button type="button" class="btn sm ghost" id="vBadBtn">✗ Chưa thuộc</button>'
-                + (isPass
-                  ? '<button type="button" class="btn ok" id="vPassNextBtn">Sang từ tiếp theo →</button>'
-                  : '<button type="button" class="btn primary" id="vCheckBtn">✅ Kiểm tra</button>')
-                + '</div></div></div>';
             }
+            html += '</div>';
+
+            // Active Recall Box
+            html += '<div class="recall-box' + (isPass ? ' passed' : '') + '">'
+              + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">'
+              + '<strong style="font-size:13.5px">' + (isPass ? '✅ Đã kiểm tra đạt từ này!' : '✍️ Nghe & Gõ lại Tiếng Anh + Nghĩa Tiếng Việt') + '</strong>'
+              + '<button type="button" class="btn sm ghost" id="vRcSpk">🔊 Nghe lại</button></div>'
+              + '<div class="grid-2" style="gap:8px;margin-bottom:8px">'
+              + '<input type="text" class="input" id="vInpEn" placeholder="1. Gõ từ Tiếng Anh..." autocomplete="off" spellcheck="false" value="' + (isPass ? A.escHtml(item.en) : '') + '" />'
+              + '<input type="text" class="input" id="vInpVi" placeholder="2. Gõ nghĩa Tiếng Việt..." autocomplete="off" value="' + (isPass ? A.escHtml(item.vi) : '') + '" />'
+              + '</div>'
+              + '<div id="vRcFb" style="font-size:13px;margin-bottom:8px;display:none"></div>'
+              + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+              + '<button type="button" class="btn sm primary" id="vCheckBtn">✅ Kiểm tra</button>'
+              + (isPass ? '<button type="button" class="btn sm ok" id="vPassNextBtn">Sang từ tiếp theo →</button>' : '')
+              + '</div></div>'
+
+              + '<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px">'
+              + '<button type="button" class="btn" id="vPrevBtn">← Trước</button>'
+              + '<button type="button" class="btn bad" id="vBadBtn">✗ Chưa thuộc</button>'
+              + '<button type="button" class="btn primary" id="vNextBtn">Tiếp →</button>'
+              + '</div>';
           }
-          html += '</div>';
         } else if (st.tab === "schedule") {
           html += '<div class="grid-3">';
           for (let dn = 1; dn <= Math.min(60, TOTAL_DAYS); dn++) {
             const ws = ALL_WORDS.slice((dn - 1) * PER_DAY, dn * PER_DAY);
             const mc = ws.filter(w => progMap[w.key] && progMap[w.key].status === "mastered").length;
             html += '<div class="card" style="cursor:pointer;padding:12px" data-goday="' + dn + '">'
-              + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><strong>Ngày ' + dn + '</strong><span class="pill ' + (mc === ws.length ? 'ok' : (mc > 0 ? 'brand' : '')) + '">' + mc + '/' + ws.length + '</span></div>'
+              + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><strong>Ngày ' + dn + '</strong><span class="pill ' + (mc === ws.length ? 'ok' : (mc > 0 ? 'brand' : '')) + '">' + mc + '/' + ws.length + ' từ</span></div>'
               + '<div style="font-size:12px;color:var(--muted);margin-bottom:6px">' + ws.slice(0, 4).map(w => w.en).join(", ") + '...</div>'
               + '<div class="prog-track"><div class="prog-fill" style="width:' + Math.round(mc / Math.max(1, ws.length) * 100) + '%"></div></div>'
               + '</div>';
           }
           html += '</div>';
         } else {
+          // Word list
           html += '<div style="margin-bottom:12px"><input type="search" class="input" id="vSearchInp" style="width:100%" placeholder="🔍 Tìm từ tiếng Anh hoặc nghĩa tiếng Việt..." value="' + A.escHtml(st.search) + '" /></div>';
           const q = st.search.trim().toLowerCase();
           const showL = (q ? ALL_WORDS.filter(w => w.en.toLowerCase().includes(q) || w.vi.toLowerCase().includes(q)) : ALL_WORDS.slice((st.day - 1) * PER_DAY, st.day * PER_DAY)).slice(0, 80);
@@ -235,8 +225,9 @@
 
         app.innerHTML = html;
 
+        // Wire events
         const bDue = document.getElementById("vDueBtn");
-        if (bDue) bDue.onclick = () => { st.tab = "flashcard"; st.filter = "due"; st.idx = 0; st.step = 1; st.flipped = false; render(); };
+        if (bDue) bDue.onclick = () => { st.tab = "flashcard"; st.filter = "due"; st.idx = 0; st.flipped = false; render(); };
         app.querySelectorAll("[data-vtab]").forEach(b => {
           b.onclick = () => { st.tab = b.dataset.vtab; render(); };
         });
@@ -246,72 +237,69 @@
           if (sel) sel.onchange = () => {
             if (sel.value === "due") st.filter = "due";
             else { st.filter = "day"; st.day = +sel.value.split(":")[1]; }
-            st.idx = 0; st.step = 1; st.flipped = false; render();
+            st.idx = 0; st.flipped = false; st.hideCard = false; render();
           };
+          const cb = document.getElementById("vReqCb");
+          if (cb) cb.onchange = () => { st.requireRecall = cb.checked; render(); };
           const bB1 = document.getElementById("vBackDay1");
-          if (bB1) bB1.onclick = () => { st.filter = "day"; st.day = 1; st.idx = 0; st.step = 1; render(); };
+          if (bB1) bB1.onclick = () => { st.filter = "day"; st.day = 1; st.idx = 0; render(); };
 
           const list = getList(root);
           if (list.length) {
             const item = list[st.idx];
-            document.getElementById("vGoStep1").onclick = () => { st.step = 1; render(); };
-            document.getElementById("vGoStep2").onclick = () => { st.step = 2; render(); A.speak(item.en, 0.92); const el = document.getElementById("vInpEn"); if (el) el.focus(); };
+            const card = document.getElementById("vFcCard");
+            if (card) card.onclick = () => { if (!st.hideCard || st.passed[item.key]) { st.flipped = !st.flipped; render(); } };
+            document.getElementById("vSpkNorm").onclick = e => { e.stopPropagation(); A.speak(item.en, 0.92); };
+            document.getElementById("vSpkSlow").onclick = e => { e.stopPropagation(); A.speak(item.en, 0.72); };
+            document.getElementById("vToggleHide").onclick = e => { e.stopPropagation(); st.hideCard = !st.hideCard; if (st.hideCard) A.speak(item.en, 0.92); render(); };
+            document.getElementById("vRcSpk").onclick = () => A.speak(item.en, 0.92);
 
-            if (st.step === 1) {
-              document.getElementById("vFcCard").onclick = () => { st.flipped = !st.flipped; render(); };
-              document.getElementById("vSpkNorm").onclick = e => { e.stopPropagation(); A.speak(item.en, 0.92); };
-              document.getElementById("vSpkSlow").onclick = e => { e.stopPropagation(); A.speak(item.en, 0.72); };
-              document.getElementById("vPrevBtn").onclick = () => goWord(st.idx - 1, list.length);
-              document.getElementById("vToStep2Btn").onclick = () => {
-                st.step = 2;
-                render();
-                A.speak(item.en, 0.92);
-                const el = document.getElementById("vInpEn");
-                if (el) el.focus();
-              };
-            } else {
-              document.getElementById("vRcSpk").onclick = () => A.speak(item.en, 0.92);
-              document.getElementById("vRcSlow").onclick = () => A.speak(item.en, 0.72);
-              document.getElementById("vBackStep1").onclick = () => { st.step = 1; st.flipped = true; render(); };
-              document.getElementById("vBadBtn").onclick = () => {
+            const inpEn = document.getElementById("vInpEn");
+            const inpVi = document.getElementById("vInpVi");
+            const fb = document.getElementById("vRcFb");
+            const doCheck = () => {
+              const okEn = normEn(inpEn.value) === normEn(item.en);
+              const okVi = matchVi(inpVi.value, item.vi);
+              fb.style.display = "block";
+              if (okEn && okVi) {
+                st.passed[item.key] = true;
+                st.hideCard = false;
                 const cur = A.loadRoot();
-                A.setVocabProg(cur, item.key, { status: "learning", wrong: ((cur.ets2027Progress[item.key] && cur.ets2027Progress[item.key].wrong) || 0) + 1 });
-                goWord(st.idx + 1, list.length);
-              };
+                A.setVocabProg(cur, item.key, { status: "mastered", right: ((cur.ets2027Progress[item.key] && cur.ets2027Progress[item.key].right) || 0) + 1 });
+                A.showToast("✅ Chính xác: " + item.en + "!", "ok");
+                render();
+              } else {
+                fb.style.color = "var(--bad)";
+                const m = [];
+                m.push(okEn ? "✅ Tiếng Anh đúng" : "❌ <b>Tiếng Anh</b> sai (Đáp án: <code>" + A.escHtml(item.en) + "</code>)");
+                m.push(okVi ? "✅ Tiếng Việt đúng" : "❌ <b>Tiếng Việt</b> chưa khớp (Đáp án: <b>" + A.escHtml(item.vi) + "</b>)");
+                fb.innerHTML = m.join(" · ");
+                A.speak(item.en, 0.85);
+              }
+            };
+            document.getElementById("vCheckBtn").onclick = doCheck;
+            inpEn.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); inpVi.focus(); } };
+            inpVi.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); doCheck(); } };
 
-              const inpEn = document.getElementById("vInpEn");
-              const inpVi = document.getElementById("vInpVi");
-              const fb = document.getElementById("vRcFb");
-              const doCheck = () => {
-                const okEn = normEn(inpEn.value) === normEn(item.en);
-                const okVi = matchVi(inpVi.value, item.vi);
-                fb.style.display = "block";
-                if (okEn && okVi) {
-                  st.passed[item.key] = true;
-                  const cur = A.loadRoot();
-                  A.setVocabProg(cur, item.key, { status: "mastered", right: ((cur.ets2027Progress[item.key] && cur.ets2027Progress[item.key].right) || 0) + 1 });
-                  A.showToast("✅ Chính xác: " + item.en + "!", "ok");
-                  render();
-                } else {
-                  fb.style.color = "var(--bad)";
-                  const m = [];
-                  m.push(okEn ? "✅ Tiếng Anh đúng" : "❌ <b>Tiếng Anh</b> sai (Đáp án: <code>" + A.escHtml(item.en) + "</code>)");
-                  m.push(okVi ? "✅ Tiếng Việt đúng" : "❌ <b>Tiếng Việt</b> chưa khớp (Đáp án: <b>" + A.escHtml(item.vi) + "</b>)");
-                  fb.innerHTML = m.join(" · ");
-                  A.speak(item.en, 0.85);
-                }
-              };
-              const bChk = document.getElementById("vCheckBtn");
-              if (bChk) bChk.onclick = doCheck;
-              const bPN = document.getElementById("vPassNextBtn");
-              if (bPN) bPN.onclick = () => goWord(st.idx + 1, list.length);
-              inpEn.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); inpVi.focus(); } };
-              inpVi.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); if (st.passed[item.key]) goWord(st.idx + 1, list.length); else doCheck(); } };
-            }
+            const bPN = document.getElementById("vPassNextBtn");
+            if (bPN) bPN.onclick = () => { st.idx = (st.idx + 1) % list.length; st.flipped = false; st.hideCard = false; render(); };
+            document.getElementById("vPrevBtn").onclick = () => { st.idx = (st.idx - 1 + list.length) % list.length; st.flipped = false; st.hideCard = false; render(); };
+            document.getElementById("vBadBtn").onclick = () => {
+              const cur = A.loadRoot();
+              A.setVocabProg(cur, item.key, { status: "learning", wrong: ((cur.ets2027Progress[item.key] && cur.ets2027Progress[item.key].wrong) || 0) + 1 });
+              st.idx = (st.idx + 1) % list.length; st.flipped = false; st.hideCard = false; render();
+            };
+            document.getElementById("vNextBtn").onclick = () => {
+              if (st.requireRecall && !st.passed[item.key]) {
+                A.showToast("🔒 Hãy Nghe & Gõ đúng Anh + Việt trước khi qua từ tiếp!", "warn");
+                inpEn.focus(); return;
+              }
+              st.idx = (st.idx + 1) % list.length; st.flipped = false; st.hideCard = false; render();
+            };
           }
         } else if (st.tab === "schedule") {
           app.querySelectorAll("[data-goday]").forEach(el => {
-            el.onclick = () => { st.filter = "day"; st.day = +el.dataset.goday; st.idx = 0; st.step = 1; st.tab = "flashcard"; st.flipped = false; render(); };
+            el.onclick = () => { st.filter = "day"; st.day = +el.dataset.goday; st.idx = 0; st.tab = "flashcard"; st.flipped = false; render(); };
           });
         } else {
           const si = document.getElementById("vSearchInp");

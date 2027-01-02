@@ -16,6 +16,6 @@ if %ERRORLEVEL%==0 (
 )
 
 echo Khong tim thay Python. Dang mo truc tiep file HTML (khuyen dung Python de tu luu o D:).
-start "" "%~dp0index.html"
+start "" "%~dp0toeic-reading-practice.html"
 
 :end
