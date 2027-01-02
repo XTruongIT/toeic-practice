@@ -1,10 +1,8 @@
 {
-  "app": "toeic-reading-practice",
-  "version": 2,
-  "exportedAt": "2026-12-28T22:23:06.480Z",
+  "exportedAt": "2027-01-02T10:02:24.840Z",
   "data": {
     "theme": "dark",
-    "deck": "ets2026_t02",
+    "deck": "ets2027_t01",
     "decks": {
       "ldt_c1_t02": {
         "answers": {
@@ -1529,6 +1527,25 @@
         },
         "retryMastered": {},
         "recordedOnSubmit": true
+      },
+      "ets2027_t01": {
+        "answers": {},
+        "flags": {},
+        "struck": {},
+        "submitted": false,
+        "immediate": true,
+        "tab": 5,
+        "page": {},
+        "sel": [
+          5
+        ],
+        "timed": false,
+        "mode": "part",
+        "cats": null,
+        "recorded": {},
+        "missedThisRun": {},
+        "retryMastered": {},
+        "recordedOnSubmit": false
       }
     },
     "mistakes": {
@@ -6299,10 +6316,367 @@
         "right": 0,
         "wrong": 1,
         "lastSeen": 1798455395005
+      },
+      "scarf": {
+        "status": "learning",
+        "starred": true,
+        "right": 0,
+        "wrong": 0,
+        "lastSeen": 1798806736994
+      },
+      "lifting": {
+        "status": "learning",
+        "starred": true,
+        "right": 0,
+        "wrong": 0,
+        "lastSeen": 1798806746273
+      },
+      "jewelry": {
+        "status": "learning",
+        "starred": true,
+        "right": 0,
+        "wrong": 0,
+        "lastSeen": 1798806756673
       }
     },
-    "customVocab": [],
-    "selTranslate": true,
+    "ets2027Progress": {
+      "sweep": {
+        "status": "mastered",
+        "starred": false,
+        "right": 5,
+        "wrong": 1,
+        "lastSeen": 1798807675362,
+        "srsLv": 5,
+        "nextReview": 1801399675362
+      },
+      "examine": {
+        "status": "mastered",
+        "starred": false,
+        "right": 5,
+        "wrong": 0,
+        "lastSeen": 1798805459475,
+        "srsLv": 5,
+        "nextReview": 1801397459475
+      },
+      "lounge": {
+        "status": "mastered",
+        "starred": false,
+        "right": 4,
+        "wrong": 5,
+        "lastSeen": 1798805473112,
+        "srsLv": 3,
+        "nextReview": 1799410273112
+      },
+      "exterior": {
+        "status": "mastered",
+        "starred": false,
+        "right": 4,
+        "wrong": 6,
+        "lastSeen": 1798805484478,
+        "srsLv": 2,
+        "nextReview": 1799064684478
+      },
+      "furniture": {
+        "status": "mastered",
+        "starred": false,
+        "right": 6,
+        "wrong": 0,
+        "lastSeen": 1798805462953,
+        "srsLv": 5,
+        "nextReview": 1801397462953
+      },
+      "shed": {
+        "status": "mastered",
+        "starred": false,
+        "right": 4,
+        "wrong": 4,
+        "lastSeen": 1798805470610,
+        "srsLv": 2,
+        "nextReview": 1799064670610
+      },
+      "luggage": {
+        "status": "mastered",
+        "starred": false,
+        "right": 6,
+        "wrong": 2,
+        "lastSeen": 1798805480948,
+        "srsLv": 3,
+        "nextReview": 1799410280948
+      },
+      "barrier": {
+        "status": "mastered",
+        "starred": false,
+        "right": 5,
+        "wrong": 5,
+        "lastSeen": 1798805486826,
+        "srsLv": 2,
+        "nextReview": 1799064686826
+      },
+      "stairway": {
+        "status": "mastered",
+        "starred": false,
+        "right": 4,
+        "wrong": 2,
+        "lastSeen": 1798805492328,
+        "srsLv": 3,
+        "nextReview": 1799410292328
+      },
+      "contract": {
+        "status": "mastered",
+        "starred": false,
+        "right": 6,
+        "wrong": 0,
+        "lastSeen": 1798805475197,
+        "srsLv": 5,
+        "nextReview": 1801397475197
+      },
+      "supplies": {
+        "status": "mastered",
+        "starred": false,
+        "right": 6,
+        "wrong": 1,
+        "lastSeen": 1798805468180,
+        "srsLv": 3,
+        "nextReview": 1799410268180
+      },
+      "expand": {
+        "status": "mastered",
+        "starred": false,
+        "right": 5,
+        "wrong": 1,
+        "lastSeen": 1798805488850,
+        "srsLv": 4,
+        "nextReview": 1800015088850
+      },
+      "entrance": {
+        "status": "mastered",
+        "starred": false,
+        "right": 4,
+        "wrong": 3,
+        "lastSeen": 1798805477123,
+        "srsLv": 3,
+        "nextReview": 1799410277123
+      },
+      "laboratory": {
+        "status": "mastered",
+        "starred": false,
+        "right": 5,
+        "wrong": 0,
+        "lastSeen": 1798805465014,
+        "srsLv": 5,
+        "nextReview": 1801397465014
+      },
+      "equipment": {
+        "status": "mastered",
+        "starred": false,
+        "right": 3,
+        "wrong": 0,
+        "lastSeen": 1798805466553,
+        "srsLv": 3,
+        "nextReview": 1799410266553
+      },
+      "handout": {
+        "status": "learning",
+        "starred": false,
+        "right": 0,
+        "wrong": 2,
+        "lastSeen": 1798883519070,
+        "srsLv": 0,
+        "nextReview": 1798969919070
+      },
+      "revise": {
+        "status": "learning",
+        "starred": false,
+        "right": 0,
+        "wrong": 2,
+        "lastSeen": 1798883527904,
+        "srsLv": 0,
+        "nextReview": 1798969927904
+      },
+      "sort": {
+        "status": "mastered",
+        "starred": false,
+        "right": 1,
+        "wrong": 1,
+        "lastSeen": 1798883531981,
+        "srsLv": 1,
+        "nextReview": 1798969931981
+      },
+      "finalize": {
+        "status": "learning",
+        "starred": false,
+        "right": 0,
+        "wrong": 1,
+        "lastSeen": 1798882619875,
+        "srsLv": 0,
+        "nextReview": 1798969019875
+      },
+      "budget": {
+        "status": "learning",
+        "starred": false,
+        "right": 0,
+        "wrong": 1,
+        "lastSeen": 1798882691127,
+        "srsLv": 0,
+        "nextReview": 1798969091127
+      },
+      "postpone": {
+        "status": "mastered",
+        "starred": false,
+        "right": 1,
+        "wrong": 0,
+        "lastSeen": 1798882724490,
+        "srsLv": 1,
+        "nextReview": 1798969124490
+      },
+      "status": {
+        "status": "mastered",
+        "starred": false,
+        "right": 1,
+        "wrong": 1,
+        "lastSeen": 1798884056022,
+        "srsLv": 1,
+        "nextReview": 1798970456022
+      },
+      "take inventory": {
+        "status": "mastered",
+        "starred": false,
+        "right": 1,
+        "wrong": 0,
+        "lastSeen": 1798882796124,
+        "srsLv": 1,
+        "nextReview": 1798969196124
+      },
+      "shipping": {
+        "status": "mastered",
+        "starred": false,
+        "right": 1,
+        "wrong": 0,
+        "lastSeen": 1798884088472,
+        "srsLv": 1,
+        "nextReview": 1798970488472
+      },
+      "leftover": {
+        "status": "mastered",
+        "starred": false,
+        "right": 1,
+        "wrong": 0,
+        "lastSeen": 1798884144481,
+        "srsLv": 1,
+        "nextReview": 1798970544481
+      }
+    },
+    "ets2027Config": {
+      "scope": "all",
+      "perDay": 15,
+      "fitMode": "fit60",
+      "startDate": "2027-01-01",
+      "endDate": "2027-03-01",
+      "dedup": true
+    },
+    "lcProgress": {
+      "test": {
+        "ets2027_lc_t01": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t02": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t03": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t04": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t05": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t06": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t07": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t08": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t09": {
+          "answers": {},
+          "submitted": false
+        },
+        "ets2027_lc_t10": {
+          "answers": {},
+          "submitted": false
+        }
+      },
+      "cloze": {
+        "ets2027_lc_t01:p1:q1": {
+          "done": true,
+          "acc": 100,
+          "diff": "medium",
+          "at": 1798806427212
+        }
+      },
+      "sentence": {
+        "ets2027_lc_t01:p1:q1:0": {
+          "done": true,
+          "acc": 100,
+          "at": 1798807165453
+        },
+        "ets2027_lc_t01:p1:q1:1": {
+          "done": true,
+          "acc": 100,
+          "at": 1798807196605
+        },
+        "ets2027_lc_t01:p1:q1:2": {
+          "done": true,
+          "acc": 90,
+          "at": 1798807227479
+        },
+        "ets2027_lc_t01:p1:q1:3": {
+          "done": true,
+          "acc": 100,
+          "at": 1798807264168
+        }
+      },
+      "shadow": {
+        "ets2027_lc_t01:p1:q1": {
+          "reps": 3,
+          "done": true
+        }
+      }
+    },
+    "roadmap60": {
+      "checks": {
+        "d01_t1": true,
+        "d01_t3": true,
+        "d01_t2": true,
+        "d01_t4": true,
+        "d01_t5": true,
+        "d01_t6": true,
+        "d01_t7": true
+      },
+      "quiz": {
+        "1": {
+          "0": "B",
+          "1": "C",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "B",
+          "6": "C",
+          "7": "B"
+        }
+      }
+    },
     "virtualStats": {
       "ldt_c1_t02:102": {
         "deckId": "ldt_c1_t02",
@@ -7497,6 +7871,29 @@
         "lastAt": 1798496586124
       }
     },
+    "sprint": {
+      "collapsed": false,
+      "examDate": "2026-12-31",
+      "activeDay": 1,
+      "showAllDays": false,
+      "checks": {}
+    },
+    "mistakesMigrated": true,
+    "customVocab": [
+      {
+        "en": "lifting",
+        "vi": "nhấc/nâng",
+        "context": "(A) She's lifting her handbag. (B) She's taking off her scarf. (C) She's examining a piece of jewelry. (D) She's reaching for a plastic bottle.",
+        "at": 1798806746273
+      },
+      {
+        "en": "scarf",
+        "vi": "khăn quàng cổ",
+        "context": "(A) She's lifting her handbag. (B) She's taking off her scarf. (C) She's examining a piece of jewelry. (D) She's reaching for a plastic bottle.",
+        "at": 1798806736993
+      }
+    ],
+    "selTranslate": true,
     "history": [
       {
         "id": "virtual_retry_1798455440047_1798455566467",
@@ -7652,14 +8049,11 @@
         "cats": null
       }
     ],
-    "sprint": {
-      "collapsed": false,
-      "examDate": "2026-12-31",
-      "activeDay": 1,
-      "showAllDays": false,
-      "checks": {}
-    },
-    "mistakesMigrated": true,
-    "savedAt": 1798496586124
+    "savedAt": 1798884144481,
+    "studyStreak": {
+      "count": 2,
+      "best": 2,
+      "lastDate": "2027-01-02"
+    }
   }
 }
