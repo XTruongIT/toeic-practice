@@ -6189,6 +6189,8 @@
   <script src="data/ets2026-test10.js?v=20270102"></script>
   <script src="data/ldt-c1-test02.js?v=20270102"></script>
   <script src="data/listening-tip-drills.js?v=20270102"></script>
+  <script src="data/ets2027-audio.js?v=20270102"></script>
+  <script src="data/sentence-audio.js?v=20270102"></script>
   <div id="lcImgModal" class="lc-img-ov" style="display:none" title="Bấm để đóng"><img id="lcImgModalPic" src="" alt=""></div>
 
   <script src="data/ets2027-vocab.js?v=20270102"></script>
@@ -7736,22 +7738,51 @@
     // === Interactive Listening Tip Drill Player (Part 1, 2, 3, 4) ===
     const ldState = { partId: null, idx: 0, rate: 0.92, showScript: false, answers: {} };
 
+
+    // Fixed audio files only (human vocab recordings + generated US sentence MP3).
+    let _fixedAudio = null;
+    function fixedAudioSrc(text) {
+      const clean = String(text || "").trim();
+      if (!clean) return "";
+      if (window.SENTENCE_AUDIO && window.SENTENCE_AUDIO[clean]) return window.SENTENCE_AUDIO[clean];
+      const e = window.ETS2027_AUDIO && window.ETS2027_AUDIO[clean.toLowerCase()];
+      return (e && e.us) || "";
+    }
+    function playFixedAudio(text, rate, onDone) {
+      const src = fixedAudioSrc(text);
+      if (!src) { if (onDone) onDone(false); return false; }
+      try {
+        if (!_fixedAudio) _fixedAudio = new Audio();
+        const au = _fixedAudio;
+        au.onended = null; au.onerror = null;
+        au.src = src; au.currentTime = 0;
+        au.playbackRate = Math.max(0.5, Math.min(1.5, Number(rate) || 0.95));
+        try { au.preservesPitch = true; } catch (e) { }
+        au.onended = () => { if (onDone) onDone(true); };
+        au.onerror = () => { if (onDone) onDone(false); };
+        const pr = au.play();
+        if (pr && pr.catch) pr.catch(() => { if (onDone) onDone(false); });
+        return true;
+      } catch (e) { if (onDone) onDone(false); return false; }
+    }
+
     function stopListenAudio() {
-      try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) { }
+      try { if (_fixedAudio) { _fixedAudio.pause(); _fixedAudio.currentTime = 0; } } catch (e) { }
     }
 
     function speakListenLines(lines) {
-      if (!("speechSynthesis" in window)) {
-        showToast("Trình duyệt không hỗ trợ đọc âm thanh offline — bật 'Hiện lời thoại' để luyện đọc.", "warn");
-        return;
-      }
       stopListenAudio();
-      lines.forEach(txt => {
-        const u = new SpeechSynthesisUtterance(String(txt || ""));
-        u.lang = "en-US";
-        u.rate = ldState.rate || 0.92;
-        window.speechSynthesis.speak(u);
-      });
+      const queue = (lines || []).map(x => String(x || "").trim()).filter(Boolean);
+      let i = 0;
+      const next = () => {
+        if (i >= queue.length) return;
+        const line = queue[i++];
+        if (!playFixedAudio(line, ldState.rate || 0.92, () => setTimeout(next, 250))) {
+          showToast("Chưa có file audio cho câu này.", "warn");
+          setTimeout(next, 250);
+        }
+      };
+      next();
     }
 
     function openListenDrill(partId) {
@@ -10021,17 +10052,7 @@
     }
 
     function speakWord(text, rate) {
-      try {
-        if (!("speechSynthesis" in window)) {
-          showToast("Trình duyệt không hỗ trợ đọc phát âm offline.", "warn");
-          return;
-        }
-        window.speechSynthesis.cancel();
-        const utt = new SpeechSynthesisUtterance(String(text || ""));
-        utt.lang = "en-US";
-        utt.rate = Math.max(0.5, Math.min(1.4, Number(rate) || 0.92));
-        window.speechSynthesis.speak(utt);
-      } catch (e) { }
+      if (!playFixedAudio(text, rate || 0.92)) showToast("Chưa có file audio cho từ này.", "warn");
     }
 
     function highlightTerm(sentence, term) {
@@ -12616,23 +12637,13 @@
         document.querySelectorAll("#listeningView audio").forEach(a => {
           try { a.pause(); } catch (e) { }
         });
-        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        stopListenAudio();
       } catch (e) { }
     }
 
     function speakLcText(text, rate) {
-      try {
-        if (!("speechSynthesis" in window)) {
-          showToast("Trình duyệt không hỗ trợ đọc máy (TTS) offline.", "warn");
-          return;
-        }
-        document.querySelectorAll("#listeningView audio").forEach(a => { try { a.pause(); } catch (e) { } });
-        window.speechSynthesis.cancel();
-        const utt = new SpeechSynthesisUtterance(String(text || ""));
-        utt.lang = "en-US";
-        utt.rate = Math.max(0.5, Math.min(1.5, rate || lcState.rate || 1));
-        window.speechSynthesis.speak(utt);
-      } catch (e) { }
+      document.querySelectorAll("#listeningView audio").forEach(a => { try { a.pause(); } catch (e) { } });
+      if (!playFixedAudio(text, rate || lcState.rate || 1)) showToast("Chưa có file audio cho câu này.", "warn");
     }
 
     function openLcImgZoom(src) {
@@ -12702,7 +12713,7 @@
         document.querySelectorAll("#listeningView audio").forEach(other => {
           if (other !== audio) { try { other.pause(); } catch (e) { } }
         });
-        try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) { }
+        try { stopListenAudio(); } catch (e) { }
       };
 
       // A-B Loop state for intensive listening & shadowing
@@ -13472,7 +13483,7 @@
           if (rampActive) {
             rampActive = false;
             if (aud) { aud.onended = null; try { aud.pause(); } catch (e) { } }
-            try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) { }
+            try { stopListenAudio(); } catch (e) { }
             bRamp.textContent = "▶ Auto Speed-Ramp (0.85x → 0.9x → 1.0x)";
             showToast("⏹ Đã dừng Auto Speed-Ramp", "");
             return;
@@ -13497,23 +13508,9 @@
             updateSpeedBtns(r);
             bRamp.textContent = "⏹ Đang phát lượt " + (stIdx + 1) + "/3 (" + r + "x)...";
             showToast("🗣️ Speed-Ramp lượt " + (stIdx + 1) + "/3 — tốc độ " + r + "x", "");
-            if ("speechSynthesis" in window && unit.script) {
-              window.speechSynthesis.cancel();
-              const utt = new SpeechSynthesisUtterance(String(unit.script));
-              utt.lang = "en-US";
-              utt.rate = r;
-              utt.onend = () => {
-                if (!rampActive) return;
-                stIdx++;
-                if (stIdx < stages.length) setTimeout(runTtsStage, 700);
-                else {
-                  rampActive = false;
-                  bRamp.textContent = "▶ Auto Speed-Ramp (0.85x → 0.9x → 1.0x)";
-                  showToast("🎉 Hoàn thành chuỗi Speed-Ramp 0.85x → 0.9x → 1.0x!", "ok");
-                }
-              };
-              window.speechSynthesis.speak(utt);
-            }
+            rampActive = false;
+            bRamp.textContent = "▶ Auto Speed-Ramp (0.85x → 0.9x → 1.0x)";
+            showToast("Câu này chưa có file audio ETS để phát Speed-Ramp.", "warn");
           };
           const runAudioStage = () => {
             if (!rampActive || stIdx >= stages.length) {

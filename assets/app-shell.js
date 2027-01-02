@@ -277,6 +277,28 @@
   function speak(text, rate, btnEl, accent) {
     const clean = String(text || "").trim();
     if (!clean) return;
+    // Fixed audio files first: sentence map, then human vocab recording.
+    const fileSrc = (window.SENTENCE_AUDIO && window.SENTENCE_AUDIO[clean])
+      || ((window.ETS2027_AUDIO && window.ETS2027_AUDIO[clean.toLowerCase()]) || {}).us;
+    if (fileSrc) {
+      stopAllAudio();
+      const restore = _markBtnPlaying(btnEl);
+      try {
+        if (!_sharedAudio) _sharedAudio = new Audio();
+        const au = _sharedAudio;
+        au.onended = null; au.onerror = null;
+        au.src = fileSrc;
+        au.currentTime = 0;
+        au.playbackRate = Math.max(0.6, Math.min(1.4, Number(rate) || 0.95));
+        try { au.preservesPitch = true; } catch (e) { }
+        const guard = setTimeout(restore, 30000);
+        au.onended = () => { clearTimeout(guard); restore(); };
+        au.onerror = () => { clearTimeout(guard); restore(); showToast("⚠️ Không tải được file audio.", "warn"); };
+        const pr = au.play();
+        if (pr && pr.catch) pr.catch(() => { clearTimeout(guard); restore(); });
+      } catch (e) { restore(); }
+      return;
+    }
     stopAllAudio();
     if (!("speechSynthesis" in window)) {
       showToast("Trình duyệt không hỗ trợ đọc phát âm (speechSynthesis).", "warn");

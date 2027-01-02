@@ -39,6 +39,7 @@
 
   <script src="assets/app-shell.js?v=20270102"></script>
   <script src="data/ets2027-listening.js?v=20270102"></script>
+  <script src="data/sentence-audio.js?v=20270102"></script>
   <script>
     TOEIC_APP.renderShell("listening");
     (function () {
@@ -143,14 +144,14 @@
         box.innerHTML =
           '<audio id="lcAudioEl" controls preload="none" src="' + A.escHtml(unit.audioUrl || "") + '"></audio>'
           + '<div id="lcAudioErrBox" style="display:none;margin:0 0 8px;padding:8px 10px;border-radius:8px;background:var(--warn-soft,rgba(245,158,11,.14));border:1px solid var(--warn,#f59e0b);font-size:12.5px;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">'
-          + '<span>⚠️ <b>Không tải được file audio ngoài</b> — đang đọc máy thay thế (giọng en-US).</span>'
+          + '<span>⚠️ <b>Không tải được file audio ETS</b> — kiểm tra mạng rồi thử tải lại.</span>'
           + '<button type="button" class="btn sm" id="lcRetryAudio">🔄 Thử tải lại</button>'
           + '</div>'
           + '<div class="audio-btns">'
           + '<button type="button" class="btn sm" id="lcBack3">↺ -3s</button>'
           + '<button type="button" class="btn sm" id="lcFwd3">+3s ↻</button>'
           + '<button type="button" class="btn sm" id="lcRep">🔁 Nghe lại</button>'
-          + '<button type="button" class="btn sm ghost" id="lcTts">🔊 Đọc máy</button>'
+          + '<button type="button" class="btn sm ghost" id="lcTts">🐢 Nghe chậm 0.8x</button>'
           + '<button type="button" class="btn sm ' + (abVisible ? 'primary' : 'ghost') + '" id="lcToggleAb">🅰🅱 Lặp A–B</button>'
           + '</div>'
           + '<div class="ab-row" id="lcAbRow" style="display:' + (abVisible ? 'flex' : 'none') + '">'
@@ -167,8 +168,6 @@
         const triggerFallbackTts = () => {
           st.audioErr = true;
           if (errBox) errBox.style.display = "flex";
-          markAudioPlayed(unit.key);
-          A.speak(unit.script, st.rate, document.getElementById("lcTts"));
         };
         au.onloadedmetadata = () => { try { au.playbackRate = st.rate; } catch (e) { } };
         au.onplay = () => {
@@ -197,7 +196,7 @@
         document.getElementById("lcBack3").onclick = () => { au.currentTime = Math.max(0, au.currentTime - 3); };
         document.getElementById("lcFwd3").onclick = () => { au.currentTime = Math.min(au.duration || 9999, au.currentTime + 3); };
         document.getElementById("lcRep").onclick = () => { au.currentTime = (on && aPt !== null) ? aPt : 0; au.playbackRate = st.rate; au.play().catch(() => triggerFallbackTts()); };
-        document.getElementById("lcTts").onclick = e => { markAudioPlayed(unit.key); A.speak(unit.script, st.rate, e.currentTarget); };
+        document.getElementById("lcTts").onclick = () => { markAudioPlayed(unit.key); au.currentTime = 0; au.playbackRate = 0.8; au.play().catch(() => triggerFallbackTts()); };
         document.getElementById("lcToggleAb").onclick = () => {
           st.showAb = !st.showAb;
           const row = document.getElementById("lcAbRow");
@@ -303,11 +302,11 @@
             + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px">'
             + '<button type="button" class="btn ok" id="shRepBtn"' + (st.audioPlayedKey !== unit.key ? ' disabled title="Hãy phát audio câu này ít nhất 1 lượt trước"' : '') + '>🗣️ +1 Lượt nhại (' + (spRec.reps || 0) + '/3)</button>'
             + '<span class="pill ' + (spRec.done ? 'ok' : '') + '">' + (spRec.done ? '✅ Đã hoàn thành' : 'Chưa đủ 3 lượt') + '</span></div>'
-            + '<div id="shPlayHint" style="margin-top:6px;font-size:12px;color:var(--muted);display:' + (st.audioPlayedKey === unit.key ? 'none' : 'block') + '">🎧 Bấm phát Audio (hoặc 🔊 Đọc máy) ít nhất 1 lượt để mở khóa nút "+1 Lượt nhại".</div>';
+            + '<div id="shPlayHint" style="margin-top:6px;font-size:12px;color:var(--muted);display:' + (st.audioPlayedKey === unit.key ? 'none' : 'block') + '">🎧 Bấm phát Audio ETS ít nhất 1 lượt để mở khóa nút "+1 Lượt nhại".</div>';
           body.appendChild(card);
           card.querySelectorAll("[data-shs]").forEach(b => { b.onclick = () => { st.step = +b.dataset.shs; render(); }; });
           const g2 = document.getElementById("shGo2"); if (g2) g2.onclick = () => { st.step = 2; render(); };
-          card.querySelectorAll("[data-sayln]").forEach(b => { b.onclick = () => { markAudioPlayed(unit.key); A.speak(b.dataset.sayln, st.rate, b); }; });
+          card.querySelectorAll("[data-sayln]").forEach(b => { b.onclick = () => { markAudioPlayed(unit.key); const au = document.getElementById("lcAudioEl"); if (au) { au.currentTime = 0; au.playbackRate = st.rate; au.play().catch(() => {}); } }; });
           document.getElementById("shRepBtn").onclick = () => {
             if (st.audioPlayedKey !== unit.key) {
               A.showToast("🎧 Hãy phát audio câu này ít nhất 1 lượt trước khi tính lượt nhại!", "warn");
