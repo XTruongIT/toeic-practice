@@ -1,15 +1,8 @@
 {
   "totalWords": 1370,
-  "usHumanWiktionary": 1107,
+  "usHumanLabeled": 679,
+  "usFixedVoice": 428,
   "usNeuralEdge": 263,
-  "usTotalCovered": 1370,
   "ukHumanWiktionary": 29,
-  "missing": [],
-  "neuralVoice": "en-US-AriaNeural",
-  "detail": {
-    "us_labeled": 679,
-    "us_unlabeled": 428,
-    "uk": 29,
-    "failed_dl": 0
-  }
+  "note": "Unlabeled-accent recordings replaced with fixed en-US voice 2027-01-02; only explicitly US-labeled human recordings kept."
 }
