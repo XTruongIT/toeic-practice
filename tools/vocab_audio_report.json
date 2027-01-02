@@ -1,9 +1,15 @@
 {
   "totalWords": 1370,
-  "usHumanWiktionary": 19,
-  "usNeuralEdge": 1351,
+  "usHumanWiktionary": 1107,
+  "usNeuralEdge": 263,
   "usTotalCovered": 1370,
-  "ukHumanWiktionary": 0,
+  "ukHumanWiktionary": 29,
   "missing": [],
-  "neuralVoice": "en-US-AriaNeural"
+  "neuralVoice": "en-US-AriaNeural",
+  "detail": {
+    "us_labeled": 679,
+    "us_unlabeled": 428,
+    "uk": 29,
+    "failed_dl": 0
+  }
 }
