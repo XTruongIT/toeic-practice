@@ -1,13 +1,149 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=toeic-reading-practice.html">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TOEIC Practice — ETS 2026 &amp; 2027</title>
-  <script>window.location.replace("toeic-reading-practice.html");</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trang chủ · Luyện thi TOEIC 200 → 550+ (ETS 2027)</title>
+  <link rel="stylesheet" href="assets/app-shell.css" />
+  <style>
+    .hero-card {
+      background: linear-gradient(135deg, rgba(37,99,235,.10), rgba(16,185,129,.10));
+      border: 1px solid rgba(37,99,235,.22);
+      border-radius: 18px; padding: 20px; margin-bottom: 16px;
+    }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .hero-title { margin: 0 0 6px; font-size: 22px; font-weight: 800; }
+    .hero-sub { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+    .hero-acts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .mod-card {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px; box-shadow: var(--shadow); transition: transform .15s, border-color .15s;
+    }
+    .mod-card:hover { transform: translateY(-2px); border-color: var(--brand); }
+    .mod-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .mod-ic {
+      width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center;
+      justify-content: center; font-size: 22px; flex-shrink: 0;
+    }
+    .mod-card h2 { margin: 0 0 4px; font-size: 16px; font-weight: 800; }
+    .mod-card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .mod-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px dashed var(--border); font-size: 12.5px; font-weight: 700; }
+  </style>
 </head>
 <body>
-  <p>Đang mở ứng dụng luyện thi TOEIC... <a href="toeic-reading-practice.html">Bấm vào đây nếu không tự chuyển</a>.</p>
+  <main class="app-main" id="homeApp"></main>
+
+  <script src="assets/app-shell.js"></script>
+  <script src="data/roadmap-200.js"></script>
+  <script src="data/ets2027-vocab.js"></script>
+  <script>
+    TOEIC_APP.renderShell("home");
+    (function () {
+      const A = TOEIC_APP;
+      const root = A.loadRoot();
+      const rm = window.TOEIC_ROADMAP_60 || { days: [] };
+      const checks = root.roadmap60.checks || {};
+      const days = rm.days || [];
+
+      let doneDays = 0, doneTasks = 0, totalTasks = 0, nextDay = days[0] || { day: 1, date: "2027-01-01", title: "Bắt đầu Ngày 1", tasks: [] }, nextCaIdx = 0;
+      let foundNext = false;
+      days.forEach(d => {
+        const ts = d.tasks || [];
+        totalTasks += ts.length;
+        const dc = ts.filter(t => !!checks[t.id]).length;
+        doneTasks += dc;
+        if (ts.length && dc === ts.length) doneDays++;
+        else if (!foundNext) {
+          foundNext = true;
+          nextDay = d;
+          const idx = ts.findIndex(t => !checks[t.id]);
+          nextCaIdx = idx >= 0 ? idx : 0;
+        }
+      });
+
+      // Vocab stats
+      const vProg = root.ets2027Progress || {};
+      const mastered = Object.values(vProg).filter(v => v && v.status === "mastered").length;
+      const dueCnt = Object.values(vProg).filter(v => A.isWordDue(v)).length;
+
+      // Listening stats
+      const lp = root.lcProgress || {};
+      const lcCloze = Object.values(lp.cloze || {}).filter(v => v && v.done).length;
+      const lcSent = Object.values(lp.sentence || {}).filter(v => v && v.done).length;
+      const lcShadow = Object.values(lp.shadow || {}).filter(v => v && v.done).length;
+      let lcTestAns = 0;
+      Object.values(lp.test || {}).forEach(t => { lcTestAns += Object.keys((t && t.answers) || {}).length; });
+
+      // Reading stats
+      let rdTestsStarted = 0, rdAns = 0;
+      Object.values(root.decks || {}).forEach(dk => {
+        const cnt = Object.keys((dk && dk.answers) || {}).length;
+        if (cnt > 0) { rdTestsStarted++; rdAns += cnt; }
+      });
+
+      const streak = (root.studyStreak && root.studyStreak.count) || 0;
+      const estScore = A.getEstimatedScore(root);
+      const pct = totalTasks ? Math.round(doneTasks / totalTasks * 100) : 0;
+      const nextCa = (nextDay.tasks || [])[nextCaIdx];
+
+      const app = document.getElementById("homeApp");
+      app.innerHTML =
+        '<section class="hero-card">'
+        + '<div class="hero-pills">'
+        + '<span class="pill brand">🎯 Mục tiêu: 200 → 550+</span>'
+        + '<span class="pill ok">📈 Ước tính: ~' + estScore + ' điểm</span>'
+        + '<span class="pill warn">🔥 Chuỗi học: ' + streak + ' ngày</span>'
+        + '<span class="pill">⏱ 3 tiếng/ngày (7 Ca xen kẽ)</span>'
+        + '</div>'
+        + '<h1 class="hero-title">Chào mừng quay lại! Hôm nay học Ngày ' + nextDay.day + ' (' + A.fmtShortVN(nextDay.date) + ')</h1>'
+        + '<p class="hero-sub">' + A.escHtml(nextDay.title || "") + (nextCa ? (' · Tiếp theo: <b>' + A.escHtml(nextCa.block || ('Ca ' + (nextCaIdx + 1))) + '</b> (' + (nextCa.min || 25) + 'p)') : '') + '</p>'
+        + '<div style="margin-bottom:14px">'
+        + '<div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:5px"><span>Tiến độ Lộ trình 60 ngày</span><span>' + pct + '% (' + doneTasks + '/' + totalTasks + ' Ca)</span></div>'
+        + '<div class="prog-track"><div class="prog-fill" style="width:' + pct + '%"></div></div>'
+        + '</div>'
+        + '<div class="hero-acts">'
+        + '<a class="btn primary" href="roadmap.html?day=' + nextDay.day + '&ca=' + nextCaIdx + '">▶ Học tiếp Ngày ' + nextDay.day + ' · Ca ' + (nextCaIdx + 1) + '</a>'
+        + (dueCnt > 0 ? '<a class="btn purple" href="vocab.html?filter=due">🔔 Ôn ' + dueCnt + ' từ SRS đến hạn</a>' : '<a class="btn" href="vocab.html?day=' + nextDay.day + '">📘 Học 15 từ Ngày ' + nextDay.day + '</a>')
+        + '</div>'
+        + '</section>'
+
+        + '<div class="grid-4" style="margin-bottom:16px">'
+        + '<div class="kpi"><div class="kpi-lab">📅 Ngày hoàn thành</div><div class="kpi-val" style="color:var(--ok)">' + doneDays + '/60</div><div class="kpi-sub">01/01 → 01/03/2027</div></div>'
+        + '<div class="kpi"><div class="kpi-lab">📘 Từ vựng đã thuộc</div><div class="kpi-val" style="color:var(--brand)">' + mastered + '</div><div class="kpi-sub">' + (dueCnt ? (dueCnt + ' từ đến hạn ôn') : 'Bộ ETS 2027 · 15 từ/ngày') + '</div></div>'
+        + '<div class="kpi"><div class="kpi-lab">🎧 Bài nghe đã luyện</div><div class="kpi-val" style="color:var(--teal)">' + (lcCloze + lcSent + lcShadow) + '</div><div class="kpi-sub">' + lcTestAns + ' câu Test · ' + lcShadow + ' Shadowing</div></div>'
+        + '<div class="kpi"><div class="kpi-lab">📄 Câu Reading đã làm</div><div class="kpi-val" style="color:var(--purple)">' + rdAns + '</div><div class="kpi-sub">' + rdTestsStarted + ' đề đã mở luyện</div></div>'
+        + '</div>'
+
+        + '<div class="grid-2">'
+        + '<a class="mod-card" href="roadmap.html">'
+        + '<div><div class="mod-top"><div><h2>🗺️ Lộ trình 60 ngày (200 → 550+)</h2><p>Chế độ tập trung từng Ca (3 tiếng/ngày), xen kẽ Lý thuyết Ngữ pháp + Lý thuyết Nghe + 5 cặp Đồng nghĩa + 8 câu Bài tập mỗi ngày.</p></div><div class="mod-ic" style="background:var(--brand-soft)">🗺️</div></div></div>'
+        + '<div class="mod-foot"><span style="color:var(--brand)">Mở Lộ trình hôm nay →</span><span class="pill brand">' + doneDays + '/60 ngày</span></div>'
+        + '</a>'
+
+        + '<a class="mod-card" href="vocab.html">'
+        + '<div><div class="mod-top"><div><h2>📘 Luyện từ vựng ETS 2027</h2><p>15 từ/ngày có phiên âm IPA, ví dụ &amp; bẫy ETS, nghe chậm 0.72x, bắt buộc Nghe &amp; Gõ lại Anh + Việt và nhắc ôn SRS 1–3–7–14 ngày.</p></div><div class="mod-ic" style="background:var(--purple-soft)">📘</div></div></div>'
+        + '<div class="mod-foot"><span style="color:var(--purple)">Vào học Từ vựng →</span><span class="pill purple">' + mastered + ' từ thuộc</span></div>'
+        + '</a>'
+
+        + '<a class="mod-card" href="listening.html">'
+        + '<div><div class="mod-top"><div><h2>🎧 Luyện nghe ETS 2027 (10 đề)</h2><p>Audio gốc YBM + Transcript chuẩn 1.000 câu. Đủ 4 chế độ: Shadowing 4 bước (lặp A–B), Nghe đục lỗ, Chép cả câu và Làm đề Test.</p></div><div class="mod-ic" style="background:var(--teal-soft)">🎧</div></div></div>'
+        + '<div class="mod-foot"><span style="color:var(--teal)">Mở Listening Lab →</span><span class="pill teal">540 bài nghe</span></div>'
+        + '</a>'
+
+        + '<a class="mod-card" href="practice.html">'
+        + '<div><div class="mod-top"><div><h2>📄 Luyện đề Reading (ETS 2026 &amp; 2027)</h2><p>20 đề Reading chuẩn (2.000 câu) chọn riêng Part 5, Part 6, Part 7 hoặc thi thử 75 phút, kèm giải thích chi tiết &amp; Sổ lỗi tự động.</p></div><div class="mod-ic" style="background:var(--ok-soft)">📄</div></div></div>'
+        + '<div class="mod-foot"><span style="color:var(--ok)">Chọn đề Reading →</span><span class="pill ok">20 đề ETS</span></div>'
+        + '</a>'
+        + '</div>'
+
+        + '<div class="card" style="margin-top:16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px">'
+        + '<div><strong>🧰 Công cụ ôn tập nhanh</strong><div style="font-size:12.5px;color:var(--muted)">Xem lại các câu hay sai và bảng công thức ngữ pháp TOEIC tổng hợp.</div></div>'
+        + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+        + '<a class="btn sm" href="toeic-reading-practice.html?view=mistake">📓 Sổ lỗi sai</a>'
+        + '<a class="btn sm" href="toeic-reading-practice.html?view=cheat">📌 Công thức TOEIC</a>'
+        + '</div></div>';
+    })();
+  </script>
 </body>
 </html>

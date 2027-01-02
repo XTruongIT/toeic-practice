@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luyện đề Reading · ETS 2026 &amp; 2027</title>
+  <link rel="stylesheet" href="assets/app-shell.css" />
+  <style>
+    .test-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px;
+    }
+    .test-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .test-top h3 { margin: 0; font-size: 15px; font-weight: 800; }
+    .test-acts { display: flex; flex-wrap: wrap; gap: 6px; }
+  </style>
+</head>
+<body>
+  <main class="app-main" id="practiceApp"></main>
+
+  <script src="assets/app-shell.js"></script>
+  <script>
+    TOEIC_APP.renderShell("practice");
+    (function () {
+      const A = TOEIC_APP;
+      const root = A.loadRoot();
+      let activeSet = "ets2027";
+
+      const SETS = {
+        ets2027: Array.from({ length: 10 }, (_, i) => ({
+          id: "ets2027_t" + String(i + 1).padStart(2, "0"),
+          title: "ETS 2027 · Reading Test " + String(i + 1).padStart(2, "0"),
+          sub: "100 câu (Part 5: 30 · Part 6: 16 · Part 7: 54)"
+        })),
+        ets2026: Array.from({ length: 10 }, (_, i) => ({
+          id: "ets2026_t" + String(i + 1).padStart(2, "0"),
+          title: "ETS 2026 · Reading Test " + String(i + 1).padStart(2, "0"),
+          sub: "100 câu (Part 5: 30 · Part 6: 16 · Part 7: 54)"
+        }))
+      };
+
+      function render() {
+        const app = document.getElementById("practiceApp");
+        const list = SETS[activeSet] || [];
+        let html =
+          '<div class="page-head">'
+          + '<div><h1>📄 Luyện đề Reading (ETS 2026 &amp; 2027)</h1>'
+          + '<p>Chọn luyện riêng từng Part (Chấm ngay để học ngữ pháp) hoặc thi thử Full 75 phút.</p></div>'
+          + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+          + '<a class="btn sm" href="toeic-reading-practice.html?view=mistake">📓 Sổ lỗi sai</a>'
+          + '<a class="btn sm" href="toeic-reading-practice.html?view=cheat">📌 Công thức TOEIC</a>'
+          + '</div></div>'
+          + '<div class="tabs">'
+          + '<button type="button" class="tab ' + (activeSet === "ets2027" ? "active" : "") + '" data-set="ets2027">✨ ETS 2027 (10 đề mới nhất)</button>'
+          + '<button type="button" class="tab ' + (activeSet === "ets2026" ? "active" : "") + '" data-set="ets2026">📚 ETS 2026 (10 đề)</button>'
+          + '</div>'
+          + '<div class="grid-2">';
+
+        list.forEach(t => {
+          const dk = (root.decks && root.decks[t.id]) || {};
+          const done = Object.keys(dk.answers || {}).length;
+          const pct = Math.min(100, done);
+          html +=
+            '<div class="test-card">'
+            + '<div class="test-top"><h3>' + A.escHtml(t.title) + '</h3><span class="pill ' + (done >= 100 ? 'ok' : (done > 0 ? 'brand' : '')) + '">' + done + '/100 câu</span></div>'
+            + '<div style="font-size:12.5px;color:var(--muted)">' + t.sub + '</div>'
+            + '<div class="prog-track"><div class="prog-fill" style="width:' + pct + '%"></div></div>'
+            + '<div class="test-acts">'
+            + '<a class="btn sm primary" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5">Part 5 (Ngữ pháp)</a>'
+            + '<a class="btn sm" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5,6">Part 5–6</a>'
+            + '<a class="btn sm" href="toeic-reading-practice.html?deck=' + t.id + '&parts=7">Part 7 (Đọc hiểu)</a>'
+            + '<a class="btn sm purple" href="toeic-reading-practice.html?deck=' + t.id + '&parts=5,6,7&exam=1">⏱ Full 75p</a>'
+            + '</div></div>';
+        });
+
+        html += '</div>';
+        app.innerHTML = html;
+        app.querySelectorAll(".tab").forEach(b => {
+          b.onclick = () => { activeSet = b.dataset.set; render(); };
+        });
+      }
+      render();
+    })();
+  </script>
+</body>
+</html>

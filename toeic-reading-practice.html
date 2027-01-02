@@ -15687,14 +15687,48 @@
     }
 
     loadRoot(); mergeCustomVocabIntoIndex(); applyTheme(); updateSelTransBtn(); paint(); updateMistakeBadges(); updateVocabBadges(); updateEts2027Badges(); updateLcBadges(); updateRoadmapBadges(); showHome();
+
+    // Multi-page URL deep-link boot (?deck=...&parts=...&exam=1&view=mistake|cheat&from=roadmap)
+    (function () {
+      const sp = new URLSearchParams(window.location.search);
+      const v = sp.get("view");
+      const deckId = sp.get("deck");
+      if (v === "mistake" && typeof openMistakeBank === "function") openMistakeBank("analytics");
+      else if (v === "cheat" && typeof openCheatView === "function") openCheatView();
+      else if (deckId && typeof runRoadmapAction === "function") {
+        const partsStr = sp.get("parts") || "5";
+        const parts = partsStr.split(",").map(x => parseInt(x, 10)).filter(n => n === 5 || n === 6 || n === 7);
+        runRoadmapAction({ type: "reading", id: deckId, parts: parts.length ? parts : [5], exam: sp.get("exam") === "1" }, 1);
+      }
+      if (sp.get("from") === "roadmap") {
+        const day = parseInt(sp.get("day") || "1", 10) || 1;
+        const taskId = sp.get("taskId") || "";
+        const caIdx = parseInt(sp.get("caIdx") || "0", 10) || 0;
+        const block = sp.get("block") || ("Ca " + (caIdx + 1));
+        const bar = document.getElementById("rmReturnBar");
+        if (bar) {
+          bar.style.display = "flex";
+          bar.innerHTML = '<div class="rm-ret-info"><span>📍 Ngày ' + day + ' · ' + escHtml(block) + '</span></div>'
+            + '<div class="rm-ret-acts"><button type="button" class="rm-ret-done" id="legRetDone">✅ Xong Ca này &amp; Về Lộ trình</button>'
+            + '<a class="rm-ret-close" href="roadmap.html?day=' + day + '&ca=' + caIdx + '" style="text-decoration:none">← Lộ trình</a></div>';
+          const bd = document.getElementById("legRetDone");
+          if (bd) bd.onclick = () => {
+            root.roadmap60 = normalizeRoadmap60(root.roadmap60);
+            if (taskId) root.roadmap60.checks[taskId] = true;
+            saveRoot();
+            window.location.href = "roadmap.html?day=" + day + "&ca=" + (caIdx + 1);
+          };
+        }
+      }
+    })();
   </script>
   <div id="rmReturnBar" style="display:none"></div>
   <nav id="mobileBottomNav" aria-label="Điều hướng điện thoại">
-    <button type="button" class="mbn-btn" data-mbn="focus" onclick="openTodayFocus()"><span class="mbn-ic">🎯</span><span>Hôm nay</span></button>
-    <button type="button" class="mbn-btn" data-mbn="roadmap" onclick="openRoadmapAll()"><span class="mbn-ic">🗺️</span><span>Lộ trình</span></button>
-    <button type="button" class="mbn-btn" data-mbn="ets2027" onclick="openEts2027Vocab('flashcard')"><span class="mbn-ic">📘</span><span>Từ vựng</span></button>
-    <button type="button" class="mbn-btn" data-mbn="listening" onclick="openListeningLab({})"><span class="mbn-ic">🎧</span><span>Nghe</span></button>
-    <button type="button" class="mbn-btn" data-mbn="home" onclick="showHome()"><span class="mbn-ic">📄</span><span>Đọc</span></button>
+    <button type="button" class="mbn-btn" onclick="location.href='index.html'"><span class="mbn-ic">🏠</span><span>Trang chủ</span></button>
+    <button type="button" class="mbn-btn" onclick="location.href='roadmap.html'"><span class="mbn-ic">🗺️</span><span>Lộ trình</span></button>
+    <button type="button" class="mbn-btn" onclick="location.href='vocab.html'"><span class="mbn-ic">📘</span><span>Từ vựng</span></button>
+    <button type="button" class="mbn-btn" onclick="location.href='listening.html'"><span class="mbn-ic">🎧</span><span>Nghe</span></button>
+    <button type="button" class="mbn-btn active" onclick="location.href='practice.html'"><span class="mbn-ic">📄</span><span>Luyện đề</span></button>
   </nav>
 </body>
 
